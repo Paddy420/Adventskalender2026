@@ -1,10 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
-	import { CATEGORIES, DEFAULT_CATEGORY } from '#lib/categories.ts';
+	import { CATEGORIES, DEFAULT_CATEGORY, normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore } from '#lib/client/list.svelte.ts';
-	import { normalizeName } from '#lib/categories.ts';
 	import type { Product } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
@@ -105,14 +104,14 @@
 			showToast('Speichern fehlgeschlagen (keine Verbindung)');
 			return;
 		}
-		showToast(isNewProduct ? `„${name}“ als Stammartikel angelegt` : `„${name}“ aktualisiert`);
+		showToast(isNewProduct ? `„${name}“ angelegt` : `„${name}“ aktualisiert`);
 		editingProduct = null;
 	}
 
 	async function deleteProduct() {
 		if (!editingProduct) return;
 		const name = editingProduct.name;
-		if (confirm(`„${name}“ wirklich aus den regelmäßigen Artikeln entfernen?`)) {
+		if (confirm(`„${name}“ wirklich aus dem Vorrat entfernen?`)) {
 			const ok = await store.deleteProduct(name);
 			if (!ok) {
 				showToast('Löschen fehlgeschlagen (keine Verbindung)');
@@ -126,50 +125,57 @@
 	const getCat = (id: string) => CATEGORIES.find((c) => c.id === id) ?? { label: 'Sonstiges', icon: '🛒' };
 </script>
 
-<svelte:head><title>Regelmäßige Artikel · Haushaltsplaner</title></svelte:head>
+<svelte:head><title>Vorrat & Stammartikel · Haushaltsplaner</title></svelte:head>
 
 <main class="page stack">
 	<header class="topbar">
-		<h1>🔄 Regelmäßige Artikel</h1>
-		<button class="primary sm" onclick={openNew}>+ Neuer Stammartikel</button>
+		<h1>Vorrat</h1>
+		<div class="header-actions">
+			<button class="primary sm pill-btn" onclick={openNew}>+ Stammartikel</button>
+			<a href="/einstellungen" class="header-icon-btn" aria-label="Einstellungen" title="Einstellungen">
+				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<circle cx="12" cy="12" r="3" />
+					<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+				</svg>
+			</a>
+		</div>
 	</header>
 
-	<AppTabs dueCount={dueProducts.length} />
-
-	<p class="muted small">
-		Hier siehst du Artikel, die ihr regelmäßig kauft oder als Stammartikel festgelegt habt. Du kannst sie mit einem Klick auf die Liste setzen oder neue Vorräte einpflegen.
-	</p>
-
-	<!-- Fällige Vorschläge -->
+	<!-- Fällige Vorschläge als kompakter Horizontal-Slider -->
 	{#if dueProducts.length}
-		<section class="card stack due-section">
-			<h2>💡 Fällig oder wahrscheinlich leer ({dueProducts.length})</h2>
-			<p class="muted small">Diese Artikel wurden länger nicht gekauft oder haben ihren Rhythmus erreicht:</p>
-			<div class="due-grid">
+		<section class="due-block">
+			<div class="section-label-row">
+				<span class="section-eyebrow">💡 Jetzt fällig ({dueProducts.length})</span>
+				<span class="muted small">Antippen für Einkaufsliste</span>
+			</div>
+			<div class="due-scroller">
 				{#each dueProducts as p (p.name)}
-					<div class="due-card">
-						<div class="due-info">
-							<span class="icon">{getCat(p.category).icon}</span>
-							<div>
-								<strong>{p.name}</strong>
-								{#if p.defaultQty}<span class="qty">{p.defaultQty}</span>{/if}
-								<div class="muted small">{formatLastBought(p.lastBoughtAt)}</div>
-							</div>
+					<button class="due-tile" onclick={() => addToList(p)}>
+						<span class="due-tile-icon">{getCat(p.category).icon}</span>
+						<div class="due-tile-body">
+							<strong class="due-tile-name">{p.name}</strong>
+							<span class="due-tile-sub">
+								{#if p.defaultQty}{p.defaultQty} · {/if}{formatLastBought(p.lastBoughtAt)}
+							</span>
 						</div>
-						<button class="primary sm" onclick={() => addToList(p)}>+ Liste</button>
-					</div>
+						<span class="due-tile-plus">+</span>
+					</button>
 				{/each}
 			</div>
 		</section>
 	{/if}
 
-	<!-- Suche & Filter -->
-	<section class="card stack">
-		<div class="filter-bar">
+	<!-- Suche & Kategorie-Chips ohne verschachtelte Außenkarte -->
+	<div class="search-and-chips">
+		<div class="search-box">
+			<svg class="search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+				<circle cx="11" cy="11" r="8" />
+				<line x1="21" y1="21" x2="16.65" y2="16.65" />
+			</svg>
 			<input
 				type="search"
 				bind:value={searchQuery}
-				placeholder="Artikel suchen …"
+				placeholder="Stammartikel oder Verlauf durchsuchen …"
 				aria-label="Artikel suchen"
 			/>
 		</div>
@@ -195,107 +201,115 @@
 				{/if}
 			{/each}
 		</div>
+	</div>
 
-		<!-- Produktliste -->
-		{#if filteredProducts.length === 0}
-			<p class="muted center py">
+	<!-- Flache, aufgeräumte Produktliste -->
+	{#if filteredProducts.length === 0}
+		<div class="empty-state-card">
+			<p class="muted center">
 				{#if searchQuery}Kein Artikel gefunden für „{searchQuery}“{:else}Noch keine Artikel im Verlauf vorhanden.{/if}
 			</p>
-		{:else}
-			<ul class="staple-list">
-				{#each filteredProducts as p (p.name)}
-					<li>
-						<button
-							class="star-btn"
-							class:active={p.isStaple}
-							onclick={() => store.toggleStaple(p.name)}
-							title={p.isStaple ? 'Stammartikel (angeheftet)' : 'Automatischer Verlauf (als Stammartikel anheften)'}
-							aria-label="{p.isStaple ? 'Stammartikel abwählen' : 'Als Stammartikel anheften'}"
-						>
-							{p.isStaple ? '★' : '☆'}
+		</div>
+	{:else}
+		<ul class="clean-list">
+			{#each filteredProducts as p (p.name)}
+				<li>
+					<button
+						class="star-btn"
+						class:active={p.isStaple}
+						onclick={() => store.toggleStaple(p.name)}
+						title={p.isStaple ? 'Stammartikel (angeheftet)' : 'Als Stammartikel anheften'}
+						aria-label={p.isStaple ? 'Stammartikel abwählen' : 'Als Stammartikel anheften'}
+					>
+						{p.isStaple ? '★' : '☆'}
+					</button>
+
+					<button class="item-main" onclick={() => openEdit(p)}>
+						<div class="name-row">
+							<span class="cat-dot">{getCat(p.category).icon}</span>
+							<strong class="item-title">{p.name}</strong>
+							{#if p.defaultQty}<span class="qty">{p.defaultQty}</span>{/if}
+						</div>
+						<div class="meta">
+							<span>{formatLastBought(p.lastBoughtAt)}</span>
+							{#if p.intervalDays}<span>· alle {p.intervalDays} Tage</span>{/if}
+							{#if p.timesBought > 0}<span>· {p.timesBought}×</span>{/if}
+						</div>
+					</button>
+
+					{#if isOnList(p.name)}
+						<span class="status-pill on-list" title="Steht bereits auf der Einkaufsliste">✓ Liste</span>
+					{:else}
+						<button class="quick-add-btn" onclick={() => addToList(p)} aria-label="{p.name} auf Einkaufsliste setzen">
+							+
 						</button>
-
-						<div class="info" onclick={() => openEdit(p)} role="button" tabindex="0" onkeydown={(e) => e.key === 'Enter' && openEdit(p)}>
-							<div class="name-row">
-								<span class="icon">{getCat(p.category).icon}</span>
-								<strong>{p.name}</strong>
-								{#if p.defaultQty}<span class="qty">{p.defaultQty}</span>{/if}
-							</div>
-							<div class="meta">
-								<span>{formatLastBought(p.lastBoughtAt)}</span>
-								{#if p.timesBought > 0}<span>· {p.timesBought}× gekauft</span>{/if}
-								{#if p.intervalDays}<span>· alle {p.intervalDays} Tage</span>{/if}
-							</div>
-						</div>
-
-						<div class="actions">
-							{#if isOnList(p.name)}
-								<span class="on-list-badge" title="Steht bereits offen auf der Einkaufsliste">✓ Auf Liste</span>
-							{:else}
-								<button class="add-btn" onclick={() => addToList(p)}>+ Liste</button>
-							{/if}
-							<button class="more-btn" onclick={() => openEdit(p)} aria-label="Bearbeiten">✎</button>
-						</div>
-					</li>
-				{/each}
-			</ul>
-		{/if}
-	</section>
+					{/if}
+				</li>
+			{/each}
+		</ul>
+	{/if}
 </main>
 
-<!-- Toast -->
+<AppTabs dueCount={dueProducts.length} />
+
 {#if toast}
 	<div class="toast" role="status">
 		<span>{toast}</span>
 	</div>
 {/if}
 
-<!-- Dialog: Artikel anlegen / bearbeiten -->
 {#if editingProduct}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (editingProduct = null)}></div>
 	<form class="sheet stack" onsubmit={saveProduct}>
-		<h2>{isNewProduct ? 'Neuer Stammartikel' : 'Artikel anpassen'}</h2>
-		
-		<label>
-			Artikelname
-			<input name="name" value={editingProduct.name} required placeholder="z. B. Hafermilch, Butter, Gouda" />
-		</label>
+		<div class="sheet-handle"></div>
+		<div class="sheet-header">
+			<h2>{isNewProduct ? 'Neuer Stammartikel' : 'Artikel anpassen'}</h2>
+			{#if !isNewProduct}
+				<button type="button" class="danger-link" onclick={deleteProduct}>Löschen</button>
+			{/if}
+		</div>
 
-		<label>
-			Standard-Menge (optional)
-			<input name="defaultQty" value={editingProduct.defaultQty ?? ''} placeholder="z. B. 2 Packungen, 500g" />
-		</label>
+		<div class="form-row-2">
+			<label>
+				Artikelname
+				<input name="name" value={editingProduct.name} required placeholder="z. B. Hafermilch" />
+			</label>
+			<label>
+				Standard-Menge
+				<input name="defaultQty" value={editingProduct.defaultQty ?? ''} placeholder="z. B. 2L, 500g" />
+			</label>
+		</div>
 
-		<label>
-			Warengruppe
-			<select name="category" value={editingProduct.category}>
-				{#each CATEGORIES as c (c.id)}
-					<option value={c.id}>{c.icon} {c.label}</option>
-				{/each}
-			</select>
-		</label>
+		<div class="form-row-2">
+			<label>
+				Warengruppe
+				<select name="category" value={editingProduct.category}>
+					{#each CATEGORIES as c (c.id)}
+						<option value={c.id}>{c.icon} {c.label}</option>
+					{/each}
+				</select>
+			</label>
 
-		<label>
-			Kauf-Rhythmus
-			<select name="intervalDays" value={editingProduct.intervalDays ?? ''}>
-				<option value="">Nach Bedarf (kein fester Rhythmus)</option>
-				<option value="3">Alle 3 Tage</option>
-				<option value="7">Jede Woche (7 Tage)</option>
-				<option value="14">Alle 2 Wochen (14 Tage)</option>
-				<option value="21">Alle 3 Wochen (21 Tage)</option>
-				<option value="30">Jeden Monat (30 Tage)</option>
-			</select>
-		</label>
+			<label>
+				Kauf-Rhythmus
+				<select name="intervalDays" value={editingProduct.intervalDays ?? ''}>
+					<option value="">Nach Bedarf</option>
+					<option value="3">Alle 3 Tage</option>
+					<option value="5">Alle 5 Tage</option>
+					<option value="7">Jede Woche (7T)</option>
+					<option value="14">Alle 2 Wochen</option>
+					<option value="21">Alle 3 Wochen</option>
+					<option value="30">Jeden Monat</option>
+				</select>
+			</label>
+		</div>
 
 		<label class="checkbox-label">
 			<input type="checkbox" name="isStaple" checked={editingProduct.isStaple} />
-			<span>Als festen Stammartikel merken (oben anheften)</span>
+			<span>Als festen Stammartikel merken (★)</span>
 		</label>
 
 		<div class="row">
-			{#if !isNewProduct}
-				<button type="button" class="danger" onclick={deleteProduct}>Löschen</button>
-			{/if}
 			<button type="button" onclick={() => (editingProduct = null)}>Abbrechen</button>
 			<button class="primary" type="submit">Speichern</button>
 		</div>

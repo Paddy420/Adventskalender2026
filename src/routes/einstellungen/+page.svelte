@@ -14,11 +14,8 @@
 
 <main class="page stack">
 	<header class="topbar">
-		<a href="/" class="back" aria-label="Zurück">‹ Liste</a>
 		<h1>Einstellungen</h1>
 	</header>
-
-	<AppTabs dueCount={store.dueSuggestions.length} />
 
 	{#if data.welcome}
 		<p class="card notice">Willkommen! Lege jetzt noch den Zugang für deine Partnerin bzw. deinen Partner an. Danach kannst du die App zum Startbildschirm hinzufügen (siehe unten).</p>
@@ -32,32 +29,34 @@
 			{/each}
 		</ul>
 		<details open={data.members.length < 2}>
-			<summary>Person hinzufügen</summary>
+			<summary>+ Weitere Person einladen</summary>
 			<form method="POST" action="?/addMember" class="stack">
 				{#if form?.memberError}<p class="error">{form.memberError}</p>{/if}
 				{#if form?.memberOk}<p class="ok">{form.memberOk}</p>{/if}
-				<label>Name <input name="name" required /></label>
-				<label>Benutzername <input name="username" required autocapitalize="none" /></label>
+				<div class="form-row-2">
+					<label>Name <input name="name" required placeholder="z. B. Lisa" /></label>
+					<label>Benutzername <input name="username" required autocapitalize="none" placeholder="lisa" /></label>
+				</div>
 				<label>Startpasswort <input name="password" type="text" required minlength="8" autocomplete="off" /></label>
-				<button class="primary">Hinzufügen</button>
+				<button class="primary">Person hinzufügen</button>
 			</form>
 		</details>
 	</section>
 
 	<section class="card stack">
-		<h2>KI</h2>
+		<h2>KI-Assistent</h2>
 		{#if data.ai.enabled}
-			<p class="ok">Aktiv (Modell: <code>{data.ai.model}</code>). Spracheingabe und automatische Zuordnung von Warengruppen laufen über Google Gemini.</p>
+			<p class="ok small">✓ Aktiv (Modell: <code>{data.ai.model}</code>). Spracheingabe, Rezept-Diktat und automatische Warengruppen laufen über Google Gemini.</p>
 		{:else}
-			<p class="muted">Nicht konfiguriert. Die Liste funktioniert trotzdem: Warengruppen werden per Stichwort erkannt, und die Spracheingabe nutzt die Diktierfunktion des Browsers (falls verfügbar).</p>
-			<p class="muted small">Zum Aktivieren in Dokploy die Umgebungsvariable <code>GEMINI_API_KEY</code> setzen (optional <code>GEMINI_MODEL</code>) und neu deployen.</p>
+			<p class="muted small">Nicht konfiguriert. Warengruppen werden lokal per Stichwort erkannt und Spracheingaben nutzen die Browser-Diktierfunktion.</p>
+			<p class="muted small">Zum Aktivieren in Dokploy <code>GEMINI_API_KEY</code> setzen.</p>
 		{/if}
 	</section>
 
 	<section class="card stack">
-		<h2>App installieren</h2>
+		<h2>Zum Startbildschirm hinzufügen</h2>
 		<p class="small"><strong>iPhone (Safari):</strong> Teilen-Symbol → „Zum Home-Bildschirm“.</p>
-		<p class="small"><strong>Android (Chrome):</strong> Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“.</p>
+		<p class="small"><strong>Android (Chrome):</strong> Menü ⋮ → „App installieren“.</p>
 	</section>
 
 	<section class="card stack">
@@ -65,9 +64,11 @@
 		<form method="POST" action="?/password" class="stack">
 			{#if form?.pwError}<p class="error">{form.pwError}</p>{/if}
 			{#if form?.pwOk}<p class="ok">{form.pwOk}</p>{/if}
-			<label>Aktuelles Passwort <input name="current" type="password" required autocomplete="current-password" /></label>
-			<label>Neues Passwort <input name="next" type="password" required minlength="8" autocomplete="new-password" /></label>
-			<button>Ändern</button>
+			<div class="form-row-2">
+				<label>Aktuelles Passwort <input name="current" type="password" required autocomplete="current-password" /></label>
+				<label>Neues Passwort <input name="next" type="password" required minlength="8" autocomplete="new-password" /></label>
+			</div>
+			<button>Passwort aktualisieren</button>
 		</form>
 	</section>
 
@@ -87,3 +88,5 @@
 		<button class="danger wide">Abmelden</button>
 	</form>
 </main>
+
+<AppTabs dueCount={store.dueSuggestions.length} />

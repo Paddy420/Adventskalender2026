@@ -5,7 +5,7 @@
 	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore } from '#lib/client/list.svelte.ts';
 	import { dictateContinuous, dictationSupported, Recorder } from '#lib/client/voice.ts';
-	import type { Recipe, RecipeIngredient } from '#lib/types.ts';
+	import type { Recipe } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
@@ -46,7 +46,10 @@
 		toastTimer = setTimeout(() => (toast = null), 4000);
 	}
 
-	// Modals
+	// Modals & Sheets
+	let showAddMenu = $state(false);
+	let viewingRecipe = $state<Recipe | null>(null);
+
 	let showImportModal = $state(false);
 	let importUrl = $state('');
 	let importing = $state(false);
@@ -111,23 +114,26 @@
 
 			showTextModal = false;
 			textInput = '';
-			openEdit({
-				id: '',
-				householdId: '',
-				title: data.recipe.title || 'Eingesprochenes Gericht',
-				description: data.recipe.description || '',
-				sourceUrl: '',
-				servings: data.recipe.servings || 4,
-				prepTimeMinutes: data.recipe.prepTimeMinutes || null,
-				ingredients: data.recipe.ingredients || [],
-				instructions: data.recipe.instructions || [],
-				notes: '',
-				tags: data.recipe.tags || [],
-				lastCookedAt: null,
-				createdBy: null,
-				createdAt: Date.now(),
-				updatedAt: Date.now()
-			}, true);
+			openEdit(
+				{
+					id: '',
+					householdId: '',
+					title: data.recipe.title || 'Eingesprochenes Gericht',
+					description: data.recipe.description || '',
+					sourceUrl: '',
+					servings: data.recipe.servings || 4,
+					prepTimeMinutes: data.recipe.prepTimeMinutes || null,
+					ingredients: data.recipe.ingredients || [],
+					instructions: data.recipe.instructions || [],
+					notes: '',
+					tags: data.recipe.tags || [],
+					lastCookedAt: null,
+					createdBy: null,
+					createdAt: Date.now(),
+					updatedAt: Date.now()
+				},
+				true
+			);
 		} catch (e) {
 			showToast((e as Error).message);
 		} finally {
@@ -165,6 +171,9 @@
 			if (res.ok) {
 				const json = await res.json();
 				recipes = json.recipes;
+				if (viewingRecipe) {
+					viewingRecipe = recipes.find((r) => r.id === viewingRecipe!.id) ?? null;
+				}
 			}
 		} catch {
 			/* fallback */
@@ -200,7 +209,6 @@
 		return list;
 	});
 
-	// --- Import per Link ---
 	async function handleImportUrl() {
 		if (!importUrl.trim()) return;
 		importing = true;
@@ -216,23 +224,26 @@
 
 			showImportModal = false;
 			importUrl = '';
-			openEdit({
-				id: '',
-				householdId: '',
-				title: data.recipe.title || 'Importiertes Rezept',
-				description: data.recipe.description || '',
-				sourceUrl: data.recipe.sourceUrl || '',
-				servings: data.recipe.servings || 4,
-				prepTimeMinutes: data.recipe.prepTimeMinutes || null,
-				ingredients: data.recipe.ingredients || [],
-				instructions: data.recipe.instructions || [],
-				notes: '',
-				tags: data.recipe.tags || [],
-				lastCookedAt: null,
-				createdBy: null,
-				createdAt: Date.now(),
-				updatedAt: Date.now()
-			}, true);
+			openEdit(
+				{
+					id: '',
+					householdId: '',
+					title: data.recipe.title || 'Importiertes Rezept',
+					description: data.recipe.description || '',
+					sourceUrl: data.recipe.sourceUrl || '',
+					servings: data.recipe.servings || 4,
+					prepTimeMinutes: data.recipe.prepTimeMinutes || null,
+					ingredients: data.recipe.ingredients || [],
+					instructions: data.recipe.instructions || [],
+					notes: '',
+					tags: data.recipe.tags || [],
+					lastCookedAt: null,
+					createdBy: null,
+					createdAt: Date.now(),
+					updatedAt: Date.now()
+				},
+				true
+			);
 		} catch (e) {
 			importError = (e as Error).message;
 		} finally {
@@ -240,7 +251,6 @@
 		}
 	}
 
-	// --- Freitext / Sprache parsen ---
 	async function handleParseText() {
 		if (!textInput.trim()) return;
 		parsingText = true;
@@ -255,23 +265,26 @@
 
 			showTextModal = false;
 			textInput = '';
-			openEdit({
-				id: '',
-				householdId: '',
-				title: data.recipe.title || 'Neues Gericht',
-				description: data.recipe.description || '',
-				sourceUrl: '',
-				servings: data.recipe.servings || 4,
-				prepTimeMinutes: data.recipe.prepTimeMinutes || null,
-				ingredients: data.recipe.ingredients || [],
-				instructions: data.recipe.instructions || [],
-				notes: '',
-				tags: data.recipe.tags || [],
-				lastCookedAt: null,
-				createdBy: null,
-				createdAt: Date.now(),
-				updatedAt: Date.now()
-			}, true);
+			openEdit(
+				{
+					id: '',
+					householdId: '',
+					title: data.recipe.title || 'Neues Gericht',
+					description: data.recipe.description || '',
+					sourceUrl: '',
+					servings: data.recipe.servings || 4,
+					prepTimeMinutes: data.recipe.prepTimeMinutes || null,
+					ingredients: data.recipe.ingredients || [],
+					instructions: data.recipe.instructions || [],
+					notes: '',
+					tags: data.recipe.tags || [],
+					lastCookedAt: null,
+					createdBy: null,
+					createdAt: Date.now(),
+					updatedAt: Date.now()
+				},
+				true
+			);
 		} catch (e) {
 			showToast((e as Error).message);
 		} finally {
@@ -280,6 +293,7 @@
 	}
 
 	function openNew() {
+		showAddMenu = false;
 		isNewRecipe = true;
 		editingRecipe = {
 			id: '',
@@ -301,6 +315,7 @@
 	}
 
 	function openEdit(r: Recipe, isNew = false) {
+		viewingRecipe = null;
 		isNewRecipe = isNew;
 		editingRecipe = JSON.parse(JSON.stringify(r));
 		if (!editingRecipe!.ingredients.length) {
@@ -356,6 +371,7 @@
 			await fetch(`/api/recipes?id=${id}`, { method: 'DELETE' });
 			showToast('Rezept gelöscht');
 			editingRecipe = null;
+			viewingRecipe = null;
 			await reloadRecipes();
 		} catch {
 			showToast('Löschen fehlgeschlagen');
@@ -372,8 +388,8 @@
 		await reloadRecipes();
 	}
 
-	// --- Zutaten auf Einkaufsliste übernehmen ---
 	function openIngredientModal(r: Recipe) {
+		viewingRecipe = null;
 		ingredientModalRecipe = r;
 		const sel: Record<number, boolean> = {};
 		r.ingredients.forEach((_, idx) => {
@@ -399,8 +415,8 @@
 		ingredientModalRecipe = null;
 	}
 
-	// --- Zum Essensplan hinzufügen ---
 	function openPlanModal(r: Recipe) {
+		viewingRecipe = null;
 		planModalRecipe = r;
 		planDate = new Date().toISOString().split('T')[0];
 	}
@@ -430,28 +446,36 @@
 
 <main class="page stack">
 	<header class="topbar">
-		<h1>📖 Rezepte & Gerichte</h1>
-		<div class="top-actions">
-			<button class="primary sm" onclick={openNew}>+ Neu</button>
-			<button class="secondary sm" onclick={() => (showTextModal = true)}>🎤 Sprechen / Text</button>
-			<button class="secondary sm" onclick={() => (showImportModal = true)}>🌐 Link</button>
+		<h1>Rezepte</h1>
+		<div class="header-actions">
+			<button class="primary sm pill-btn" onclick={() => (showAddMenu = true)}>+ Rezept</button>
+			<a href="/einstellungen" class="header-icon-btn" aria-label="Einstellungen" title="Einstellungen">
+				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<circle cx="12" cy="12" r="3" />
+					<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+				</svg>
+			</a>
 		</div>
 	</header>
 
-	<AppTabs dueCount={store.dueSuggestions.length} />
-
-	<!-- Filter & Suche -->
-	<section class="card stack">
+	<!-- Suche & Sortierung direkt auf dem Hintergrund -->
+	<div class="search-and-chips">
 		<div class="filter-row">
-			<input
-				type="search"
-				bind:value={searchQuery}
-				placeholder="Rezept oder Zutat suchen …"
-				aria-label="Rezepte suchen"
-			/>
-			<select bind:value={sortBy} aria-label="Sortierung">
+			<div class="search-box">
+				<svg class="search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+					<circle cx="11" cy="11" r="8" />
+					<line x1="21" y1="21" x2="16.65" y2="16.65" />
+				</svg>
+				<input
+					type="search"
+					bind:value={searchQuery}
+					placeholder="Rezept oder Zutat suchen …"
+					aria-label="Rezepte suchen"
+				/>
+			</div>
+			<select class="compact-select" bind:value={sortBy} aria-label="Sortierung">
 				<option value="title">A–Z</option>
-				<option value="last_cooked">Lange nicht gekocht</option>
+				<option value="last_cooked">Selten gekocht</option>
 				<option value="newest">Neueste</option>
 			</select>
 		</div>
@@ -468,28 +492,33 @@
 				{/each}
 			</div>
 		{/if}
+	</div>
 
-		<!-- Rezepte-Karten -->
-		{#if filteredRecipes.length === 0}
-			<div class="empty-state">
-				<p class="big">Noch keine Rezepte gefunden 🍳</p>
-				<p class="muted small">
-					Füge eure Lieblingsgerichte hinzu oder importiere ein Rezept von Chefkoch & Co.
-				</p>
-				<div class="row center">
-					<button class="primary sm" onclick={openNew}>+ Manuell anlegen</button>
-					<button class="secondary sm" onclick={() => (showTextModal = true)}>🎤 Einsprechen / Text</button>
-					<button class="secondary sm" onclick={() => (showImportModal = true)}>🌐 Link importieren</button>
-				</div>
-			</div>
-		{:else}
-			<div class="recipe-grid">
-				{#each filteredRecipes as r (r.id)}
-					<div class="recipe-card">
-						<div class="recipe-header" onclick={() => openEdit(r)} role="button" tabindex="0" onkeydown={(e) => e.key === 'Enter' && openEdit(r)}>
+	<!-- Rezepte-Karten -->
+	{#if filteredRecipes.length === 0}
+		<div class="empty-state-card">
+			<div class="empty-icon">🍳</div>
+			<p class="big">Noch keine Rezepte gefunden</p>
+			<p class="muted small">
+				Füge eure Lieblingsgerichte per Sprache, Link-Import oder manuell hinzu.
+			</p>
+			<button class="primary sm pill-btn" onclick={() => (showAddMenu = true)}>+ Erstes Rezept anlegen</button>
+		</div>
+	{:else}
+		<div class="recipe-grid">
+			{#each filteredRecipes as r (r.id)}
+				<article class="recipe-card">
+					<div
+						class="recipe-card-body"
+						onclick={() => (viewingRecipe = r)}
+						role="button"
+						tabindex="0"
+						onkeydown={(e) => e.key === 'Enter' && (viewingRecipe = r)}
+					>
+						<div class="recipe-header">
 							<h3>{r.title}</h3>
 							{#if r.prepTimeMinutes}
-								<span class="badge time-badge">⏱ {r.prepTimeMinutes} Min.</span>
+								<span class="time-badge">⏱ {r.prepTimeMinutes} Min.</span>
 							{/if}
 						</div>
 
@@ -497,48 +526,168 @@
 							<p class="desc muted small">{r.description}</p>
 						{/if}
 
-						<div class="recipe-meta">
-							<span>🥘 {r.ingredients.length} Zutaten</span>
-							<span class="muted">· Zuletzt: {formatLastCooked(r.lastCookedAt)}</span>
-						</div>
-
 						{#if r.notes}
 							<div class="recipe-note-preview">
-								💡 <em>{r.notes}</em>
+								💡 <span>{r.notes}</span>
 							</div>
 						{/if}
+					</div>
 
-						<div class="recipe-actions">
-							<button class="btn-action" title="Zutaten auf Einkaufsliste" onclick={() => openIngredientModal(r)}>
-								🛒 Zutaten
+					<div class="recipe-footer">
+						<span class="recipe-meta" onclick={() => (viewingRecipe = r)} role="presentation">
+							{r.ingredients.length} Zutaten · {formatLastCooked(r.lastCookedAt)}
+						</span>
+						<div class="recipe-quick-btns">
+							<button class="pill-action" title="Zutaten auf Einkaufsliste" onclick={() => openIngredientModal(r)}>
+								+ Einkauf
 							</button>
-							<button class="btn-action" title="Zum Essensplan" onclick={() => openPlanModal(r)}>
-								📅 Planen
-							</button>
-							<button class="btn-action" title="Als gekocht markieren" onclick={() => markCooked(r.id)}>
-								✓ Gekocht
-							</button>
-							<button class="btn-action edit" onclick={() => openEdit(r)}>
-								✎
+							<button class="pill-action" title="Im Wochenplan einplanen" onclick={() => openPlanModal(r)}>
+								+ Plan
 							</button>
 						</div>
 					</div>
-				{/each}
+				</article>
+			{/each}
+		</div>
+	{/if}
+</main>
+
+<AppTabs dueCount={store.dueSuggestions.length} />
+
+<!-- Sheet: Rezept hinzufügen Auswahlmenü -->
+{#if showAddMenu}
+	<div class="sheet-backdrop" role="presentation" onclick={() => (showAddMenu = false)}></div>
+	<div class="sheet stack">
+		<div class="sheet-handle"></div>
+		<div class="sheet-header">
+			<h2>Neues Rezept anlegen</h2>
+			<button type="button" class="close-btn" onclick={() => (showAddMenu = false)}>✕</button>
+		</div>
+		<div class="action-choice-list">
+			<button
+				class="action-choice-card"
+				onclick={() => {
+					showAddMenu = false;
+					showTextModal = true;
+				}}
+			>
+				<span class="choice-icon">🎤</span>
+				<div>
+					<strong>Einsprechen oder Text einfügen</strong>
+					<span class="muted small">Erzähl frei Schnauze – KI erkennt Zutaten & Schritte</span>
+				</div>
+			</button>
+			<button
+				class="action-choice-card"
+				onclick={() => {
+					showAddMenu = false;
+					showImportModal = true;
+				}}
+			>
+				<span class="choice-icon">🌐</span>
+				<div>
+					<strong>Von Webseite importieren</strong>
+					<span class="muted small">Link von Chefkoch, Food-Blogs & Co. einfügen</span>
+				</div>
+			</button>
+			<button class="action-choice-card" onclick={openNew}>
+				<span class="choice-icon">✍️</span>
+				<div>
+					<strong>Manuell eintragen</strong>
+					<span class="muted small">Eigenes Rezept Schritt für Schritt ausfüllen</span>
+				</div>
+			</button>
+		</div>
+	</div>
+{/if}
+
+<!-- Sheet: Rezept-Leseansicht (Detailansicht zum Kochen) -->
+{#if viewingRecipe}
+	<div class="sheet-backdrop" role="presentation" onclick={() => (viewingRecipe = null)}></div>
+	<div class="sheet stack recipe-detail-sheet">
+		<div class="sheet-handle"></div>
+		<div class="sheet-header">
+			<div>
+				<h2>{viewingRecipe.title}</h2>
+				<div class="detail-submeta muted small">
+					<span>{viewingRecipe.servings} Portionen</span>
+					{#if viewingRecipe.prepTimeMinutes}<span>· ⏱ {viewingRecipe.prepTimeMinutes} Min.</span>{/if}
+					<span>· {formatLastCooked(viewingRecipe.lastCookedAt)}</span>
+				</div>
+			</div>
+			<button type="button" class="close-btn" onclick={() => (viewingRecipe = null)}>✕</button>
+		</div>
+
+		{#if viewingRecipe.description}
+			<p class="muted small" style="margin:0">{viewingRecipe.description}</p>
+		{/if}
+
+		{#if viewingRecipe.notes}
+			<div class="recipe-note-preview">
+				💡 <strong>Fürs nächste Mal:</strong> {viewingRecipe.notes}
 			</div>
 		{/if}
-	</section>
-</main>
+
+		<!-- Quick Action Bar in Detail View -->
+		<div class="detail-action-bar">
+			<button class="primary sm pill-btn" onclick={() => openIngredientModal(viewingRecipe!)}>
+				🛒 Zutaten auf Liste
+			</button>
+			<button class="sm pill-btn" onclick={() => openPlanModal(viewingRecipe!)}>
+				📅 Einplanen
+			</button>
+			<button class="sm pill-btn" onclick={() => markCooked(viewingRecipe!.id)}>
+				✓ Heute gekocht
+			</button>
+			<button class="sm pill-btn" onclick={() => openEdit(viewingRecipe!)}>
+				✎ Bearbeiten
+			</button>
+		</div>
+
+		{#if viewingRecipe.ingredients.length}
+			<div class="detail-section">
+				<h3>Zutaten</h3>
+				<ul class="detail-ingredients">
+					{#each viewingRecipe.ingredients as ing}
+						<li>
+							<span class="ing-name">{ing.name}</span>
+							{#if ing.qty}<span class="qty">{ing.qty}</span>{/if}
+						</li>
+					{/each}
+				</ul>
+			</div>
+		{/if}
+
+		{#if viewingRecipe.instructions.filter((s) => s.trim()).length}
+			<div class="detail-section">
+				<h3>Zubereitung</h3>
+				<ol class="detail-steps">
+					{#each viewingRecipe.instructions.filter((s) => s.trim()) as step}
+						<li>{step}</li>
+					{/each}
+				</ol>
+			</div>
+		{/if}
+
+		{#if viewingRecipe.sourceUrl}
+			<p class="small muted">
+				Quelle: <a href={viewingRecipe.sourceUrl} target="_blank" rel="noopener noreferrer">{viewingRecipe.sourceUrl}</a>
+			</p>
+		{/if}
+	</div>
+{/if}
 
 <!-- Modal: Link Import -->
 {#if showImportModal}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showImportModal = false)}></div>
 	<div class="sheet stack">
+		<div class="sheet-handle"></div>
 		<h2>🌐 Rezept per Link importieren</h2>
 		<p class="muted small">Füge den Link zu einem Rezept (Chefkoch, Food-Blog etc.) ein. Zutaten und Zubereitung werden automatisch extrahiert.</p>
 		<input
 			type="url"
 			bind:value={importUrl}
-			placeholder="Rezept-URL"
+			placeholder="https://…"
 			required
 		/>
 		{#if importError}
@@ -557,19 +706,20 @@
 {#if showTextModal}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showTextModal = false)}></div>
 	<div class="sheet stack">
+		<div class="sheet-handle"></div>
 		<div class="sheet-header">
 			<h2>🎤 Rezept einsprechen oder beschreiben</h2>
 			<button type="button" class="close-btn" onclick={() => (showTextModal = false)}>✕</button>
 		</div>
 		<p class="muted small">
-			Erzähl einfach frei Schnauze, was in dein Gericht gehört und wie du es zubereitest – entweder per Spracheingabe oder als Notiz. Die KI erkennt Zutaten, Mengenangaben und die Kochschritte automatisch.
+			Erzähl einfach frei Schnauze, was in dein Gericht gehört und wie du es zubereitest – die KI erkennt Zutaten, Mengen und Schritte automatisch.
 		</p>
 
 		<div class="voice-textarea-wrapper">
 			<textarea
 				bind:value={textInput}
 				rows="6"
-				placeholder="Rezepttext"
+				placeholder="z. B. Für unser Thai-Curry brate ich erst rote Currypaste an, lösche mit 400ml Kokosmilch ab …"
 			></textarea>
 			<button
 				type="button"
@@ -585,7 +735,7 @@
 
 		{#if dictating || recordingAudio}
 			<p class="dictate-status">
-				<span class="pulsing-dot"></span> Ich höre zu ... (Einfach drauflos sprechen, zum Beenden ⏹ drücken)
+				<span class="pulsing-dot"></span> Ich höre zu ... (Zum Beenden ⏹ drücken)
 			</p>
 		{/if}
 
@@ -602,6 +752,7 @@
 {#if ingredientModalRecipe}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (ingredientModalRecipe = null)}></div>
 	<div class="sheet stack">
+		<div class="sheet-handle"></div>
 		<h2>🛒 Zutaten für „{ingredientModalRecipe.title}“</h2>
 		<p class="muted small">Wähle aus, welche Zutaten auf die Einkaufsliste sollen:</p>
 		<div class="ingredient-checklist">
@@ -623,6 +774,7 @@
 {#if planModalRecipe}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (planModalRecipe = null)}></div>
 	<div class="sheet stack">
+		<div class="sheet-handle"></div>
 		<h2>📅 „{planModalRecipe.title}“ einplanen</h2>
 		<label>
 			Tag auswählen
@@ -630,19 +782,20 @@
 		</label>
 		<div class="row">
 			<button type="button" onclick={() => (planModalRecipe = null)}>Abbrechen</button>
-			<button class="primary" onclick={addToMealPlan}>Im Essensplan speichern</button>
+			<button class="primary" onclick={addToMealPlan}>Im Wochenplan speichern</button>
 		</div>
 	</div>
 {/if}
 
-<!-- Modal / Sheet: Rezept bearbeiten / Detailansicht -->
+<!-- Modal / Sheet: Rezept bearbeiten -->
 {#if editingRecipe}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (editingRecipe = null)}></div>
 	<form class="sheet stack recipe-editor" onsubmit={saveRecipeForm}>
+		<div class="sheet-handle"></div>
 		<div class="sheet-header">
-			<h2>{isNewRecipe ? 'Neues Rezept' : editingRecipe.title}</h2>
+			<h2>{isNewRecipe ? 'Neues Rezept' : 'Rezept bearbeiten'}</h2>
 			{#if !isNewRecipe && editingRecipe.id}
-				<button type="button" class="danger sm" onclick={() => deleteRecipe(editingRecipe!.id)}>Löschen</button>
+				<button type="button" class="danger-link" onclick={() => deleteRecipe(editingRecipe!.id)}>Löschen</button>
 			{/if}
 		</div>
 
@@ -651,27 +804,27 @@
 			<input bind:value={editingRecipe.title} required placeholder="Titel" />
 		</label>
 
-		<div class="form-row">
+		<div class="form-row-2">
 			<label>
 				Portionen
-				<input type="number" min="1" max="20" bind:value={editingRecipe.servings} placeholder="Portionen" />
+				<input type="number" min="1" max="20" bind:value={editingRecipe.servings} placeholder="4" />
 			</label>
 			<label>
-				Zubereitungszeit (Min.)
-				<input type="number" min="0" step="5" bind:value={editingRecipe.prepTimeMinutes} placeholder="Minuten" />
+				Zeit (Min.)
+				<input type="number" min="0" step="5" bind:value={editingRecipe.prepTimeMinutes} placeholder="30" />
 			</label>
 		</div>
 
 		<label>
-			Kurzbeschreibung / Quelle
-			<input bind:value={editingRecipe.description} placeholder="Beschreibung" />
+			Kurzbeschreibung
+			<input bind:value={editingRecipe.description} placeholder="Kurze Beschreibung" />
 		</label>
 
 		<!-- Zutaten -->
 		<div class="editor-section">
 			<div class="section-head">
 				<strong>Zutaten</strong>
-				<button type="button" class="sm" onclick={addIngredientRow}>+ Zutat</button>
+				<button type="button" class="sm pill-btn" onclick={addIngredientRow}>+ Zutat</button>
 			</div>
 			<div class="ingredient-rows">
 				{#each editingRecipe.ingredients as ing, i}
@@ -688,7 +841,7 @@
 		<div class="editor-section">
 			<div class="section-head">
 				<strong>Zubereitungsschritte</strong>
-				<button type="button" class="sm" onclick={addInstructionRow}>+ Schritt</button>
+				<button type="button" class="sm pill-btn" onclick={addInstructionRow}>+ Schritt</button>
 			</div>
 			<div class="instruction-rows">
 				{#each editingRecipe.instructions as step, i}
@@ -701,19 +854,18 @@
 			</div>
 		</div>
 
-		<!-- Tipps & Notizen für das nächste Mal -->
 		<label class="notes-box">
-			💡 <strong>Hinweise / Notizen für das nächste Mal</strong>
+			<span>💡 <strong>Notiz für das nächste Mal</strong></span>
 			<textarea
 				bind:value={editingRecipe.notes}
-				rows="3"
-				placeholder="Notizen"
+				rows="2"
+				placeholder="z. B. Weniger scharf, mehr Sauce …"
 			></textarea>
 		</label>
 
 		<div class="row">
 			<button type="button" onclick={() => (editingRecipe = null)}>Abbrechen</button>
-			<button class="primary" type="submit">Rezept speichern</button>
+			<button class="primary" type="submit">Speichern</button>
 		</div>
 	</form>
 {/if}

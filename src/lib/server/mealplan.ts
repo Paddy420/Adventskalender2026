@@ -133,8 +133,7 @@ function upsertMealPlanEntryInternal(
 		const rec = getRecipe(householdId, recipeId);
 		if (rec && !title) title = rec.title;
 	}
-	if (!title && data.isSkipped) title = 'Auswärts / Kein Kochen';
-	if (!title && data.isLeftover) title = '🍲 Reste';
+	if (!title && (data.isSkipped || data.isLeftover)) title = 'Nicht kochen';
 	if (!title) title = 'Geplantes Essen';
 
 	const mealType = data.mealType || 'dinner';

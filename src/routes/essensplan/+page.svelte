@@ -4,7 +4,7 @@
 	import { normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore, mergeQuantities } from '#lib/client/list.svelte.ts';
-	import type { MealPlanEntry, RecipeIngredient } from '#lib/types.ts';
+	import type { MealPlanEntry } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
@@ -285,12 +285,12 @@
 		if (!editingEntry) return;
 
 		let title = editingEntry.title.trim();
+		if (editingEntry.isSkipped && !title) {
+			title = 'Nicht kochen';
+		}
 		if (editingEntry.recipeId && !title) {
 			const rec = data.recipes.find((r) => r.id === editingEntry!.recipeId);
 			if (rec) title = rec.title;
-		}
-		if (editingEntry.isSkipped && !title) {
-			title = 'Auswärts / Kein Kochen';
 		}
 		if (!title) title = 'Geplantes Essen';
 
@@ -410,7 +410,7 @@
 
 <main class="page stack">
 	<header class="topbar">
-		<h1>📅 Dynamischer Essensplan</h1>
+		<h1>Wochenplan</h1>
 		<button class="primary sm" onclick={collectIngredientsForPeriod} title="Zutaten der geplanten Gerichte auf die Einkaufsliste setzen">
 			🛒 Zutaten → Liste
 		</button>
@@ -477,13 +477,13 @@
 						<span class="day-date muted">{h.sub}</span>
 					</div>
 					<div class="day-head-actions">
-						<button class="sm icon-text-btn" onclick={() => openNewForDate(dateStr)}>+ Mahlzeit</button>
+						<button class="sm icon-text-btn" onclick={() => openNewForDate(dateStr)}>+ Planen</button>
 					</div>
 				</div>
 
 				{#if dayEntries.length === 0}
 					<button type="button" class="day-empty" onclick={() => openNewForDate(dateStr)}>
-						<span class="muted small">+ Mahlzeit planen</span>
+						<span class="muted small">+ Tag planen</span>
 					</button>
 				{:else}
 					<ul class="day-meal-list">
@@ -528,11 +528,8 @@
 								>
 									<div class="meal-title-row">
 										<strong>{entry.title}</strong>
-										{#if entry.isLeftover}
-											<span class="tag-badge leftover">🍲 Reste</span>
-										{/if}
-										{#if entry.isSkipped}
-											<span class="tag-badge skipped">🚶 Pause</span>
+										{#if entry.isSkipped || entry.isLeftover}
+											<span class="tag-badge not-cooking">🍽️ Nicht kochen</span>
 										{/if}
 										{#if entry.mealType === 'lunch'}
 											<span class="tag-badge lunch">Mittag</span>
@@ -551,32 +548,41 @@
 	</div>
 </main>
 
-<!-- Modal: Mahlzeit einplanen / bearbeiten -->
+<!-- Modal: Eintrag einplanen / bearbeiten -->
 {#if showEntryModal && editingEntry}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showEntryModal = false)}></div>
 	<form class="sheet stack" onsubmit={submitEntryForm}>
-		<h2>{editingEntry.id ? 'Mahlzeit anpassen' : `${formatDayHeader(editingEntry.dateStr).label} (${formatDayHeader(editingEntry.dateStr).sub}) planen`}</h2>
+		<h2>{editingEntry.id ? 'Eintrag anpassen' : `${formatDayHeader(editingEntry.dateStr).label} (${formatDayHeader(editingEntry.dateStr).sub}) planen`}</h2>
+
+		<div class="checkbox-group">
+			<label class="checkbox-label">
+				<input type="checkbox" bind:checked={editingEntry.isSkipped} />
+				<span>🍽️ Nicht kochen (Reste, Auswärts essen, Einladung)</span>
+			</label>
+		</div>
 
 		<label>
 			Datum
 			<input type="date" bind:value={editingEntry.dateStr} required />
 		</label>
 
-		<label>
-			Rezept auswählen (optional)
-			<select bind:value={editingEntry.recipeId}>
-				<option value="">-- Kein Rezept (freier Eintrag) --</option>
-				{#each data.recipes as r}
-					<option value={r.id}>{r.title} {r.prepTime ? `(⏱ ${r.prepTime}m)` : ''}</option>
-				{/each}
-			</select>
-		</label>
+		{#if !editingEntry.isSkipped}
+			<label>
+				Rezept auswählen (optional)
+				<select bind:value={editingEntry.recipeId}>
+					<option value="">-- Kein Rezept (freier Eintrag) --</option>
+					{#each data.recipes as r}
+						<option value={r.id}>{r.title} {r.prepTime ? `(⏱ ${r.prepTime}m)` : ''}</option>
+					{/each}
+				</select>
+			</label>
+		{/if}
 
 		<label>
-			Name des Gerichts
+			{editingEntry.isSkipped ? 'Beschreibung / Notiz (optional)' : 'Name des Gerichts'}
 			<input
 				bind:value={editingEntry.title}
-				placeholder="z. B. Döner holen, Nudeln mit Pesto oder aus Rezept übernommen"
+				placeholder={editingEntry.isSkipped ? 'z. B. Reste von gestern, Einladung bei Oma, Pizzadienst' : 'z. B. Döner holen, Nudeln mit Pesto oder Rezept'}
 			/>
 		</label>
 
@@ -591,21 +597,12 @@
 			</label>
 		</div>
 
-		<div class="checkbox-group">
-			<label class="checkbox-label">
-				<input type="checkbox" bind:checked={editingEntry.isLeftover} />
-				<span>🍲 Für 2 Tage kochen / Reste vom Vortag</span>
+		{#if !editingEntry.isSkipped}
+			<label>
+				Notiz (optional)
+				<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht, Besuch kommt um 19 Uhr" />
 			</label>
-			<label class="checkbox-label">
-				<input type="checkbox" bind:checked={editingEntry.isSkipped} />
-				<span>🚶 Tag überspringen (Auswärts essen / Einladung)</span>
-			</label>
-		</div>
-
-		<label>
-			Notiz (optional)
-			<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht, Besuch kommt um 19 Uhr" />
-		</label>
+		{/if}
 
 		<div class="modal-footer-row">
 			{#if editingEntry.id}

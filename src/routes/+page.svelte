@@ -60,7 +60,7 @@
 
 	function highlight(ids: string[]) {
 		flash = new Set(ids);
-		setTimeout(() => (flash = new Set()), 1600);
+		setTimeout(() => (flash = new Set()), 900);
 	}
 
 	function addEntries(entries: ParsedItem[], viaVoice = false) {
@@ -186,39 +186,45 @@
 
 <main class="page list-page">
 	<header class="topbar">
-		<h1>🛒 Einkaufsliste</h1>
-		<span
-			class="sync"
-			class:live={store.live && store.online && !store.pending}
-			class:off={!store.online}
-			title={!store.online
-				? 'Offline: Änderungen werden später synchronisiert'
-				: store.pending
-					? 'Synchronisiere …'
-					: store.live
-						? 'Live verbunden'
-						: 'Verbinde …'}
-		>
-			{#if !store.online}offline{#if store.pending}&nbsp;· {store.pending}{/if}{:else if store.pending}sync …{:else if store.live}live{:else}…{/if}
-		</span>
-		<a href="/einstellungen" class="icon-btn" aria-label="Einstellungen">⚙️</a>
+		<div class="title-group">
+			<h1>Einkaufsliste</h1>
+			<span
+				class="sync-pill"
+				class:live={store.live && store.online && !store.pending}
+				class:off={!store.online}
+				title={!store.online
+					? 'Offline: Änderungen werden später synchronisiert'
+					: store.pending
+						? 'Synchronisiere …'
+						: store.live
+							? 'Live verbunden'
+							: 'Verbinde …'}
+			>
+				<span class="sync-dot"></span>
+				{#if !store.online}Offline{#if store.pending} · {store.pending}{/if}{:else if store.pending}Sync …{:else if store.live}Live{:else}…{/if}
+			</span>
+		</div>
+		<a href="/einstellungen" class="header-icon-btn" aria-label="Einstellungen" title="Einstellungen">
+			<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<circle cx="12" cy="12" r="3" />
+				<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+			</svg>
+		</a>
 	</header>
 
-	<AppTabs dueCount={dueSuggestions.length} />
-
 	{#if dueSuggestions.length && !hideDueBanner}
-		<div class="due-banner">
-			<div class="due-banner-head">
-				<span>💡 <strong>Fehlt etwas?</strong> ({dueSuggestions.length} fällig)</span>
-				<div class="due-banner-actions">
-					<a href="/regelmaessig" class="due-banner-link">Verwalten ›</a>
-					<button class="due-close" onclick={() => (hideDueBanner = true)} aria-label="Schließen">×</button>
-				</div>
+		<div class="due-strip">
+			<div class="due-strip-top">
+				<span class="due-strip-label">💡 Oft gebraucht ({dueSuggestions.length})</span>
+				<button class="due-close" onclick={() => (hideDueBanner = true)} aria-label="Ausblenden">✕</button>
 			</div>
 			<div class="due-banner-chips">
 				{#each dueSuggestions.slice(0, 8) as p (p.name)}
-					<button class="due-chip" onclick={() => addEntries([{ name: p.name, qty: p.defaultQty || '', category: p.category }])}>
-						+ {p.name}
+					<button
+						class="due-chip"
+						onclick={() => addEntries([{ name: p.name, qty: p.defaultQty || '', category: p.category }])}
+					>
+						<span class="due-plus">+</span> {p.name}
 					</button>
 				{/each}
 			</div>
@@ -226,43 +232,54 @@
 	{/if}
 
 	{#if store.loaded && !open.length && !done.length}
-		<div class="empty">
-			<p class="big">Alles da 🎉</p>
-			<p class="muted">
-				Fehlt etwas? Einfach unten eintippen{voiceMode ? ' oder aufs Mikro tippen' : ''}.<br />Mehrere
-				Dinge mit Komma trennen.
+		<div class="empty-hero">
+			<div class="empty-icon">🛒</div>
+			<p class="big">Alles eingekauft!</p>
+			<p class="muted small">
+				Tippe unten ein, was fehlt{voiceMode ? ', oder nutze das Mikrofon' : ''}. Mehrere Artikel einfach mit Komma trennen.
 			</p>
 		</div>
 	{/if}
 
-	{#each groups as g (g.id)}
-		<section class="group">
-			<h2><span>{g.icon}</span> {g.label}</h2>
-			<ul>
-				{#each g.items as item (item.id)}
-					<li class:flash={flash.has(item.id)}>
-						<button class="check" onclick={() => store.toggle(item)} aria-label="{item.name} abhaken">
-							<span class="circle"></span>
-							<span class="name">{item.name}</span>
-							{#if item.qty}<span class="qty">{item.qty}</span>{/if}
-							{#if memberName(item.createdBy)}<span class="by">{memberName(item.createdBy)}</span>{/if}
-						</button>
-						<button class="more" onclick={() => (editing = { ...item })} aria-label="{item.name} bearbeiten"
-							>⋯</button
-						>
-					</li>
-				{/each}
-			</ul>
-		</section>
-	{/each}
+	<div class="groups-container">
+		{#each groups as g (g.id)}
+			<section class="group">
+				<h2><span>{g.icon}</span> {g.label}</h2>
+				<ul>
+					{#each g.items as item (item.id)}
+						<li class:flash={flash.has(item.id)}>
+							<button class="check" onclick={() => store.toggle(item)} aria-label="{item.name} abhaken">
+								<span class="circle"></span>
+								<span class="name">{item.name}</span>
+								{#if item.qty}<span class="qty">{item.qty}</span>{/if}
+								{#if memberName(item.createdBy)}<span class="by">{memberName(item.createdBy)}</span>{/if}
+							</button>
+							<button class="more" onclick={() => (editing = { ...item })} aria-label="{item.name} bearbeiten">
+								<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+									<circle cx="12" cy="12" r="1.5" />
+									<circle cx="19" cy="12" r="1.5" />
+									<circle cx="5" cy="12" r="1.5" />
+								</svg>
+							</button>
+						</li>
+					{/each}
+				</ul>
+			</section>
+		{/each}
+	</div>
 
 	{#if done.length}
-		<section class="group done">
-			<button class="done-toggle" onclick={() => (showDone = !showDone)}>
-				✓ Im Wagen ({done.length}) <span class="muted">{showDone ? '▲' : '▼'}</span>
-			</button>
+		<section class="done-section">
+			<div class="done-bar">
+				<button class="done-toggle" onclick={() => (showDone = !showDone)}>
+					<span class="done-check-icon">✓</span>
+					<span>Im Wagen ({done.length})</span>
+					<span class="chevron">{showDone ? '▴' : '▾'}</span>
+				</button>
+				<button class="finish-inline-btn" onclick={finishShopping}>Abschließen</button>
+			</div>
 			{#if showDone}
-				<ul>
+				<ul class="done-list">
 					{#each done as item (item.id)}
 						<li>
 							<button class="check checked" onclick={() => store.toggle(item)} aria-label="{item.name} wieder öffnen">
@@ -274,7 +291,6 @@
 					{/each}
 				</ul>
 			{/if}
-			<button class="wide finish" onclick={finishShopping}>Einkauf abschließen</button>
 		</section>
 	{/if}
 </main>
@@ -287,11 +303,11 @@
 			{/each}
 		</div>
 	{/if}
-	<form onsubmit={submit}>
+	<form class="composer-pill" onsubmit={submit}>
 		<input
 			bind:this={inputEl}
 			bind:value={input}
-			placeholder={recording ? 'Ich höre zu …' : processing ? 'Erkenne …' : 'Was fehlt? z. B. Gouda, 2 Paprika'}
+			placeholder={recording ? 'Ich höre zu …' : processing ? 'Erkenne …' : 'Was fehlt? (z. B. Milch, 2 Äpfel)'}
 			enterkeyhint="done"
 			autocomplete="off"
 			aria-label="Artikel hinzufügen"
@@ -299,18 +315,36 @@
 		{#if voiceMode}
 			<button
 				type="button"
-				class="mic"
+				class="composer-icon-btn mic"
 				class:recording
 				class:processing
 				onclick={toggleVoice}
 				aria-label={recording ? 'Aufnahme beenden' : 'Per Sprache hinzufügen'}
 			>
-				{processing ? '⏳' : recording ? '⏹' : '🎤'}
+				{#if processing}
+					⏳
+				{:else if recording}
+					⏹
+				{:else}
+					<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+						<path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+						<line x1="12" y1="19" x2="12" y2="23" />
+						<line x1="8" y1="23" x2="16" y2="23" />
+					</svg>
+				{/if}
 			</button>
 		{/if}
-		<button type="submit" class="add" disabled={!input.trim()} aria-label="Hinzufügen">＋</button>
+		<button type="submit" class="composer-icon-btn add" disabled={!input.trim()} aria-label="Hinzufügen">
+			<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+				<line x1="12" y1="5" x2="12" y2="19" />
+				<line x1="5" y1="12" x2="19" y2="12" />
+			</svg>
+		</button>
 	</form>
 </div>
+
+<AppTabs dueCount={dueSuggestions.length} />
 
 {#if toast}
 	<div class="toast" role="status">
@@ -329,18 +363,22 @@
 {#if editing}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (editing = null)}></div>
 	<form class="sheet stack" onsubmit={saveEdit}>
-		<h2>Artikel bearbeiten</h2>
-		<label>Name <input name="name" value={editing.name} required /></label>
-		<label>Menge <input name="qty" value={editing.qty} placeholder="optional" /></label>
-		<label
-			>Warengruppe
+		<div class="sheet-handle"></div>
+		<div class="sheet-header">
+			<h2>Artikel anpassen</h2>
+			<button type="button" class="danger-link" onclick={deleteEditing}>Löschen</button>
+		</div>
+		<div class="form-row-2">
+			<label>Name <input name="name" value={editing.name} required /></label>
+			<label>Menge <input name="qty" value={editing.qty} placeholder="z. B. 500g" /></label>
+		</div>
+		<label>
+			Warengruppe
 			<select name="category" value={editing.category}>
 				{#each CATEGORIES as c (c.id)}<option value={c.id}>{c.icon} {c.label}</option>{/each}
 			</select>
 		</label>
-		<p class="muted small">Die Warengruppe wird für dieses Produkt gemerkt.</p>
 		<div class="row">
-			<button type="button" class="danger" onclick={deleteEditing}>Löschen</button>
 			<button type="button" onclick={() => (editing = null)}>Abbrechen</button>
 			<button class="primary">Speichern</button>
 		</div>
