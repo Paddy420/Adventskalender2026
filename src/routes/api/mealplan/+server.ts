@@ -14,7 +14,7 @@ import {
 export const GET: RequestHandler = ({ locals, url }) => {
 	const user = locals.user!;
 	const start = url.searchParams.get('start') || getTodayStr();
-	const days = Math.min(30, Math.max(1, parseInt(url.searchParams.get('days') || '7', 10)));
+	const days = Math.min(30, Math.max(1, parseInt(url.searchParams.get('days') || '10', 10)));
 
 	if (url.searchParams.has('suggestions')) {
 		return json({ suggestions: getSuggestedRecipes(user.householdId) });

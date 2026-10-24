@@ -23,7 +23,9 @@
 	// svelte-ignore state_referenced_locally
 	let startDate = $state(data.start);
 	// svelte-ignore state_referenced_locally
-	let daysCount = $state(data.days);
+	let daysCount = $state(10);
+	let showPastDays = $state(false);
+	const pastDaysCount = 3;
 	// svelte-ignore state_referenced_locally
 	let suggestions = $state(data.suggestions);
 
@@ -93,20 +95,18 @@
 		return { label, sub, isToday: diffDays === 0, isPast: diffDays < 0 };
 	}
 
-	function getDatesArray(start: string, count: number): string[] {
-		const result: string[] = [];
-		const [y, m, d] = start.split('-').map(Number);
-		for (let i = 0; i < count; i++) {
-			const cur = new Date(y, m - 1, d + i);
-			const yr = cur.getFullYear();
-			const mo = String(cur.getMonth() + 1).padStart(2, '0');
-			const dy = String(cur.getDate()).padStart(2, '0');
-			result.push(`${yr}-${mo}-${dy}`);
+	const displayDates = $derived.by(() => {
+		const dates: string[] = [];
+		if (showPastDays) {
+			for (let i = pastDaysCount; i >= 1; i--) {
+				dates.push(addDaysToStr(startDate, -i));
+			}
 		}
-		return result;
-	}
-
-	const displayDates = $derived(getDatesArray(startDate, daysCount));
+		for (let i = 0; i < daysCount; i++) {
+			dates.push(addDaysToStr(startDate, i));
+		}
+		return dates;
+	});
 
 	const entriesByDate = $derived.by(() => {
 		const map: Record<string, MealPlanEntry[]> = {};
@@ -120,7 +120,9 @@
 
 	async function reloadPlan() {
 		try {
-			const res = await fetch(`/api/mealplan?start=${startDate}&days=${daysCount}`);
+			const fetchStart = showPastDays ? addDaysToStr(startDate, -pastDaysCount) : startDate;
+			const fetchDays = daysCount + (showPastDays ? pastDaysCount : 0);
+			const res = await fetch(`/api/mealplan?start=${fetchStart}&days=${fetchDays}`);
 			if (res.ok) {
 				const json = await res.json();
 				entries = json.entries;
@@ -394,16 +396,6 @@
 		}
 		showBatchIngredientsModal = false;
 	}
-
-	function setQuickStart(daysOffset: number) {
-		const today = new Date();
-		today.setDate(today.getDate() + daysOffset);
-		const yr = today.getFullYear();
-		const mo = String(today.getMonth() + 1).padStart(2, '0');
-		const dy = String(today.getDate()).padStart(2, '0');
-		startDate = `${yr}-${mo}-${dy}`;
-		reloadPlan();
-	}
 </script>
 
 <svelte:head><title>Essensplan · Haushaltsplaner</title></svelte:head>
@@ -418,22 +410,19 @@
 
 	<AppTabs dueCount={store.dueSuggestions.length} />
 
-	<!-- Zeitraum-Auswahl -->
-	<div class="card range-bar">
-		<div class="quick-starts">
-			<button class="chip" class:active={formatDayHeader(startDate).isToday} onclick={() => setQuickStart(0)}>Heute</button>
-			<button class="chip" onclick={() => setQuickStart(1)}>Ab Morgen</button>
-			<button class="chip" onclick={() => setQuickStart(2)}>Ab Übermorgen</button>
-		</div>
-		<div class="range-selects">
-			<input type="date" bind:value={startDate} onchange={reloadPlan} aria-label="Startdatum" />
-			<select bind:value={daysCount} onchange={reloadPlan} aria-label="Tage-Umfang">
-				<option value={3}>3 Tage</option>
-				<option value={5}>5 Tage</option>
-				<option value={7}>7 Tage (Woche)</option>
-				<option value={10}>10 Tage</option>
-			</select>
-		</div>
+	<!-- Schlanke Subbar mit Historie-Toggle -->
+	<div class="plan-subbar">
+		<span class="muted small">📅 Die nächsten {daysCount} Tage ab Heute</span>
+		<button
+			type="button"
+			class="history-toggle-btn"
+			onclick={() => {
+				showPastDays = !showPastDays;
+				void reloadPlan();
+			}}
+		>
+			{showPastDays ? '▲ Vergangenes ausblenden' : '🕒 Vergangene Tage'}
+		</button>
 	</div>
 
 	<!-- Vorschläge: Lange nicht gekocht -->
@@ -545,6 +534,21 @@
 				{/if}
 			</div>
 		{/each}
+
+		{#if daysCount <= 20}
+			<div class="more-days-row">
+				<button
+					type="button"
+					class="more-days-btn"
+					onclick={() => {
+						daysCount += 4;
+						void reloadPlan();
+					}}
+				>
+					+ Weitere Tage laden
+				</button>
+			</div>
+		{/if}
 	</div>
 </main>
 
