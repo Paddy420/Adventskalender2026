@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
 	import { CATEGORIES, DEFAULT_CATEGORY } from '#lib/categories.ts';
+	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore } from '#lib/client/list.svelte.ts';
 	import { normalizeName } from '#lib/categories.ts';
 	import type { Product } from '#lib/types.ts';
@@ -133,18 +134,7 @@
 		<button class="primary sm" onclick={openNew}>+ Neuer Stammartikel</button>
 	</header>
 
-	<nav class="app-tabs">
-		<a href="/" class="tab">🛒 Einkauf</a>
-		<a href="/regelmaessig" class="tab active">
-			🔄 Regelmäßig
-			{#if dueProducts.length}
-				<span class="tab-badge">{dueProducts.length}</span>
-			{/if}
-		</a>
-		<a href="/rezepte" class="tab">📖 Rezepte</a>
-		<a href="/essensplan" class="tab">📅 Essensplan</a>
-		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
-	</nav>
+	<AppTabs dueCount={dueProducts.length} />
 
 	<p class="muted small">
 		Hier siehst du Artikel, die ihr regelmäßig kauft oder als Stammartikel festgelegt habt. Du kannst sie mit einem Klick auf die Liste setzen oder neue Vorräte einpflegen.

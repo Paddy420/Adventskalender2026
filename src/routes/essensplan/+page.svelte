@@ -1,7 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
-	import { getListStore } from '#lib/client/list.svelte.ts';
+	import { normalizeName } from '#lib/categories.ts';
+	import AppTabs from '#lib/client/AppTabs.svelte';
+	import { getListStore, mergeQuantities } from '#lib/client/list.svelte.ts';
 	import type { MealPlanEntry, RecipeIngredient } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
@@ -53,7 +55,6 @@
 	let showFeedbackModal = $state(false);
 	let feedbackRecipe = $state<{ id: string; title: string; notes: string } | null>(null);
 
-	let openDayMenuDate = $state<string | null>(null);
 	let draggedMealId = $state<string | null>(null);
 	let dragOverDate = $state<string | null>(null);
 
@@ -158,64 +159,47 @@
 		showEntryModal = true;
 	}
 
-	function skipDay(dateStr: string) {
-		saveEntryDirect({
-			dateStr,
-			title: 'Auswärts / Kein Kochen',
-			recipeId: null,
-			isSkipped: true,
-			mealType: 'dinner'
-		});
-	}
-
-	async function shiftPlan(
-		fromDateStr: string,
-		deltaDays: number,
-		insertEntry?: {
-			title?: string;
-			recipeId?: string | null;
-			isLeftover?: boolean;
-			isSkipped?: boolean;
-			mealType?: 'dinner' | 'lunch' | 'any';
-		},
-		successMsg = 'Plan angepasst!'
-	) {
+	async function mutatePlan(
+		body: Record<string, unknown> | null,
+		method: 'POST' | 'DELETE' = 'POST',
+		url = '/api/mealplan',
+		successMsg?: string,
+		errorMsg = 'Aktion fehlgeschlagen'
+	): Promise<boolean> {
 		try {
-			const res = await fetch('/api/mealplan', {
-				method: 'POST',
-				headers: { 'content-type': 'application/json' },
-				body: JSON.stringify({
-					action: 'shift',
-					fromDateStr,
-					deltaDays,
-					insertEntry
-				})
+			const res = await fetch(url, {
+				method,
+				headers: body ? { 'content-type': 'application/json' } : undefined,
+				body: body ? JSON.stringify(body) : undefined
 			});
 			if (res.ok) {
-				showToast(successMsg);
+				if (successMsg) showToast(successMsg);
 				await reloadPlan();
-			} else {
-				showToast('Fehler beim Verschieben');
+				return true;
 			}
+			showToast(errorMsg);
+			return false;
 		} catch {
-			showToast('Fehler beim Verschieben');
+			showToast(errorMsg);
+			return false;
 		}
 	}
 
 	async function moveMeal(id: string, targetDateStr: string) {
+		const header = formatDayHeader(targetDateStr);
 		try {
 			const res = await fetch('/api/mealplan', {
 				method: 'POST',
 				headers: { 'content-type': 'application/json' },
-				body: JSON.stringify({
-					action: 'move',
-					id,
-					targetDateStr
-				})
+				body: JSON.stringify({ action: 'move', id, targetDateStr })
 			});
 			if (res.ok) {
-				const header = formatDayHeader(targetDateStr);
-				showToast(`Verschoben nach: ${header.label} (${header.sub})`);
+				const json = await res.json().catch(() => ({}));
+				const msg =
+					json.shiftedCount > 0
+						? `Verschoben nach: ${header.label} (Folgetage +1 weitergerückt)`
+						: `Verschoben nach: ${header.label}`;
+				showToast(msg);
 				await reloadPlan();
 			} else {
 				showToast('Fehler beim Verschieben');
@@ -223,61 +207,6 @@
 		} catch {
 			showToast('Fehler beim Verschieben');
 		}
-	}
-
-	function pushMealNextDay(entry: MealPlanEntry) {
-		const nextDate = addDaysToStr(entry.dateStr, 1);
-		moveMeal(entry.id, nextDate);
-	}
-
-	function insertLeftovers(dateStr: string) {
-		const prevDateStr = addDaysToStr(dateStr, -1);
-		const yesterdayMeals = entries.filter((e) => e.dateStr === prevDateStr && !e.isSkipped);
-		let title = '🍲 Reste';
-		let recipeId: string | null = null;
-		if (yesterdayMeals.length > 0) {
-			const lastDish = yesterdayMeals[yesterdayMeals.length - 1];
-			title = `🍲 Reste von ${lastDish.title}`;
-			recipeId = lastDish.recipeId || null;
-		} else {
-			const priorMeals = entries
-				.filter((e) => e.dateStr < dateStr && !e.isSkipped)
-				.sort((a, b) => b.dateStr.localeCompare(a.dateStr));
-			if (priorMeals.length > 0) {
-				title = `🍲 Reste von ${priorMeals[0].title}`;
-				recipeId = priorMeals[0].recipeId || null;
-			}
-		}
-
-		shiftPlan(
-			dateStr,
-			1,
-			{
-				title,
-				recipeId,
-				isLeftover: true,
-				mealType: 'dinner'
-			},
-			'🍲 Reste eingeschoben – Folgetage um 1 Tag nach hinten verschoben!'
-		);
-	}
-
-	function insertSkipDay(dateStr: string) {
-		shiftPlan(
-			dateStr,
-			1,
-			{
-				title: 'Auswärts / Kein Kochen',
-				isSkipped: true,
-				mealType: 'dinner'
-			},
-			'🚶 Pause eingeschoben – Folgetage um 1 Tag nach hinten verschoben!'
-		);
-	}
-
-	function shiftFromDate(dateStr: string, deltaDays: number) {
-		const dir = deltaDays > 0 ? '+1 Tag nach hinten' : '-1 Tag nach vorne';
-		shiftPlan(dateStr, deltaDays, undefined, `Alle Gerichte ab ${formatDayHeader(dateStr).label} um ${dir} verschoben!`);
 	}
 
 	function handleDragStart(e: DragEvent, entry: MealPlanEntry) {
@@ -319,20 +248,36 @@
 		}
 	}
 
-	async function saveEntryDirect(payload: Partial<MealPlanEntry> & { dateStr: string; title: string }) {
-		try {
-			const res = await fetch('/api/mealplan', {
-				method: 'POST',
-				headers: { 'content-type': 'application/json' },
-				body: JSON.stringify(payload)
-			});
-			if (res.ok) {
-				showToast('Gespeichert');
-				await reloadPlan();
-			}
-		} catch {
-			showToast('Fehler beim Speichern');
+	function handleTouchStart(e: TouchEvent, entry: MealPlanEntry) {
+		draggedMealId = entry.id;
+	}
+
+	function handleTouchMove(e: TouchEvent) {
+		if (!draggedMealId) return;
+		const touch = e.touches[0];
+		if (!touch) return;
+		const el = document.elementFromPoint(touch.clientX, touch.clientY);
+		const dayCard = el?.closest('.day-card') as HTMLElement | null;
+		if (dayCard && dayCard.dataset.date) {
+			dragOverDate = dayCard.dataset.date;
+		} else {
+			dragOverDate = null;
 		}
+	}
+
+	function handleTouchEnd() {
+		if (draggedMealId && dragOverDate) {
+			const entry = entries.find((m) => m.id === draggedMealId);
+			if (entry && entry.dateStr !== dragOverDate) {
+				moveMeal(draggedMealId, dragOverDate);
+			}
+		}
+		draggedMealId = null;
+		dragOverDate = null;
+	}
+
+	async function saveEntryDirect(payload: Partial<MealPlanEntry> & { dateStr: string; title: string }) {
+		await mutatePlan(payload, 'POST', '/api/mealplan', 'Gespeichert', 'Fehler beim Speichern');
 	}
 
 	async function submitEntryForm(e: Event) {
@@ -349,6 +294,11 @@
 		}
 		if (!title) title = 'Geplantes Essen';
 
+		const existing = editingEntry.id ? entries.find((m) => m.id === editingEntry!.id) : null;
+		if (existing && existing.dateStr !== editingEntry.dateStr) {
+			await moveMeal(editingEntry.id!, editingEntry.dateStr);
+		}
+
 		await saveEntryDirect({
 			...editingEntry,
 			title
@@ -358,24 +308,20 @@
 	}
 
 	async function deleteEntry(id: string) {
-		try {
-			await fetch(`/api/mealplan?id=${id}`, { method: 'DELETE' });
-			showToast('Eintrag gelöscht');
-			await reloadPlan();
-		} catch {
-			showToast('Fehler beim Löschen');
-		}
+		await mutatePlan(null, 'DELETE', `/api/mealplan?id=${id}`, 'Eintrag gelöscht', 'Fehler beim Löschen');
 	}
 
 	async function toggleCooked(entry: MealPlanEntry) {
 		const next = !entry.cooked;
-		await fetch('/api/mealplan', {
-			method: 'POST',
-			headers: { 'content-type': 'application/json' },
-			body: JSON.stringify({ action: 'set-cooked', id: entry.id, cooked: next })
-		});
+		const ok = await mutatePlan(
+			{ action: 'set-cooked', id: entry.id, cooked: next },
+			'POST',
+			'/api/mealplan',
+			next ? '✓ Als gekocht markiert' : 'Nicht gekocht',
+			'Fehler beim Aktualisieren'
+		);
+		if (!ok) return;
 		entry.cooked = next;
-		showToast(next ? '✓ Als gekocht markiert' : 'Nicht gekocht');
 
 		// Falls verknüpftes Rezept: Möglichkeit für Feedback/Notizen anbieten
 		if (next && entry.recipeId) {
@@ -385,7 +331,6 @@
 				showFeedbackModal = true;
 			}
 		}
-		await reloadPlan();
 	}
 
 	async function saveRecipeFeedback() {
@@ -406,23 +351,32 @@
 
 	// --- Alle Zutaten auf Einkaufsliste sammeln ---
 	function collectIngredientsForPeriod() {
-		const ings: { name: string; qty: string; category?: string; selected: boolean }[] = [];
+		const map = new Map<string, { name: string; qty: string; category?: string; selected: boolean }>();
 		for (const d of displayDates) {
 			const list = entriesByDate[d] || [];
 			for (const entry of list) {
+				if (entry.isSkipped || entry.isLeftover) continue;
 				if (entry.recipe && entry.recipe.ingredients) {
 					for (const i of entry.recipe.ingredients) {
-						ings.push({
-							name: i.name,
-							qty: i.qty || '',
-							category: i.category,
-							selected: true
-						});
+						const norm = normalizeName(i.name);
+						if (!norm) continue;
+						const existing = map.get(norm);
+						if (existing) {
+							existing.qty = mergeQuantities(existing.qty, i.qty || '');
+						} else {
+							map.set(norm, {
+								name: i.name,
+								qty: i.qty || '',
+								category: i.category,
+								selected: true
+							});
+						}
 					}
 				}
 			}
 		}
 
+		const ings = Array.from(map.values());
 		if (!ings.length) {
 			showToast('Keine Rezepte mit Zutaten im gewählten Zeitraum gefunden.');
 			return;
@@ -462,13 +416,7 @@
 		</button>
 	</header>
 
-	<nav class="app-tabs">
-		<a href="/" class="tab">🛒 Einkauf</a>
-		<a href="/regelmaessig" class="tab">🔄 Regelmäßig</a>
-		<a href="/rezepte" class="tab">📖 Rezepte</a>
-		<a href="/essensplan" class="tab active">📅 Essensplan</a>
-		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
-	</nav>
+	<AppTabs dueCount={store.dueSuggestions.length} />
 
 	<!-- Zeitraum-Auswahl -->
 	<div class="card range-bar">
@@ -516,6 +464,7 @@
 				class:today={h.isToday}
 				class:past={h.isPast}
 				class:drag-target={dragOverDate === dateStr}
+				data-date={dateStr}
 				role="group"
 				aria-label="{h.label} {h.sub}"
 				ondragover={(e) => handleDragOver(e, dateStr)}
@@ -529,59 +478,13 @@
 					</div>
 					<div class="day-head-actions">
 						<button class="sm icon-text-btn" onclick={() => openNewForDate(dateStr)}>+ Mahlzeit</button>
-						<button
-							class="sm leftover-btn"
-							onclick={() => insertLeftovers(dateStr)}
-							title="Reste einschieben (alles ab hier +1 Tag nach hinten)"
-						>
-							🍲 Reste (+1)
-						</button>
-						<div class="menu-container">
-							<button
-								class="sm icon-only-btn text-btn"
-								onclick={() => (openDayMenuDate = openDayMenuDate === dateStr ? null : dateStr)}
-								title="Weitere Aktionen für diesen Tag"
-								aria-label="Weitere Optionen"
-							>
-								⋯
-							</button>
-							{#if openDayMenuDate === dateStr}
-								<div class="menu-backdrop" role="presentation" onclick={() => (openDayMenuDate = null)}></div>
-								<div class="day-actions-dropdown">
-									<button
-										onclick={() => {
-											openDayMenuDate = null;
-											insertSkipDay(dateStr);
-										}}
-									>
-										🚶 Pause einschieben (+1 Tag)
-									</button>
-									<button
-										onclick={() => {
-											openDayMenuDate = null;
-											shiftFromDate(dateStr, 1);
-										}}
-									>
-										⏩ Alles ab hier +1 Tag
-									</button>
-									<button
-										onclick={() => {
-											openDayMenuDate = null;
-											shiftFromDate(dateStr, -1);
-										}}
-									>
-										⏪ Alles ab hier -1 Tag
-									</button>
-								</div>
-							{/if}
-						</div>
 					</div>
 				</div>
 
 				{#if dayEntries.length === 0}
-					<div class="day-empty">
-						<span class="muted small">Noch nichts geplant</span>
-					</div>
+					<button type="button" class="day-empty" onclick={() => openNewForDate(dateStr)}>
+						<span class="muted small">+ Mahlzeit planen</span>
+					</button>
 				{:else}
 					<ul class="day-meal-list">
 						{#each dayEntries as entry (entry.id)}
@@ -594,7 +497,16 @@
 								ondragstart={(e) => handleDragStart(e, entry)}
 								ondragend={handleDragEnd}
 							>
-								<div class="drag-handle" title="Ziehen zum Verschieben auf einen anderen Tag" aria-label="Ziehen">
+								<div
+									class="drag-handle"
+									role="button"
+									tabindex="0"
+									title="Ziehen zum Verschieben auf einen anderen Tag (Folgetage rücken automatisch nach)"
+									aria-label="Ziehen"
+									ontouchstart={(e) => handleTouchStart(e, entry)}
+									ontouchmove={handleTouchMove}
+									ontouchend={handleTouchEnd}
+								>
 									⠿
 								</div>
 
@@ -603,11 +515,17 @@
 									class:checked={entry.cooked}
 									onclick={() => toggleCooked(entry)}
 									title={entry.cooked ? 'Als noch nicht gekocht markieren' : 'Als gekocht markieren'}
+									aria-label={entry.cooked ? 'Als noch nicht gekocht markieren' : 'Als gekocht markieren'}
 								>
 									{entry.cooked ? '✓' : '○'}
 								</button>
 
-								<div class="meal-body" onclick={() => openEditEntry(entry)} role="button" tabindex="0" onkeydown={(e) => e.key === 'Enter' && openEditEntry(entry)}>
+								<button
+									type="button"
+									class="meal-body text-left-btn"
+									onclick={() => openEditEntry(entry)}
+									title="Klicken zum Bearbeiten"
+								>
 									<div class="meal-title-row">
 										<strong>{entry.title}</strong>
 										{#if entry.isLeftover}
@@ -623,19 +541,7 @@
 									{#if entry.note}
 										<p class="meal-note muted small">📝 {entry.note}</p>
 									{/if}
-								</div>
-
-								<div class="meal-actions">
-									<button
-										class="btn-sm shift-one-btn"
-										onclick={() => pushMealNextDay(entry)}
-										title="Um 1 Tag nach hinten verschieben (+1 Tag)"
-									>
-										→
-									</button>
-									<button class="btn-sm" onclick={() => openEditEntry(entry)} title="Bearbeiten">✎</button>
-									<button class="btn-sm danger" onclick={() => deleteEntry(entry.id)} title="Löschen">✕</button>
-								</div>
+								</button>
 							</li>
 						{/each}
 					</ul>
@@ -649,7 +555,7 @@
 {#if showEntryModal && editingEntry}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showEntryModal = false)}></div>
 	<form class="sheet stack" onsubmit={submitEntryForm}>
-		<h2>{editingEntry.id ? 'Mahlzeit anpassen' : 'Essen einplanen'}</h2>
+		<h2>{editingEntry.id ? 'Mahlzeit anpassen' : `${formatDayHeader(editingEntry.dateStr).label} (${formatDayHeader(editingEntry.dateStr).sub}) planen`}</h2>
 
 		<label>
 			Datum
@@ -701,9 +607,26 @@
 			<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht, Besuch kommt um 19 Uhr" />
 		</label>
 
-		<div class="row">
-			<button type="button" onclick={() => (showEntryModal = false)}>Abbrechen</button>
-			<button class="primary" type="submit">Speichern</button>
+		<div class="modal-footer-row">
+			{#if editingEntry.id}
+				<button
+					type="button"
+					class="danger text-btn"
+					onclick={() => {
+						const id = editingEntry?.id;
+						showEntryModal = false;
+						if (id) deleteEntry(id);
+					}}
+				>
+					✕ Löschen
+				</button>
+			{:else}
+				<div></div>
+			{/if}
+			<div class="row">
+				<button type="button" onclick={() => (showEntryModal = false)}>Abbrechen</button>
+				<button class="primary" type="submit">Speichern</button>
+			</div>
 		</div>
 	</form>
 {/if}

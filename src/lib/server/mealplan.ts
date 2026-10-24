@@ -109,7 +109,7 @@ export function getMealPlan(
 	return rows.map((r) => toEntry(r, householdId));
 }
 
-export function saveMealPlanEntry(
+function upsertMealPlanEntryInternal(
 	householdId: string,
 	userId: string,
 	data: {
@@ -122,18 +122,19 @@ export function saveMealPlanEntry(
 		isSkipped?: boolean;
 		note?: string;
 	}
-): MealPlanEntry {
+): string {
 	const now = Date.now();
 	const id = data.id || randomUUID();
 	const dateStr = data.dateStr;
 	let title = data.title.trim().slice(0, 150);
-	let recipeId = data.recipeId || null;
+	const recipeId = data.recipeId || null;
 
 	if (recipeId) {
 		const rec = getRecipe(householdId, recipeId);
 		if (rec && !title) title = rec.title;
 	}
 	if (!title && data.isSkipped) title = 'Auswärts / Kein Kochen';
+	if (!title && data.isLeftover) title = '🍲 Reste';
 	if (!title) title = 'Geplantes Essen';
 
 	const mealType = data.mealType || 'dinner';
@@ -171,6 +172,24 @@ export function saveMealPlanEntry(
 		now
 	);
 
+	return id;
+}
+
+export function saveMealPlanEntry(
+	householdId: string,
+	userId: string,
+	data: {
+		id?: string;
+		dateStr: string;
+		title: string;
+		recipeId?: string | null;
+		mealType?: 'dinner' | 'lunch' | 'any';
+		isLeftover?: boolean;
+		isSkipped?: boolean;
+		note?: string;
+	}
+): MealPlanEntry {
+	const id = upsertMealPlanEntryInternal(householdId, userId, data);
 	publish(householdId, 'changed');
 	const row = db.prepare('SELECT * FROM meal_plan_entries WHERE id = ?').get(id) as unknown as MealPlanRow;
 	return toEntry(row, householdId);
@@ -233,37 +252,11 @@ export function shiftMealPlanDays(
 		}
 
 		if (insertEntry) {
-			const id = randomUUID();
-			const mealType = insertEntry.mealType || 'dinner';
-			const isLeftover = insertEntry.isLeftover ? 1 : 0;
-			const isSkipped = insertEntry.isSkipped ? 1 : 0;
-			const note = (insertEntry.note || '').trim().slice(0, 500);
-			let title = (insertEntry.title || '').trim().slice(0, 150);
-			if (!title) {
-				if (isSkipped) title = 'Auswärts / Kein Kochen';
-				else if (isLeftover) title = '🍲 Reste';
-				else title = 'Geplantes Essen';
-			}
-
-			db.prepare(
-				`INSERT INTO meal_plan_entries (
-					id, household_id, date_str, meal_type, title, recipe_id,
-					is_leftover, is_skipped, note, cooked, created_by, created_at, updated_at
-				) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?)`
-			).run(
-				id,
-				householdId,
-				fromDateStr,
-				mealType,
-				title,
-				insertEntry.recipeId || null,
-				isLeftover,
-				isSkipped,
-				note,
-				userId,
-				now,
-				now
-			);
+			upsertMealPlanEntryInternal(householdId, userId, {
+				...insertEntry,
+				dateStr: fromDateStr,
+				title: insertEntry.title || ''
+			});
 		}
 
 		db.exec('COMMIT');
@@ -275,14 +268,61 @@ export function shiftMealPlanDays(
 	publish(householdId, 'changed');
 }
 
-export function moveMealPlanEntry(householdId: string, id: string, targetDateStr: string): void {
-	db.prepare('UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ? AND household_id = ?').run(
-		targetDateStr,
-		Date.now(),
-		id,
-		householdId
-	);
-	publish(householdId, 'changed');
+export function moveMealPlanEntry(
+	householdId: string,
+	id: string,
+	targetDateStr: string
+): { shiftedCount: number } {
+	const current = db
+		.prepare('SELECT id, date_str FROM meal_plan_entries WHERE id = ? AND household_id = ?')
+		.get(id, householdId) as { id: string; date_str: string } | undefined;
+
+	if (!current || current.date_str === targetDateStr) {
+		return { shiftedCount: 0 };
+	}
+
+	// Prüfen, ob der Zieltag bereits Mahlzeiten hat
+	const targetMeals = db
+		.prepare('SELECT id FROM meal_plan_entries WHERE household_id = ? AND date_str = ? AND id != ?')
+		.all(householdId, targetDateStr, id) as { id: string }[];
+
+	const now = Date.now();
+	db.exec('BEGIN');
+	try {
+		let shiftedCount = 0;
+		if (targetMeals.length > 0) {
+			// Alle Mahlzeiten ab dem Zieltag um 1 Tag nach hinten verschieben (von hinten nach vorne)
+			const subsequent = db
+				.prepare(
+					`SELECT id, date_str FROM meal_plan_entries
+					 WHERE household_id = ? AND date_str >= ? AND id != ?
+					 ORDER BY date_str DESC, created_at DESC`
+				)
+				.all(householdId, targetDateStr, id) as { id: string; date_str: string }[];
+
+			const updateDateStmt = db.prepare(
+				'UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ?'
+			);
+
+			for (const row of subsequent) {
+				const nextDate = addDaysToStr(row.date_str, 1);
+				updateDateStmt.run(nextDate, now, row.id);
+				shiftedCount++;
+			}
+		}
+
+		// Jetzt die bewegte Mahlzeit auf das Zieldatum setzen
+		db.prepare(
+			'UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+		).run(targetDateStr, now, id, householdId);
+
+		db.exec('COMMIT');
+		publish(householdId, 'changed');
+		return { shiftedCount };
+	} catch (e) {
+		db.exec('ROLLBACK');
+		throw e;
+	}
 }
 
 export function getSuggestedRecipes(householdId: string, limit = 5): Recipe[] {

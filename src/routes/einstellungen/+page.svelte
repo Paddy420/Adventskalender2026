@@ -1,6 +1,13 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
+	import AppTabs from '#lib/client/AppTabs.svelte';
+	import { getListStore } from '#lib/client/list.svelte.ts';
+
 	let { data, form }: PageProps = $props();
+	// svelte-ignore state_referenced_locally
+	const store = getListStore(data.user.id);
+	onMount(() => store.start());
 </script>
 
 <svelte:head><title>Einstellungen · Haushaltsplaner</title></svelte:head>
@@ -11,13 +18,7 @@
 		<h1>Einstellungen</h1>
 	</header>
 
-	<nav class="app-tabs">
-		<a href="/" class="tab">🛒 Einkauf</a>
-		<a href="/regelmaessig" class="tab">🔄 Regelmäßig</a>
-		<a href="/rezepte" class="tab">📖 Rezepte</a>
-		<a href="/essensplan" class="tab">📅 Essensplan</a>
-		<a href="/einstellungen" class="tab active">⚙️ Optionen</a>
-	</nav>
+	<AppTabs dueCount={store.dueSuggestions.length} />
 
 	{#if data.welcome}
 		<p class="card notice">Willkommen! Lege jetzt noch den Zugang für deine Partnerin bzw. deinen Partner an. Danach kannst du die App zum Startbildschirm hinzufügen (siehe unten).</p>

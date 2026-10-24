@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { page } from '$app/state';
 	import type { PageProps } from './$types';
+	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore } from '#lib/client/list.svelte.ts';
 	import { dictateContinuous, dictationSupported, Recorder } from '#lib/client/voice.ts';
 	import type { Recipe, RecipeIngredient } from '#lib/types.ts';
@@ -9,13 +11,31 @@
 
 	// svelte-ignore state_referenced_locally
 	const store = getListStore(data.user.id);
-	onMount(() => store.start());
+	onMount(() => {
+		store.start();
+		const sortParam = page.url.searchParams.get('sort');
+		if (sortParam === 'last_cooked' || sortParam === 'newest' || sortParam === 'title') {
+			sortBy = sortParam;
+		}
+		const unsub = store.onRemoteChange(() => {
+			void reloadRecipes();
+		});
+		return () => unsub();
+	});
 
 	// svelte-ignore state_referenced_locally
 	let recipes = $state<Recipe[]>(data.recipes);
 	let searchQuery = $state('');
 	let selectedTag = $state('all');
 	let sortBy = $state<'title' | 'last_cooked' | 'newest'>('title');
+
+	const allTags = $derived.by(() => {
+		const set = new Set<string>();
+		for (const r of recipes) {
+			for (const t of r.tags) set.add(t);
+		}
+		return Array.from(set).sort();
+	});
 
 	let toast = $state<string | null>(null);
 	let toastTimer: ReturnType<typeof setTimeout>;
@@ -418,13 +438,7 @@
 		</div>
 	</header>
 
-	<nav class="app-tabs">
-		<a href="/" class="tab">🛒 Einkauf</a>
-		<a href="/regelmaessig" class="tab">🔄 Regelmäßig</a>
-		<a href="/rezepte" class="tab active">📖 Rezepte</a>
-		<a href="/essensplan" class="tab">📅 Essensplan</a>
-		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
-	</nav>
+	<AppTabs dueCount={store.dueSuggestions.length} />
 
 	<!-- Filter & Suche -->
 	<section class="card stack">
@@ -442,12 +456,12 @@
 			</select>
 		</div>
 
-		{#if data.tags.length}
+		{#if allTags.length}
 			<div class="category-chips">
 				<button class="chip" class:active={selectedTag === 'all'} onclick={() => (selectedTag = 'all')}>
 					Alle ({recipes.length})
 				</button>
-				{#each data.tags as tag}
+				{#each allTags as tag}
 					<button class="chip" class:active={selectedTag === tag} onclick={() => (selectedTag = tag)}>
 						#{tag}
 					</button>

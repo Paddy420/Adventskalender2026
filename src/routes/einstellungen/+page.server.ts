@@ -6,6 +6,7 @@ import { aiEnabled, aiModel } from '#lib/server/ai.ts';
 export const load: PageServerLoad = ({ locals, url }) => {
 	const user = locals.user!;
 	return {
+		user: { id: user.id, name: user.name },
 		members: householdMembers(user.householdId),
 		ai: { enabled: aiEnabled(), model: aiModel() },
 		welcome: url.searchParams.has('willkommen')

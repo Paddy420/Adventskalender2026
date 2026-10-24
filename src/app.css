@@ -1013,8 +1013,19 @@ button.sm {
 }
 
 .day-empty {
-	padding: 0.6rem 0;
+	padding: 0.75rem 0.5rem;
 	text-align: center;
+	background: transparent;
+	border: 1px dashed var(--line);
+	border-radius: 8px;
+	width: 100%;
+	cursor: pointer;
+	display: block;
+	transition: background 0.15s ease, border-color 0.15s ease;
+}
+.day-empty:hover {
+	background: var(--bg);
+	border-color: var(--muted);
 }
 .day-meal-list {
 	list-style: none;
@@ -1030,6 +1041,10 @@ button.sm {
 	background: var(--bg);
 	border-radius: 8px;
 	padding: 0.55rem 0.75rem;
+	transition: background 0.15s ease;
+}
+.meal-item:hover {
+	background: rgba(0, 0, 0, 0.04);
 }
 .meal-check {
 	width: 26px;
@@ -1043,6 +1058,7 @@ button.sm {
 	font-size: 0.85rem;
 	padding: 0;
 	flex: none;
+	cursor: pointer;
 }
 .meal-check.checked {
 	background: var(--accent);
@@ -1056,6 +1072,12 @@ button.sm {
 	flex: 1;
 	min-width: 0;
 	cursor: pointer;
+	background: transparent;
+	border: none;
+	text-align: left;
+	padding: 0;
+	font: inherit;
+	color: inherit;
 }
 .meal-title-row {
 	display: flex;
@@ -1084,20 +1106,6 @@ button.sm {
 .meal-note {
 	margin: 0.2rem 0 0;
 }
-.meal-actions {
-	display: flex;
-	gap: 0.3rem;
-}
-.btn-sm {
-	background: transparent;
-	border: none;
-	padding: 0.25rem 0.4rem;
-	cursor: pointer;
-	color: var(--muted);
-}
-.btn-sm.danger {
-	color: var(--danger);
-}
 .checkbox-group {
 	display: grid;
 	gap: 0.4rem;
@@ -1117,6 +1125,7 @@ button.sm {
 	line-height: 1;
 	display: grid;
 	place-items: center;
+	touch-action: none;
 }
 .drag-handle:active {
 	cursor: grabbing;
@@ -1125,77 +1134,13 @@ button.sm {
 	opacity: 0.35;
 	outline: 1px dashed var(--accent);
 }
-.leftover-btn {
-	color: #d35400;
-	background: #fef5e7;
-	border: 1px solid #fadbd8;
-	border-radius: 6px;
-	font-weight: 600;
-	cursor: pointer;
-}
-.leftover-btn:hover {
-	background: #fdebd0;
-}
-.menu-container {
-	position: relative;
-	display: inline-block;
-}
-.icon-only-btn {
-	padding: 0.25rem 0.5rem;
-	font-weight: 700;
-	font-size: 1.1rem;
-	line-height: 1;
-	border-radius: 6px;
-}
-.menu-backdrop {
-	position: fixed;
-	top: 0;
-	left: 0;
-	right: 0;
-	bottom: 0;
-	z-index: 100;
-	background: transparent;
-}
-.day-actions-dropdown {
-	position: absolute;
-	top: calc(100% + 4px);
-	right: 0;
-	z-index: 101;
-	background: var(--card);
-	border: 1px solid var(--line);
-	border-radius: 8px;
-	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
-	min-width: 220px;
-	padding: 0.35rem;
+
+.modal-footer-row {
 	display: flex;
-	flex-direction: column;
-	gap: 0.25rem;
-}
-.day-actions-dropdown button {
-	text-align: left;
-	background: transparent;
-	border: none;
-	padding: 0.55rem 0.75rem;
-	font-size: 0.85rem;
-	font-weight: 500;
-	border-radius: 6px;
-	cursor: pointer;
-	color: var(--text);
-	display: flex;
+	justify-content: space-between;
 	align-items: center;
-	gap: 0.4rem;
-}
-.day-actions-dropdown button:hover {
-	background: var(--bg);
-}
-.shift-one-btn {
-	font-size: 0.95rem;
-	font-weight: 700;
-	color: var(--accent);
-}
-.shift-one-btn:hover {
-	background: var(--accent-soft);
-	border-radius: 4px;
+	width: 100%;
+	margin-top: 0.5rem;
 }
 
 /* Voice textarea wrapper in recipe modal */

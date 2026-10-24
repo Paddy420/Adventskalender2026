@@ -45,8 +45,8 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 
 	if (body.action === 'move') {
 		if (!body.id || !body.targetDateStr) error(400, 'ID und targetDateStr erforderlich');
-		moveMealPlanEntry(user.householdId, body.id, body.targetDateStr);
-		return json({ ok: true });
+		const result = moveMealPlanEntry(user.householdId, body.id, body.targetDateStr);
+		return json({ ok: true, shiftedCount: result.shiftedCount });
 	}
 
 	if (!body.dateStr) error(400, 'Datum erforderlich');

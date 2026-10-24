@@ -2,6 +2,7 @@
 	import { onMount, tick } from 'svelte';
 	import type { PageProps } from './$types';
 	import { CATEGORIES, DEFAULT_CATEGORY, isCategory } from '#lib/categories.ts';
+	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
 	import { Recorder, dictate, dictationSupported, recorderSupported } from '#lib/client/voice.ts';
 	import type { ListItem, ParsedItem } from '#lib/types.ts';
@@ -203,18 +204,7 @@
 		<a href="/einstellungen" class="icon-btn" aria-label="Einstellungen">⚙️</a>
 	</header>
 
-	<nav class="app-tabs">
-		<a href="/" class="tab active">🛒 Einkauf</a>
-		<a href="/regelmaessig" class="tab">
-			🔄 Regelmäßig
-			{#if dueSuggestions.length}
-				<span class="tab-badge">{dueSuggestions.length}</span>
-			{/if}
-		</a>
-		<a href="/rezepte" class="tab">📖 Rezepte</a>
-		<a href="/essensplan" class="tab">📅 Essensplan</a>
-		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
-	</nav>
+	<AppTabs dueCount={dueSuggestions.length} />
 
 	{#if dueSuggestions.length && !hideDueBanner}
 		<div class="due-banner">
