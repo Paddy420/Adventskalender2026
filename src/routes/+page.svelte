@@ -19,6 +19,9 @@
 	let toastTimer: ReturnType<typeof setTimeout>;
 	let editing = $state<ListItem | null>(null);
 	let showDone = $state(false);
+	let hideDueBanner = $state(false);
+
+	const dueSuggestions = $derived(store.dueSuggestions);
 
 	// Spracheingabe
 	let voiceMode = $state<'ai' | 'dictation' | null>(null);
@@ -199,6 +202,36 @@
 		</span>
 		<a href="/einstellungen" class="icon-btn" aria-label="Einstellungen">⚙️</a>
 	</header>
+
+	<nav class="app-tabs">
+		<a href="/" class="tab active">🛒 Einkauf</a>
+		<a href="/regelmaessig" class="tab">
+			🔄 Regelmäßig
+			{#if dueSuggestions.length}
+				<span class="tab-badge">{dueSuggestions.length}</span>
+			{/if}
+		</a>
+		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
+	</nav>
+
+	{#if dueSuggestions.length && !hideDueBanner}
+		<div class="due-banner">
+			<div class="due-banner-head">
+				<span>💡 <strong>Fehlt etwas?</strong> ({dueSuggestions.length} fällig)</span>
+				<div class="due-banner-actions">
+					<a href="/regelmaessig" class="due-banner-link">Verwalten ›</a>
+					<button class="due-close" onclick={() => (hideDueBanner = true)} aria-label="Schließen">×</button>
+				</div>
+			</div>
+			<div class="due-banner-chips">
+				{#each dueSuggestions.slice(0, 8) as p (p.name)}
+					<button class="due-chip" onclick={() => addEntries([{ name: p.name, qty: p.defaultQty || '', category: p.category }])}>
+						+ {p.name}
+					</button>
+				{/each}
+			</div>
+		</div>
+	{/if}
 
 	{#if store.loaded && !open.length && !done.length}
 		<div class="empty">

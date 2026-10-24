@@ -435,3 +435,276 @@ details summary {
 	padding: 1.2rem 1rem calc(1rem + env(safe-area-inset-bottom));
 	z-index: 50;
 }
+
+/* App Tabs & Nav */
+.app-tabs {
+	display: flex;
+	gap: 0.4rem;
+	background: var(--line);
+	padding: 0.25rem;
+	border-radius: 12px;
+	margin-bottom: 0.75rem;
+}
+.app-tabs .tab {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.4rem;
+	padding: 0.55rem 0.6rem;
+	border-radius: 9px;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 0.9rem;
+	color: var(--muted);
+	text-align: center;
+	transition: all 0.2s;
+}
+.app-tabs .tab.active {
+	background: var(--card);
+	color: var(--text);
+	box-shadow: 0 2px 6px rgb(0 0 0 / 0.06);
+}
+.tab-badge {
+	background: var(--accent);
+	color: #fff;
+	font-size: 0.75rem;
+	font-weight: 700;
+	padding: 0.1rem 0.45rem;
+	border-radius: 999px;
+	min-width: 1.2rem;
+}
+
+/* Due suggestions banner */
+.due-banner {
+	background: color-mix(in srgb, var(--accent) 12%, var(--card));
+	border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+	border-radius: var(--radius);
+	padding: 0.75rem 0.9rem;
+	margin-bottom: 0.8rem;
+	display: grid;
+	gap: 0.6rem;
+}
+.due-banner-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 0.85rem;
+}
+.due-banner-actions {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+.due-banner-link {
+	font-size: 0.8rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+.due-close {
+	background: transparent;
+	border: none;
+	padding: 0;
+	font-size: 1.2rem;
+	line-height: 1;
+	color: var(--muted);
+	cursor: pointer;
+}
+.due-banner-chips {
+	display: flex;
+	gap: 0.4rem;
+	overflow-x: auto;
+	scrollbar-width: none;
+	padding-bottom: 0.2rem;
+}
+.due-chip {
+	flex: none;
+	background: var(--card);
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	padding: 0.35rem 0.75rem;
+	font-size: 0.85rem;
+	font-weight: 500;
+	color: var(--text);
+	cursor: pointer;
+	box-shadow: 0 1px 3px rgb(0 0 0 / 0.05);
+}
+.due-chip:active {
+	background: var(--accent-soft);
+	border-color: var(--accent);
+}
+
+/* Regelmäßige Artikel Page */
+button.sm {
+	padding: 0.35rem 0.7rem;
+	font-size: 0.85rem;
+	border-radius: 8px;
+}
+.due-section {
+	border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+	background: color-mix(in srgb, var(--accent) 8%, var(--card));
+}
+.due-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 0.6rem;
+	margin-top: 0.4rem;
+}
+.due-card {
+	background: var(--card);
+	border: 1px solid var(--line);
+	border-radius: 10px;
+	padding: 0.65rem 0.8rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+.due-info {
+	display: flex;
+	align-items: center;
+	gap: 0.55rem;
+	min-width: 0;
+}
+.due-info .icon {
+	font-size: 1.4rem;
+	flex: none;
+}
+.due-info strong {
+	display: block;
+	font-size: 0.95rem;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+/* Category Chips Filter */
+.category-chips {
+	display: flex;
+	gap: 0.4rem;
+	overflow-x: auto;
+	scrollbar-width: none;
+	padding-bottom: 0.3rem;
+}
+.chip {
+	flex: none;
+	border-radius: 999px;
+	padding: 0.4rem 0.75rem;
+	background: var(--bg);
+	border: 1px solid var(--line);
+	font-size: 0.8rem;
+	color: var(--muted);
+	cursor: pointer;
+	white-space: nowrap;
+}
+.chip.active {
+	background: var(--accent);
+	border-color: var(--accent);
+	color: #fff;
+	font-weight: 600;
+}
+
+/* Staples List */
+.staple-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.4rem;
+}
+.staple-list li {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	padding: 0.65rem 0.75rem;
+	background: var(--bg);
+	border-radius: 10px;
+	transition: background 0.2s;
+}
+.star-btn {
+	background: transparent;
+	border: none;
+	padding: 0.2rem;
+	font-size: 1.25rem;
+	line-height: 1;
+	color: var(--muted);
+	cursor: pointer;
+}
+.star-btn.active {
+	color: #f39c12;
+}
+.staple-list .info {
+	flex: 1;
+	min-width: 0;
+	cursor: pointer;
+	text-align: left;
+}
+.staple-list .name-row {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+}
+.staple-list .icon {
+	font-size: 1.1rem;
+}
+.staple-list .meta {
+	font-size: 0.75rem;
+	color: var(--muted);
+	margin-top: 0.15rem;
+}
+.staple-list .actions {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+}
+.on-list-badge {
+	font-size: 0.75rem;
+	font-weight: 600;
+	background: var(--accent-soft);
+	color: var(--accent);
+	padding: 0.3rem 0.6rem;
+	border-radius: 999px;
+	white-space: nowrap;
+}
+.add-btn {
+	padding: 0.35rem 0.7rem;
+	font-size: 0.8rem;
+	font-weight: 600;
+	background: var(--accent);
+	border-color: var(--accent);
+	color: #fff;
+	border-radius: 8px;
+	cursor: pointer;
+	white-space: nowrap;
+}
+.more-btn {
+	background: transparent;
+	border: none;
+	color: var(--muted);
+	padding: 0.3rem 0.5rem;
+	font-size: 1rem;
+	cursor: pointer;
+}
+
+.checkbox-label {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	font-size: 0.95rem;
+	color: var(--text);
+	cursor: pointer;
+	user-select: none;
+}
+.checkbox-label input[type='checkbox'] {
+	width: 20px;
+	height: 20px;
+	accent-color: var(--accent);
+	margin: 0;
+}
+
+.center {
+	text-align: center;
+}
+.py {
+	padding: 1.5rem 0;
+}

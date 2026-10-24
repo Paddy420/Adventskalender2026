@@ -11,6 +11,12 @@
 		<h1>Einstellungen</h1>
 	</header>
 
+	<nav class="app-tabs">
+		<a href="/" class="tab">🛒 Einkauf</a>
+		<a href="/regelmaessig" class="tab">🔄 Regelmäßig</a>
+		<a href="/einstellungen" class="tab active">⚙️ Optionen</a>
+	</nav>
+
 	{#if data.welcome}
 		<p class="card notice">Willkommen! Lege jetzt noch den Zugang für deine Partnerin bzw. deinen Partner an. Danach kannst du die App zum Startbildschirm hinzufügen (siehe unten).</p>
 	{/if}

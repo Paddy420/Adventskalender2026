@@ -14,7 +14,12 @@ export interface Product {
 	name: string;
 	category: string;
 	timesBought: number;
+	timesAdded?: number;
 	lastBoughtAt: number | null;
+	isStaple?: boolean;
+	intervalDays?: number | null;
+	defaultQty?: string;
+	hidden?: boolean;
 }
 
 export type Op =

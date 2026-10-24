@@ -18,6 +18,18 @@ interface Row {
 	updated_at: number;
 }
 
+interface ProductRow {
+	name: string;
+	category: string;
+	times_bought: number;
+	times_added: number;
+	last_bought_at: number | null;
+	is_staple: number;
+	interval_days: number | null;
+	default_qty: string;
+	hidden: number;
+}
+
 const toItem = (r: Row): ListItem => ({
 	id: r.id,
 	name: r.name,
@@ -28,6 +40,18 @@ const toItem = (r: Row): ListItem => ({
 	createdBy: r.created_by,
 	createdAt: r.created_at,
 	updatedAt: r.updated_at
+});
+
+const toProduct = (r: ProductRow): Product => ({
+	name: r.name,
+	category: r.category,
+	timesBought: r.times_bought,
+	timesAdded: r.times_added,
+	lastBoughtAt: r.last_bought_at,
+	isStaple: !!r.is_staple,
+	intervalDays: r.interval_days,
+	defaultQty: r.default_qty || '',
+	hidden: !!r.hidden
 });
 
 export function getState(householdId: string): ListState {
@@ -43,11 +67,13 @@ export function getState(householdId: string): ListState {
 	const products = (
 		db
 			.prepare(
-				`SELECT name, category, times_bought AS timesBought, last_bought_at AS lastBoughtAt
-				 FROM products WHERE household_id = ? ORDER BY times_added + times_bought DESC LIMIT 500`
+				`SELECT name, category, times_bought, times_added, last_bought_at,
+				        is_staple, interval_days, default_qty, hidden
+				 FROM products WHERE household_id = ? AND hidden = 0
+				 ORDER BY is_staple DESC, times_bought DESC, times_added DESC LIMIT 500`
 			)
-			.all(householdId) as unknown as Product[]
-	);
+			.all(householdId) as unknown as ProductRow[]
+	).map(toProduct);
 	return { items, products };
 }
 
@@ -150,3 +176,69 @@ async function categorizeLater(householdId: string, items: { id: string; name: s
 		console.error('KI-Kategorisierung fehlgeschlagen:', e);
 	}
 }
+
+export function upsertProduct(
+	householdId: string,
+	data: {
+		name: string;
+		category?: string;
+		isStaple?: boolean;
+		intervalDays?: number | null;
+		defaultQty?: string;
+	}
+) {
+	const name = data.name.trim().slice(0, 80);
+	if (!name) return;
+	const norm = normalizeName(name);
+	const category = isCategory(data.category) ? data.category : lookupCategory(householdId, name);
+	const isStaple = data.isStaple ? 1 : 0;
+	const intervalDays = typeof data.intervalDays === 'number' && data.intervalDays > 0 ? data.intervalDays : null;
+	const defaultQty = (data.defaultQty ?? '').trim().slice(0, 30);
+
+	db.prepare(
+		`INSERT INTO products (household_id, name_norm, name, category, is_staple, interval_days, default_qty, hidden)
+		 VALUES (?, ?, ?, ?, ?, ?, ?, 0)
+		 ON CONFLICT (household_id, name_norm) DO UPDATE SET
+		   name = excluded.name,
+		   category = excluded.category,
+		   is_staple = excluded.is_staple,
+		   interval_days = excluded.interval_days,
+		   default_qty = excluded.default_qty,
+		   hidden = 0`
+	).run(householdId, norm, name, category, isStaple, intervalDays, defaultQty);
+
+	publish(householdId, 'changed');
+}
+
+export function toggleProductStaple(householdId: string, name: string): boolean {
+	const norm = normalizeName(name);
+	const row = db
+		.prepare('SELECT is_staple FROM products WHERE household_id = ? AND name_norm = ?')
+		.get(householdId, norm) as { is_staple: number } | undefined;
+	const next = row && row.is_staple ? 0 : 1;
+	if (row) {
+		db.prepare('UPDATE products SET is_staple = ?, hidden = 0 WHERE household_id = ? AND name_norm = ?').run(
+			next,
+			householdId,
+			norm
+		);
+	} else {
+		const category = lookupCategory(householdId, name);
+		db.prepare(
+			`INSERT INTO products (household_id, name_norm, name, category, is_staple, hidden)
+			 VALUES (?, ?, ?, ?, 1, 0)`
+		).run(householdId, norm, name.trim(), category);
+	}
+	publish(householdId, 'changed');
+	return !!next;
+}
+
+export function hideProduct(householdId: string, name: string) {
+	const norm = normalizeName(name);
+	db.prepare('UPDATE products SET hidden = 1, is_staple = 0 WHERE household_id = ? AND name_norm = ?').run(
+		householdId,
+		norm
+	);
+	publish(householdId, 'changed');
+}
+

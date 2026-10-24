@@ -234,6 +234,85 @@ export class ListStore {
 		}
 		return [...starts, ...contains].slice(0, limit);
 	}
+
+	get dueSuggestions(): Product[] {
+		const open = new Set(this.items.filter((i) => !i.checked).map((i) => normalizeName(i.name)));
+		const now = Date.now();
+		return this.products.filter((p) => {
+			const norm = normalizeName(p.name);
+			if (open.has(norm)) return false;
+			if (!p.isStaple && (p.timesBought || 0) < 2) return false;
+			if (!p.lastBoughtAt) return true;
+			const daysSince = Math.floor((now - p.lastBoughtAt) / 86400_000);
+			if (p.intervalDays && p.intervalDays > 0) return daysSince >= p.intervalDays;
+			return daysSince >= 7;
+		});
+	}
+
+	async toggleStaple(name: string) {
+		const norm = normalizeName(name);
+		const prod = this.products.find((p) => normalizeName(p.name) === norm);
+		if (prod) prod.isStaple = !prod.isStaple;
+		try {
+			const res = await fetch('/api/products', {
+				method: 'POST',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify({ action: 'toggle-staple', name })
+			});
+			if (res.ok) {
+				const data = (await res.json()) as { state: ListState };
+				this.#server = data.state;
+				this.#rebuild();
+				this.#persist();
+			}
+		} catch {
+			/* syncs later */
+		}
+	}
+
+	async saveProduct(data: {
+		name: string;
+		category?: string;
+		isStaple?: boolean;
+		intervalDays?: number | null;
+		defaultQty?: string;
+	}) {
+		try {
+			const res = await fetch('/api/products', {
+				method: 'POST',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify(data)
+			});
+			if (res.ok) {
+				const resp = (await res.json()) as { state: ListState };
+				this.#server = resp.state;
+				this.#rebuild();
+				this.#persist();
+			}
+		} catch {
+			/* syncs later */
+		}
+	}
+
+	async deleteProduct(name: string) {
+		const norm = normalizeName(name);
+		this.products = this.products.filter((p) => normalizeName(p.name) !== norm);
+		try {
+			const res = await fetch('/api/products', {
+				method: 'DELETE',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify({ name })
+			});
+			if (res.ok) {
+				const resp = (await res.json()) as { state: ListState };
+				this.#server = resp.state;
+				this.#rebuild();
+				this.#persist();
+			}
+		} catch {
+			/* syncs later */
+		}
+	}
 }
 
 function applyLocal(items: ListItem[], op: Op, products: Product[]) {

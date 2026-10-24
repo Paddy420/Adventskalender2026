@@ -53,6 +53,12 @@ const MIGRATIONS: string[] = [
 		updated_at INTEGER NOT NULL
 	);
 	CREATE INDEX list_items_household ON list_items(household_id, deleted);
+	`,
+	`
+	ALTER TABLE products ADD COLUMN is_staple INTEGER NOT NULL DEFAULT 0;
+	ALTER TABLE products ADD COLUMN interval_days INTEGER;
+	ALTER TABLE products ADD COLUMN default_qty TEXT NOT NULL DEFAULT '';
+	ALTER TABLE products ADD COLUMN hidden INTEGER NOT NULL DEFAULT 0;
 	`
 ];
 
