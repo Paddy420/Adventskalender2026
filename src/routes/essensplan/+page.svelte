@@ -22,10 +22,7 @@
 	let entries = $state<MealPlanEntry[]>(data.entries);
 	// svelte-ignore state_referenced_locally
 	let startDate = $state(data.start);
-	// svelte-ignore state_referenced_locally
-	let daysCount = $state(10);
-	let showPastDays = $state(false);
-	const pastDaysCount = 3;
+	const daysCount = 10;
 	// svelte-ignore state_referenced_locally
 	let suggestions = $state(data.suggestions);
 
@@ -97,11 +94,6 @@
 
 	const displayDates = $derived.by(() => {
 		const dates: string[] = [];
-		if (showPastDays) {
-			for (let i = pastDaysCount; i >= 1; i--) {
-				dates.push(addDaysToStr(startDate, -i));
-			}
-		}
 		for (let i = 0; i < daysCount; i++) {
 			dates.push(addDaysToStr(startDate, i));
 		}
@@ -120,9 +112,7 @@
 
 	async function reloadPlan() {
 		try {
-			const fetchStart = showPastDays ? addDaysToStr(startDate, -pastDaysCount) : startDate;
-			const fetchDays = daysCount + (showPastDays ? pastDaysCount : 0);
-			const res = await fetch(`/api/mealplan?start=${fetchStart}&days=${fetchDays}`);
+			const res = await fetch(`/api/mealplan?start=${startDate}&days=${daysCount}`);
 			if (res.ok) {
 				const json = await res.json();
 				entries = json.entries;
@@ -199,8 +189,8 @@
 				const json = await res.json().catch(() => ({}));
 				const msg =
 					json.shiftedCount > 0
-						? `Verschoben nach: ${header.label} (Folgetage +1 weitergerückt)`
-						: `Verschoben nach: ${header.label}`;
+						? `Verschoben nach ${header.label} (+1 Tag weitergerückt)`
+						: `Verschoben nach ${header.label}`;
 				showToast(msg);
 				await reloadPlan();
 			} else {
@@ -319,13 +309,13 @@
 			{ action: 'set-cooked', id: entry.id, cooked: next },
 			'POST',
 			'/api/mealplan',
-			next ? '✓ Als gekocht markiert' : 'Nicht gekocht',
+			next ? '✓ Gekocht' : 'Nicht gekocht',
 			'Fehler beim Aktualisieren'
 		);
 		if (!ok) return;
 		entry.cooked = next;
 
-		// Falls verknüpftes Rezept: Möglichkeit für Feedback/Notizen anbieten
+		// Feedback anbieten falls Rezept verknüpft
 		if (next && entry.recipeId) {
 			const r = await fetch(`/api/recipes?id=${entry.recipeId}`).then((res) => res.json()).catch(() => null);
 			if (r) {
@@ -346,7 +336,7 @@
 				notes: feedbackRecipe.notes
 			})
 		});
-		showToast('Notiz für das nächste Mal gespeichert!');
+		showToast('Notiz gespeichert');
 		showFeedbackModal = false;
 		feedbackRecipe = null;
 	}
@@ -380,7 +370,7 @@
 
 		const ings = Array.from(map.values());
 		if (!ings.length) {
-			showToast('Keine Rezepte mit Zutaten im gewählten Zeitraum gefunden.');
+			showToast('Keine Rezepte mit Zutaten gefunden.');
 			return;
 		}
 
@@ -392,7 +382,7 @@
 		const toAdd = batchIngredients.filter((i) => i.selected);
 		if (toAdd.length) {
 			store.add(toAdd.map((i) => ({ name: i.name, qty: i.qty, category: i.category })));
-			showToast(`${toAdd.length} Zutat${toAdd.length > 1 ? 'en' : ''} auf die Einkaufsliste gesetzt!`);
+			showToast(`${toAdd.length} Zutat${toAdd.length > 1 ? 'en' : ''} auf die Liste gesetzt!`);
 		}
 		showBatchIngredientsModal = false;
 	}
@@ -403,34 +393,19 @@
 <main class="page stack">
 	<header class="topbar">
 		<h1>Wochenplan</h1>
-		<button class="primary sm" onclick={collectIngredientsForPeriod} title="Zutaten der geplanten Gerichte auf die Einkaufsliste setzen">
-			🛒 Zutaten → Liste
+		<button class="primary sm" onclick={collectIngredientsForPeriod}>
+			🛒 Zutaten
 		</button>
 	</header>
 
 	<AppTabs dueCount={store.dueSuggestions.length} />
 
-	<!-- Schlanke Subbar mit Historie-Toggle -->
-	<div class="plan-subbar">
-		<span class="muted small">📅 Die nächsten {daysCount} Tage ab Heute</span>
-		<button
-			type="button"
-			class="history-toggle-btn"
-			onclick={() => {
-				showPastDays = !showPastDays;
-				void reloadPlan();
-			}}
-		>
-			{showPastDays ? '▲ Vergangenes ausblenden' : '🕒 Vergangene Tage'}
-		</button>
-	</div>
-
 	<!-- Vorschläge: Lange nicht gekocht -->
 	{#if suggestions.length}
 		<section class="card stack suggestion-box">
 			<div class="sugg-header">
-				<span>💡 <strong>Lange nicht gekocht</strong></span>
-				<a href="/rezepte?sort=last_cooked" class="small muted">Alle anzeigen ›</a>
+				<span>💡 <strong>Idee:</strong></span>
+				<a href="/rezepte?sort=last_cooked" class="small muted">Alle ›</a>
 			</div>
 			<div class="sugg-chips">
 				{#each suggestions as s}
@@ -472,7 +447,7 @@
 
 				{#if dayEntries.length === 0}
 					<button type="button" class="day-empty" onclick={() => openNewForDate(dateStr)}>
-						<span class="muted small">+ Tag planen</span>
+						<span class="muted small">Noch nichts geplant</span>
 					</button>
 				{:else}
 					<ul class="day-meal-list">
@@ -490,8 +465,8 @@
 									class="drag-handle"
 									role="button"
 									tabindex="0"
-									title="Ziehen zum Verschieben auf einen anderen Tag (Folgetage rücken automatisch nach)"
-									aria-label="Ziehen"
+									title="Verschieben"
+									aria-label="Verschieben"
 									ontouchstart={(e) => handleTouchStart(e, entry)}
 									ontouchmove={handleTouchMove}
 									ontouchend={handleTouchEnd}
@@ -503,7 +478,6 @@
 									class="meal-check"
 									class:checked={entry.cooked}
 									onclick={() => toggleCooked(entry)}
-									title={entry.cooked ? 'Als noch nicht gekocht markieren' : 'Als gekocht markieren'}
 									aria-label={entry.cooked ? 'Als noch nicht gekocht markieren' : 'Als gekocht markieren'}
 								>
 									{entry.cooked ? '✓' : '○'}
@@ -513,7 +487,7 @@
 									type="button"
 									class="meal-body text-left-btn"
 									onclick={() => openEditEntry(entry)}
-									title="Klicken zum Bearbeiten"
+									title="Bearbeiten"
 								>
 									<div class="meal-title-row">
 										<strong>{entry.title}</strong>
@@ -525,7 +499,7 @@
 										{/if}
 									</div>
 									{#if entry.note}
-										<p class="meal-note muted small">📝 {entry.note}</p>
+										<p class="meal-note muted small">{entry.note}</p>
 									{/if}
 								</button>
 							</li>
@@ -534,21 +508,6 @@
 				{/if}
 			</div>
 		{/each}
-
-		{#if daysCount <= 20}
-			<div class="more-days-row">
-				<button
-					type="button"
-					class="more-days-btn"
-					onclick={() => {
-						daysCount += 4;
-						void reloadPlan();
-					}}
-				>
-					+ Weitere Tage laden
-				</button>
-			</div>
-		{/if}
 	</div>
 </main>
 
@@ -556,12 +515,12 @@
 {#if showEntryModal && editingEntry}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showEntryModal = false)}></div>
 	<form class="sheet stack" onsubmit={submitEntryForm}>
-		<h2>{editingEntry.id ? 'Eintrag anpassen' : `${formatDayHeader(editingEntry.dateStr).label} (${formatDayHeader(editingEntry.dateStr).sub}) planen`}</h2>
+		<h2>{editingEntry.id ? 'Eintrag anpassen' : `${formatDayHeader(editingEntry.dateStr).label} planen`}</h2>
 
 		<div class="checkbox-group">
 			<label class="checkbox-label">
 				<input type="checkbox" bind:checked={editingEntry.isSkipped} />
-				<span>🍽️ Nicht kochen (Reste, Auswärts essen, Einladung)</span>
+				<span>🍽️ Nicht kochen</span>
 			</label>
 		</div>
 
@@ -572,9 +531,9 @@
 
 		{#if !editingEntry.isSkipped}
 			<label>
-				Rezept auswählen (optional)
+				Rezept (optional)
 				<select bind:value={editingEntry.recipeId}>
-					<option value="">-- Kein Rezept (freier Eintrag) --</option>
+					<option value="">-- Ohne Rezept --</option>
 					{#each data.recipes as r}
 						<option value={r.id}>{r.title} {r.prepTime ? `(⏱ ${r.prepTime}m)` : ''}</option>
 					{/each}
@@ -583,16 +542,16 @@
 		{/if}
 
 		<label>
-			{editingEntry.isSkipped ? 'Beschreibung / Notiz (optional)' : 'Name des Gerichts'}
+			{editingEntry.isSkipped ? 'Notiz (optional)' : 'Gericht'}
 			<input
 				bind:value={editingEntry.title}
-				placeholder={editingEntry.isSkipped ? 'z. B. Reste von gestern, Einladung bei Oma, Pizzadienst' : 'z. B. Döner holen, Nudeln mit Pesto oder Rezept'}
+				placeholder={editingEntry.isSkipped ? 'z. B. Reste, Restaurant' : 'z. B. Pasta, Pizza'}
 			/>
 		</label>
 
 		<div class="form-row">
 			<label>
-				Mahlzeit
+				Tageszeit
 				<select bind:value={editingEntry.mealType}>
 					<option value="dinner">Abendessen</option>
 					<option value="lunch">Mittagessen</option>
@@ -604,7 +563,7 @@
 		{#if !editingEntry.isSkipped}
 			<label>
 				Notiz (optional)
-				<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht, Besuch kommt um 19 Uhr" />
+				<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht" />
 			</label>
 		{/if}
 
@@ -637,7 +596,7 @@
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showFeedbackModal = false)}></div>
 	<div class="sheet stack">
 		<h2>👨‍🍳 Wie war „{feedbackRecipe.title}“?</h2>
-		<p class="muted small">Halte direkt fest, was beim nächsten Mal beachtet werden soll (z. B. weniger Salz, andere Beilage):</p>
+		<p class="muted small">Halte kurz fest, was beim nächsten Mal beachtet werden soll:</p>
 		<textarea
 			bind:value={feedbackRecipe.notes}
 			rows="3"
@@ -655,7 +614,7 @@
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showBatchIngredientsModal = false)}></div>
 	<div class="sheet stack">
 		<h2>🛒 Zutaten für die geplanten Tage</h2>
-		<p class="muted small">Folgende Zutaten wurden in den Rezepten des Zeitraums gefunden. Wähle aus, was auf die Liste soll:</p>
+		<p class="muted small">Wähle aus, was auf die Liste soll:</p>
 		<div class="ingredient-checklist">
 			{#each batchIngredients as ing}
 				<label class="checkbox-label">

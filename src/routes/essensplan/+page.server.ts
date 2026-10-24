@@ -17,6 +17,12 @@ export const load: PageServerLoad = ({ locals, url }) => {
 		days,
 		entries,
 		suggestions,
-		recipes: allRecipes.map((r) => ({ id: r.id, title: r.title, prepTime: r.prepTimeMinutes }))
+		recipes: allRecipes.map((r) => ({
+			id: r.id,
+			title: r.title,
+			prepTime: r.prepTimeMinutes,
+			tags: r.tags || [],
+			lastCookedAt: r.lastCookedAt
+		}))
 	};
 };
