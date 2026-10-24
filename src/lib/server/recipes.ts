@@ -131,7 +131,8 @@ export function saveRecipe(
 			instructions_json = excluded.instructions_json,
 			notes = excluded.notes,
 			tags_json = excluded.tags_json,
-			updated_at = excluded.updated_at`
+			updated_at = excluded.updated_at
+		WHERE recipes.household_id = excluded.household_id`
 	).run(
 		id,
 		householdId,
@@ -235,12 +236,43 @@ function extractSchemaOrgRecipe(html: string): Partial<Recipe> | null {
 	return null;
 }
 
+function assertSafeExternalUrl(urlStr: string): URL {
+	let parsed: URL;
+	try {
+		parsed = new URL(urlStr);
+	} catch {
+		throw new Error('Ungültige URL');
+	}
+	if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+		throw new Error('Nur http/https URLs erlaubt');
+	}
+	const host = parsed.hostname.toLowerCase();
+	if (
+		host === 'localhost' ||
+		host.endsWith('.local') ||
+		host.endsWith('.internal') ||
+		host === '::1' ||
+		host === '[::1]' ||
+		/^127\./.test(host) ||
+		/^10\./.test(host) ||
+		/^192\.168\./.test(host) ||
+		/^169\.254\./.test(host) ||
+		/^172\.(1[6-9]|2\d|3[0-1])\./.test(host) ||
+		/^0\./.test(host)
+	) {
+		throw new Error('Interne Netzwerkadressen sind nicht erlaubt');
+	}
+	return parsed;
+}
+
 export async function parseRecipeFromUrl(urlStr: string): Promise<Partial<Recipe>> {
-	const res = await fetch(urlStr, {
+	const safeUrl = assertSafeExternalUrl(urlStr);
+	const res = await fetch(safeUrl.href, {
 		headers: {
 			'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
 			accept: 'text/html,application/xhtml+xml'
 		},
+		redirect: 'follow',
 		signal: AbortSignal.timeout(10_000)
 	});
 
@@ -262,7 +294,7 @@ export async function parseRecipeFromUrl(urlStr: string): Promise<Partial<Recipe
 			.replace(/\s+/g, ' ')
 			.slice(0, 15000);
 
-		return parseRecipeWithGemini(cleanText, urlStr);
+		return parseRecipeWithGemini([{ text: cleanText }], urlStr);
 	}
 
 	if (fromSchema) return { ...fromSchema, sourceUrl: urlStr };
@@ -278,17 +310,25 @@ export async function parseRecipeFromText(text: string): Promise<Partial<Recipe>
 			instructions: lines.slice(1)
 		};
 	}
-	return parseRecipeWithGemini(text);
+	return parseRecipeWithGemini([{ text }]);
 }
 
-async function parseRecipeWithGemini(input: string, sourceUrl = ''): Promise<Partial<Recipe>> {
+export async function parseRecipeFromAudio(audio: Buffer, mimeType: string): Promise<Partial<Recipe>> {
+	if (!aiEnabled()) throw new Error('KI ist nicht konfiguriert');
+	return parseRecipeWithGemini([{ inlineData: { mimeType, data: audio.toString('base64') } }]);
+}
+
+async function parseRecipeWithGemini(
+	parts: { text?: string; inlineData?: { mimeType: string; data: string } }[],
+	sourceUrl = ''
+): Promise<Partial<Recipe>> {
 	const apiKey = process.env.GEMINI_API_KEY?.trim();
 	if (!apiKey) throw new Error('KI ist nicht konfiguriert');
 
 	const client = new GoogleGenAI({ apiKey });
 	const model = aiModel();
 
-	const prompt = `Analysiere den folgenden Text und extrahiere daraus ein deutschsprachiges Kochrezept.
+	const prompt = `Analysiere die Eingabe (Text oder gesprochene Sprache) und extrahiere daraus ein deutschsprachiges Kochrezept.
 Gib ausschließlich ein JSON-Objekt zurück mit dieser Struktur:
 {
   "title": "Titel des Rezepts",
@@ -304,13 +344,11 @@ Gib ausschließlich ein JSON-Objekt zurück mit dieser Struktur:
   ],
   "tags": ["schnell", "vegetarisch"]
 }
-Mögliche Warengruppen: obst-gemuese, brot, kuehlregal, fleisch-fisch, tiefkuehl, trocken, konserven, backen-gewuerze, fruehstueck, snacks, getraenke, drogerie, sonstiges.
-Input:
-${input}`;
+Mögliche Warengruppen: obst-gemuese, brot, kuehlregal, fleisch-fisch, tiefkuehl, trocken, konserven, backen-gewuerze, fruehstueck, snacks, getraenke, drogerie, sonstiges.`;
 
 	const res = await client.models.generateContent({
 		model,
-		contents: [{ role: 'user', parts: [{ text: prompt }] }],
+		contents: [{ role: 'user', parts: [{ text: prompt }, ...parts] }],
 		config: { responseMimeType: 'application/json', temperature: 0.1 }
 	});
 

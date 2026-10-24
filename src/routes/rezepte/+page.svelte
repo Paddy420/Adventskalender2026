@@ -2,13 +2,14 @@
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
 	import { CATEGORIES } from '#lib/categories.ts';
-	import { ListStore } from '#lib/client/list.svelte.ts';
+	import { getListStore } from '#lib/client/list.svelte.ts';
+	import { dictateContinuous, dictationSupported, Recorder } from '#lib/client/voice.ts';
 	import type { Recipe, RecipeIngredient } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
 	// svelte-ignore state_referenced_locally
-	const store = new ListStore(data.user.id);
+	const store = getListStore(data.user.id);
 	onMount(() => store.start());
 
 	// svelte-ignore state_referenced_locally
@@ -35,6 +36,86 @@
 	let showTextModal = $state(false);
 	let textInput = $state('');
 	let parsingText = $state(false);
+	let dictating = $state(false);
+	let stopDictating: (() => void) | void;
+	let baseText = '';
+	let recordingAudio = $state(false);
+	let recorder: Recorder | null = null;
+
+	async function toggleDictate() {
+		if (dictating) {
+			stopDictating?.();
+			dictating = false;
+			return;
+		}
+
+		if (dictationSupported()) {
+			dictating = true;
+			baseText = textInput ? textInput.trim() + ' ' : '';
+			stopDictating = dictateContinuous(
+				(final, interim) => {
+					textInput = baseText + final + (interim ? ' ' + interim : '');
+				},
+				(err) => {
+					dictating = false;
+					if (err && err !== 'no-speech' && err !== 'aborted') {
+						showToast('Diktat: ' + err);
+					}
+				}
+			);
+			return;
+		}
+
+		if (!recordingAudio) {
+			try {
+				recorder = new Recorder();
+				await recorder.start(60_000, () => recordingAudio && toggleDictate());
+				recordingAudio = true;
+			} catch {
+				showToast('Kein Zugriff aufs Mikrofon');
+				recorder = null;
+			}
+			return;
+		}
+
+		recordingAudio = false;
+		parsingText = true;
+		try {
+			const blob = await recorder!.stop();
+			const res = await fetch('/api/recipes', {
+				method: 'POST',
+				headers: { 'content-type': blob.type || 'audio/webm' },
+				body: blob
+			});
+			const data = await res.json();
+			if (!res.ok) throw new Error(data.message || 'Konnte Audio nicht verarbeiten');
+
+			showTextModal = false;
+			textInput = '';
+			openEdit({
+				id: '',
+				householdId: '',
+				title: data.recipe.title || 'Eingesprochenes Gericht',
+				description: data.recipe.description || '',
+				sourceUrl: '',
+				servings: data.recipe.servings || 4,
+				prepTimeMinutes: data.recipe.prepTimeMinutes || null,
+				ingredients: data.recipe.ingredients || [],
+				instructions: data.recipe.instructions || [],
+				notes: '',
+				tags: data.recipe.tags || [],
+				lastCookedAt: null,
+				createdBy: null,
+				createdAt: Date.now(),
+				updatedAt: Date.now()
+			}, true);
+		} catch (e) {
+			showToast((e as Error).message);
+		} finally {
+			parsingText = false;
+			recorder = null;
+		}
+	}
 
 	let editingRecipe = $state<Recipe | null>(null);
 	let isNewRecipe = $state(false);
@@ -332,7 +413,8 @@
 	<header class="topbar">
 		<h1>📖 Rezepte & Gerichte</h1>
 		<div class="top-actions">
-			<button class="primary sm" onclick={openNew}>+ Rezept</button>
+			<button class="primary sm" onclick={openNew}>+ Neu</button>
+			<button class="secondary sm" onclick={() => (showTextModal = true)}>🎤 Sprechen / Text</button>
 			<button class="secondary sm" onclick={() => (showImportModal = true)}>🌐 Link</button>
 		</div>
 	</header>
@@ -383,8 +465,8 @@
 				</p>
 				<div class="row center">
 					<button class="primary sm" onclick={openNew}>+ Manuell anlegen</button>
+					<button class="secondary sm" onclick={() => (showTextModal = true)}>🎤 Einsprechen / Text</button>
 					<button class="secondary sm" onclick={() => (showImportModal = true)}>🌐 Link importieren</button>
-					<button class="secondary sm" onclick={() => (showTextModal = true)}>✍️ Freitext beschreiben</button>
 				</div>
 			</div>
 		{:else}
@@ -462,17 +544,42 @@
 {#if showTextModal}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showTextModal = false)}></div>
 	<div class="sheet stack">
-		<h2>✍️ Gericht frei beschreiben</h2>
-		<p class="muted small">Beschreibe dein Gericht und die Zutaten in eigenen Worten. Die KI strukturiert das Rezept automatisch.</p>
-		<textarea
-			bind:value={textInput}
-			rows="5"
-			placeholder="z. B. Spaghetti Carbonara für 4 Personen: 400g Spaghetti, 150g Guanciale, 4 Eigelb, 80g Pecorino. Den Schinken anbraten, Nudeln kochen, Ei mit Käse verquirlen und alles mischen..."
-		></textarea>
+		<div class="sheet-header">
+			<h2>🎤 Rezept einsprechen oder beschreiben</h2>
+			<button type="button" class="close-btn" onclick={() => (showTextModal = false)}>✕</button>
+		</div>
+		<p class="muted small">
+			Erzähl einfach frei Schnauze, was in dein Gericht gehört und wie du es zubereitest – entweder per Spracheingabe oder als Notiz. Die KI erkennt Zutaten, Mengenangaben und die Kochschritte automatisch.
+		</p>
+
+		<div class="voice-textarea-wrapper">
+			<textarea
+				bind:value={textInput}
+				rows="6"
+				placeholder="Tippe hier oder drücke auf das Mikrofon 🎤, z. B.:&#10;'Linsencurry für 3 Personen: 250g rote Linsen, 1 Dose Kokosmilch, 1 Zwiebel, 2 EL Currypaste. Zwiebel anbraten, Linsen und Paste dazu, mit Kokosmilch aufgießen und 15 Minuten köcheln lassen...'"
+			></textarea>
+			<button
+				type="button"
+				class="dictate-btn"
+				class:recording={dictating || recordingAudio}
+				onclick={toggleDictate}
+				title={dictating || recordingAudio ? 'Aufnahme beenden' : 'Diktieren starten'}
+				aria-label={dictating || recordingAudio ? 'Aufnahme beenden' : 'Diktieren starten'}
+			>
+				{dictating || recordingAudio ? '⏹' : '🎤'}
+			</button>
+		</div>
+
+		{#if dictating || recordingAudio}
+			<p class="dictate-status">
+				<span class="pulsing-dot"></span> Ich höre zu ... (Einfach drauflos sprechen, zum Beenden ⏹ drücken)
+			</p>
+		{/if}
+
 		<div class="row">
 			<button type="button" onclick={() => (showTextModal = false)}>Abbrechen</button>
 			<button class="primary" onclick={handleParseText} disabled={parsingText || !textInput.trim()}>
-				{parsingText ? 'Strukturiere …' : 'Rezept erstellen'}
+				{parsingText ? 'Strukturiere Rezept …' : 'Rezept erstellen'}
 			</button>
 		</div>
 	</div>

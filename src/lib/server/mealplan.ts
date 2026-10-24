@@ -159,7 +159,8 @@ export function saveMealPlanEntry(
 			is_leftover = excluded.is_leftover,
 			is_skipped = excluded.is_skipped,
 			note = excluded.note,
-			updated_at = excluded.updated_at`
+			updated_at = excluded.updated_at
+		WHERE meal_plan_entries.household_id = excluded.household_id`
 	).run(
 		id,
 		householdId,

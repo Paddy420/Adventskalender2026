@@ -1103,3 +1103,66 @@ button.sm {
 	gap: 0.4rem;
 	padding: 0.2rem 0;
 }
+
+/* Voice textarea wrapper in recipe modal */
+.voice-textarea-wrapper {
+	position: relative;
+	display: block;
+}
+.voice-textarea-wrapper textarea {
+	width: 100%;
+	padding: 0.75rem 3.2rem 0.75rem 0.75rem;
+	border: 1px solid var(--line);
+	border-radius: 10px;
+	font-family: inherit;
+	font-size: 0.95rem;
+	background: var(--card);
+}
+.dictate-btn {
+	position: absolute;
+	right: 0.6rem;
+	bottom: 0.6rem;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+	font-size: 1.2rem;
+	padding: 0;
+	background: var(--accent-soft);
+	border: 1px solid var(--accent);
+	color: var(--accent);
+	cursor: pointer;
+	box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+}
+.dictate-btn.recording {
+	background: var(--danger);
+	border-color: var(--danger);
+	color: #fff;
+	animation: pulse 1.2s infinite;
+}
+.dictate-status {
+	font-size: 0.85rem;
+	color: var(--danger);
+	margin: 0;
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+	font-weight: 500;
+}
+.pulsing-dot {
+	width: 10px;
+	height: 10px;
+	background: var(--danger);
+	border-radius: 50%;
+	display: inline-block;
+	animation: pulse 1s infinite;
+}
+.close-btn {
+	background: transparent;
+	border: none;
+	font-size: 1.2rem;
+	color: var(--muted);
+	padding: 0.2rem;
+	cursor: pointer;
+}

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
-	import { ListStore } from '#lib/client/list.svelte.ts';
+	import { getListStore } from '#lib/client/list.svelte.ts';
 	import type { MealPlanEntry, RecipeIngredient } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
 	// svelte-ignore state_referenced_locally
-	const store = new ListStore(data.user.id);
+	const store = getListStore(data.user.id);
 	onMount(() => store.start());
 
 	// svelte-ignore state_referenced_locally

@@ -4,13 +4,16 @@ export function recorderSupported() {
 	return typeof window !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
 }
 
+type SpeechRecognitionResultItem = { transcript: string; confidence?: number };
+type SpeechRecognitionResult = ArrayLike<SpeechRecognitionResultItem> & { isFinal?: boolean };
+
 type SpeechRecognitionCtor = new () => {
 	lang: string;
 	interimResults: boolean;
 	continuous: boolean;
 	start(): void;
 	stop(): void;
-	onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
+	onresult: ((e: { results: ArrayLike<SpeechRecognitionResult> }) => void) | null;
 	onerror: ((e: { error: string }) => void) | null;
 	onend: (() => void) | null;
 };
@@ -83,4 +86,49 @@ export function dictate(onText: (t: string) => void, onEnd: (err?: string) => vo
 	r.onend = () => onEnd();
 	r.start();
 	return () => r.stop();
+}
+
+export function dictateContinuous(
+	onResult: (finalText: string, interimText: string) => void,
+	onEnd: (err?: string) => void
+) {
+	const Ctor = speechCtor();
+	if (!Ctor) {
+		onEnd('nicht unterstützt');
+		return () => {};
+	}
+	const r = new Ctor();
+	r.lang = 'de-DE';
+	r.interimResults = true;
+	r.continuous = true;
+
+	r.onresult = (e) => {
+		let final = '';
+		let interim = '';
+		for (let i = 0; i < e.results.length; i++) {
+			const res = e.results[i];
+			const transcript = res[0]?.transcript ?? '';
+			if (res.isFinal) {
+				final += (final ? ' ' : '') + transcript;
+			} else {
+				interim += (interim ? ' ' : '') + transcript;
+			}
+		}
+		onResult(final.trim(), interim.trim());
+	};
+
+	r.onerror = (e) => onEnd(e.error);
+	r.onend = () => onEnd();
+	try {
+		r.start();
+	} catch (e) {
+		onEnd((e as Error).message);
+	}
+	return () => {
+		try {
+			r.stop();
+		} catch {
+			/* ignore */
+		}
+	};
 }

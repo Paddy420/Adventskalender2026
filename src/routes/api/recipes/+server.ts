@@ -4,6 +4,7 @@ import {
 	deleteRecipe,
 	getRecipe,
 	listRecipes,
+	parseRecipeFromAudio,
 	parseRecipeFromText,
 	parseRecipeFromUrl,
 	recordRecipeCooked,
@@ -27,6 +28,21 @@ export const GET: RequestHandler = ({ locals, url }) => {
 
 export const POST: RequestHandler = async ({ request, locals }) => {
 	const user = locals.user!;
+	const contentType = request.headers.get('content-type') || '';
+
+	// Audio-Upload direkt parsen
+	if (contentType.startsWith('audio/')) {
+		const buf = Buffer.from(await request.arrayBuffer());
+		if (!buf.length) error(400, 'Keine Aufnahme');
+		try {
+			const mime = contentType.split(';')[0] || 'audio/webm';
+			const parsed = await parseRecipeFromAudio(buf, mime);
+			return json({ ok: true, recipe: parsed });
+		} catch (e) {
+			error(422, (e as Error).message || 'Konnte Audio-Rezept nicht verarbeiten');
+		}
+	}
+
 	const body = await request.json().catch(() => null);
 	if (!body) error(400, 'JSON Body erwartet');
 
