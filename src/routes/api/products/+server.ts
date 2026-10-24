@@ -14,6 +14,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 
 	upsertProduct(user.householdId, {
 		name: body.name,
+		originalName: typeof body.originalName === 'string' ? body.originalName : undefined,
 		category: body.category,
 		isStaple: body.isStaple !== undefined ? !!body.isStaple : true,
 		intervalDays: body.intervalDays !== undefined ? Number(body.intervalDays) || null : null,

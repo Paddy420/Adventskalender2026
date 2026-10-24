@@ -2,14 +2,14 @@
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
 	import { CATEGORIES, DEFAULT_CATEGORY } from '#lib/categories.ts';
-	import { ListStore } from '#lib/client/list.svelte.ts';
+	import { getListStore } from '#lib/client/list.svelte.ts';
 	import { normalizeName } from '#lib/categories.ts';
 	import type { Product } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
 	// svelte-ignore state_referenced_locally
-	const store = new ListStore(data.user.id);
+	const store = getListStore(data.user.id);
 	onMount(() => store.start());
 
 	let searchQuery = $state('');
@@ -91,14 +91,19 @@
 		const intervalDays = intervalRaw ? parseInt(intervalRaw, 10) : null;
 		const defaultQty = String(f.get('defaultQty') ?? '').trim();
 
-		await store.saveProduct({
+		const ok = await store.saveProduct({
 			name,
+			originalName: !isNewProduct ? editingProduct.name : undefined,
 			category,
 			isStaple,
 			intervalDays: intervalDays && intervalDays > 0 ? intervalDays : null,
 			defaultQty
 		});
 
+		if (!ok) {
+			showToast('Speichern fehlgeschlagen (keine Verbindung)');
+			return;
+		}
 		showToast(isNewProduct ? `„${name}“ als Stammartikel angelegt` : `„${name}“ aktualisiert`);
 		editingProduct = null;
 	}
@@ -107,7 +112,11 @@
 		if (!editingProduct) return;
 		const name = editingProduct.name;
 		if (confirm(`„${name}“ wirklich aus den regelmäßigen Artikeln entfernen?`)) {
-			await store.deleteProduct(name);
+			const ok = await store.deleteProduct(name);
+			if (!ok) {
+				showToast('Löschen fehlgeschlagen (keine Verbindung)');
+				return;
+			}
 			showToast(`„${name}“ entfernt`);
 			editingProduct = null;
 		}
@@ -132,6 +141,8 @@
 				<span class="tab-badge">{dueProducts.length}</span>
 			{/if}
 		</a>
+		<a href="/rezepte" class="tab">📖 Rezepte</a>
+		<a href="/essensplan" class="tab">📅 Essensplan</a>
 		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
 	</nav>
 

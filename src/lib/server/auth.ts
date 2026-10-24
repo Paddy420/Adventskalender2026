@@ -60,6 +60,11 @@ export function setPassword(userId: string, password: string) {
 	db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hashPassword(password), userId);
 }
 
+export function isSecureRequest(request: Request, url: URL): boolean {
+	const proto = request.headers.get('x-forwarded-proto')?.split(',')[0]?.trim();
+	return proto === 'https' || url.protocol === 'https:';
+}
+
 export function startSession(userId: string, cookies: Cookies, secure: boolean) {
 	const id = randomBytes(32).toString('base64url');
 	const expires = Date.now() + SESSION_DAYS * 86400_000;
@@ -79,7 +84,7 @@ export function endSession(cookies: Cookies) {
 	cookies.delete(SESSION_COOKIE, { path: '/' });
 }
 
-export function getSessionUser(sessionId: string | undefined): SessionUser | null {
+export function getSessionUser(sessionId: string | undefined, cookies?: Cookies, secure = false): SessionUser | null {
 	if (!sessionId) return null;
 	const row = db
 		.prepare(
@@ -92,12 +97,19 @@ export function getSessionUser(sessionId: string | undefined): SessionUser | nul
 		db.prepare('DELETE FROM sessions WHERE id = ?').run(sessionId);
 		return null;
 	}
-	// Gleitende Verlängerung, damit man praktisch nie ausgeloggt wird.
+	// Gleitende Verlängerung (DB + Cookie), damit man praktisch nie ausgeloggt wird.
 	if (row.expiresAt - Date.now() < 300 * 86400_000) {
 		db.prepare('UPDATE sessions SET expires_at = ? WHERE id = ?').run(
 			Date.now() + SESSION_DAYS * 86400_000,
 			sessionId
 		);
+		cookies?.set(SESSION_COOKIE, sessionId, {
+			path: '/',
+			httpOnly: true,
+			sameSite: 'lax',
+			secure,
+			maxAge: SESSION_DAYS * 86400
+		});
 	}
 	return { id: row.id, name: row.name, username: row.username, householdId: row.householdId };
 }

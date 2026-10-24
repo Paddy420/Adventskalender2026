@@ -12,15 +12,23 @@ Gemeinsame Web-App & PWA zur Haushaltsorganisation (Einkaufsliste, Vorrat & Stam
   - Zuordnung lernt mit (wird pro Artikel gemerkt).
   - Gekaufte Artikel im Warenkorb anzeigen und mit einem Klick archivieren.
   - Echtzeit-Synchronisation zwischen beiden Geräten via Server-Sent Events (SSE).
-  - **Offline-fähig**: Abhaken und Erfassen funktioniert auch ohne Netz im Laden; synchronisiert automatisch, sobald wieder Verbindung besteht.
-  - PWA: Auf iOS (Safari -> Zum Home-Bildschirm) und Android (Chrome -> App installieren) installierbar.
-- **Spracheingabe**:
-  - Mikrofon-Aufnahme in der App.
-  - Gemini KI extrahiert die Artikel (z. B. *"Ich habe die letzte Packung Nudeln angebrochen"* -> `Nudeln`) und ordnet Warengruppen zu.
-  - Browser-Diktat als lokaler Fallback.
-- **Mehrbenutzer / Haushalt**:
-  - Eigene Zugänge für Partner/Partnerin unter `/einstellungen`.
-  - Dauerhafte Sitzung (kein ständiges Neu-Einloggen beim Einkaufen).
+  - **Offline-fähig**: Im Funkloch im Laden weiter abhaken und erfassen; synchronisiert automatisch im Hintergrund.
+  - PWA: Auf iOS (Safari) und Android (Chrome) installierbar.
+- **Regelmäßige Artikel & Vorrat (`/regelmaessig`)**:
+  - Automatische Erfassung aller jemals gekauften Artikel (Häufigkeit & zuletzt gekauft).
+  - Feste Stammartikel (Stern ★) oder manuelles Anlegen mit Standard-Menge und Rhythmus.
+  - Smarte Fälligkeits-Erinnerungen („💡 Fehlt etwas?“) direkt auf der Liste.
+- **Rezepte-Sammlung (`/rezepte`)**:
+  - Eigene Gerichte anlegen, bearbeiten, Zutaten und Schritte nummeriert erfassen.
+  - Import per **Link** (Chefkoch, Blogs etc.) und Freitext-Erkennung.
+  - Notizen & Tipps für das nächste Mal hinterlegen („nächstes Mal weniger Salz“).
+  - Fehlende Zutaten mit 1 Klick auf die Einkaufsliste übernehmen.
+- **Dynamischer Essensplan (`/essensplan`)**:
+  - Rollierende Tage-Ansicht (flexibel ab heute, morgen oder übermorgen; 3, 5, 7 Tage).
+  - Tage flexibel überspringbar („Auswärts essen / Pause“).
+  - Gerichte mit oder ohne Rezept einplanen, Reste-Markierung („für 2 Tage kochen“).
+  - **„🛒 Zutaten aller geplanten Tage auf die Einkaufsliste“**: Scannt die Rezepte des Zeitraums und übernimmt die Zutaten.
+  - Vorschläge: „💡 Lange nicht gekocht“ mit 1-Klick-Übernahme.
 
 ## Tech-Stack
 

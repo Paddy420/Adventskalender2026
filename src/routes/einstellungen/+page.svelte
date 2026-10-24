@@ -14,6 +14,8 @@
 	<nav class="app-tabs">
 		<a href="/" class="tab">🛒 Einkauf</a>
 		<a href="/regelmaessig" class="tab">🔄 Regelmäßig</a>
+		<a href="/rezepte" class="tab">📖 Rezepte</a>
+		<a href="/essensplan" class="tab">📅 Essensplan</a>
 		<a href="/einstellungen" class="tab active">⚙️ Optionen</a>
 	</nav>
 
@@ -68,7 +70,19 @@
 		</form>
 	</section>
 
-	<form method="POST" action="?/logout">
+	<form
+		method="POST"
+		action="?/logout"
+		onsubmit={() => {
+			try {
+				for (const k of Object.keys(localStorage)) {
+					if (k.startsWith('hp:')) localStorage.removeItem(k);
+				}
+			} catch {
+				/* ignore */
+			}
+		}}
+	>
 		<button class="danger wide">Abmelden</button>
 	</form>
 </main>

@@ -24,6 +24,17 @@ export function parseQuickInput(text: string): ParsedItem[] {
 		});
 }
 
+const stores = new Map<string, ListStore>();
+
+export function getListStore(userId: string): ListStore {
+	let s = stores.get(userId);
+	if (!s) {
+		s = new ListStore(userId);
+		stores.set(userId, s);
+	}
+	return s;
+}
+
 export class ListStore {
 	items = $state<ListItem[]>([]);
 	products = $state<Product[]>([]);
@@ -37,6 +48,7 @@ export class ListStore {
 	#flushing = false;
 	#es: EventSource | null = null;
 	#retry: ReturnType<typeof setInterval> | null = null;
+	#started = false;
 
 	constructor(userId: string) {
 		this.#key = `hp:list:${userId}`;
@@ -47,6 +59,8 @@ export class ListStore {
 	}
 
 	start() {
+		if (this.#started) return () => {};
+		this.#started = true;
 		try {
 			const saved = JSON.parse(localStorage.getItem(this.#key) ?? 'null');
 			if (saved) {
@@ -64,10 +78,11 @@ export class ListStore {
 		this.#retry = setInterval(() => this.outbox.length && this.flush(), 15_000);
 		this.#connect();
 		void this.refresh();
-		return () => this.stop();
+		return () => {};
 	}
 
 	stop() {
+		this.#started = false;
 		window.removeEventListener('online', this.#onOnline);
 		window.removeEventListener('offline', this.#onOffline);
 		document.removeEventListener('visibilitychange', this.#onVisible);
@@ -249,9 +264,10 @@ export class ListStore {
 		});
 	}
 
-	async toggleStaple(name: string) {
+	async toggleStaple(name: string): Promise<boolean> {
 		const norm = normalizeName(name);
 		const prod = this.products.find((p) => normalizeName(p.name) === norm);
+		const prev = prod?.isStaple;
 		if (prod) prod.isStaple = !prod.isStaple;
 		try {
 			const res = await fetch('/api/products', {
@@ -264,19 +280,23 @@ export class ListStore {
 				this.#server = data.state;
 				this.#rebuild();
 				this.#persist();
+				return true;
 			}
 		} catch {
-			/* syncs later */
+			/* ignore */
 		}
+		if (prod && prev !== undefined) prod.isStaple = prev;
+		return false;
 	}
 
 	async saveProduct(data: {
 		name: string;
+		originalName?: string;
 		category?: string;
 		isStaple?: boolean;
 		intervalDays?: number | null;
 		defaultQty?: string;
-	}) {
+	}): Promise<boolean> {
 		try {
 			const res = await fetch('/api/products', {
 				method: 'POST',
@@ -288,14 +308,17 @@ export class ListStore {
 				this.#server = resp.state;
 				this.#rebuild();
 				this.#persist();
+				return true;
 			}
 		} catch {
-			/* syncs later */
+			/* ignore */
 		}
+		return false;
 	}
 
-	async deleteProduct(name: string) {
+	async deleteProduct(name: string): Promise<boolean> {
 		const norm = normalizeName(name);
+		const prev = this.products;
 		this.products = this.products.filter((p) => normalizeName(p.name) !== norm);
 		try {
 			const res = await fetch('/api/products', {
@@ -308,10 +331,13 @@ export class ListStore {
 				this.#server = resp.state;
 				this.#rebuild();
 				this.#persist();
+				return true;
 			}
 		} catch {
-			/* syncs later */
+			/* ignore */
 		}
+		this.products = prev;
+		return false;
 	}
 }
 

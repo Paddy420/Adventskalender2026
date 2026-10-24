@@ -45,14 +45,22 @@ flowchart LR
 - **Smarte Vorschläge**: Auf der Einkaufsliste erscheint oben dezent ein Banner *„💡 Fehlt etwas? X fällig“*, aus dem Artikel mit 1 Klick auf die Liste gesetzt werden können
 - Schnelles Wieder-auf-die-Liste-Setzen direkt aus der Verlaufs-Übersicht
 
-### v2: Rezepte & Essensplan
-- Import per **Link** (Chefkoch, Blogs, Instagram/YouTube) → KI extrahiert Zutaten und Schritte
-- Eigene Gerichte per Sprache oder Text frei beschreiben → KI strukturiert das
-- Rezepte jederzeit bearbeitbar, Hinweise und Notizen anhängbar
-- **Dynamischer Essensplan**: rollierend (z. B. „nächste 3 Tage ab übermorgen“), Tage überspringbar, Einträge auch ohne Rezept, optional Mittag/Abend, „für 2 Tage kochen“ bzw. Reste
-- Zutaten aus Rezept oder Plan → Einkaufsliste
-- „Zuletzt gekocht“ automatisch aus dem Plan; am Folgetag eine kurze Frage „Wie war's? Etwas anders machen?“
-- Vorschläge: lange nicht gekocht, passt zur aktuellen Einkaufsliste, gelegentlich neue Ideen der KI
+### v2: Rezepte & Essensplan — ERLEDIGT
+- **Rezepte-Sammlung (`/rezepte`)**:
+  - Rezepte erfassen, bearbeiten, Zutatenliste und nummerierte Schritte
+  - Import per **Link** (Chefkoch, Blogs etc. via Schema.org & Gemini)
+  - Eigene Gerichte per Text/Sprache frei beschreiben → KI strukturiert Zutaten & Zubereitung
+  - Hinweise & Notizen für das nächste Mal speichern („Ofen nur 180°C, weniger Salz“)
+  - Zutaten mit 1 Tippen auf die Einkaufsliste übernehmen
+  - Zuletzt-gekocht-Tracking
+- **Dynamischer Essensplan (`/essensplan`)**:
+  - Rollierende Tage-Ansicht (flexibel ab heute, morgen oder übermorgen; 3, 5, 7 oder 10 Tage)
+  - Tage flexibel überspringbar („Auswärts essen / Pause“)
+  - Mahlzeiten aus Rezepten oder freie Einträge ohne Rezept („Döner holen“)
+  - Option für Reste („für 2 Tage kochen“)
+  - Synergie: **„🛒 Zutaten aller geplanten Tage auf die Einkaufsliste“** mit Mengen- und Zutaten-Checkliste
+  - Gerichte-Gedächtnis: Automatische Erkennung vergangener Tage als gekocht + Folgetag-Notizfunktion
+  - Vorschläge: **„💡 Lange nicht gekocht“** mit 1-Klick-Übernahme in den Essensplan
 
 ### v3: Aufgaben
 - Einmalig, gleitend wiederkehrend („alle 2 Wochen ab Erledigung“), fest („jeden 1.“), saisonal („jedes Jahr im Oktober“)

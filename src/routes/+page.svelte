@@ -2,14 +2,14 @@
 	import { onMount, tick } from 'svelte';
 	import type { PageProps } from './$types';
 	import { CATEGORIES, DEFAULT_CATEGORY, isCategory } from '#lib/categories.ts';
-	import { ListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
+	import { getListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
 	import { Recorder, dictate, dictationSupported, recorderSupported } from '#lib/client/voice.ts';
 	import type { ListItem, ParsedItem } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
 	// svelte-ignore state_referenced_locally
-	const store = new ListStore(data.user.id);
+	const store = getListStore(data.user.id);
 	onMount(() => store.start());
 
 	let input = $state('');
@@ -211,6 +211,8 @@
 				<span class="tab-badge">{dueSuggestions.length}</span>
 			{/if}
 		</a>
+		<a href="/rezepte" class="tab">📖 Rezepte</a>
+		<a href="/essensplan" class="tab">📅 Essensplan</a>
 		<a href="/einstellungen" class="tab">⚙️ Optionen</a>
 	</nav>
 

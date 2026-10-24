@@ -1,11 +1,12 @@
 import { redirect } from '@sveltejs/kit';
 import type { Handle } from '@sveltejs/kit/hooks';
-import { SESSION_COOKIE, getSessionUser, hasAnyUser } from '#lib/server/auth.ts';
+import { SESSION_COOKIE, getSessionUser, hasAnyUser, isSecureRequest } from '#lib/server/auth.ts';
 
 const PUBLIC = ['/login', '/setup', '/manifest.webmanifest', '/health'];
 
 export const handle: Handle = async ({ event, resolve }) => {
-	event.locals.user = getSessionUser(event.cookies.get(SESSION_COOKIE));
+	const secure = isSecureRequest(event.request, event.url);
+	event.locals.user = getSessionUser(event.cookies.get(SESSION_COOKIE), event.cookies, secure);
 	const path = event.url.pathname;
 	const isPublic = PUBLIC.some((p) => path === p || path.startsWith(p + '/'));
 

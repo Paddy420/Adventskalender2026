@@ -7,6 +7,8 @@ services:
     environment:
       - PORT=3000
       - HOST=0.0.0.0
+      - PROTOCOL_HEADER=x-forwarded-proto
+      - HOST_HEADER=x-forwarded-host
       - DATA_DIR=/app/data
       - GEMINI_API_KEY=${GEMINI_API_KEY:-}
       - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.8-flash}

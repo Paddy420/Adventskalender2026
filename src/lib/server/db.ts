@@ -59,6 +59,43 @@ const MIGRATIONS: string[] = [
 	ALTER TABLE products ADD COLUMN interval_days INTEGER;
 	ALTER TABLE products ADD COLUMN default_qty TEXT NOT NULL DEFAULT '';
 	ALTER TABLE products ADD COLUMN hidden INTEGER NOT NULL DEFAULT 0;
+	`,
+	`
+	CREATE TABLE recipes (
+		id TEXT PRIMARY KEY,
+		household_id TEXT NOT NULL REFERENCES households(id),
+		title TEXT NOT NULL,
+		description TEXT NOT NULL DEFAULT '',
+		source_url TEXT NOT NULL DEFAULT '',
+		servings INTEGER NOT NULL DEFAULT 4,
+		prep_time_minutes INTEGER,
+		ingredients_json TEXT NOT NULL DEFAULT '[]',
+		instructions_json TEXT NOT NULL DEFAULT '[]',
+		notes TEXT NOT NULL DEFAULT '',
+		tags_json TEXT NOT NULL DEFAULT '[]',
+		last_cooked_at INTEGER,
+		created_by TEXT REFERENCES users(id),
+		created_at INTEGER NOT NULL,
+		updated_at INTEGER NOT NULL
+	);
+	CREATE INDEX recipes_household ON recipes(household_id, updated_at);
+
+	CREATE TABLE meal_plan_entries (
+		id TEXT PRIMARY KEY,
+		household_id TEXT NOT NULL REFERENCES households(id),
+		date_str TEXT NOT NULL,
+		meal_type TEXT NOT NULL DEFAULT 'dinner',
+		title TEXT NOT NULL,
+		recipe_id TEXT REFERENCES recipes(id) ON DELETE SET NULL,
+		is_leftover INTEGER NOT NULL DEFAULT 0,
+		is_skipped INTEGER NOT NULL DEFAULT 0,
+		note TEXT NOT NULL DEFAULT '',
+		cooked INTEGER NOT NULL DEFAULT 0,
+		created_by TEXT REFERENCES users(id),
+		created_at INTEGER NOT NULL,
+		updated_at INTEGER NOT NULL
+	);
+	CREATE INDEX meal_plan_household_date ON meal_plan_entries(household_id, date_str);
 	`
 ];
 

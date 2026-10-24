@@ -1,6 +1,6 @@
 import { fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import { createHousehold, createUser, hasAnyUser, startSession } from '#lib/server/auth.ts';
+import { createHousehold, createUser, hasAnyUser, isSecureRequest, startSession } from '#lib/server/auth.ts';
 
 export const load: PageServerLoad = () => {
 	if (hasAnyUser()) redirect(303, '/login');
@@ -19,7 +19,7 @@ export const actions: Actions = {
 		if (password.length < 8) return fail(400, { error: 'Passwort muss mindestens 8 Zeichen haben.', name, username, household });
 		const hid = createHousehold(household);
 		const uid = createUser(hid, name, username, password);
-		startSession(uid, cookies, url.protocol === 'https:');
+		startSession(uid, cookies, isSecureRequest(request, url));
 		redirect(303, '/einstellungen?willkommen=1');
 	}
 };

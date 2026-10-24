@@ -5,6 +5,23 @@ import { DEFAULT_CATEGORY, guessCategory, isCategory, normalizeName } from '#lib
 import type { ListItem, ListState, Op, Product } from '#lib/types.ts';
 
 const CHECKED_VISIBLE_MS = 24 * 3600_000;
+const PRUNE_RETENTION_MS = 7 * 86400_000;
+let lastPruneAt = 0;
+
+function maybePruneOldData() {
+	const now = Date.now();
+	if (now - lastPruneAt < 6 * 3600_000) return;
+	lastPruneAt = now;
+	try {
+		const cutoff = now - PRUNE_RETENTION_MS;
+		db.prepare(
+			'DELETE FROM list_items WHERE (deleted = 1 AND updated_at < ?) OR (checked = 1 AND checked_at < ?)'
+		).run(cutoff, cutoff);
+		db.prepare('DELETE FROM sessions WHERE expires_at < ?').run(now);
+	} catch {
+		/* ignore cleanup errors */
+	}
+}
 
 interface Row {
 	id: string;
@@ -55,6 +72,7 @@ const toProduct = (r: ProductRow): Product => ({
 });
 
 export function getState(householdId: string): ListState {
+	maybePruneOldData();
 	const since = Date.now() - CHECKED_VISIBLE_MS;
 	const items = (
 		db
@@ -181,6 +199,7 @@ export function upsertProduct(
 	householdId: string,
 	data: {
 		name: string;
+		originalName?: string;
 		category?: string;
 		isStaple?: boolean;
 		intervalDays?: number | null;
@@ -190,22 +209,60 @@ export function upsertProduct(
 	const name = data.name.trim().slice(0, 80);
 	if (!name) return;
 	const norm = normalizeName(name);
+	const origNorm = data.originalName ? normalizeName(data.originalName) : null;
 	const category = isCategory(data.category) ? data.category : lookupCategory(householdId, name);
 	const isStaple = data.isStaple ? 1 : 0;
 	const intervalDays = typeof data.intervalDays === 'number' && data.intervalDays > 0 ? data.intervalDays : null;
 	const defaultQty = (data.defaultQty ?? '').trim().slice(0, 30);
 
-	db.prepare(
-		`INSERT INTO products (household_id, name_norm, name, category, is_staple, interval_days, default_qty, hidden)
-		 VALUES (?, ?, ?, ?, ?, ?, ?, 0)
-		 ON CONFLICT (household_id, name_norm) DO UPDATE SET
-		   name = excluded.name,
-		   category = excluded.category,
-		   is_staple = excluded.is_staple,
-		   interval_days = excluded.interval_days,
-		   default_qty = excluded.default_qty,
-		   hidden = 0`
-	).run(householdId, norm, name, category, isStaple, intervalDays, defaultQty);
+	db.exec('BEGIN');
+	try {
+		let timesBought = 0;
+		let timesAdded = 0;
+		let lastBoughtAt: number | null = null;
+
+		if (origNorm && origNorm !== norm) {
+			const oldRow = db
+				.prepare(
+					'SELECT times_bought, times_added, last_bought_at FROM products WHERE household_id = ? AND name_norm = ?'
+				)
+				.get(householdId, origNorm) as
+				| { times_bought: number; times_added: number; last_bought_at: number | null }
+				| undefined;
+			if (oldRow) {
+				timesBought = oldRow.times_bought;
+				timesAdded = oldRow.times_added;
+				lastBoughtAt = oldRow.last_bought_at;
+				db.prepare('DELETE FROM products WHERE household_id = ? AND name_norm = ?').run(householdId, origNorm);
+			}
+		}
+
+		db.prepare(
+			`INSERT INTO products (
+				household_id, name_norm, name, category, times_bought, times_added, last_bought_at,
+				is_staple, interval_days, default_qty, hidden
+			)
+			 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0)
+			 ON CONFLICT (household_id, name_norm) DO UPDATE SET
+			   name = excluded.name,
+			   category = excluded.category,
+			   times_bought = products.times_bought + excluded.times_bought,
+			   times_added = products.times_added + excluded.times_added,
+			   last_bought_at = CASE
+			     WHEN products.last_bought_at IS NULL THEN excluded.last_bought_at
+			     WHEN excluded.last_bought_at IS NULL THEN products.last_bought_at
+			     ELSE MAX(products.last_bought_at, excluded.last_bought_at)
+			   END,
+			   is_staple = excluded.is_staple,
+			   interval_days = excluded.interval_days,
+			   default_qty = excluded.default_qty,
+			   hidden = 0`
+		).run(householdId, norm, name, category, timesBought, timesAdded, lastBoughtAt, isStaple, intervalDays, defaultQty);
+		db.exec('COMMIT');
+	} catch (e) {
+		db.exec('ROLLBACK');
+		throw e;
+	}
 
 	publish(householdId, 'changed');
 }
