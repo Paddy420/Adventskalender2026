@@ -1780,7 +1780,73 @@ details summary {
 
 .dish-selection-group {
 	display: grid;
-	gap: 0.4rem;
+	gap: 0.6rem;
+}
+
+/* Mode Tabs: Rezept auswählen vs Freitext eingeben */
+.mode-tabs {
+	display: flex;
+	background: var(--surface-subtle);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-sm);
+	padding: 0.22rem;
+	gap: 0.25rem;
+}
+
+.mode-tab-btn {
+	flex: 1;
+	background: transparent;
+	border: none;
+	border-radius: calc(var(--radius-sm) - 3px);
+	padding: 0.52rem 0.75rem;
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--muted);
+	cursor: pointer;
+	transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.35rem;
+}
+
+.mode-tab-btn:hover {
+	color: var(--text);
+}
+
+.mode-tab-btn.active {
+	background: var(--card);
+	color: var(--text);
+	box-shadow: var(--shadow-sm);
+}
+
+.freetext-input-group {
+	display: grid;
+	gap: 0.35rem;
+}
+
+.picker-freitext-bottom {
+	margin-top: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px dashed var(--line);
+	display: flex;
+	justify-content: center;
+}
+
+.picker-freitext-link {
+	background: transparent;
+	border: none;
+	color: var(--accent);
+	font-size: 0.84rem;
+	font-weight: 600;
+	cursor: pointer;
+	padding: 0.35rem 0.75rem;
+	border-radius: 6px;
+}
+
+.picker-freitext-link:hover {
+	background: var(--surface-subtle);
+	text-decoration: underline;
 }
 
 .label-heading {

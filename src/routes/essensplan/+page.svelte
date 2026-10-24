@@ -48,6 +48,7 @@
 
 	// Modals
 	let showEntryModal = $state(false);
+	let entryMode = $state<'recipe' | 'freetext'>('recipe');
 	let editingEntry = $state<{
 		id?: string;
 		dateStr: string;
@@ -80,10 +81,28 @@
 		dishSearchQuery = '';
 	}
 
+	function setEntryMode(mode: 'recipe' | 'freetext') {
+		entryMode = mode;
+		if (mode === 'freetext') {
+			if (editingEntry) {
+				editingEntry.recipeId = '';
+			}
+		} else {
+			if (editingEntry && !editingEntry.recipeId && editingEntry.title) {
+				const match = recipes.find((r) => r.title.toLowerCase() === editingEntry!.title.toLowerCase());
+				if (match) {
+					editingEntry.recipeId = match.id;
+					editingEntry.title = match.title;
+				}
+			}
+		}
+	}
+
 	function selectRecipe(recipe: PlanRecipe) {
 		if (editingEntry) {
 			editingEntry.recipeId = recipe.id;
 			editingEntry.title = recipe.title;
+			entryMode = 'recipe';
 		}
 		closeDishPicker();
 	}
@@ -94,6 +113,7 @@
 		if (editingEntry) {
 			editingEntry.recipeId = '';
 			editingEntry.title = trimmed;
+			entryMode = 'freetext';
 		}
 		closeDishPicker();
 	}
@@ -272,10 +292,8 @@
 			isSkipped: false,
 			note: ''
 		};
+		entryMode = presetRecipeId ? 'recipe' : 'recipe';
 		showEntryModal = true;
-		if (!presetRecipeId) {
-			openDishPicker();
-		}
 	}
 
 	function openEditEntry(e: MealPlanEntry) {
@@ -289,6 +307,7 @@
 			isSkipped: e.isSkipped,
 			note: e.note
 		};
+		entryMode = e.recipeId ? 'recipe' : 'freetext';
 		showEntryModal = true;
 	}
 
@@ -426,8 +445,10 @@
 			if (rec) title = rec.title;
 		}
 		if (!title) {
-			showToast('Bitte wähle ein Gericht oder Rezept aus');
-			openDishPicker();
+			showToast(entryMode === 'recipe' ? 'Bitte wähle ein Rezept aus' : 'Bitte gib einen Gerichtsnamen ein');
+			if (entryMode === 'recipe') {
+				openDishPicker();
+			}
 			return;
 		}
 
@@ -712,68 +733,93 @@
 			</div>
 		{:else}
 			<div class="dish-selection-group">
-				<span class="label-heading">Gericht / Rezept</span>
+				<div class="mode-tabs" role="tablist">
+					<button
+						type="button"
+						role="tab"
+						aria-selected={entryMode === 'recipe'}
+						class="mode-tab-btn"
+						class:active={entryMode === 'recipe'}
+						onclick={() => setEntryMode('recipe')}
+					>
+						📖 Aus Rezepten wählen
+					</button>
+					<button
+						type="button"
+						role="tab"
+						aria-selected={entryMode === 'freetext'}
+						class="mode-tab-btn"
+						class:active={entryMode === 'freetext'}
+						onclick={() => setEntryMode('freetext')}
+					>
+						✏️ Eigenes Gericht (Freitext)
+					</button>
+				</div>
 
-				{#if editingEntry.title || editingEntry.recipeId}
-					{@const currentRecipeId = editingEntry.recipeId}
-					{@const selectedRecipe = currentRecipeId ? recipes.find((r) => r.id === currentRecipeId) : null}
-					<div class="selected-dish-card" class:is-recipe={!!editingEntry.recipeId}>
-						<div class="dish-icon">
-							{editingEntry.recipeId ? '📖' : '✏️'}
-						</div>
-						<div class="dish-info">
-							<div class="dish-title-badge">
-								<strong>{editingEntry.title}</strong>
-								<span class="type-pill" class:recipe-pill={!!editingEntry.recipeId} class:freitext-pill={!editingEntry.recipeId}>
-									{editingEntry.recipeId ? 'Rezept' : 'Freitext'}
-								</span>
-							</div>
-							<div class="dish-meta">
-								{#if selectedRecipe}
-									{#if selectedRecipe.prepTime}
+				{#if entryMode === 'recipe'}
+					{#if editingEntry.recipeId}
+						{@const currentRecipeId = editingEntry.recipeId}
+						{@const selectedRecipe = currentRecipeId ? recipes.find((r) => r.id === currentRecipeId) : null}
+						<div class="selected-dish-card is-recipe">
+							<div class="dish-icon">📖</div>
+							<div class="dish-info">
+								<div class="dish-title-badge">
+									<strong>{editingEntry.title}</strong>
+									<span class="type-pill recipe-pill">Rezept</span>
+								</div>
+								<div class="dish-meta">
+									{#if selectedRecipe?.prepTime}
 										<span>⏱ {selectedRecipe.prepTime} Min.</span>
 									{/if}
-									{#if selectedRecipe.tags && selectedRecipe.tags.length}
+									{#if selectedRecipe?.tags && selectedRecipe.tags.length}
 										<span>• {selectedRecipe.tags.slice(0, 3).join(', ')}</span>
 									{/if}
 									<span>• Zutaten autom. verknüpft</span>
-								{:else}
-									<span>Manuell eingegebenes Gericht</span>
-								{/if}
+								</div>
+							</div>
+							<div class="dish-card-actions">
+								<button
+									type="button"
+									class="ghost-btn"
+									onclick={() => openDishPicker()}
+									title="Anderes Rezept wählen"
+								>
+									Ändern
+								</button>
+								<button
+									type="button"
+									class="ghost-btn danger"
+									onclick={clearDishSelection}
+									title="Auswahl aufheben"
+								>
+									✕
+								</button>
 							</div>
 						</div>
-						<div class="dish-card-actions">
-							<button
-								type="button"
-								class="ghost-btn"
-								onclick={() => openDishPicker()}
-								title="Anderes Rezept oder Gericht wählen"
-							>
-								Ändern
-							</button>
-							<button
-								type="button"
-								class="ghost-btn danger"
-								onclick={clearDishSelection}
-								title="Auswahl entfernen"
-							>
-								✕
-							</button>
-						</div>
-					</div>
+					{:else}
+						<button
+							type="button"
+							class="dish-picker-trigger"
+							onclick={() => openDishPicker()}
+						>
+							<div class="trigger-icon">🔍</div>
+							<div class="trigger-text">
+								<strong>Rezept aus {recipes.length} Rezepten wählen …</strong>
+								<span class="muted small">Volltextsuche, Schlagwörter und Zubereitungszeit</span>
+							</div>
+							<span class="trigger-arrow">›</span>
+						</button>
+					{/if}
 				{:else}
-					<button
-						type="button"
-						class="dish-picker-trigger"
-						onclick={() => openDishPicker()}
-					>
-						<div class="trigger-icon">🔍</div>
-						<div class="trigger-text">
-							<strong>Rezept oder Gericht wählen …</strong>
-							<span class="muted small">Aus Rezepten durchsuchen oder Freitext eingeben</span>
-						</div>
-						<span class="trigger-arrow">›</span>
-					</button>
+					<div class="freetext-input-group">
+						<label>
+							Name des Gerichts
+							<input
+								bind:value={editingEntry.title}
+								placeholder="z. B. Döner holen, Pizza bestellen, Bratkartoffeln ..."
+							/>
+						</label>
+					</div>
 				{/if}
 			</div>
 		{/if}
@@ -827,7 +873,7 @@
 		<div class="sheet-handle"></div>
 
 		<div class="sheet-header">
-			<h3>Gericht oder Rezept wählen</h3>
+			<h3>Rezept auswählen</h3>
 			<button type="button" class="close-btn" onclick={closeDishPicker} aria-label="Schließen">✕</button>
 		</div>
 
@@ -843,8 +889,8 @@
 					type="search"
 					bind:value={dishSearchQuery}
 					onkeydown={handleDishSearchKeydown}
-					placeholder="Rezept suchen oder neues Gericht eintippen …"
-					aria-label="Rezept suchen oder freies Gericht eingeben"
+					placeholder="Rezept suchen …"
+					aria-label="Rezept suchen"
 				/>
 				{#if dishSearchQuery}
 					<button
@@ -884,23 +930,8 @@
 			</div>
 		{/if}
 
-		<!-- Scrollbarer Bereich für Freitext-Option & Rezeptliste -->
+		<!-- Scrollbarer Bereich für Rezeptliste -->
 		<div class="dish-picker-list">
-			{#if dishSearchQuery.trim().length > 0}
-				<button
-					type="button"
-					class="freitext-action-card"
-					onclick={() => selectFreitext(dishSearchQuery)}
-				>
-					<div class="freitext-icon">➕</div>
-					<div class="freitext-content">
-						<span class="freitext-sub">Als eigenes Gericht ohne Rezept übernehmen:</span>
-						<strong class="freitext-name">„{dishSearchQuery.trim()}“</strong>
-					</div>
-					<span class="type-pill freitext-pill">Freitext</span>
-				</button>
-			{/if}
-
 			<div class="recipe-results-header">
 				<span class="muted small">
 					{filteredRecipesForPicker.length} Rezept{filteredRecipesForPicker.length === 1 ? '' : 'e'}
@@ -910,14 +941,16 @@
 
 			{#if filteredRecipesForPicker.length === 0}
 				<div class="picker-empty-state">
-					<p class="muted">Kein passendes Rezept gefunden.</p>
+					<p class="muted">
+						{dishSearchQuery.trim() ? `Kein Rezept für „${dishSearchQuery.trim()}“ gefunden.` : 'Keine Rezepte vorhanden.'}
+					</p>
 					{#if dishSearchQuery.trim().length > 0}
 						<button
 							type="button"
 							class="primary sm"
 							onclick={() => selectFreitext(dishSearchQuery)}
 						>
-							➕ „{dishSearchQuery.trim()}“ als Freitext-Gericht planen
+							✏️ „{dishSearchQuery.trim()}“ als Freitext übernehmen
 						</button>
 					{/if}
 				</div>
@@ -955,6 +988,18 @@
 						</button>
 					{/each}
 				</div>
+
+				{#if dishSearchQuery.trim().length > 0}
+					<div class="picker-freitext-bottom">
+						<button
+							type="button"
+							class="picker-freitext-link"
+							onclick={() => selectFreitext(dishSearchQuery)}
+						>
+							✏️ „{dishSearchQuery.trim()}“ stattdessen als Freitext eintragen
+						</button>
+					</div>
+				{/if}
 			{/if}
 		</div>
 
