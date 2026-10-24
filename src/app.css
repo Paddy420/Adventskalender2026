@@ -347,7 +347,8 @@ code {
 	bottom: 0;
 	z-index: 30;
 	display: grid;
-	grid-template-columns: repeat(4, 1fr);
+	grid-auto-flow: column;
+	grid-auto-columns: 1fr;
 	max-width: 600px;
 	margin: 0 auto;
 	background: color-mix(in srgb, var(--card) 92%, transparent);
@@ -759,6 +760,127 @@ code {
 	color: var(--accent);
 	font-weight: 600;
 	box-shadow: var(--shadow-sm);
+}
+
+/* Sticky Due Suggestions in Composer */
+.due-bar {
+	align-items: center;
+}
+
+.due-pill-hint {
+	flex: none;
+	font-size: 0.7rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: var(--accent);
+	padding: 0.2rem 0.4rem 0.2rem 0.1rem;
+}
+
+.due-pill-chip {
+	flex: none;
+	border-radius: 999px;
+	padding: 0.32rem 0.75rem !important;
+	font-size: 0.82rem;
+	background: var(--card) !important;
+	border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)) !important;
+	color: var(--text) !important;
+	font-weight: 500 !important;
+	box-shadow: var(--shadow-sm);
+	cursor: pointer;
+	transition: all 0.12s ease;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.due-pill-chip:active {
+	transform: scale(0.96);
+	background: var(--surface-subtle) !important;
+}
+
+/* Claude-style Segmented Pill Menu (Clean, no emojis) */
+.view-pill-bar {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 0.15rem 0 0.85rem;
+}
+
+.pill-nav {
+	display: inline-flex;
+	align-items: center;
+	background: color-mix(in srgb, var(--surface) 65%, var(--surface-subtle));
+	padding: 3px;
+	border-radius: 9999px;
+	border: 1px solid var(--line);
+	gap: 3px;
+}
+
+.pill-nav-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.45rem;
+	padding: 0.38rem 1.15rem;
+	font-size: 0.86rem;
+	font-weight: 500;
+	color: var(--muted);
+	background: transparent;
+	border: none;
+	border-radius: 9999px;
+	cursor: pointer;
+	transition: all 0.15s ease;
+	user-select: none;
+	line-height: 1.2;
+}
+
+.pill-nav-btn:hover {
+	color: var(--text);
+}
+
+.pill-nav-btn.active {
+	background: var(--card);
+	color: var(--text);
+	font-weight: 600;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pill-badge {
+	font-size: 0.7rem;
+	font-weight: 650;
+	padding: 0.08rem 0.44rem;
+	border-radius: 999px;
+	background: var(--surface-subtle);
+	color: var(--muted);
+	min-width: 1.25rem;
+	text-align: center;
+	line-height: 1.2;
+}
+
+.pill-nav-btn.active .pill-badge {
+	background: color-mix(in srgb, var(--surface) 80%, transparent);
+	color: var(--text);
+}
+
+.pill-badge.due {
+	background: color-mix(in srgb, var(--accent) 18%, transparent);
+	color: var(--accent);
+}
+
+.pill-nav-btn.active .pill-badge.due {
+	background: var(--accent);
+	color: #fff;
+}
+
+.products-header-row {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.products-header-row .search-box {
+	flex: 1;
 }
 
 /* Search & Filter Bars (Vorrat & Rezepte) */

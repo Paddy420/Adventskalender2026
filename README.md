@@ -6,18 +6,20 @@ Gemeinsame Web-App & PWA zur Haushaltsorganisation (Einkaufsliste, Vorrat & Stam
 
 ## Funktionen
 
-- **Einkaufsliste**:
+- **Einkaufsliste & Artikel (`/`)**:
+  - Claude-artiges Pill-Menü: Direkter Wechsel zwischen **Liste** und **Artikel** (Stammartikel-Verwaltung).
   - Schnelleingabe (z. B. `2 Paprika, Gouda`) mit Autovervollständigung aus der Kaufhistorie.
+  - **Sticky Vorschläge unten**: Fällige Stammartikel (`Fällig: + Milch, + Kaffee`) direkt über dem Eingabefeld in Daumenhöhe antippbar.
   - Automatische Sortierung in typischer Supermarkt-Laufreihenfolge (Warengruppen).
   - Zuordnung lernt mit (wird pro Artikel gemerkt).
   - Gekaufte Artikel im Warenkorb anzeigen und mit einem Klick archivieren.
   - Echtzeit-Synchronisation zwischen beiden Geräten via Server-Sent Events (SSE).
   - **Offline-fähig**: Im Funkloch im Laden weiter abhaken und erfassen; synchronisiert automatisch im Hintergrund.
   - PWA: Auf iOS (Safari) und Android (Chrome) installierbar.
-- **Regelmäßige Artikel & Vorrat (`/regelmaessig`)**:
-  - Automatische Erfassung aller jemals gekauften Artikel (Häufigkeit & zuletzt gekauft).
+- **Artikel & Stammartikel-Verwaltung**:
+  - Übersicht aller jemals gekauften Artikel (Häufigkeit & zuletzt gekauft).
   - Feste Stammartikel (Stern ★) oder manuelles Anlegen mit Standard-Menge und Rhythmus.
-  - Smarte Fälligkeits-Erinnerungen („💡 Fehlt etwas?“) direkt auf der Liste.
+  - 1-Klick-Übernahme auf die Einkaufsliste.
 - **Rezepte-Sammlung (`/rezepte`)**:
   - Eigene Gerichte anlegen, bearbeiten, Zutaten und Schritte nummeriert erfassen.
   - Import per **Link** (Chefkoch, Blogs etc.) und Freitext-Erkennung.
