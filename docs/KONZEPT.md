@@ -49,15 +49,19 @@ flowchart LR
 - **Rezepte-Sammlung (`/rezepte`)**:
   - Rezepte erfassen, bearbeiten, Zutatenliste und nummerierte Schritte
   - Import per **Link** (Chefkoch, Blogs etc. via Schema.org & Gemini)
-  - Eigene Gerichte per Text/Sprache frei beschreiben → KI strukturiert Zutaten & Zubereitung
+  - Eigene Gerichte per Text oder **kontinuierlicher Diktierfunktion (🎤)** frei beschreiben → KI strukturiert Zutaten & Zubereitung
   - Hinweise & Notizen für das nächste Mal speichern („Ofen nur 180°C, weniger Salz“)
   - Zutaten mit 1 Tippen auf die Einkaufsliste übernehmen
   - Zuletzt-gekocht-Tracking
 - **Dynamischer Essensplan (`/essensplan`)**:
   - Rollierende Tage-Ansicht (flexibel ab heute, morgen oder übermorgen; 3, 5, 7 oder 10 Tage)
-  - Tage flexibel überspringbar („Auswärts essen / Pause“)
+  - **Volle Flexibilität bei Planänderungen**:
+    - **🍲 Reste einschieben (`+1 Tag`)**: Erkennt das Gericht des Vortags und verschiebt alle nachfolgenden Tage automatisch um 1 Tag nach hinten
+    - **🚶 Pause einschieben (`+1 Tag`)**: Spontanes Auswärtsessen / Einladung mit 1 Klick einschieben und alle Folgetage nach hinten verschieben
+    - **⏩ Alles ab hier +1 / ⏪ -1 Tag**: Ganze Blöcke nach hinten schieben oder vorholen
+    - **Einzelnes Gericht verschieben (`→`)**: Mit 1 Klick auf den nächsten Tag legen
+    - **Drag & Drop (`⠿`)**: Gerichte intuitiv zwischen verschiedenen Tagen per Ziehen und Ablegen verschieben
   - Mahlzeiten aus Rezepten oder freie Einträge ohne Rezept („Döner holen“)
-  - Option für Reste („für 2 Tage kochen“)
   - Synergie: **„🛒 Zutaten aller geplanten Tage auf die Einkaufsliste“** mit Mengen- und Zutaten-Checkliste
   - Gerichte-Gedächtnis: Automatische Erkennung vergangener Tage als gekocht + Folgetag-Notizfunktion
   - Vorschläge: **„💡 Lange nicht gekocht“** mit 1-Klick-Übernahme in den Essensplan

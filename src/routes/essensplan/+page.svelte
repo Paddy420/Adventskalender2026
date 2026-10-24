@@ -8,7 +8,13 @@
 
 	// svelte-ignore state_referenced_locally
 	const store = getListStore(data.user.id);
-	onMount(() => store.start());
+	onMount(() => {
+		store.start();
+		const unsub = store.onRemoteChange(() => {
+			void reloadPlan();
+		});
+		return () => unsub();
+	});
 
 	// svelte-ignore state_referenced_locally
 	let entries = $state<MealPlanEntry[]>(data.entries);
@@ -46,6 +52,20 @@
 
 	let showFeedbackModal = $state(false);
 	let feedbackRecipe = $state<{ id: string; title: string; notes: string } | null>(null);
+
+	let openDayMenuDate = $state<string | null>(null);
+	let draggedMealId = $state<string | null>(null);
+	let dragOverDate = $state<string | null>(null);
+
+	function addDaysToStr(dateStr: string, days: number): string {
+		const [y, m, d] = dateStr.split('-').map(Number);
+		const date = new Date(y, m - 1, d);
+		date.setDate(date.getDate() + days);
+		const year = date.getFullYear();
+		const month = String(date.getMonth() + 1).padStart(2, '0');
+		const day = String(date.getDate()).padStart(2, '0');
+		return `${year}-${month}-${day}`;
+	}
 
 	// Datums-Helfer
 	function formatDayHeader(dateStr: string): { label: string; sub: string; isToday: boolean; isPast: boolean } {
@@ -146,6 +166,157 @@
 			isSkipped: true,
 			mealType: 'dinner'
 		});
+	}
+
+	async function shiftPlan(
+		fromDateStr: string,
+		deltaDays: number,
+		insertEntry?: {
+			title?: string;
+			recipeId?: string | null;
+			isLeftover?: boolean;
+			isSkipped?: boolean;
+			mealType?: 'dinner' | 'lunch' | 'any';
+		},
+		successMsg = 'Plan angepasst!'
+	) {
+		try {
+			const res = await fetch('/api/mealplan', {
+				method: 'POST',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify({
+					action: 'shift',
+					fromDateStr,
+					deltaDays,
+					insertEntry
+				})
+			});
+			if (res.ok) {
+				showToast(successMsg);
+				await reloadPlan();
+			} else {
+				showToast('Fehler beim Verschieben');
+			}
+		} catch {
+			showToast('Fehler beim Verschieben');
+		}
+	}
+
+	async function moveMeal(id: string, targetDateStr: string) {
+		try {
+			const res = await fetch('/api/mealplan', {
+				method: 'POST',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify({
+					action: 'move',
+					id,
+					targetDateStr
+				})
+			});
+			if (res.ok) {
+				const header = formatDayHeader(targetDateStr);
+				showToast(`Verschoben nach: ${header.label} (${header.sub})`);
+				await reloadPlan();
+			} else {
+				showToast('Fehler beim Verschieben');
+			}
+		} catch {
+			showToast('Fehler beim Verschieben');
+		}
+	}
+
+	function pushMealNextDay(entry: MealPlanEntry) {
+		const nextDate = addDaysToStr(entry.dateStr, 1);
+		moveMeal(entry.id, nextDate);
+	}
+
+	function insertLeftovers(dateStr: string) {
+		const prevDateStr = addDaysToStr(dateStr, -1);
+		const yesterdayMeals = entries.filter((e) => e.dateStr === prevDateStr && !e.isSkipped);
+		let title = '🍲 Reste';
+		let recipeId: string | null = null;
+		if (yesterdayMeals.length > 0) {
+			const lastDish = yesterdayMeals[yesterdayMeals.length - 1];
+			title = `🍲 Reste von ${lastDish.title}`;
+			recipeId = lastDish.recipeId || null;
+		} else {
+			const priorMeals = entries
+				.filter((e) => e.dateStr < dateStr && !e.isSkipped)
+				.sort((a, b) => b.dateStr.localeCompare(a.dateStr));
+			if (priorMeals.length > 0) {
+				title = `🍲 Reste von ${priorMeals[0].title}`;
+				recipeId = priorMeals[0].recipeId || null;
+			}
+		}
+
+		shiftPlan(
+			dateStr,
+			1,
+			{
+				title,
+				recipeId,
+				isLeftover: true,
+				mealType: 'dinner'
+			},
+			'🍲 Reste eingeschoben – Folgetage um 1 Tag nach hinten verschoben!'
+		);
+	}
+
+	function insertSkipDay(dateStr: string) {
+		shiftPlan(
+			dateStr,
+			1,
+			{
+				title: 'Auswärts / Kein Kochen',
+				isSkipped: true,
+				mealType: 'dinner'
+			},
+			'🚶 Pause eingeschoben – Folgetage um 1 Tag nach hinten verschoben!'
+		);
+	}
+
+	function shiftFromDate(dateStr: string, deltaDays: number) {
+		const dir = deltaDays > 0 ? '+1 Tag nach hinten' : '-1 Tag nach vorne';
+		shiftPlan(dateStr, deltaDays, undefined, `Alle Gerichte ab ${formatDayHeader(dateStr).label} um ${dir} verschoben!`);
+	}
+
+	function handleDragStart(e: DragEvent, entry: MealPlanEntry) {
+		if (e.dataTransfer) {
+			e.dataTransfer.setData('text/plain', entry.id);
+			e.dataTransfer.effectAllowed = 'move';
+		}
+		draggedMealId = entry.id;
+	}
+
+	function handleDragEnd() {
+		draggedMealId = null;
+		dragOverDate = null;
+	}
+
+	function handleDragOver(e: DragEvent, dateStr: string) {
+		e.preventDefault();
+		if (e.dataTransfer) {
+			e.dataTransfer.dropEffect = 'move';
+		}
+		dragOverDate = dateStr;
+	}
+
+	function handleDragLeave(dateStr: string) {
+		if (dragOverDate === dateStr) {
+			dragOverDate = null;
+		}
+	}
+
+	function handleDrop(e: DragEvent, targetDateStr: string) {
+		e.preventDefault();
+		const id = e.dataTransfer?.getData('text/plain') || draggedMealId;
+		dragOverDate = null;
+		draggedMealId = null;
+		if (!id) return;
+		const entry = entries.find((m) => m.id === id);
+		if (entry && entry.dateStr !== targetDateStr) {
+			moveMeal(id, targetDateStr);
+		}
 	}
 
 	async function saveEntryDirect(payload: Partial<MealPlanEntry> & { dateStr: string; title: string }) {
@@ -340,7 +511,17 @@
 			{@const h = formatDayHeader(dateStr)}
 			{@const dayEntries = entriesByDate[dateStr] || []}
 
-			<div class="card day-card" class:today={h.isToday} class:past={h.isPast}>
+			<div
+				class="card day-card"
+				class:today={h.isToday}
+				class:past={h.isPast}
+				class:drag-target={dragOverDate === dateStr}
+				role="group"
+				aria-label="{h.label} {h.sub}"
+				ondragover={(e) => handleDragOver(e, dateStr)}
+				ondragleave={() => handleDragLeave(dateStr)}
+				ondrop={(e) => handleDrop(e, dateStr)}
+			>
 				<div class="day-head">
 					<div class="day-title">
 						<span class="day-badge" class:badge-today={h.isToday}>{h.label}</span>
@@ -348,7 +529,52 @@
 					</div>
 					<div class="day-head-actions">
 						<button class="sm icon-text-btn" onclick={() => openNewForDate(dateStr)}>+ Mahlzeit</button>
-						<button class="sm text-btn muted" onclick={() => skipDay(dateStr)} title="Tag als Pause / Auswärts markieren">Auswärts</button>
+						<button
+							class="sm leftover-btn"
+							onclick={() => insertLeftovers(dateStr)}
+							title="Reste einschieben (alles ab hier +1 Tag nach hinten)"
+						>
+							🍲 Reste (+1)
+						</button>
+						<div class="menu-container">
+							<button
+								class="sm icon-only-btn text-btn"
+								onclick={() => (openDayMenuDate = openDayMenuDate === dateStr ? null : dateStr)}
+								title="Weitere Aktionen für diesen Tag"
+								aria-label="Weitere Optionen"
+							>
+								⋯
+							</button>
+							{#if openDayMenuDate === dateStr}
+								<div class="menu-backdrop" role="presentation" onclick={() => (openDayMenuDate = null)}></div>
+								<div class="day-actions-dropdown">
+									<button
+										onclick={() => {
+											openDayMenuDate = null;
+											insertSkipDay(dateStr);
+										}}
+									>
+										🚶 Pause einschieben (+1 Tag)
+									</button>
+									<button
+										onclick={() => {
+											openDayMenuDate = null;
+											shiftFromDate(dateStr, 1);
+										}}
+									>
+										⏩ Alles ab hier +1 Tag
+									</button>
+									<button
+										onclick={() => {
+											openDayMenuDate = null;
+											shiftFromDate(dateStr, -1);
+										}}
+									>
+										⏪ Alles ab hier -1 Tag
+									</button>
+								</div>
+							{/if}
+						</div>
 					</div>
 				</div>
 
@@ -359,7 +585,19 @@
 				{:else}
 					<ul class="day-meal-list">
 						{#each dayEntries as entry (entry.id)}
-							<li class="meal-item" class:cooked={entry.cooked} class:skipped={entry.isSkipped}>
+							<li
+								class="meal-item"
+								class:cooked={entry.cooked}
+								class:skipped={entry.isSkipped}
+								class:is-dragging={draggedMealId === entry.id}
+								draggable="true"
+								ondragstart={(e) => handleDragStart(e, entry)}
+								ondragend={handleDragEnd}
+							>
+								<div class="drag-handle" title="Ziehen zum Verschieben auf einen anderen Tag" aria-label="Ziehen">
+									⠿
+								</div>
+
 								<button
 									class="meal-check"
 									class:checked={entry.cooked}
@@ -388,8 +626,15 @@
 								</div>
 
 								<div class="meal-actions">
-									<button class="btn-sm" onclick={() => openEditEntry(entry)}>✎</button>
-									<button class="btn-sm danger" onclick={() => deleteEntry(entry.id)}>✕</button>
+									<button
+										class="btn-sm shift-one-btn"
+										onclick={() => pushMealNextDay(entry)}
+										title="Um 1 Tag nach hinten verschieben (+1 Tag)"
+									>
+										→
+									</button>
+									<button class="btn-sm" onclick={() => openEditEntry(entry)} title="Bearbeiten">✎</button>
+									<button class="btn-sm danger" onclick={() => deleteEntry(entry.id)} title="Löschen">✕</button>
 								</div>
 							</li>
 						{/each}

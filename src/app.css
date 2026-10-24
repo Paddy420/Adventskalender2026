@@ -1104,6 +1104,100 @@ button.sm {
 	padding: 0.2rem 0;
 }
 
+.day-card.drag-target {
+	outline: 2px dashed var(--accent);
+	background: var(--accent-soft);
+}
+.drag-handle {
+	cursor: grab;
+	color: var(--muted);
+	font-size: 1.1rem;
+	user-select: none;
+	padding: 0 0.15rem;
+	line-height: 1;
+	display: grid;
+	place-items: center;
+}
+.drag-handle:active {
+	cursor: grabbing;
+}
+.meal-item.is-dragging {
+	opacity: 0.35;
+	outline: 1px dashed var(--accent);
+}
+.leftover-btn {
+	color: #d35400;
+	background: #fef5e7;
+	border: 1px solid #fadbd8;
+	border-radius: 6px;
+	font-weight: 600;
+	cursor: pointer;
+}
+.leftover-btn:hover {
+	background: #fdebd0;
+}
+.menu-container {
+	position: relative;
+	display: inline-block;
+}
+.icon-only-btn {
+	padding: 0.25rem 0.5rem;
+	font-weight: 700;
+	font-size: 1.1rem;
+	line-height: 1;
+	border-radius: 6px;
+}
+.menu-backdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 100;
+	background: transparent;
+}
+.day-actions-dropdown {
+	position: absolute;
+	top: calc(100% + 4px);
+	right: 0;
+	z-index: 101;
+	background: var(--card);
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+	min-width: 220px;
+	padding: 0.35rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+}
+.day-actions-dropdown button {
+	text-align: left;
+	background: transparent;
+	border: none;
+	padding: 0.55rem 0.75rem;
+	font-size: 0.85rem;
+	font-weight: 500;
+	border-radius: 6px;
+	cursor: pointer;
+	color: var(--text);
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+}
+.day-actions-dropdown button:hover {
+	background: var(--bg);
+}
+.shift-one-btn {
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: var(--accent);
+}
+.shift-one-btn:hover {
+	background: var(--accent-soft);
+	border-radius: 4px;
+}
+
 /* Voice textarea wrapper in recipe modal */
 .voice-textarea-wrapper {
 	position: relative;

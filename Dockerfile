@@ -14,6 +14,7 @@ FROM node:26.12.1-alpine AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
+ENV TZ=Europe/Berlin
 ENV PORT=3000
 ENV HOST=0.0.0.0
 ENV PROTOCOL_HEADER=x-forwarded-proto

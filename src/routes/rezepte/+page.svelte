@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import type { PageProps } from './$types';
-	import { CATEGORIES } from '#lib/categories.ts';
 	import { getListStore } from '#lib/client/list.svelte.ts';
 	import { dictateContinuous, dictationSupported, Recorder } from '#lib/client/voice.ts';
 	import type { Recipe, RecipeIngredient } from '#lib/types.ts';
@@ -269,7 +268,7 @@
 			description: '',
 			sourceUrl: '',
 			servings: 4,
-			prepTimeMinutes: 30,
+			prepTimeMinutes: null,
 			ingredients: [{ name: '', qty: '', category: 'sonstiges' }],
 			instructions: [''],
 			notes: '',
@@ -525,7 +524,7 @@
 		<input
 			type="url"
 			bind:value={importUrl}
-			placeholder="https://www.chefkoch.de/rezepte/..."
+			placeholder="Rezept-URL"
 			required
 		/>
 		{#if importError}
@@ -556,7 +555,7 @@
 			<textarea
 				bind:value={textInput}
 				rows="6"
-				placeholder="Tippe hier oder drücke auf das Mikrofon 🎤, z. B.:&#10;'Linsencurry für 3 Personen: 250g rote Linsen, 1 Dose Kokosmilch, 1 Zwiebel, 2 EL Currypaste. Zwiebel anbraten, Linsen und Paste dazu, mit Kokosmilch aufgießen und 15 Minuten köcheln lassen...'"
+				placeholder="Rezepttext"
 			></textarea>
 			<button
 				type="button"
@@ -635,23 +634,23 @@
 
 		<label>
 			Titel des Gerichts
-			<input bind:value={editingRecipe.title} required placeholder="z. B. Linsencurry mit Kokosmilch" />
+			<input bind:value={editingRecipe.title} required placeholder="Titel" />
 		</label>
 
 		<div class="form-row">
 			<label>
 				Portionen
-				<input type="number" min="1" max="20" bind:value={editingRecipe.servings} />
+				<input type="number" min="1" max="20" bind:value={editingRecipe.servings} placeholder="Portionen" />
 			</label>
 			<label>
 				Zubereitungszeit (Min.)
-				<input type="number" min="0" step="5" bind:value={editingRecipe.prepTimeMinutes} placeholder="z. B. 30" />
+				<input type="number" min="0" step="5" bind:value={editingRecipe.prepTimeMinutes} placeholder="Minuten" />
 			</label>
 		</div>
 
 		<label>
 			Kurzbeschreibung / Quelle
-			<input bind:value={editingRecipe.description} placeholder="optional, z. B. Omas Rezept oder URL" />
+			<input bind:value={editingRecipe.description} placeholder="Beschreibung" />
 		</label>
 
 		<!-- Zutaten -->
@@ -663,13 +662,8 @@
 			<div class="ingredient-rows">
 				{#each editingRecipe.ingredients as ing, i}
 					<div class="ingredient-input-row">
-						<input class="qty-input" bind:value={ing.qty} placeholder="z. B. 400g" />
-						<input class="name-input" bind:value={ing.name} placeholder="Zutat z. B. Nudeln" required />
-						<select class="cat-select" bind:value={ing.category}>
-							{#each CATEGORIES as c}
-								<option value={c.id}>{c.icon} {c.label}</option>
-							{/each}
-						</select>
+						<input class="qty-input" bind:value={ing.qty} placeholder="Menge" />
+						<input class="name-input" bind:value={ing.name} placeholder="Zutat" required />
 						<button type="button" class="remove-btn" onclick={() => removeIngredientRow(i)}>✕</button>
 					</div>
 				{/each}
@@ -686,7 +680,7 @@
 				{#each editingRecipe.instructions as step, i}
 					<div class="instruction-input-row">
 						<span class="step-num">{i + 1}.</span>
-						<textarea bind:value={editingRecipe.instructions[i]} rows="2" placeholder="Zubereitungsschritt ..."></textarea>
+						<textarea bind:value={editingRecipe.instructions[i]} rows="2" placeholder="Zubereitungsschritt"></textarea>
 						<button type="button" class="remove-btn" onclick={() => removeInstructionRow(i)}>✕</button>
 					</div>
 				{/each}
@@ -699,7 +693,7 @@
 			<textarea
 				bind:value={editingRecipe.notes}
 				rows="3"
-				placeholder="z. B. Nächstes Mal weniger Salz nehmen, Ofen nur 180°C statt 200°C..."
+				placeholder="Notizen"
 			></textarea>
 		</label>
 

@@ -9,6 +9,32 @@ const uuid = () =>
 				return (c === 'x' ? r : (r & 0x3) | 0x8).toString(16);
 			});
 
+/** Kombiniert zwei Mengenangaben intelligent (addiert gleiche Einheiten, sonst "A + B"). */
+export function mergeQuantities(existingQty: string, newQty: string): string {
+	const a = existingQty.trim();
+	const b = newQty.trim();
+	if (!a) return b;
+	if (!b || a === b) return a;
+
+	const re = /^(\d+(?:[.,]\d+)?)\s*([a-zA-ZäöüÄÖÜß.]*)$/;
+	const ma = a.match(re);
+	const mb = b.match(re);
+	if (ma && mb) {
+		const ua = ma[2].toLowerCase().replace(/\.$/, '');
+		const ub = mb[2].toLowerCase().replace(/\.$/, '');
+		if (ua === ub) {
+			const na = parseFloat(ma[1].replace(',', '.'));
+			const nb = parseFloat(mb[1].replace(',', '.'));
+			if (!isNaN(na) && !isNaN(nb)) {
+				const sum = Math.round((na + nb) * 100) / 100;
+				const sumStr = String(sum).replace('.', ',');
+				return ma[2] ? `${sumStr} ${ma[2]}` : sumStr;
+			}
+		}
+	}
+	return `${a} + ${b}`.slice(0, 30);
+}
+
 /** Zerlegt eine Schnelleingabe wie "2 Paprika, Gouda" in Artikel. */
 export function parseQuickInput(text: string): ParsedItem[] {
 	return text
@@ -49,9 +75,15 @@ export class ListStore {
 	#es: EventSource | null = null;
 	#retry: ReturnType<typeof setInterval> | null = null;
 	#started = false;
+	#changeListeners = new Set<() => void>();
 
 	constructor(userId: string) {
 		this.#key = `hp:list:${userId}`;
+	}
+
+	onRemoteChange(fn: () => void): () => void {
+		this.#changeListeners.add(fn);
+		return () => this.#changeListeners.delete(fn);
 	}
 
 	get pending() {
@@ -115,7 +147,10 @@ export class ListStore {
 			this.online = true;
 			void this.refresh();
 		});
-		es.addEventListener('changed', () => void this.refresh());
+		es.addEventListener('changed', () => {
+			void this.refresh();
+			for (const fn of this.#changeListeners) fn();
+		});
 		es.onerror = () => {
 			this.live = false;
 		};
@@ -198,26 +233,55 @@ export class ListStore {
 		const added: string[] = [];
 		const existing: string[] = [];
 		const now = Date.now();
+		const pendingNew = new Map<string, { id: string; name: string; qty: string; category?: string }>();
+		const pendingExisting = new Map<string, string>(); // item.id -> latest qty
+
 		for (const e of entries) {
 			const name = e.name.trim();
 			if (!name) continue;
 			const norm = normalizeName(name);
+
+			const prevNew = pendingNew.get(norm);
+			if (prevNew) {
+				if (e.qty) prevNew.qty = mergeQuantities(prevNew.qty, e.qty);
+				continue;
+			}
+
 			const found = this.items.find((i) => normalizeName(i.name) === norm);
 			if (found && !found.checked) {
-				existing.push(found.id);
-				if (e.qty && e.qty !== found.qty) ops.push({ type: 'update', id: found.id, qty: e.qty, at: now });
+				if (!existing.includes(found.id)) existing.push(found.id);
+				const currentQty = pendingExisting.get(found.id) ?? found.qty;
+				if (e.qty) {
+					const merged = mergeQuantities(currentQty, e.qty);
+					pendingExisting.set(found.id, merged);
+				}
 				continue;
 			}
 			if (found && found.checked) {
-				ops.push({ type: 'check', id: found.id, checked: false, at: now });
-				if (e.qty !== undefined && e.qty !== found.qty) ops.push({ type: 'update', id: found.id, qty: e.qty, at: now });
-				added.push(found.id);
+				if (!added.includes(found.id)) {
+					ops.push({ type: 'check', id: found.id, checked: false, at: now });
+					added.push(found.id);
+				}
+				const baseQty = pendingExisting.get(found.id) ?? '';
+				const nextQty = e.qty ? mergeQuantities(baseQty, e.qty) : baseQty;
+				pendingExisting.set(found.id, nextQty);
 				continue;
 			}
 			const id = uuid();
-			ops.push({ type: 'add', id, name, qty: e.qty ?? '', category: e.category, at: now });
+			pendingNew.set(norm, { id, name, qty: e.qty ?? '', category: e.category });
 			added.push(id);
 		}
+
+		for (const p of pendingNew.values()) {
+			ops.push({ type: 'add', id: p.id, name: p.name, qty: p.qty, category: p.category, at: now });
+		}
+		for (const [id, qty] of pendingExisting.entries()) {
+			const found = this.items.find((i) => i.id === id);
+			if (found && qty !== found.qty) {
+				ops.push({ type: 'update', id, qty, at: now });
+			}
+		}
+
 		if (ops.length) this.dispatch(...ops);
 		return { added, existing };
 	}

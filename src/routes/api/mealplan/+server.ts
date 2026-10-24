@@ -5,8 +5,10 @@ import {
 	getMealPlan,
 	getSuggestedRecipes,
 	getTodayStr,
+	moveMealPlanEntry,
 	saveMealPlanEntry,
-	setMealPlanEntryCooked
+	setMealPlanEntryCooked,
+	shiftMealPlanDays
 } from '#lib/server/mealplan.ts';
 
 export const GET: RequestHandler = ({ locals, url }) => {
@@ -31,6 +33,19 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 	if (body.action === 'set-cooked') {
 		if (!body.id) error(400, 'ID erforderlich');
 		setMealPlanEntryCooked(user.householdId, body.id, !!body.cooked);
+		return json({ ok: true });
+	}
+
+	if (body.action === 'shift') {
+		if (!body.fromDateStr) error(400, 'fromDateStr erforderlich');
+		const delta = typeof body.deltaDays === 'number' ? body.deltaDays : 1;
+		shiftMealPlanDays(user.householdId, user.id, body.fromDateStr, delta, body.insertEntry);
+		return json({ ok: true });
+	}
+
+	if (body.action === 'move') {
+		if (!body.id || !body.targetDateStr) error(400, 'ID und targetDateStr erforderlich');
+		moveMealPlanEntry(user.householdId, body.id, body.targetDateStr);
 		return json({ ok: true });
 	}
 

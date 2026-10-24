@@ -1,10 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import { db } from './db.ts';
 import { publish } from './events.ts';
-import { aiEnabled, aiModel } from './ai.ts';
-import { guessCategory, DEFAULT_CATEGORY } from '#lib/categories.ts';
+import { aiEnabled, extractRecipe } from './ai.ts';
+import { lookupCategory } from './list.ts';
+import { guessCategory, isCategory, DEFAULT_CATEGORY } from '#lib/categories.ts';
 import type { Recipe, RecipeIngredient } from '#lib/types.ts';
-import { GoogleGenAI } from '@google/genai';
 
 interface RecipeRow {
 	id: string;
@@ -104,13 +104,22 @@ export function saveRecipe(
 	const prepTimeMinutes = data.prepTimeMinutes ? Math.max(0, data.prepTimeMinutes) : null;
 	const notes = (data.notes ?? '').trim().slice(0, 2000);
 
-	// Kategorien für Zutaten auffüllen falls leer
-	const ingredients = (data.ingredients ?? []).map((i) => ({
-		name: i.name.trim(),
-		qty: (i.qty ?? '').trim(),
-		unit: (i.unit ?? '').trim(),
-		category: i.category || guessCategory(i.name) || DEFAULT_CATEGORY
-	})).filter((i) => i.name.length > 0);
+	// Kategorien für Zutaten validieren bzw. aus gelernten Produkten/Stichworten auffüllen
+	const ingredients = (data.ingredients ?? [])
+		.map((i) => {
+			const name = i.name.trim();
+			const cat =
+				isCategory(i.category) && i.category !== DEFAULT_CATEGORY
+					? i.category
+					: lookupCategory(householdId, name);
+			return {
+				name,
+				qty: (i.qty ?? '').trim(),
+				unit: (i.unit ?? '').trim(),
+				category: cat
+			};
+		})
+		.filter((i) => i.name.length > 0);
 
 	const instructions = (data.instructions ?? []).map((s) => s.trim()).filter((s) => s.length > 0);
 	const tags = (data.tags ?? []).map((t) => t.trim().toLowerCase()).filter((t) => t.length > 0);
@@ -265,24 +274,64 @@ function assertSafeExternalUrl(urlStr: string): URL {
 	return parsed;
 }
 
-export async function parseRecipeFromUrl(urlStr: string): Promise<Partial<Recipe>> {
-	const safeUrl = assertSafeExternalUrl(urlStr);
-	const res = await fetch(safeUrl.href, {
-		headers: {
-			'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-			accept: 'text/html,application/xhtml+xml'
-		},
-		redirect: 'follow',
-		signal: AbortSignal.timeout(10_000)
-	});
+const MAX_HTML_BYTES = 2 * 1024 * 1024;
+const MAX_REDIRECTS = 3;
 
-	if (!res.ok) throw new Error(`HTTP ${res.status}`);
-	const html = await res.text();
+async function fetchSafeHtml(urlStr: string): Promise<{ html: string; finalUrl: string }> {
+	let currentUrl = assertSafeExternalUrl(urlStr);
+
+	for (let hops = 0; hops <= MAX_REDIRECTS; hops++) {
+		const res = await fetch(currentUrl.href, {
+			headers: {
+				'user-agent':
+					'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+				accept: 'text/html,application/xhtml+xml'
+			},
+			redirect: 'manual',
+			signal: AbortSignal.timeout(10_000)
+		});
+
+		if (res.status >= 300 && res.status < 400) {
+			const location = res.headers.get('location');
+			if (!location) throw new Error(`Redirect ohne Ziel (${res.status})`);
+			const nextUrl = new URL(location, currentUrl);
+			currentUrl = assertSafeExternalUrl(nextUrl.href);
+			continue;
+		}
+
+		if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+		const reader = res.body?.getReader();
+		if (!reader) return { html: '', finalUrl: currentUrl.href };
+
+		const chunks: Uint8Array[] = [];
+		let total = 0;
+		while (true) {
+			const { done, value } = await reader.read();
+			if (done) break;
+			if (value) {
+				total += value.byteLength;
+				if (total > MAX_HTML_BYTES) {
+					await reader.cancel();
+					break;
+				}
+				chunks.push(value);
+			}
+		}
+		const buf = Buffer.concat(chunks);
+		return { html: buf.toString('utf-8'), finalUrl: currentUrl.href };
+	}
+
+	throw new Error('Zu viele Weiterleitungen');
+}
+
+export async function parseRecipeFromUrl(urlStr: string): Promise<Partial<Recipe>> {
+	const { html, finalUrl } = await fetchSafeHtml(urlStr);
 
 	// 1. Schema.org JSON-LD versuchen (sehr schnell & funktioniert ohne KI-Key)
 	const fromSchema = extractSchemaOrgRecipe(html);
 	if (fromSchema && fromSchema.title && fromSchema.ingredients?.length) {
-		return { ...fromSchema, sourceUrl: urlStr };
+		return { ...fromSchema, sourceUrl: finalUrl };
 	}
 
 	// 2. Falls kein Schema.org gefunden wurde und KI aktiv ist: HTML-Text an Gemini übergeben
@@ -294,86 +343,29 @@ export async function parseRecipeFromUrl(urlStr: string): Promise<Partial<Recipe
 			.replace(/\s+/g, ' ')
 			.slice(0, 15000);
 
-		return parseRecipeWithGemini([{ text: cleanText }], urlStr);
+		return extractRecipe([{ text: cleanText }], finalUrl);
 	}
 
-	if (fromSchema) return { ...fromSchema, sourceUrl: urlStr };
+	if (fromSchema) return { ...fromSchema, sourceUrl: finalUrl };
 	throw new Error('Kein strukturiertes Rezept auf der Seite gefunden');
 }
 
 export async function parseRecipeFromText(text: string): Promise<Partial<Recipe>> {
 	if (!aiEnabled()) {
 		// Simpler Fallback ohne KI: Text in Zeilen zerlegen
-		const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
+		const lines = text
+			.split('\n')
+			.map((l) => l.trim())
+			.filter(Boolean);
 		return {
 			title: lines[0] || 'Neues Rezept',
 			instructions: lines.slice(1)
 		};
 	}
-	return parseRecipeWithGemini([{ text }]);
+	return extractRecipe([{ text }]);
 }
 
 export async function parseRecipeFromAudio(audio: Buffer, mimeType: string): Promise<Partial<Recipe>> {
 	if (!aiEnabled()) throw new Error('KI ist nicht konfiguriert');
-	return parseRecipeWithGemini([{ inlineData: { mimeType, data: audio.toString('base64') } }]);
-}
-
-async function parseRecipeWithGemini(
-	parts: { text?: string; inlineData?: { mimeType: string; data: string } }[],
-	sourceUrl = ''
-): Promise<Partial<Recipe>> {
-	const apiKey = process.env.GEMINI_API_KEY?.trim();
-	if (!apiKey) throw new Error('KI ist nicht konfiguriert');
-
-	const client = new GoogleGenAI({ apiKey });
-	const model = aiModel();
-
-	const prompt = `Analysiere die Eingabe (Text oder gesprochene Sprache) und extrahiere daraus ein deutschsprachiges Kochrezept.
-Gib ausschließlich ein JSON-Objekt zurück mit dieser Struktur:
-{
-  "title": "Titel des Rezepts",
-  "description": "Kurze Beschreibung oder leer",
-  "servings": 4,
-  "prepTimeMinutes": 30,
-  "ingredients": [
-    { "name": "Zutat (deutsch, Singular)", "qty": "Menge inkl. Einheit z.B. '500 g' oder '2 Stück'", "category": "Warengruppe" }
-  ],
-  "instructions": [
-    "Schritt 1...",
-    "Schritt 2..."
-  ],
-  "tags": ["schnell", "vegetarisch"]
-}
-Mögliche Warengruppen: obst-gemuese, brot, kuehlregal, fleisch-fisch, tiefkuehl, trocken, konserven, backen-gewuerze, fruehstueck, snacks, getraenke, drogerie, sonstiges.`;
-
-	const res = await client.models.generateContent({
-		model,
-		contents: [{ role: 'user', parts: [{ text: prompt }, ...parts] }],
-		config: { responseMimeType: 'application/json', temperature: 0.1 }
-	});
-
-	try {
-		const parsed = JSON.parse(res.text ?? '{}');
-		return {
-			title: String(parsed.title || '').trim() || 'Rezept',
-			description: String(parsed.description || '').trim(),
-			servings: parseInt(parsed.servings, 10) || 4,
-			prepTimeMinutes: parseInt(parsed.prepTimeMinutes, 10) || null,
-			ingredients: Array.isArray(parsed.ingredients)
-				? parsed.ingredients.map((i: Record<string, string>) => ({
-						name: String(i.name || '').trim(),
-						qty: String(i.qty || '').trim(),
-						category: guessCategory(i.name) || i.category || DEFAULT_CATEGORY
-				  })).filter((i: RecipeIngredient) => i.name.length > 0)
-				: [],
-			instructions: Array.isArray(parsed.instructions)
-				? parsed.instructions.map((s: unknown) => String(s).trim()).filter((s: string) => s.length > 0)
-				: [],
-			tags: Array.isArray(parsed.tags) ? parsed.tags.map((t: unknown) => String(t).trim().toLowerCase()) : [],
-			sourceUrl
-		};
-	} catch (e) {
-		console.error('Fehler beim Parsen der Gemini-Rezept-Antwort:', e);
-		throw new Error('Rezept konnte nicht strukturiert werden');
-	}
+	return extractRecipe([{ inlineData: { mimeType, data: audio.toString('base64') } }]);
 }

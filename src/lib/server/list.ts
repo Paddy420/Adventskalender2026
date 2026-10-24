@@ -95,7 +95,7 @@ export function getState(householdId: string): ListState {
 	return { items, products };
 }
 
-function lookupCategory(householdId: string, name: string): string {
+export function lookupCategory(householdId: string, name: string): string {
 	const p = db
 		.prepare('SELECT category FROM products WHERE household_id = ? AND name_norm = ?')
 		.get(householdId, normalizeName(name)) as { category: string } | undefined;

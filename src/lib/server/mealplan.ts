@@ -47,21 +47,13 @@ function toEntry(r: MealPlanRow, householdId: string): MealPlanEntry {
 }
 
 export function getTodayStr(): string {
-	const d = new Date();
-	const year = d.getFullYear();
-	const month = String(d.getMonth() + 1).padStart(2, '0');
-	const day = String(d.getDate()).padStart(2, '0');
-	return `${year}-${month}-${day}`;
+	return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
 }
 
 export function addDaysToStr(dateStr: string, days: number): string {
 	const [y, m, d] = dateStr.split('-').map(Number);
-	const date = new Date(y, m - 1, d);
-	date.setDate(date.getDate() + days);
-	const year = date.getFullYear();
-	const month = String(date.getMonth() + 1).padStart(2, '0');
-	const day = String(date.getDate()).padStart(2, '0');
-	return `${year}-${month}-${day}`;
+	const date = new Date(Date.UTC(y, m - 1, d + days));
+	return date.toISOString().slice(0, 10);
 }
 
 export function autoMarkPastDays(householdId: string): void {
@@ -75,20 +67,23 @@ export function autoMarkPastDays(householdId: string): void {
 
 	if (!pastRows.length) return;
 
+	const now = Date.now();
 	db.exec('BEGIN');
 	try {
+		const updateEntry = db.prepare('UPDATE meal_plan_entries SET cooked = 1, updated_at = ? WHERE id = ?');
+		const updateRecipe = db.prepare(
+			'UPDATE recipes SET last_cooked_at = MAX(COALESCE(last_cooked_at, 0), ?), updated_at = ? WHERE id = ? AND household_id = ?'
+		);
 		for (const r of pastRows) {
-			db.prepare('UPDATE meal_plan_entries SET cooked = 1, updated_at = ? WHERE id = ?').run(
-				Date.now(),
-				r.id
-			);
+			updateEntry.run(now, r.id);
 			if (r.recipe_id) {
 				const [y, m, d] = r.date_str.split('-').map(Number);
 				const cookedDate = new Date(y, m - 1, d, 20, 0, 0).getTime();
-				recordRecipeCooked(householdId, r.recipe_id, cookedDate);
+				updateRecipe.run(cookedDate, now, r.recipe_id, householdId);
 			}
 		}
 		db.exec('COMMIT');
+		publish(householdId, 'changed');
 	} catch (e) {
 		db.exec('ROLLBACK');
 		console.error('Fehler bei autoMarkPastDays:', e);
@@ -202,6 +197,91 @@ export function setMealPlanEntryCooked(householdId: string, id: string, cooked: 
 
 export function deleteMealPlanEntry(householdId: string, id: string): void {
 	db.prepare('DELETE FROM meal_plan_entries WHERE id = ? AND household_id = ?').run(id, householdId);
+	publish(householdId, 'changed');
+}
+
+export function shiftMealPlanDays(
+	householdId: string,
+	userId: string,
+	fromDateStr: string,
+	deltaDays: number = 1,
+	insertEntry?: {
+		title?: string;
+		recipeId?: string | null;
+		isLeftover?: boolean;
+		isSkipped?: boolean;
+		mealType?: 'dinner' | 'lunch' | 'any';
+		note?: string;
+	}
+): void {
+	const order = deltaDays > 0 ? 'DESC' : 'ASC';
+	const rows = db
+		.prepare(
+			`SELECT id, date_str FROM meal_plan_entries
+			 WHERE household_id = ? AND date_str >= ?
+			 ORDER BY date_str ${order}, created_at ${order}`
+		)
+		.all(householdId, fromDateStr) as unknown as { id: string; date_str: string }[];
+
+	const now = Date.now();
+	db.exec('BEGIN');
+	try {
+		const updateStmt = db.prepare('UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ?');
+		for (const r of rows) {
+			const nextDate = addDaysToStr(r.date_str, deltaDays);
+			updateStmt.run(nextDate, now, r.id);
+		}
+
+		if (insertEntry) {
+			const id = randomUUID();
+			const mealType = insertEntry.mealType || 'dinner';
+			const isLeftover = insertEntry.isLeftover ? 1 : 0;
+			const isSkipped = insertEntry.isSkipped ? 1 : 0;
+			const note = (insertEntry.note || '').trim().slice(0, 500);
+			let title = (insertEntry.title || '').trim().slice(0, 150);
+			if (!title) {
+				if (isSkipped) title = 'Auswärts / Kein Kochen';
+				else if (isLeftover) title = '🍲 Reste';
+				else title = 'Geplantes Essen';
+			}
+
+			db.prepare(
+				`INSERT INTO meal_plan_entries (
+					id, household_id, date_str, meal_type, title, recipe_id,
+					is_leftover, is_skipped, note, cooked, created_by, created_at, updated_at
+				) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?)`
+			).run(
+				id,
+				householdId,
+				fromDateStr,
+				mealType,
+				title,
+				insertEntry.recipeId || null,
+				isLeftover,
+				isSkipped,
+				note,
+				userId,
+				now,
+				now
+			);
+		}
+
+		db.exec('COMMIT');
+	} catch (e) {
+		db.exec('ROLLBACK');
+		throw e;
+	}
+
+	publish(householdId, 'changed');
+}
+
+export function moveMealPlanEntry(householdId: string, id: string, targetDateStr: string): void {
+	db.prepare('UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ? AND household_id = ?').run(
+		targetDateStr,
+		Date.now(),
+		id,
+		householdId
+	);
 	publish(householdId, 'changed');
 }
 
