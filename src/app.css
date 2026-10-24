@@ -111,6 +111,10 @@ textarea:focus {
 }
 
 button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.35rem;
 	border: 1px solid var(--line);
 	background: var(--card);
 	border-radius: var(--radius-sm);
@@ -118,6 +122,10 @@ button {
 	font-weight: 550;
 	cursor: pointer;
 	transition: transform 0.1s, background 0.15s, border-color 0.15s;
+}
+
+button svg {
+	flex-shrink: 0;
 }
 
 button:active:not(:disabled) {
@@ -1759,4 +1767,435 @@ details summary {
 	color: #6ee7b7;
 	font-weight: 650;
 	padding: 0.1rem 0.25rem;
+}
+
+/* ==========================================================================
+   Dish / Recipe Selector & Picker Modal (Essensplan)
+   ========================================================================== */
+
+.tag-badge.recipe {
+	background: var(--accent-soft);
+	color: var(--accent);
+}
+
+.dish-selection-group {
+	display: grid;
+	gap: 0.4rem;
+}
+
+.label-heading {
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--muted);
+}
+
+/* Trigger button when no dish is selected */
+.dish-picker-trigger {
+	display: flex;
+	align-items: center;
+	gap: 0.8rem;
+	padding: 0.85rem 1rem;
+	background: var(--surface-subtle);
+	border: 1.5px dashed var(--line);
+	border-radius: var(--radius-sm);
+	cursor: pointer;
+	text-align: left;
+	width: 100%;
+	transition: background 0.15s, border-color 0.15s, transform 0.1s;
+	color: var(--text);
+}
+
+.dish-picker-trigger:hover,
+.dish-picker-trigger:focus-visible {
+	background: var(--card);
+	border-color: var(--accent);
+}
+
+.dish-picker-trigger:active {
+	transform: scale(0.99);
+}
+
+.trigger-icon {
+	font-size: 1.3rem;
+	flex: none;
+}
+
+.trigger-text {
+	flex: 1;
+	display: grid;
+	gap: 0.15rem;
+}
+
+.trigger-text strong {
+	font-size: 0.95rem;
+	font-weight: 650;
+}
+
+.trigger-arrow {
+	font-size: 1.25rem;
+	color: var(--muted);
+	font-weight: 300;
+}
+
+/* Card when a dish or recipe is selected */
+.selected-dish-card {
+	display: flex;
+	align-items: center;
+	gap: 0.8rem;
+	padding: 0.75rem 0.9rem;
+	background: var(--surface-subtle);
+	border: 1.5px solid var(--line);
+	border-radius: var(--radius-sm);
+	transition: border-color 0.15s;
+}
+
+.selected-dish-card.is-recipe {
+	border-color: rgba(31, 111, 80, 0.35);
+	background: var(--surface-subtle);
+}
+
+@media (prefers-color-scheme: dark) {
+	.selected-dish-card.is-recipe {
+		border-color: rgba(71, 184, 137, 0.4);
+	}
+}
+
+.dish-icon {
+	font-size: 1.35rem;
+	flex: none;
+}
+
+.dish-info {
+	flex: 1;
+	min-width: 0;
+	display: grid;
+	gap: 0.2rem;
+}
+
+.dish-title-badge {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+	flex-wrap: wrap;
+}
+
+.dish-title-badge strong {
+	font-size: 0.96rem;
+	font-weight: 650;
+	word-break: break-word;
+}
+
+.dish-meta {
+	display: flex;
+	gap: 0.35rem;
+	flex-wrap: wrap;
+	font-size: 0.78rem;
+	color: var(--muted);
+}
+
+.dish-card-actions {
+	display: flex;
+	gap: 0.35rem;
+	align-items: center;
+	flex: none;
+}
+
+.ghost-btn {
+	background: var(--card);
+	border: 1px solid var(--line);
+	color: var(--text);
+	border-radius: 8px;
+	padding: 0.35rem 0.65rem;
+	font-size: 0.82rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.ghost-btn:hover {
+	border-color: var(--muted);
+}
+
+.ghost-btn.danger {
+	color: var(--danger);
+}
+
+.ghost-btn.danger:hover {
+	border-color: var(--danger);
+	background: var(--danger-soft);
+}
+
+.type-pill {
+	font-size: 0.7rem;
+	font-weight: 650;
+	padding: 0.12rem 0.45rem;
+	border-radius: 999px;
+	background: var(--card);
+	color: var(--muted);
+	border: 1px solid var(--line);
+	letter-spacing: 0.02em;
+}
+
+.type-pill.recipe-pill {
+	background: var(--accent-soft);
+	color: var(--accent);
+	border-color: transparent;
+}
+
+.type-pill.freitext-pill {
+	background: var(--surface-subtle);
+	color: var(--muted);
+}
+
+/* Quick chips for skipped days */
+.skipped-section {
+	display: grid;
+	gap: 0.45rem;
+}
+
+.quick-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem;
+	margin-top: 0.2rem;
+}
+
+.quick-chip {
+	font-size: 0.78rem;
+	padding: 0.32rem 0.65rem;
+	border-radius: 999px;
+	background: var(--surface-subtle);
+	border: 1px solid var(--line);
+	color: var(--text);
+	font-weight: 550;
+	cursor: pointer;
+	transition: background 0.15s, border-color 0.15s;
+}
+
+.quick-chip:hover,
+.quick-chip:focus-visible {
+	background: var(--card);
+	border-color: var(--muted);
+}
+
+.quick-chip:active {
+	background: var(--accent-soft);
+	color: var(--accent);
+}
+
+/* Pop-up / Modal for Dish Selection */
+.dish-picker-backdrop {
+	z-index: 55;
+}
+
+.dish-picker-sheet {
+	z-index: 60;
+	display: flex;
+	flex-direction: column;
+	max-height: 88vh;
+	padding: 0.8rem 1.05rem calc(1rem + env(safe-area-inset-bottom));
+}
+
+.dish-search-bar {
+	position: relative;
+	margin-top: 0.2rem;
+}
+
+.dish-search-bar .search-box input {
+	padding-right: 2.2rem;
+}
+
+.search-clear-btn {
+	position: absolute;
+	right: 0.75rem;
+	top: 50%;
+	transform: translateY(-50%);
+	background: transparent;
+	border: none;
+	color: var(--muted);
+	font-size: 0.95rem;
+	padding: 0.25rem;
+	cursor: pointer;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+}
+
+.search-clear-btn:hover {
+	color: var(--text);
+}
+
+.dish-tag-chips {
+	padding-bottom: 0.2rem;
+}
+
+.dish-picker-list {
+	flex: 1;
+	overflow-y: auto;
+	-webkit-overflow-scrolling: touch;
+	display: flex;
+	flex-direction: column;
+	gap: 0.45rem;
+	min-height: 220px;
+	max-height: 54vh;
+	padding-right: 2px;
+}
+
+/* Highlighted Action to adopt typed query as Free Dish */
+.freitext-action-card {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	text-align: left;
+	width: 100%;
+	padding: 0.75rem 0.9rem;
+	border-radius: var(--radius-sm);
+	background: var(--accent-soft);
+	border: 1.5px solid var(--accent);
+	cursor: pointer;
+	color: var(--text);
+	transition: background 0.12s, transform 0.1s;
+}
+
+.freitext-action-card:hover,
+.freitext-action-card:focus-visible {
+	background: var(--card);
+}
+
+.freitext-action-card:active {
+	transform: scale(0.99);
+}
+
+.freitext-icon {
+	font-size: 1.3rem;
+	color: var(--accent);
+	flex: none;
+}
+
+.freitext-content {
+	flex: 1;
+	min-width: 0;
+	display: grid;
+	gap: 0.15rem;
+}
+
+.freitext-sub {
+	font-size: 0.75rem;
+	color: var(--muted);
+}
+
+.freitext-name {
+	font-size: 0.96rem;
+	font-weight: 700;
+	color: var(--text);
+	word-break: break-word;
+}
+
+.recipe-results-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0.25rem 0.15rem 0;
+}
+
+.dish-recipe-items {
+	display: grid;
+	gap: 0.45rem;
+}
+
+.dish-recipe-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	width: 100%;
+	text-align: left;
+	padding: 0.72rem 0.9rem;
+	border-radius: var(--radius-sm);
+	background: var(--card);
+	border: 1px solid var(--line);
+	color: var(--text);
+	cursor: pointer;
+	transition: background 0.15s, border-color 0.15s;
+}
+
+.dish-recipe-item:hover,
+.dish-recipe-item:focus-visible {
+	background: var(--surface-subtle);
+	border-color: var(--muted);
+}
+
+.dish-recipe-item:active {
+	transform: scale(0.995);
+}
+
+.dish-recipe-item.selected {
+	border-color: var(--accent);
+	background: var(--accent-soft);
+}
+
+.dish-item-main {
+	flex: 1;
+	min-width: 0;
+	display: grid;
+	gap: 0.22rem;
+}
+
+.dish-item-title-row {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+	flex-wrap: wrap;
+}
+
+.dish-item-title {
+	font-size: 0.94rem;
+	font-weight: 650;
+	word-break: break-word;
+}
+
+.time-badge {
+	font-size: 0.72rem;
+	padding: 0.1rem 0.4rem;
+	border-radius: 999px;
+	background: var(--surface-subtle);
+	color: var(--muted);
+	border: 1px solid var(--line);
+}
+
+.dish-item-meta {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+	flex-wrap: wrap;
+	font-size: 0.77rem;
+	color: var(--muted);
+}
+
+.dish-item-action {
+	flex: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.selected-check {
+	color: var(--accent);
+	font-weight: 700;
+	font-size: 1.15rem;
+}
+
+.picker-empty-state {
+	text-align: center;
+	padding: 1.75rem 1rem;
+	display: grid;
+	gap: 0.75rem;
+	justify-items: center;
+}
+
+.picker-footer {
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 0.4rem;
+	padding-top: 0.4rem;
+	border-top: 1px solid var(--line);
 }

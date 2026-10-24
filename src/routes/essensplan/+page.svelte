@@ -26,6 +26,17 @@
 	// svelte-ignore state_referenced_locally
 	let suggestions = $state(data.suggestions);
 
+	type PlanRecipe = {
+		id: string;
+		title: string;
+		prepTime: number | null;
+		tags: string[];
+		lastCookedAt: number | null;
+	};
+
+	// svelte-ignore state_referenced_locally
+	let recipes = $state<PlanRecipe[]>(data.recipes);
+
 	let toast = $state<string | null>(null);
 	let toastTimer: ReturnType<typeof setTimeout>;
 
@@ -47,6 +58,118 @@
 		isSkipped: boolean;
 		note: string;
 	} | null>(null);
+
+	// Dish / Recipe Picker Modal
+	let showDishPicker = $state(false);
+	let dishSearchQuery = $state('');
+	let dishSelectedTag = $state('all');
+	let dishSearchInputEl = $state<HTMLInputElement | null>(null);
+
+	function openDishPicker(initialQuery = '') {
+		dishSearchQuery = initialQuery;
+		dishSelectedTag = 'all';
+		showDishPicker = true;
+		setTimeout(() => {
+			dishSearchInputEl?.focus();
+			dishSearchInputEl?.select();
+		}, 60);
+	}
+
+	function closeDishPicker() {
+		showDishPicker = false;
+		dishSearchQuery = '';
+	}
+
+	function selectRecipe(recipe: PlanRecipe) {
+		if (editingEntry) {
+			editingEntry.recipeId = recipe.id;
+			editingEntry.title = recipe.title;
+		}
+		closeDishPicker();
+	}
+
+	function selectFreitext(text: string) {
+		const trimmed = text.trim();
+		if (!trimmed) return;
+		if (editingEntry) {
+			editingEntry.recipeId = '';
+			editingEntry.title = trimmed;
+		}
+		closeDishPicker();
+	}
+
+	function clearDishSelection() {
+		if (editingEntry) {
+			editingEntry.recipeId = '';
+			editingEntry.title = '';
+		}
+	}
+
+	function handleDishSearchKeydown(e: KeyboardEvent) {
+		if (e.key === 'Enter') {
+			e.preventDefault();
+			const q = dishSearchQuery.trim();
+			if (!q) return;
+			const exact = filteredRecipesForPicker.find((r) => r.title.toLowerCase() === q.toLowerCase());
+			if (exact) {
+				selectRecipe(exact);
+				return;
+			}
+			if (filteredRecipesForPicker.length === 1) {
+				selectRecipe(filteredRecipesForPicker[0]);
+				return;
+			}
+			selectFreitext(q);
+		} else if (e.key === 'Escape') {
+			closeDishPicker();
+		}
+	}
+
+	const dishPickerTags = $derived.by(() => {
+		const set = new Set<string>();
+		for (const r of recipes) {
+			if (Array.isArray(r.tags)) {
+				for (const t of r.tags) {
+					if (t && t.trim()) set.add(t.trim());
+				}
+			}
+		}
+		return Array.from(set).sort((a, b) => a.localeCompare(b, 'de'));
+	});
+
+	const filteredRecipesForPicker = $derived.by(() => {
+		const q = dishSearchQuery.trim().toLowerCase();
+		let list = recipes.filter((r) => {
+			if (dishSelectedTag !== 'all' && (!Array.isArray(r.tags) || !r.tags.includes(dishSelectedTag))) {
+				return false;
+			}
+			if (q) {
+				const inTitle = r.title.toLowerCase().includes(q);
+				const inTags = Array.isArray(r.tags) && r.tags.some((t) => t.toLowerCase().includes(q));
+				return inTitle || inTags;
+			}
+			return true;
+		});
+
+		return list.sort((a, b) => a.title.localeCompare(b.title, 'de'));
+	});
+
+	function formatLastCooked(ts: number | null | undefined): string {
+		if (!ts) return 'Noch nie gekocht';
+		const days = Math.round((Date.now() - ts) / 86400_000);
+		if (days === 0) return 'Heute gekocht';
+		if (days === 1) return 'Gestern gekocht';
+		if (days < 7) return `Vor ${days} Tagen`;
+		if (days < 30) {
+			const w = Math.round(days / 7);
+			return `Vor ${w} ${w === 1 ? 'Woche' : 'Wochen'}`;
+		}
+		if (days < 365) {
+			const m = Math.round(days / 30);
+			return `Vor ${m} ${m === 1 ? 'Monat' : 'Monaten'}`;
+		}
+		return 'Vor über 1 Jahr';
+	}
 
 	let showBatchIngredientsModal = $state(false);
 	let batchIngredients = $state<{ name: string; qty: string; category?: string; selected: boolean }[]>([]);
@@ -112,11 +235,26 @@
 
 	async function reloadPlan() {
 		try {
-			const res = await fetch(`/api/mealplan?start=${startDate}&days=${daysCount}`);
-			if (res.ok) {
-				const json = await res.json();
+			const [resPlan, resRec] = await Promise.all([
+				fetch(`/api/mealplan?start=${startDate}&days=${daysCount}`),
+				fetch('/api/recipes')
+			]);
+			if (resPlan.ok) {
+				const json = await resPlan.json();
 				entries = json.entries;
 				suggestions = json.suggestions;
+			}
+			if (resRec.ok) {
+				const jsonRec = await resRec.json();
+				if (jsonRec.recipes) {
+					recipes = jsonRec.recipes.map((r: any) => ({
+						id: r.id,
+						title: r.title,
+						prepTime: r.prepTimeMinutes,
+						tags: r.tags || [],
+						lastCookedAt: r.lastCookedAt
+					}));
+				}
 			}
 		} catch {
 			/* fallback */
@@ -124,7 +262,7 @@
 	}
 
 	function openNewForDate(dateStr: string, presetRecipeId = '') {
-		const rec = data.recipes.find((r) => r.id === presetRecipeId);
+		const rec = recipes.find((r) => r.id === presetRecipeId);
 		editingEntry = {
 			dateStr,
 			title: rec ? rec.title : '',
@@ -135,6 +273,9 @@
 			note: ''
 		};
 		showEntryModal = true;
+		if (!presetRecipeId) {
+			openDishPicker();
+		}
 	}
 
 	function openEditEntry(e: MealPlanEntry) {
@@ -281,10 +422,14 @@
 			title = 'Nicht kochen';
 		}
 		if (editingEntry.recipeId && !title) {
-			const rec = data.recipes.find((r) => r.id === editingEntry!.recipeId);
+			const rec = recipes.find((r) => r.id === editingEntry!.recipeId);
 			if (rec) title = rec.title;
 		}
-		if (!title) title = 'Geplantes Essen';
+		if (!title) {
+			showToast('Bitte wähle ein Gericht oder Rezept aus');
+			openDishPicker();
+			return;
+		}
 
 		const existing = editingEntry.id ? entries.find((m) => m.id === editingEntry!.id) : null;
 		if (existing && existing.dateStr !== editingEntry.dateStr) {
@@ -393,8 +538,13 @@
 <main class="page stack">
 	<header class="topbar">
 		<h1>Wochenplan</h1>
-		<button class="primary sm" onclick={collectIngredientsForPeriod}>
-			🛒 Zutaten
+		<button class="primary sm" onclick={collectIngredientsForPeriod} title="Zutaten auf Einkaufsliste setzen">
+			<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+				<circle cx="9" cy="21" r="1" />
+				<circle cx="20" cy="21" r="1" />
+				<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+			</svg>
+			<span>Zutaten</span>
 		</button>
 	</header>
 
@@ -494,6 +644,9 @@
 										{#if entry.isSkipped || entry.isLeftover}
 											<span class="tag-badge not-cooking">🍽️ Nicht kochen</span>
 										{/if}
+										{#if entry.recipeId}
+											<span class="tag-badge recipe">📖 Rezept</span>
+										{/if}
 										{#if entry.mealType === 'lunch'}
 											<span class="tag-badge lunch">Mittag</span>
 										{/if}
@@ -515,12 +668,13 @@
 {#if showEntryModal && editingEntry}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showEntryModal = false)}></div>
 	<form class="sheet stack" onsubmit={submitEntryForm}>
+		<div class="sheet-handle"></div>
 		<h2>{editingEntry.id ? 'Eintrag anpassen' : `${formatDayHeader(editingEntry.dateStr).label} planen`}</h2>
 
 		<div class="checkbox-group">
 			<label class="checkbox-label">
 				<input type="checkbox" bind:checked={editingEntry.isSkipped} />
-				<span>🍽️ Nicht kochen</span>
+				<span>🍽️ Nicht kochen (Reste, Auswärts, Einladung)</span>
 			</label>
 		</div>
 
@@ -529,25 +683,100 @@
 			<input type="date" bind:value={editingEntry.dateStr} required />
 		</label>
 
-		{#if !editingEntry.isSkipped}
-			<label>
-				Rezept (optional)
-				<select bind:value={editingEntry.recipeId}>
-					<option value="">-- Ohne Rezept --</option>
-					{#each data.recipes as r}
-						<option value={r.id}>{r.title} {r.prepTime ? `(⏱ ${r.prepTime}m)` : ''}</option>
-					{/each}
-				</select>
-			</label>
-		{/if}
+		{#if editingEntry.isSkipped}
+			<div class="skipped-section">
+				<label>
+					Grund / Was ist geplant? (optional)
+					<input
+						bind:value={editingEntry.title}
+						placeholder="z. B. Reste verwerten, Restaurant, Einladung ..."
+					/>
+				</label>
+				<div class="quick-chips">
+					<button type="button" class="quick-chip" onclick={() => { if (editingEntry) editingEntry.title = 'Reste verwerten'; }}>
+						🍱 Reste verwerten
+					</button>
+					<button type="button" class="quick-chip" onclick={() => { if (editingEntry) editingEntry.title = 'Auswärts essen / Restaurant'; }}>
+						🍽️ Restaurant
+					</button>
+					<button type="button" class="quick-chip" onclick={() => { if (editingEntry) editingEntry.title = 'Bestellen / Fastfood'; }}>
+						🍕 Bestellen
+					</button>
+					<button type="button" class="quick-chip" onclick={() => { if (editingEntry) editingEntry.title = 'Eingeladen'; }}>
+						👥 Einladung
+					</button>
+					<button type="button" class="quick-chip" onclick={() => { if (editingEntry) editingEntry.title = 'Kalt / Brotzeit'; }}>
+						🥪 Brotzeit
+					</button>
+				</div>
+			</div>
+		{:else}
+			<div class="dish-selection-group">
+				<span class="label-heading">Gericht / Rezept</span>
 
-		<label>
-			{editingEntry.isSkipped ? 'Notiz (optional)' : 'Gericht'}
-			<input
-				bind:value={editingEntry.title}
-				placeholder={editingEntry.isSkipped ? 'z. B. Reste, Restaurant' : 'z. B. Pasta, Pizza'}
-			/>
-		</label>
+				{#if editingEntry.title || editingEntry.recipeId}
+					{@const currentRecipeId = editingEntry.recipeId}
+					{@const selectedRecipe = currentRecipeId ? recipes.find((r) => r.id === currentRecipeId) : null}
+					<div class="selected-dish-card" class:is-recipe={!!editingEntry.recipeId}>
+						<div class="dish-icon">
+							{editingEntry.recipeId ? '📖' : '✏️'}
+						</div>
+						<div class="dish-info">
+							<div class="dish-title-badge">
+								<strong>{editingEntry.title}</strong>
+								<span class="type-pill" class:recipe-pill={!!editingEntry.recipeId} class:freitext-pill={!editingEntry.recipeId}>
+									{editingEntry.recipeId ? 'Rezept' : 'Freitext'}
+								</span>
+							</div>
+							<div class="dish-meta">
+								{#if selectedRecipe}
+									{#if selectedRecipe.prepTime}
+										<span>⏱ {selectedRecipe.prepTime} Min.</span>
+									{/if}
+									{#if selectedRecipe.tags && selectedRecipe.tags.length}
+										<span>• {selectedRecipe.tags.slice(0, 3).join(', ')}</span>
+									{/if}
+									<span>• Zutaten autom. verknüpft</span>
+								{:else}
+									<span>Manuell eingegebenes Gericht</span>
+								{/if}
+							</div>
+						</div>
+						<div class="dish-card-actions">
+							<button
+								type="button"
+								class="ghost-btn"
+								onclick={() => openDishPicker()}
+								title="Anderes Rezept oder Gericht wählen"
+							>
+								Ändern
+							</button>
+							<button
+								type="button"
+								class="ghost-btn danger"
+								onclick={clearDishSelection}
+								title="Auswahl entfernen"
+							>
+								✕
+							</button>
+						</div>
+					</div>
+				{:else}
+					<button
+						type="button"
+						class="dish-picker-trigger"
+						onclick={() => openDishPicker()}
+					>
+						<div class="trigger-icon">🔍</div>
+						<div class="trigger-text">
+							<strong>Rezept oder Gericht wählen …</strong>
+							<span class="muted small">Aus Rezepten durchsuchen oder Freitext eingeben</span>
+						</div>
+						<span class="trigger-arrow">›</span>
+					</button>
+				{/if}
+			</div>
+		{/if}
 
 		<div class="form-row">
 			<label>
@@ -563,7 +792,7 @@
 		{#if !editingEntry.isSkipped}
 			<label>
 				Notiz (optional)
-				<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht" />
+				<input bind:value={editingEntry.note} placeholder="z. B. Patrick kocht, mit Salat" />
 			</label>
 		{/if}
 
@@ -589,6 +818,150 @@
 			</div>
 		</div>
 	</form>
+{/if}
+
+<!-- Pop-up Modal: Rezept oder freies Gericht auswählen mit Suche -->
+{#if showDishPicker}
+	<div class="sheet-backdrop dish-picker-backdrop" role="presentation" onclick={closeDishPicker}></div>
+	<div class="sheet dish-picker-sheet stack" role="dialog" aria-modal="true" aria-label="Rezept oder Gericht wählen">
+		<div class="sheet-handle"></div>
+
+		<div class="sheet-header">
+			<h3>Gericht oder Rezept wählen</h3>
+			<button type="button" class="close-btn" onclick={closeDishPicker} aria-label="Schließen">✕</button>
+		</div>
+
+		<!-- Suchleiste mit Lupe und Clear-Button -->
+		<div class="dish-search-bar">
+			<div class="search-box">
+				<svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+					<circle cx="11" cy="11" r="8" />
+					<line x1="21" y1="21" x2="16.65" y2="16.65" />
+				</svg>
+				<input
+					bind:this={dishSearchInputEl}
+					type="search"
+					bind:value={dishSearchQuery}
+					onkeydown={handleDishSearchKeydown}
+					placeholder="Rezept suchen oder neues Gericht eintippen …"
+					aria-label="Rezept suchen oder freies Gericht eingeben"
+				/>
+				{#if dishSearchQuery}
+					<button
+						type="button"
+						class="search-clear-btn"
+						onclick={() => (dishSearchQuery = '')}
+						aria-label="Suche leeren"
+					>
+						✕
+					</button>
+				{/if}
+			</div>
+		</div>
+
+		<!-- Tag-Filterleiste -->
+		{#if dishPickerTags.length > 0}
+			<div class="category-chips dish-tag-chips">
+				<button
+					type="button"
+					class="chip"
+					class:active={dishSelectedTag === 'all'}
+					onclick={() => (dishSelectedTag = 'all')}
+				>
+					Alle ({recipes.length})
+				</button>
+				{#each dishPickerTags as tag}
+					{@const count = recipes.filter((r) => Array.isArray(r.tags) && r.tags.includes(tag)).length}
+					<button
+						type="button"
+						class="chip"
+						class:active={dishSelectedTag === tag}
+						onclick={() => (dishSelectedTag = tag)}
+					>
+						{tag} ({count})
+					</button>
+				{/each}
+			</div>
+		{/if}
+
+		<!-- Scrollbarer Bereich für Freitext-Option & Rezeptliste -->
+		<div class="dish-picker-list">
+			{#if dishSearchQuery.trim().length > 0}
+				<button
+					type="button"
+					class="freitext-action-card"
+					onclick={() => selectFreitext(dishSearchQuery)}
+				>
+					<div class="freitext-icon">➕</div>
+					<div class="freitext-content">
+						<span class="freitext-sub">Als eigenes Gericht ohne Rezept übernehmen:</span>
+						<strong class="freitext-name">„{dishSearchQuery.trim()}“</strong>
+					</div>
+					<span class="type-pill freitext-pill">Freitext</span>
+				</button>
+			{/if}
+
+			<div class="recipe-results-header">
+				<span class="muted small">
+					{filteredRecipesForPicker.length} Rezept{filteredRecipesForPicker.length === 1 ? '' : 'e'}
+					{#if dishSelectedTag !== 'all'} · Schlagwort „{dishSelectedTag}“{/if}
+				</span>
+			</div>
+
+			{#if filteredRecipesForPicker.length === 0}
+				<div class="picker-empty-state">
+					<p class="muted">Kein passendes Rezept gefunden.</p>
+					{#if dishSearchQuery.trim().length > 0}
+						<button
+							type="button"
+							class="primary sm"
+							onclick={() => selectFreitext(dishSearchQuery)}
+						>
+							➕ „{dishSearchQuery.trim()}“ als Freitext-Gericht planen
+						</button>
+					{/if}
+				</div>
+			{:else}
+				<div class="dish-recipe-items">
+					{#each filteredRecipesForPicker as r (r.id)}
+						<button
+							type="button"
+							class="dish-recipe-item"
+							class:selected={editingEntry?.recipeId === r.id}
+							onclick={() => selectRecipe(r)}
+						>
+							<div class="dish-item-main">
+								<div class="dish-item-title-row">
+									<strong class="dish-item-title">{r.title}</strong>
+									{#if r.prepTime}
+										<span class="time-badge">⏱ {r.prepTime}m</span>
+									{/if}
+								</div>
+								<div class="dish-item-meta">
+									{#if r.tags && r.tags.length}
+										<span class="dish-item-tags">{r.tags.slice(0, 3).join(' · ')}</span>
+										<span>•</span>
+									{/if}
+									<span class="dish-item-cooked">{formatLastCooked(r.lastCookedAt)}</span>
+								</div>
+							</div>
+							<div class="dish-item-action">
+								{#if editingEntry?.recipeId === r.id}
+									<span class="selected-check">✓</span>
+								{:else}
+									<span class="muted">›</span>
+								{/if}
+							</div>
+						</button>
+					{/each}
+				</div>
+			{/if}
+		</div>
+
+		<div class="picker-footer">
+			<button type="button" class="sm" onclick={closeDishPicker}>Schließen</button>
+		</div>
+	</div>
 {/if}
 
 <!-- Modal: Feedback / Notiz für nächstes Mal -->
