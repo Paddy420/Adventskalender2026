@@ -1,8 +1,10 @@
 # 🏡 Haushaltsplaner
 
-Gemeinsame Web-App & PWA zur Haushaltsorganisation (Einkaufsliste, später Rezepte, Essensplan, Aufgaben und KI-Assistent).
+Gemeinsame Web-App & PWA zur Haushaltsorganisation (Einkaufsliste, Vorrat & Stammartikel, Rezepte, Essensplan, Aufgaben und KI-Assistent).
 
-## Funktionen (v1)
+> 📄 **Vollständiges Konzept & Architektur**: Siehe [`docs/KONZEPT.md`](docs/KONZEPT.md) für alle fachlichen Entscheidungen, Datenfluss-Diagramme und die Roadmap.
+
+## Funktionen
 
 - **Einkaufsliste**:
   - Schnelleingabe (z. B. `2 Paprika, Gouda`) mit Autovervollständigung aus der Kaufhistorie.
