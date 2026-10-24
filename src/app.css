@@ -1269,6 +1269,56 @@ code {
 	white-space: nowrap;
 }
 
+/* Vergangene Tage Toggle (Button nach oben) */
+.past-days-toggle-row {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 0.1rem 0 0.2rem;
+}
+
+.past-load-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.42rem 0.95rem;
+	font-size: 0.83rem;
+	font-weight: 550;
+	color: var(--muted);
+	border: 1px dashed var(--line);
+	border-radius: 999px;
+	background: var(--surface-subtle);
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+
+.past-load-btn:hover {
+	color: var(--text);
+	border-color: var(--accent);
+	background: var(--card);
+}
+
+.past-days-expanded-bar {
+	display: flex;
+	align-items: center;
+	gap: 0.45rem;
+}
+
+.past-hide-btn {
+	font-size: 0.8rem;
+	padding: 0.38rem 0.75rem;
+	border-radius: 999px;
+	color: var(--muted);
+	background: transparent;
+	border: 1px solid var(--line);
+	cursor: pointer;
+}
+
+.past-hide-btn:hover {
+	color: var(--text);
+	background: var(--surface-subtle);
+}
+
 .days-container {
 	display: grid;
 	gap: 0.6rem;
@@ -1376,30 +1426,6 @@ code {
 	background: var(--surface-subtle);
 	border-radius: 11px;
 	padding: 0.5rem 0.65rem;
-}
-
-.meal-check {
-	width: 22px;
-	height: 22px;
-	border-radius: 50%;
-	border: 2px solid color-mix(in srgb, var(--muted) 65%, transparent);
-	background: var(--card);
-	color: #fff;
-	display: grid;
-	place-items: center;
-	font-size: 0.75rem;
-	padding: 0;
-	flex: none;
-}
-
-.meal-check.checked {
-	background: var(--accent);
-	border-color: var(--accent);
-}
-
-.meal-item.cooked .meal-title-text {
-	text-decoration: line-through;
-	color: var(--muted);
 }
 
 .meal-body {

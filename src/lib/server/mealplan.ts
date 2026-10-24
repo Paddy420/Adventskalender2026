@@ -56,6 +56,27 @@ export function addDaysToStr(dateStr: string, days: number): string {
 	return date.toISOString().slice(0, 10);
 }
 
+export function syncRecipeLastCooked(householdId: string, recipeId: string): void {
+	const today = getTodayStr();
+	const row = db
+		.prepare(
+			`SELECT date_str FROM meal_plan_entries
+			 WHERE household_id = ? AND recipe_id = ? AND cooked = 1 AND is_skipped = 0 AND date_str < ?
+			 ORDER BY date_str DESC LIMIT 1`
+		)
+		.get(householdId, recipeId, today) as { date_str: string } | undefined;
+
+	let lastCookedTs: number | null = null;
+	if (row) {
+		const [y, m, d] = row.date_str.split('-').map(Number);
+		lastCookedTs = new Date(y, m - 1, d, 20, 0, 0).getTime();
+	}
+
+	db.prepare(
+		'UPDATE recipes SET last_cooked_at = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+	).run(lastCookedTs, Date.now(), recipeId, householdId);
+}
+
 export function autoMarkPastDays(householdId: string): void {
 	const today = getTodayStr();
 	const pastRows = db
@@ -141,11 +162,21 @@ function upsertMealPlanEntryInternal(
 	const isSkipped = data.isSkipped ? 1 : 0;
 	const note = (data.note ?? '').trim().slice(0, 500);
 
+	const today = getTodayStr();
+	const existing = id
+		? (db.prepare('SELECT id, date_str, recipe_id, cooked FROM meal_plan_entries WHERE id = ? AND household_id = ?').get(id, householdId) as
+				| { id: string; date_str: string; recipe_id?: string | null; cooked: number }
+				| undefined)
+		: undefined;
+
+	const isPastDate = dateStr < today;
+	const cooked = isPastDate && !isSkipped ? 1 : 0;
+
 	db.prepare(
 		`INSERT INTO meal_plan_entries (
 			id, household_id, date_str, meal_type, title, recipe_id,
 			is_leftover, is_skipped, note, cooked, created_by, created_at, updated_at
-		) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?)
+		) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 		ON CONFLICT(id) DO UPDATE SET
 			date_str = excluded.date_str,
 			meal_type = excluded.meal_type,
@@ -154,6 +185,7 @@ function upsertMealPlanEntryInternal(
 			is_leftover = excluded.is_leftover,
 			is_skipped = excluded.is_skipped,
 			note = excluded.note,
+			cooked = excluded.cooked,
 			updated_at = excluded.updated_at
 		WHERE meal_plan_entries.household_id = excluded.household_id`
 	).run(
@@ -166,10 +198,18 @@ function upsertMealPlanEntryInternal(
 		isLeftover,
 		isSkipped,
 		note,
+		cooked,
 		userId,
 		now,
 		now
 	);
+
+	if (existing && existing.date_str < today && (!isPastDate || existing.recipe_id !== recipeId)) {
+		if (existing.recipe_id) syncRecipeLastCooked(householdId, existing.recipe_id);
+	}
+	if (isPastDate && recipeId && !isSkipped) {
+		syncRecipeLastCooked(householdId, recipeId);
+	}
 
 	return id;
 }
@@ -214,7 +254,16 @@ export function setMealPlanEntryCooked(householdId: string, id: string, cooked: 
 }
 
 export function deleteMealPlanEntry(householdId: string, id: string): void {
+	const current = db
+		.prepare('SELECT recipe_id, date_str FROM meal_plan_entries WHERE id = ? AND household_id = ?')
+		.get(id, householdId) as { recipe_id?: string | null; date_str: string } | undefined;
+
 	db.prepare('DELETE FROM meal_plan_entries WHERE id = ? AND household_id = ?').run(id, householdId);
+
+	if (current?.recipe_id && current.date_str < getTodayStr()) {
+		syncRecipeLastCooked(householdId, current.recipe_id);
+	}
+
 	publish(householdId, 'changed');
 }
 
@@ -273,12 +322,16 @@ export function moveMealPlanEntry(
 	targetDateStr: string
 ): { shiftedCount: number } {
 	const current = db
-		.prepare('SELECT id, date_str FROM meal_plan_entries WHERE id = ? AND household_id = ?')
-		.get(id, householdId) as { id: string; date_str: string } | undefined;
+		.prepare('SELECT id, date_str, recipe_id, cooked FROM meal_plan_entries WHERE id = ? AND household_id = ?')
+		.get(id, householdId) as { id: string; date_str: string; recipe_id?: string | null; cooked: number } | undefined;
 
 	if (!current || current.date_str === targetDateStr) {
 		return { shiftedCount: 0 };
 	}
+
+	const today = getTodayStr();
+	const targetIsPast = targetDateStr < today;
+	const targetCooked = targetIsPast ? 1 : 0;
 
 	// Prüfen, ob der Zieltag bereits Mahlzeiten hat
 	const targetMeals = db
@@ -293,27 +346,35 @@ export function moveMealPlanEntry(
 			// Alle Mahlzeiten ab dem Zieltag um 1 Tag nach hinten verschieben (von hinten nach vorne)
 			const subsequent = db
 				.prepare(
-					`SELECT id, date_str FROM meal_plan_entries
+					`SELECT id, date_str, cooked FROM meal_plan_entries
 					 WHERE household_id = ? AND date_str >= ? AND id != ?
 					 ORDER BY date_str DESC, created_at DESC`
 				)
-				.all(householdId, targetDateStr, id) as { id: string; date_str: string }[];
+				.all(householdId, targetDateStr, id) as { id: string; date_str: string; cooked: number }[];
 
 			const updateDateStmt = db.prepare(
-				'UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ?'
+				'UPDATE meal_plan_entries SET date_str = ?, cooked = ?, updated_at = ? WHERE id = ?'
 			);
 
 			for (const row of subsequent) {
 				const nextDate = addDaysToStr(row.date_str, 1);
-				updateDateStmt.run(nextDate, now, row.id);
+				const nextCooked = nextDate < today ? 1 : 0;
+				updateDateStmt.run(nextDate, nextCooked, now, row.id);
 				shiftedCount++;
 			}
 		}
 
 		// Jetzt die bewegte Mahlzeit auf das Zieldatum setzen
 		db.prepare(
-			'UPDATE meal_plan_entries SET date_str = ?, updated_at = ? WHERE id = ? AND household_id = ?'
-		).run(targetDateStr, now, id, householdId);
+			'UPDATE meal_plan_entries SET date_str = ?, cooked = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+		).run(targetDateStr, targetCooked, now, id, householdId);
+
+		// Falls der Eintrag vorher in der Vergangenheit lag und nun auf heute/Zukunft verschoben wurde:
+		if (current.date_str < today && !targetIsPast && current.recipe_id) {
+			syncRecipeLastCooked(householdId, current.recipe_id);
+		} else if (targetIsPast && current.recipe_id) {
+			syncRecipeLastCooked(householdId, current.recipe_id);
+		}
 
 		db.exec('COMMIT');
 		publish(householdId, 'changed');

@@ -556,6 +556,45 @@
 		</section>
 	{/if}
 
+	<!-- Button nach oben: Vergangene Tage laden / ausblenden -->
+	<div class="past-days-toggle-row">
+		{#if pastDaysCount === 0}
+			<button
+				type="button"
+				class="ghost-btn past-load-btn"
+				onclick={loadEarlierDays}
+				title="Vergangene Tage anzeigen"
+			>
+				<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<polyline points="18 15 12 9 6 15" />
+				</svg>
+				<span>Frühere Tage anzeigen (Gestern)</span>
+			</button>
+		{:else}
+			<div class="past-days-expanded-bar">
+				<button
+					type="button"
+					class="ghost-btn sm past-load-btn"
+					onclick={loadEarlierDays}
+					title="Weitere 3 Tage zurück laden"
+				>
+					<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<polyline points="18 15 12 9 6 15" />
+					</svg>
+					<span>Noch früher (+3 Tage)</span>
+				</button>
+				<button
+					type="button"
+					class="ghost-btn sm past-hide-btn"
+					onclick={hidePastDays}
+					title="Vergangene Tage wieder ausblenden"
+				>
+					<span>Ausblenden</span>
+				</button>
+			</div>
+		{/if}
+	</div>
+
 	<!-- Tages-Karten -->
 	<div class="days-container stack">
 		{#each displayDates as dateStr (dateStr)}
@@ -612,15 +651,6 @@
 								>
 									⠿
 								</div>
-
-								<button
-									class="meal-check"
-									class:checked={entry.cooked}
-									onclick={() => toggleCooked(entry)}
-									aria-label={entry.cooked ? 'Als noch nicht gekocht markieren' : 'Als gekocht markieren'}
-								>
-									{entry.cooked ? '✓' : '○'}
-								</button>
 
 								<button
 									type="button"
