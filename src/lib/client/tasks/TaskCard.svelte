@@ -156,12 +156,12 @@
 <style>
 	.task-row {
 		display: flex;
-		align-items: flex-start;
+		align-items: center;
 		border-top: 1px solid var(--line);
 		transition: background 0.15s ease, opacity 0.2s ease;
 		background: transparent;
 		padding: 0.75rem 0.85rem;
-		gap: 0.7rem;
+		gap: 0.75rem;
 	}
 
 	.task-row:first-child {
@@ -177,7 +177,7 @@
 		background: var(--surface-subtle);
 	}
 
-	/* Checkbox Button: Kein extra Padding, da task-row das Padding regelt */
+	/* Checkbox Button: Vertikal perfekt zentriert zur gesamten Zeile */
 	.check-btn {
 		border: none;
 		background: transparent;
@@ -187,9 +187,7 @@
 		align-items: center;
 		justify-content: center;
 		cursor: pointer;
-		align-self: flex-start;
-		/* Zeile 1 Text hat font-size 0.95rem (15.2px) * 1.35 = 20.5px. Circle ist 20px -> margin-top 0.5px */
-		margin-top: 0.5px;
+		align-self: center;
 		flex: none;
 		touch-action: manipulation;
 		-webkit-tap-highlight-color: transparent;
@@ -236,15 +234,15 @@
 		font-family: inherit;
 		display: flex;
 		flex-direction: column;
-		gap: 0.3rem;
+		justify-content: center;
+		gap: 0.25rem;
 		touch-action: manipulation;
 		-webkit-tap-highlight-color: transparent;
 	}
 
 	.title-row {
 		display: flex;
-		align-items: flex-start;
-		min-height: 21px;
+		align-items: center;
 	}
 
 	.name {
@@ -354,19 +352,19 @@
 		opacity: 0.95;
 	}
 
-	/* 3-Punkte-Button rechts: Exakt auf gleicher Höhe wie Zeile 1 */
+	/* 3-Punkte-Button rechts: Vertikal zentriert zur gesamten Zeile */
 	.more-btn {
 		border: none;
 		background: transparent;
 		color: var(--muted);
 		padding: 0;
 		margin: 0;
-		width: 24px;
-		height: 21px;
+		width: 28px;
+		height: 28px;
 		display: grid;
 		place-items: center;
 		cursor: pointer;
-		align-self: flex-start;
+		align-self: center;
 		flex: none;
 		border-radius: 6px;
 		transition: color 0.15s ease, background 0.15s ease;
