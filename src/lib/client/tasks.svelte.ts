@@ -233,7 +233,7 @@ export class TaskStore {
 			const res = await fetch(isEdit ? `/api/tasks/${id}` : '/api/tasks', {
 				method: isEdit ? 'PATCH' : 'POST',
 				headers: { 'content-type': 'application/json' },
-				body: JSON.stringify(data)
+				body: JSON.stringify(isEdit ? data : { ...data, id })
 			});
 			if (res.ok) {
 				const saved = await res.json();

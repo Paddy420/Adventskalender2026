@@ -8,4 +8,5 @@ export { default as CompletedSection } from './CompletedSection.svelte';
 export { default as TaskQuickInput } from './TaskQuickInput.svelte';
 export { default as UndoToast } from './UndoToast.svelte';
 export * from './taskUtils.ts';
+export * from './taskParser.ts';
 export * from '../tasks.svelte.ts';

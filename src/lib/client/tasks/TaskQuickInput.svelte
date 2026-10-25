@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { recorderSupported, Recorder } from '#lib/client/voice.ts';
 	import type { Task, TaskCategory } from '#lib/types.ts';
+	import { parseQuickTaskInput } from './taskParser.ts';
+	import { taskStore } from '../tasks.svelte.ts';
 
 	let {
 		categories = [],
@@ -27,60 +29,40 @@
 		const trimmed = text.trim();
 		if (!trimmed || isParsing) return;
 
-		isParsing = true;
+		// 1. Schnelle lokale Erkennung (0 ms Latenz)
+		const parsed = parseQuickTaskInput(trimmed, categories, members);
+		if (!parsed.title) return;
 
+		// Eingabe sofort leeren und fokussiert halten
+		text = '';
+
+		const payload = {
+			title: parsed.title,
+			categoryId: parsed.categoryId || categories[0]?.id || '',
+			assignedTo: parsed.assignedTo,
+			dueDate: parsed.dueDate,
+			recurrenceType: parsed.recurrenceType,
+			recurrenceInterval: parsed.recurrenceInterval,
+			recurrenceUnit: parsed.recurrenceUnit,
+			seasonalMonth: parsed.seasonalMonth,
+			seasonalDay: parsed.seasonalDay,
+			notes: parsed.notes || ''
+		};
+
+		// 2. Optimistisches Speichern im Store (sofort sichtbar!)
 		try {
-			const res = await fetch('/api/tasks/parse', {
-				method: 'POST',
-				headers: { 'content-type': 'application/json' },
-				body: JSON.stringify({ text: trimmed })
-			});
-
-			if (!res.ok) {
-				throw new Error('Fehler beim Analysieren');
-			}
-
-			const data = await res.json();
-			const parsed = data.task;
-
-			if (parsed && parsed.title) {
-				await saveParsedTask(parsed);
-				text = '';
-			} else {
-				throw new Error('Konnte keine Aufgabe erkennen');
-			}
-		} catch (err) {
-			// Fallback: Erstelle einfache Aufgabe mit dem Text direkt
-			try {
-				const fallbackCategory = categories[0]?.id || '';
-				const fallbackRes = await fetch('/api/tasks', {
-					method: 'POST',
-					headers: { 'content-type': 'application/json' },
-					body: JSON.stringify({
-						title: trimmed,
-						categoryId: fallbackCategory,
-						recurrenceType: 'once'
-					})
-				});
-				if (fallbackRes.ok) {
-					const resData = await fallbackRes.json();
-					if (resData.task) {
-						onTaskCreated?.(resData.task);
-						onShowToast?.(`„${resData.task.title}“ angelegt`);
-						text = '';
-					}
-				}
-			} catch {
-				onShowToast?.('Aufgabe konnte nicht angelegt werden');
-			}
+			const saved = await taskStore.saveTask(payload);
+			onTaskCreated?.(saved);
+			onShowToast?.(`„${saved.title}“ angelegt`);
+		} catch {
+			onShowToast?.('Speichern fehlgeschlagen');
 		} finally {
-			isParsing = false;
 			inputEl?.focus();
 		}
 	}
 
 	async function saveParsedTask(parsed: any) {
-		let categoryId = categories[0]?.id;
+		let categoryId = categories[0]?.id || '';
 		if (parsed.categoryHint) {
 			const hintLower = parsed.categoryHint.toLowerCase();
 			const matched = categories.find(
@@ -122,19 +104,11 @@
 			notes: parsed.notes || ''
 		};
 
-		const res = await fetch('/api/tasks', {
-			method: 'POST',
-			headers: { 'content-type': 'application/json' },
-			body: JSON.stringify(payload)
-		});
-
-		if (res.ok) {
-			const data = await res.json();
-			if (data.task) {
-				onTaskCreated?.(data.task);
-				onShowToast?.(`„${data.task.title}“ angelegt`);
-			}
-		} else {
+		try {
+			const saved = await taskStore.saveTask(payload);
+			onTaskCreated?.(saved);
+			onShowToast?.(`„${saved.title}“ angelegt`);
+		} catch {
 			onShowToast?.('Speichern fehlgeschlagen');
 		}
 	}
@@ -200,6 +174,7 @@
 		} finally {
 			isParsing = false;
 			recorder = null;
+			inputEl?.focus();
 		}
 	}
 </script>
@@ -209,7 +184,7 @@
 		<input
 			bind:this={inputEl}
 			bind:value={text}
-			placeholder={isParsing ? 'KI analysiert …' : isRecording ? 'Höre zu …' : 'Neue Aufgabe (z. B. Bad putzen) …'}
+			placeholder={isParsing ? 'Sprache wird analysiert …' : isRecording ? 'Höre zu …' : 'Neue Aufgabe (z. B. Bad putzen) …'}
 			disabled={isParsing || isRecording}
 			enterkeyhint="done"
 			autocomplete="off"

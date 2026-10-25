@@ -483,6 +483,7 @@ export function listCompletedTasks(householdId: string, limit = 50): TaskComplet
 }
 
 export interface CreateTaskInput {
+	id?: string;
 	categoryId: string;
 	title: string;
 	notes?: string;
@@ -514,7 +515,7 @@ export function createTask(householdId: string, data: CreateTaskInput): Task {
 		dueDate = calculateNextSeasonalDate(data.seasonalMonth, data.seasonalDay);
 	}
 
-	const id = randomUUID();
+	const id = (data.id && typeof data.id === 'string' && data.id.trim()) ? data.id.trim() : randomUUID();
 	const now = Date.now();
 
 	db.prepare(

@@ -466,9 +466,6 @@
 	<TaskQuickInput
 		categories={taskStore.categories}
 		members={data.members}
-		onTaskCreated={(task) => {
-			taskStore.tasks.unshift(task);
-		}}
 		onShowToast={(msg) => showToast(msg)}
 	/>
 {/if}
