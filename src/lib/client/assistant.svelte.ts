@@ -368,19 +368,11 @@ export class AssistantStore {
 				store.add(parsed);
 				await store.flush();
 			} else {
-				// Fallback to /api/ops or /api/assistant
-				const ops = parsed.map((p) => ({
-					op: 'add' as const,
-					id: generateId(),
-					name: p.name,
-					qty: p.qty,
-					category: 'Sonstiges',
-					createdAt: Date.now()
-				}));
-				await fetch('/api/ops', {
+				// Fallback direkt über /api/assistant
+				await fetch('/api/assistant', {
 					method: 'POST',
 					headers: { 'content-type': 'application/json' },
-					body: JSON.stringify({ ops })
+					body: JSON.stringify({ action: 'shopping_add', items: parsed })
 				});
 			}
 
