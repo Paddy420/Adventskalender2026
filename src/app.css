@@ -2392,3 +2392,114 @@ details summary {
 	padding-top: 0.4rem;
 	border-top: 1px solid var(--line);
 }
+
+.sugg-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.link-btn {
+	background: transparent;
+	border: none;
+	padding: 0.1rem 0.25rem;
+	color: var(--accent);
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.recipe-open-btn {
+	background: var(--accent-soft);
+	border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+	color: var(--accent);
+	font-weight: 600;
+}
+
+/* Visual Day Picker for Recipe Planning */
+.plan-day-picker-list {
+	display: grid;
+	gap: 0.4rem;
+	max-height: 48vh;
+	overflow-y: auto;
+}
+
+.plan-day-option {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.6rem;
+	width: 100%;
+	padding: 0.65rem 0.85rem;
+	border-radius: var(--radius-sm);
+	background: var(--surface-subtle);
+	border: 1px solid var(--line);
+	text-align: left;
+}
+
+.plan-day-option.free {
+	background: var(--card);
+}
+
+.plan-day-option:hover {
+	border-color: var(--accent);
+}
+
+.plan-day-left {
+	display: flex;
+	align-items: baseline;
+	gap: 0.45rem;
+	flex: none;
+}
+
+.plan-day-right {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	min-width: 0;
+}
+
+.free-badge {
+	font-size: 0.75rem;
+	font-weight: 600;
+	color: var(--accent);
+	background: var(--accent-soft);
+	padding: 0.12rem 0.5rem;
+	border-radius: 999px;
+}
+
+.occupied-text {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 170px;
+}
+
+.plan-add-plus {
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: var(--accent-soft);
+	color: var(--accent);
+	font-weight: 700;
+	display: grid;
+	place-items: center;
+	flex: none;
+}
+
+.custom-date-plan-row {
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+	padding-top: 0.35rem;
+	border-top: 1px solid var(--line);
+}
+
+.custom-date-plan-row input {
+	flex: 1;
+}
+
+.custom-date-plan-row button {
+	flex: none;
+}
+

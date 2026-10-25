@@ -20,7 +20,7 @@
 		<span class="nav-label">Einkauf</span>
 	</a>
 
-	<a href="/essensplan" class="nav-item" class:active={path.startsWith('/essensplan')}>
+	<a href="/essensplan" class="nav-item" class:active={path.startsWith('/essensplan') || path.startsWith('/rezepte')}>
 		<span class="nav-icon">
 			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 				<rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
@@ -29,16 +29,6 @@
 				<line x1="3" y1="10" x2="21" y2="10" />
 			</svg>
 		</span>
-		<span class="nav-label">Wochenplan</span>
-	</a>
-
-	<a href="/rezepte" class="nav-item" class:active={path.startsWith('/rezepte')}>
-		<span class="nav-icon">
-			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-				<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-				<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-			</svg>
-		</span>
-		<span class="nav-label">Rezepte</span>
+		<span class="nav-label">Essen</span>
 	</a>
 </nav>

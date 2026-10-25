@@ -1,6 +1,7 @@
 import type { PageServerLoad } from './$types';
 import { addDaysToStr, getMealPlan, getSuggestedRecipes, getTodayStr } from '#lib/server/mealplan.ts';
 import { listRecipes } from '#lib/server/recipes.ts';
+import { aiEnabled } from '#lib/server/ai.ts';
 
 export const load: PageServerLoad = ({ locals, url }) => {
 	const user = locals.user!;
@@ -13,7 +14,7 @@ export const load: PageServerLoad = ({ locals, url }) => {
 
 	const entries = getMealPlan(user.householdId, start, days);
 	const suggestions = getSuggestedRecipes(user.householdId, 5);
-	const allRecipes = listRecipes(user.householdId);
+	const recipes = listRecipes(user.householdId);
 
 	return {
 		user: { id: user.id, name: user.name },
@@ -22,12 +23,7 @@ export const load: PageServerLoad = ({ locals, url }) => {
 		days: 10,
 		entries,
 		suggestions,
-		recipes: allRecipes.map((r) => ({
-			id: r.id,
-			title: r.title,
-			prepTime: r.prepTimeMinutes,
-			tags: r.tags || [],
-			lastCookedAt: r.lastCookedAt
-		}))
+		recipes,
+		aiEnabled: aiEnabled()
 	};
 };
