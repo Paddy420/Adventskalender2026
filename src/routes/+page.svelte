@@ -4,8 +4,7 @@
 	import { CATEGORIES, DEFAULT_CATEGORY, isCategory, normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
-	import { Recorder, dictate, dictationSupported, recorderSupported } from '#lib/client/voice.ts';
-	import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
+import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
@@ -45,17 +44,6 @@
 
 	const dueSuggestions = $derived(store.dueSuggestions);
 
-	// Spracheingabe
-	let voiceMode = $state<'ai' | 'dictation' | null>(null);
-	let recording = $state(false);
-	let processing = $state(false);
-	let recorder: Recorder | null = null;
-	let stopDictation: (() => void) | void;
-
-	onMount(() => {
-		voiceMode = data.aiEnabled && recorderSupported() ? 'ai' : dictationSupported() ? 'dictation' : null;
-	});
-
 	const memberName = (id: string | null) =>
 		data.members.length > 1 && id && id !== data.user.id ? data.members.find((m) => m.id === id)?.name : null;
 
@@ -84,13 +72,10 @@
 		setTimeout(() => (flash = new Set()), 900);
 	}
 
-	function addEntries(entries: ParsedItem[], viaVoice = false) {
+	function addEntries(entries: ParsedItem[]) {
 		const { added, existing } = store.add(entries);
 		highlight([...added, ...existing]);
-		if (viaVoice && added.length) {
-			const names = entries.map((e) => e.name).join(', ');
-			showToast(`Hinzugefügt: ${names}`, () => store.remove(...added));
-		} else if (existing.length && !added.length) {
+		if (existing.length && !added.length) {
 			showToast('Steht schon auf der Liste');
 		}
 	}
@@ -108,64 +93,6 @@
 		addEntries([{ name }]);
 		input = '';
 		inputEl?.focus();
-	}
-
-	async function toggleVoice() {
-		if (processing) return;
-		if (voiceMode === 'dictation') {
-			if (recording) {
-				stopDictation?.();
-				return;
-			}
-			recording = true;
-			stopDictation = dictate(
-				async (text) => {
-					input = text.replace(/\s+und\s+/gi, ', ');
-					await tick();
-					inputEl?.focus();
-				},
-				(err) => {
-					recording = false;
-					if (err && err !== 'no-speech' && err !== 'aborted') showToast('Diktat nicht möglich: ' + err);
-				}
-			);
-			return;
-		}
-		if (!recording) {
-			try {
-				recorder = new Recorder();
-				await recorder.start(45_000, () => recording && toggleVoice());
-				recording = true;
-			} catch {
-				showToast('Kein Zugriff aufs Mikrofon');
-				recorder = null;
-			}
-			return;
-		}
-		recording = false;
-		processing = true;
-		try {
-			const blob = await recorder!.stop();
-			if (!navigator.onLine) throw new Error('offline');
-			const res = await fetch('/api/parse', {
-				method: 'POST',
-				headers: { 'content-type': blob.type || 'audio/webm' },
-				body: blob
-			});
-			if (!res.ok) throw new Error(String(res.status));
-			const { items } = (await res.json()) as { items: ParsedItem[] };
-			if (!items.length) showToast('Nichts Einkaufbares erkannt');
-			else addEntries(items, true);
-		} catch (e) {
-			showToast(
-				(e as Error).message === 'offline'
-					? 'Spracheingabe braucht Internet. Bitte tippen.'
-					: 'Sprache konnte nicht erkannt werden'
-			);
-		} finally {
-			processing = false;
-			recorder = null;
-		}
 	}
 
 	function finishShopping() {
@@ -378,7 +305,7 @@
 				<div class="empty-icon">🛒</div>
 				<p class="big">Alles eingekauft!</p>
 				<p class="muted small">
-					Tippe unten ein, was fehlt{voiceMode ? ', oder nutze das Mikrofon' : ''}. Mehrere Artikel einfach mit Komma trennen.
+					Tippe unten ein, was fehlt. Mehrere Artikel einfach mit Komma trennen.
 				</p>
 			</div>
 		{/if}
@@ -561,34 +488,11 @@
 			<input
 				bind:this={inputEl}
 				bind:value={input}
-				placeholder={recording ? 'Ich höre zu …' : processing ? 'Erkenne …' : 'Was fehlt? (z. B. Milch, 2 Äpfel)'}
+				placeholder="Was fehlt? (z. B. Milch, 2 Äpfel)"
 				enterkeyhint="done"
 				autocomplete="off"
 				aria-label="Artikel hinzufügen"
 			/>
-			{#if voiceMode}
-				<button
-					type="button"
-					class="composer-icon-btn mic"
-					class:recording
-					class:processing
-					onclick={toggleVoice}
-					aria-label={recording ? 'Aufnahme beenden' : 'Per Sprache hinzufügen'}
-				>
-					{#if processing}
-						⏳
-					{:else if recording}
-						⏹
-					{:else}
-						<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-							<path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
-							<path d="M19 10v2a7 7 0 0 1-14 0v-2" />
-							<line x1="12" y1="19" x2="12" y2="23" />
-							<line x1="8" y1="23" x2="16" y2="23" />
-						</svg>
-					{/if}
-				</button>
-			{/if}
 			<button type="submit" class="composer-icon-btn add" disabled={!input.trim()} aria-label="Hinzufügen">
 				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
 					<line x1="12" y1="5" x2="12" y2="19" />
