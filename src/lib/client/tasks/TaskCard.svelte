@@ -60,7 +60,7 @@
 			<span class="name" class:checked={task.isCompleted || isCompleting}>
 				{task.title}
 			</span>
-			<div class="task-badges">
+			<div class="task-meta">
 				{#if task.dueDate && dueDateFormatted}
 					<span
 						class="due-pill"
@@ -68,24 +68,26 @@
 						class:today={dueStatus === 'today'}
 						class:soon={dueStatus === 'this_week'}
 					>
-						{#if dueStatus === 'overdue'}⚠️ {/if}{dueDateFormatted}
+						{dueDateFormatted}
 					</span>
 				{/if}
 
 				{#if recurrenceFormatted}
-					<span class="sub-pill recurrence" title="Wiederholung">
-						🔄 {recurrenceFormatted}
+					<span class="meta-item">
+						<span class="meta-icon">🔄</span>
+						<span>{recurrenceFormatted}</span>
 					</span>
 				{/if}
 
 				{#if displayName}
-					<span class="sub-pill by" title={`Zugewiesen an ${displayName}`}>
-						👤 {displayName}
+					<span class="meta-item">
+						<span class="meta-icon">👤</span>
+						<span>{displayName}</span>
 					</span>
 				{/if}
 
 				{#if task.notes && task.notes.trim()}
-					<span class="sub-pill notes" title={task.notes.trim()}>
+					<span class="meta-item notes-badge" title={task.notes.trim()}>
 						📝
 					</span>
 				{/if}
@@ -189,11 +191,13 @@
 		color: var(--muted);
 	}
 
-	.task-badges {
+	.task-meta {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
-		gap: 0.3rem 0.45rem;
+		gap: 0.35rem 0.55rem;
+		font-size: 0.76rem;
+		color: var(--muted);
 	}
 
 	.due-pill {
@@ -230,28 +234,23 @@
 		color: var(--accent);
 	}
 
-	.sub-pill {
-		font-size: 0.72rem;
-		font-weight: 500;
-		padding: 0.1rem 0.45rem;
-		border-radius: 999px;
-		background: var(--surface-subtle);
+	.meta-item {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.2rem;
+		font-size: 0.74rem;
 		color: var(--muted);
 		white-space: nowrap;
-		line-height: 1.3;
 	}
 
-	.sub-pill.recurrence {
-		color: var(--text);
+	.meta-icon {
+		font-size: 0.72rem;
+		opacity: 0.8;
 	}
 
-	.sub-pill.by {
-		color: var(--accent);
-		font-weight: 600;
-	}
-
-	.sub-pill.notes {
-		padding: 0.1rem 0.35rem;
+	.notes-badge {
+		font-size: 0.72rem;
+		cursor: help;
 	}
 
 	.more {

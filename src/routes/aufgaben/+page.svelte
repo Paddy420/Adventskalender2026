@@ -253,12 +253,6 @@
 	<header class="topbar">
 		<div class="title-group">
 			<h1>{activeView === 'tasks' ? 'Aufgaben' : 'Bereiche'}</h1>
-			{#if counts.due > 0}
-				<span class="sync-pill off" title="{counts.due} fällig">
-					<span class="sync-dot"></span>
-					{counts.due} fällig
-				</span>
-			{/if}
 		</div>
 
 		<div class="header-actions">
@@ -364,15 +358,6 @@
 								<span>{item.category.name}</span>
 								<span class="group-count">{item.tasks.length}</span>
 							</h2>
-							<button
-								type="button"
-								class="group-add-btn"
-								onclick={() => openNewTaskModal(item.category.id)}
-								title="Aufgabe in „{item.category.name}“ hinzufügen"
-								aria-label="Aufgabe hinzufügen"
-							>
-								+
-							</button>
 						</div>
 
 						<ul class="task-items-list">
@@ -564,28 +549,7 @@
 		color: var(--muted);
 	}
 
-	.group-add-btn {
-		width: 26px;
-		height: 26px;
-		border-radius: 50%;
-		border: 1px solid var(--line);
-		background: var(--card);
-		color: var(--muted);
-		display: grid;
-		place-items: center;
-		padding: 0;
-		cursor: pointer;
-		font-size: 1.05rem;
-		line-height: 1;
-		transition: all 0.15s ease;
-		box-shadow: var(--shadow-sm);
-	}
 
-	.group-add-btn:hover {
-		color: var(--accent);
-		border-color: var(--accent);
-		background: var(--accent-soft);
-	}
 
 	.task-items-list {
 		list-style: none;

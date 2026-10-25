@@ -90,9 +90,9 @@
 	.assistant-fab {
 		position: fixed;
 		right: 1rem;
-		bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 0.85rem);
-		width: 52px;
-		height: 52px;
+		bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 4.2rem);
+		width: 48px;
+		height: 48px;
 		border-radius: 50%;
 		border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
 		background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 80%, #000));

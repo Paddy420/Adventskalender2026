@@ -209,7 +209,7 @@
 		<input
 			bind:this={inputEl}
 			bind:value={text}
-			placeholder={isParsing ? 'KI analysiert …' : isRecording ? 'Höre zu …' : 'Was ist zu tun? (z. B. Küche wischen morgen)'}
+			placeholder={isParsing ? 'KI analysiert …' : isRecording ? 'Höre zu …' : 'Neue Aufgabe (z. B. Bad putzen) …'}
 			disabled={isParsing || isRecording}
 			enterkeyhint="done"
 			autocomplete="off"
