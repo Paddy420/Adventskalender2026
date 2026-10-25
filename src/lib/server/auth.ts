@@ -1,6 +1,6 @@
 import { randomBytes, randomUUID, scryptSync, timingSafeEqual } from 'node:crypto';
 import type { Cookies } from '@sveltejs/kit';
-import { db } from './db';
+import { db } from './db.ts';
 
 export const SESSION_COOKIE = 'hp_session';
 const SESSION_DAYS = 365;

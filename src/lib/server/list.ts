@@ -1,6 +1,6 @@
-import { db } from './db';
-import { publish } from './events';
-import { categorize, aiEnabled } from './ai';
+import { db } from './db.ts';
+import { publish } from './events.ts';
+import { categorize, aiEnabled } from './ai.ts';
 import { DEFAULT_CATEGORY, guessCategory, isCategory, normalizeName } from '#lib/categories.ts';
 import type { ListItem, ListState, Op, Product } from '#lib/types.ts';
 
