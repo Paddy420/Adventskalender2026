@@ -89,4 +89,4 @@
 	</form>
 </main>
 
-<AppTabs dueCount={store.dueSuggestions.length} />
+<AppTabs dueCount={store.dueSuggestions.length} tasksDueCount={data.tasksDueCount} />

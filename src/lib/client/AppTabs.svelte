@@ -1,7 +1,14 @@
 <script lang="ts">
 	import { page } from '$app/state';
 
-	let { dueCount = 0 }: { dueCount?: number } = $props();
+	let {
+		dueCount = 0,
+		tasksDueCount = 0
+	}: {
+		dueCount?: number;
+		tasksDueCount?: number;
+	} = $props();
+
 	const path = $derived(page.url.pathname);
 </script>
 
@@ -29,5 +36,18 @@
 			</svg>
 		</span>
 		<span class="nav-label">Essen</span>
+	</a>
+
+	<a href="/aufgaben" class="nav-item" class:active={path.startsWith('/aufgaben')}>
+		<span class="nav-icon">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M9 11l3 3L22 4" />
+				<path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+			</svg>
+			{#if tasksDueCount > 0}
+				<span class="nav-badge">{tasksDueCount}</span>
+			{/if}
+		</span>
+		<span class="nav-label">Aufgaben</span>
 	</a>
 </nav>

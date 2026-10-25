@@ -201,3 +201,160 @@ export async function extractRecipe(
 		sourceUrl
 	};
 }
+
+// ----------------- Aufgaben-Parsing -----------------
+
+export interface ParsedTaskResult {
+	title: string;
+	categoryHint: string;
+	dueDate: string | null;
+	assignedToName: string | null;
+	recurrence: {
+		type: 'once' | 'sliding' | 'fixed' | 'seasonal';
+		interval?: number | null;
+		unit?: 'days' | 'weeks' | 'months' | 'years' | null;
+		month?: number | null;
+		day?: number | null;
+	};
+	notes: string;
+}
+
+const taskSchema = {
+	type: 'object',
+	properties: {
+		task: {
+			type: 'object',
+			properties: {
+				title: { type: 'string', description: 'Prägnanter Titel der Aufgabe ohne Zeitangaben oder Füllwörter' },
+				categoryHint: { type: 'string', description: 'Passende Kategorie wie Haus & Haushalt, Garten, Auto, Finanzen & Papierkram, Allgemein' },
+				dueDate: { type: 'string', description: 'Fälligkeitsdatum im Format YYYY-MM-DD berechnet anhand des heutigen Datums, oder null' },
+				assignedToName: { type: 'string', description: 'Name der zugewiesenen Person oder null' },
+				recurrence: {
+					type: 'object',
+					properties: {
+						type: { type: 'string', enum: ['once', 'sliding', 'fixed', 'seasonal'] },
+						interval: { type: 'integer', description: 'Intervall z.B. 1, 2 oder null' },
+						unit: { type: 'string', enum: ['days', 'weeks', 'months', 'years'], description: 'Zeiteinheit oder null' },
+						month: { type: 'integer', description: 'Bei seasonal: 1-12 oder null' },
+						day: { type: 'integer', description: 'Bei seasonal: 1-31 oder null' }
+					},
+					required: ['type']
+				},
+				notes: { type: 'string', description: 'Zusätzliche Notizen/Details oder leerer String' }
+			},
+			required: ['title', 'categoryHint', 'recurrence', 'notes']
+		}
+	},
+	required: ['task']
+};
+
+function buildTaskParsePrompt(referenceDateStr?: string): string {
+	const now = new Date();
+	const today = referenceDateStr || new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(now);
+	const [y, m, d] = today.split('-').map(Number);
+	const dObj = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+	const weekday = new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', weekday: 'long' }).format(dObj);
+
+	return `Du hilfst bei der Erfassung von Haushaltsaufgaben.
+Analysiere die Eingabe (Text oder gesprochene Sprache) und extrahiere eine strukturierte Aufgabe.
+
+Heute ist: ${weekday}, der ${today} (Zeitzone Europe/Berlin).
+
+Regeln:
+- title: Ein kurzer, prägnanter Aufgabentitel im Infinitiv oder üblicher Form (z. B. "Rasen mähen", "Auto waschen", "Steuererklärung fertigstellen", "Müll rausbringen"). Entferne Datumsangaben oder Füllwörter aus dem Titel.
+- categoryHint: Ordne die Aufgabe einer passenden Kategorie zu (z. B. 'Haus & Haushalt', 'Garten', 'Auto', 'Finanzen & Papierkram', 'Allgemein').
+- dueDate: Berechne das Fälligkeitsdatum im Format YYYY-MM-DD exakt relativ zum heutigen Datum (${today}). Beispiele:
+  - "heute" -> ${today}
+  - "morgen" -> 1 Tag später
+  - "übermorgen" -> 2 Tage später
+  - "nächsten Montag" / "am Freitag" -> das exakte Zieldatum
+  - Wenn kein Datum genannt oder impliziert ist: null.
+- assignedToName: Name der Person, der die Aufgabe zugewiesen werden soll (z. B. "Patrick", "Anna"), oder null.
+- recurrence:
+  - Wenn die Aufgabe sich wiederholen soll (z. B. "jede Woche", "alle 2 Monate", "jährlich im Oktober", "jeden Montag"):
+    - type: 'once' (Standard / einmalig), 'sliding' (gleitend nach Erledigung), 'fixed' (fixer Intervall, z. B. jeden Montag), 'seasonal' (saisonal/jährlich z. B. im Oktober).
+    - interval: Intervall-Zahl (z. B. 1 oder 2)
+    - unit: 'days' | 'weeks' | 'months' | 'years'
+    - month: 1-12 (bei seasonal)
+    - day: 1-31 (bei seasonal)
+  - Wenn keine Wiederholung genannt ist: { type: 'once' }.
+- notes: Zusätzliche Details, Notizen oder Beschreibungen, sonst leerer String.`;
+}
+
+function cleanTask(rawTask: any): ParsedTaskResult {
+	const raw = rawTask || {};
+	const title = typeof raw.title === 'string' && raw.title.trim() ? raw.title.trim().slice(0, 200) : 'Aufgabe';
+	const categoryHint = typeof raw.categoryHint === 'string' && raw.categoryHint.trim()
+		? raw.categoryHint.trim().slice(0, 100)
+		: 'Haus & Haushalt';
+
+	let dueDate: string | null = null;
+	if (typeof raw.dueDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.dueDate.trim())) {
+		dueDate = raw.dueDate.trim();
+	}
+
+	let assignedToName: string | null = null;
+	if (typeof raw.assignedToName === 'string' && raw.assignedToName.trim() && raw.assignedToName.trim().toLowerCase() !== 'null') {
+		assignedToName = raw.assignedToName.trim().slice(0, 100);
+	}
+
+	const rec = raw.recurrence || {};
+	const validRecTypes = ['once', 'sliding', 'fixed', 'seasonal'];
+	const recType = validRecTypes.includes(rec.type) ? (rec.type as ParsedTaskResult['recurrence']['type']) : 'once';
+	const validUnits = ['days', 'weeks', 'months', 'years'];
+	const recUnit = validUnits.includes(rec.unit) ? (rec.unit as ParsedTaskResult['recurrence']['unit']) : null;
+	const interval = Number.isInteger(rec.interval) && rec.interval > 0 ? rec.interval : null;
+	const month = Number.isInteger(rec.month) && rec.month >= 1 && rec.month <= 12 ? rec.month : null;
+	const day = Number.isInteger(rec.day) && rec.day >= 1 && rec.day <= 31 ? rec.day : null;
+
+	const notes = typeof raw.notes === 'string' ? raw.notes.trim().slice(0, 2000) : '';
+
+	return {
+		title,
+		categoryHint,
+		dueDate,
+		assignedToName,
+		recurrence: {
+			type: recType,
+			interval,
+			unit: recUnit,
+			month,
+			day
+		},
+		notes
+	};
+}
+
+export async function extractTask(
+	parts: ({ text: string } | { inlineData: { mimeType: string; data: string } })[],
+	referenceDateStr?: string
+): Promise<ParsedTaskResult> {
+	if (!client) throw new Error('KI ist nicht konfiguriert');
+	const prompt = buildTaskParsePrompt(referenceDateStr);
+
+	const res = await client.models.generateContent({
+		model: MODEL,
+		contents: [
+			{
+				role: 'user',
+				parts: [{ text: prompt }, ...parts]
+			}
+		],
+		config: {
+			responseMimeType: 'application/json',
+			responseJsonSchema: taskSchema,
+			temperature: 0.1
+		}
+	});
+
+	const parsed = JSON.parse(res.text ?? '{}');
+	return cleanTask(parsed.task);
+}
+
+export function parseTaskFromText(text: string, referenceDateStr?: string): Promise<ParsedTaskResult> {
+	return extractTask([{ text: `Eingabe: ${text}` }], referenceDateStr);
+}
+
+export function parseTaskFromAudio(audio: Buffer, mimeType: string, referenceDateStr?: string): Promise<ParsedTaskResult> {
+	return extractTask([{ inlineData: { mimeType, data: audio.toString('base64') } }], referenceDateStr);
+}

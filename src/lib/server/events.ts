@@ -3,6 +3,13 @@ type Listener = (event: string, data: unknown) => void;
 
 const listeners = new Map<string, Set<Listener>>();
 
+export type AppEvent =
+	| { type: 'tasks:updated' }
+	| { type: 'changed' }
+	| { type: 'list' }
+	| { type: 'mealplan' }
+	| { type: string; [key: string]: unknown };
+
 export function subscribe(householdId: string, fn: Listener): () => void {
 	let set = listeners.get(householdId);
 	if (!set) listeners.set(householdId, (set = new Set()));
@@ -20,5 +27,12 @@ export function publish(householdId: string, event: string, data: unknown = {}) 
 		} catch {
 			/* ignore broken listeners */
 		}
+	}
+}
+
+export function broadcastEvent(householdId: string, event: AppEvent) {
+	publish(householdId, event.type, event);
+	if (event.type !== 'changed') {
+		publish(householdId, 'changed', event);
 	}
 }

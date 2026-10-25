@@ -5,6 +5,10 @@ import {
 	processAssistantInput,
 	executeShoppingAddDirect,
 	executeRecipeSaveDirect,
+	executeTaskCreateDirect,
+	executeTaskCompleteDirect,
+	executeTaskDeleteDirect,
+	executeTaskListDirect,
 	undoLastAction
 } from '#lib/server/assistant-actions.ts';
 
@@ -40,6 +44,29 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			if (body.action === 'recipe_save' && body.recipe) {
 				const saveRes = executeRecipeSaveDirect(user.householdId, user.id, body.recipe);
 				return json(saveRes);
+			}
+
+			if ((body.action === 'task_create' || body.action === 'create_task') && (Array.isArray(body.tasks) || body.task)) {
+				const tasks = Array.isArray(body.tasks) ? body.tasks : [body.task];
+				const taskRes = executeTaskCreateDirect(user.householdId, user.id, tasks);
+				return json(taskRes);
+			}
+
+			if ((body.action === 'task_complete' || body.action === 'complete_task') && (Array.isArray(body.tasks) || body.task || body.id)) {
+				const tasks = Array.isArray(body.tasks) ? body.tasks : [body.task || { id: body.id, title: body.title }];
+				const completeRes = executeTaskCompleteDirect(user.householdId, user.id, tasks);
+				return json(completeRes);
+			}
+
+			if ((body.action === 'task_delete' || body.action === 'delete_task') && (Array.isArray(body.tasks) || body.task || body.id)) {
+				const tasks = Array.isArray(body.tasks) ? body.tasks : [body.task || { id: body.id, title: body.title }];
+				const delRes = executeTaskDeleteDirect(user.householdId, user.id, tasks);
+				return json(delRes);
+			}
+
+			if (body.action === 'task_list' || body.action === 'list_tasks') {
+				const tasks = executeTaskListDirect(user.householdId, body.options);
+				return json({ ok: true, tasks });
 			}
 
 			// KI-Nachricht verarbeiten

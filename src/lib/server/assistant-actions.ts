@@ -81,6 +81,38 @@ export interface AssistantIngredientsChecklistInput {
 	}>;
 }
 
+export interface AssistantTaskCreateInput {
+	title: string;
+	categoryId?: string;
+	categoryName?: string;
+	dueDate?: string | null;
+	assignedTo?: string | null;
+	assignedToName?: string | null;
+	recurrence?: {
+		type: 'once' | 'sliding' | 'fixed' | 'seasonal';
+		interval?: number | null;
+		unit?: 'days' | 'weeks' | 'months' | 'years' | null;
+		month?: number | null;
+		day?: number | null;
+	};
+	notes?: string;
+}
+
+export interface AssistantTaskCompleteInput {
+	id?: string;
+	title?: string;
+}
+
+export interface AssistantTaskDeleteInput {
+	id?: string;
+	title?: string;
+}
+
+export interface AssistantTaskListInput {
+	category?: string;
+	dueStatus?: string;
+}
+
 export interface AssistantAiResult {
 	reply: string;
 	mealplanReschedule?: AssistantMealPlanAction;
@@ -88,6 +120,14 @@ export interface AssistantAiResult {
 	shoppingToggle?: AssistantShoppingToggle[];
 	recipeDraft?: AssistantRecipeDraftInput;
 	ingredientsChecklist?: AssistantIngredientsChecklistInput;
+	taskCreate?: AssistantTaskCreateInput[];
+	taskComplete?: AssistantTaskCompleteInput[];
+	taskDelete?: AssistantTaskDeleteInput[];
+	taskList?: AssistantTaskListInput;
+	create_task?: AssistantTaskCreateInput[];
+	complete_task?: AssistantTaskCompleteInput[];
+	delete_task?: AssistantTaskDeleteInput[];
+	list_tasks?: AssistantTaskListInput;
 }
 
 interface MealPlanDbRow {
@@ -123,6 +163,21 @@ export interface UndoSnapshotData {
 	};
 	recipes?: {
 		insertedIds: string[];
+	};
+	tasks?: {
+		insertedIds?: string[];
+		completedTasks?: Array<{
+			taskId: string;
+			completionId?: string;
+			previousDueDate: string | null;
+			previousCompleted: number;
+			previousCompletedAt: number | null;
+			previousCompletedBy: string | null;
+		}>;
+		deletedTasks?: Array<{
+			taskId: string;
+			previousDeleted: number;
+		}>;
 	};
 }
 
@@ -251,12 +306,216 @@ export const ASSISTANT_RESPONSE_SCHEMA = {
 				}
 			},
 			required: ['recipeTitle', 'items']
+		},
+		taskCreate: {
+			type: 'array',
+			description: 'Neue Haushaltsaufgaben erstellen (create_task).',
+			items: {
+				type: 'object',
+				properties: {
+					title: { type: 'string', description: 'Titel der Aufgabe ohne Zeitangaben' },
+					categoryName: { type: 'string', description: 'Name der Kategorie z. B. Haus & Haushalt, Garten, Auto, Finanzen & Papierkram, Allgemein' },
+					categoryId: { type: 'string', description: 'Kategorie-ID falls bekannt' },
+					dueDate: { type: 'string', description: 'Fälligkeitsdatum im Format YYYY-MM-DD oder null' },
+					assignedToName: { type: 'string', description: 'Name des zugewiesenen Haushaltsmitglieds oder null' },
+					assignedTo: { type: 'string', description: 'User-ID des zugewiesenen Haushaltsmitglieds oder null' },
+					recurrence: {
+						type: 'object',
+						properties: {
+							type: { type: 'string', enum: ['once', 'sliding', 'fixed', 'seasonal'] },
+							interval: { type: 'integer' },
+							unit: { type: 'string', enum: ['days', 'weeks', 'months', 'years'] },
+							month: { type: 'integer' },
+							day: { type: 'integer' }
+						},
+						required: ['type']
+					},
+					notes: { type: 'string', description: 'Optionale Notizen' }
+				},
+				required: ['title']
+			}
+		},
+		taskComplete: {
+			type: 'array',
+			description: 'Aufgaben als erledigt markieren (complete_task).',
+			items: {
+				type: 'object',
+				properties: {
+					id: { type: 'string', description: 'ID der Aufgabe aus dem Kontext' },
+					title: { type: 'string', description: 'Titel der Aufgabe' }
+				}
+			}
+		},
+		taskDelete: {
+			type: 'array',
+			description: 'Aufgaben löschen (delete_task).',
+			items: {
+				type: 'object',
+				properties: {
+					id: { type: 'string', description: 'ID der Aufgabe aus dem Kontext' },
+					title: { type: 'string', description: 'Titel der Aufgabe' }
+				}
+			}
 		}
 	},
 	required: ['reply']
 };
 
 // ----------------- Hilfsfunktionen -----------------
+
+export function getOrCreateCategory(householdId: string, categoryNameOrId?: string): string {
+	if (categoryNameOrId && categoryNameOrId.trim()) {
+		const trimmed = categoryNameOrId.trim();
+		const byId = db.prepare('SELECT id FROM task_categories WHERE household_id = ? AND id = ?').get(householdId, trimmed) as { id: string } | undefined;
+		if (byId) return byId.id;
+
+		const byName = db.prepare('SELECT id FROM task_categories WHERE household_id = ? AND LOWER(name) = LOWER(?)').get(householdId, trimmed) as { id: string } | undefined;
+		if (byName) return byName.id;
+	}
+
+	const firstCat = db.prepare('SELECT id FROM task_categories WHERE household_id = ? ORDER BY sort_order ASC, created_at ASC LIMIT 1').get(householdId) as { id: string } | undefined;
+	if (firstCat && (!categoryNameOrId || !categoryNameOrId.trim())) {
+		return firstCat.id;
+	}
+
+	const catName = categoryNameOrId?.trim() || 'Allgemein';
+	const catId = randomUUID();
+	const count = (db.prepare('SELECT COUNT(*) as c FROM task_categories WHERE household_id = ?').get(householdId) as { c: number })?.c || 0;
+	db.prepare(`
+		INSERT INTO task_categories (id, household_id, name, icon, sort_order, created_at)
+		VALUES (?, ?, ?, 'check-square', ?, ?)
+	`).run(catId, householdId, catName, count, Date.now());
+	return catId;
+}
+
+export function resolveUserId(householdId: string, assignedToOrName?: string | null): string | null {
+	if (!assignedToOrName || !assignedToOrName.trim()) return null;
+	const trimmed = assignedToOrName.trim();
+	const byId = db.prepare('SELECT id FROM users WHERE household_id = ? AND id = ?').get(householdId, trimmed) as { id: string } | undefined;
+	if (byId) return byId.id;
+
+	const byName = db.prepare(
+		'SELECT id FROM users WHERE household_id = ? AND (LOWER(name) = LOWER(?) OR LOWER(username) = LOWER(?))'
+	).get(householdId, trimmed, trimmed) as { id: string } | undefined;
+	if (byName) return byName.id;
+
+	return null;
+}
+
+export function calculateNextDueDate(
+	recurrenceType: 'once' | 'sliding' | 'fixed' | 'seasonal' | string,
+	interval: number | null,
+	unit: 'days' | 'weeks' | 'months' | 'years' | string | null,
+	seasonalMonth: number | null,
+	seasonalDay: number | null,
+	baseDateStr?: string | null
+): string | null {
+	if (recurrenceType === 'once') return null;
+
+	const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
+
+	if (recurrenceType === 'seasonal') {
+		const month = seasonalMonth ? Math.min(12, Math.max(1, seasonalMonth)) : 1;
+		const day = seasonalDay ? Math.min(31, Math.max(1, seasonalDay)) : 1;
+		const currentYear = parseInt(today.slice(0, 4), 10);
+		const targetThisYear = `${currentYear}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+		if (targetThisYear > today) {
+			return targetThisYear;
+		}
+		return `${currentYear + 1}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+	}
+
+	const n = Math.max(1, interval || 1);
+	const startStr = (recurrenceType === 'fixed' && baseDateStr) ? baseDateStr : today;
+	const [y, m, d] = startStr.split('-').map(Number);
+	const date = new Date(Date.UTC(y, m - 1, d));
+
+	if (unit === 'days') {
+		date.setUTCDate(date.getUTCDate() + n);
+	} else if (unit === 'weeks') {
+		date.setUTCDate(date.getUTCDate() + n * 7);
+	} else if (unit === 'months') {
+		date.setUTCMonth(date.getUTCMonth() + n);
+	} else if (unit === 'years') {
+		date.setUTCFullYear(date.getUTCFullYear() + n);
+	} else {
+		date.setUTCDate(date.getUTCDate() + n * 7);
+	}
+
+	const nextStr = date.toISOString().slice(0, 10);
+	if (recurrenceType === 'fixed' && nextStr <= today) {
+		return calculateNextDueDate(recurrenceType, interval, unit, seasonalMonth, seasonalDay, nextStr);
+	}
+	return nextStr;
+}
+
+export function executeTaskList(
+	householdId: string,
+	options?: { category?: string; dueStatus?: string }
+): Array<{
+	id: string;
+	title: string;
+	categoryName: string;
+	dueDate: string | null;
+	dueStatus: string;
+	assignedUserName: string | null;
+	notes: string;
+}> {
+	const todayStr = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
+	const endOfWeekStr = addDaysToStr(todayStr, 7);
+
+	let query = `
+		SELECT 
+			t.id, t.title, t.notes, t.due_date, t.recurrence_type, t.recurrence_interval, t.recurrence_unit,
+			c.name AS category_name,
+			u.name AS assigned_user_name
+		FROM tasks t
+		LEFT JOIN task_categories c ON c.id = t.category_id
+		LEFT JOIN users u ON u.id = t.assigned_to
+		WHERE t.household_id = ? AND t.deleted = 0 AND t.is_completed = 0
+	`;
+	const params: any[] = [householdId];
+
+	if (options?.category) {
+		query += ' AND (LOWER(c.name) = LOWER(?) OR c.id = ?)';
+		params.push(options.category.trim(), options.category.trim());
+	}
+
+	query += `
+		ORDER BY 
+			CASE WHEN t.due_date IS NULL THEN 1 ELSE 0 END,
+			t.due_date ASC,
+			t.created_at ASC
+	`;
+
+	const rows = db.prepare(query).all(...params) as any[];
+
+	const tasks = rows.map((r) => {
+		let dueStatus = 'none';
+		if (r.due_date) {
+			if (r.due_date < todayStr) dueStatus = 'overdue';
+			else if (r.due_date === todayStr) dueStatus = 'today';
+			else if (r.due_date <= endOfWeekStr) dueStatus = 'this_week';
+			else dueStatus = 'later';
+		}
+		return {
+			id: r.id,
+			title: r.title,
+			categoryName: r.category_name || 'Allgemein',
+			dueDate: r.due_date,
+			dueStatus,
+			assignedUserName: r.assigned_user_name,
+			notes: r.notes || ''
+		};
+	});
+
+	if (options?.dueStatus) {
+		const targetStatus = options.dueStatus.toLowerCase();
+		return tasks.filter((t) => t.dueStatus === targetStatus);
+	}
+
+	return tasks;
+}
 
 function getGermanWeekdayShort(dateStr: string): string {
 	try {
@@ -301,6 +560,9 @@ export function executeAssistantPlan(
 	let mealplanUpdatedCount = 0;
 	let shoppingAddedCount = 0;
 	let shoppingToggledCount = 0;
+	let tasksCreatedCount = 0;
+	let tasksCompletedCount = 0;
+	let tasksDeletedCount = 0;
 
 	db.exec('BEGIN');
 	try {
@@ -566,7 +828,218 @@ export function executeAssistantPlan(
 			}
 		}
 
-		// 4. Undo-Snapshot in DB persistieren falls Modifikationen stattfanden
+		// 4. Aufgaben-Aktionen (create_task, complete_task, delete_task, list_tasks)
+		const tasksToCreate = (aiResult.taskCreate || aiResult.create_task || []) as AssistantTaskCreateInput[];
+		const tasksToComplete = (aiResult.taskComplete || aiResult.complete_task || []) as AssistantTaskCompleteInput[];
+		const tasksToDelete = (aiResult.taskDelete || aiResult.delete_task || []) as AssistantTaskDeleteInput[];
+
+		// A) Aufgaben erstellen
+		if (tasksToCreate.length > 0) {
+			const createdItems: Array<{ id: string; title: string; categoryId: string; dueDate: string | null }> = [];
+			const insertedIds: string[] = [];
+
+			const insertTaskStmt = db.prepare(`
+				INSERT INTO tasks (
+					id, household_id, category_id, title, notes, assigned_to, due_date,
+					recurrence_type, recurrence_interval, recurrence_unit, seasonal_month, seasonal_day,
+					is_completed, completed_at, completed_by, deleted, created_by, created_at, updated_at
+				) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, NULL, NULL, 0, ?, ?, ?)
+			`);
+
+			for (const t of tasksToCreate) {
+				const title = (t.title || '').trim().slice(0, 200);
+				if (!title) continue;
+
+				const categoryId = getOrCreateCategory(householdId, t.categoryId || t.categoryName);
+				const assignedTo = resolveUserId(householdId, t.assignedTo || t.assignedToName);
+				const dueDate = t.dueDate && /^\d{4}-\d{2}-\d{2}$/.test(t.dueDate.trim()) ? t.dueDate.trim() : null;
+				const rec = t.recurrence || { type: 'once' };
+				const recType = ['once', 'sliding', 'fixed', 'seasonal'].includes(rec.type) ? rec.type : 'once';
+				const recInterval = rec.interval && rec.interval > 0 ? rec.interval : null;
+				const recUnit = rec.unit && ['days', 'weeks', 'months', 'years'].includes(rec.unit) ? rec.unit : null;
+				const seasonalMonth = rec.month && rec.month >= 1 && rec.month <= 12 ? rec.month : null;
+				const seasonalDay = rec.day && rec.day >= 1 && rec.day <= 31 ? rec.day : null;
+				const notes = (t.notes || '').trim().slice(0, 2000);
+
+				const taskId = randomUUID();
+				insertTaskStmt.run(
+					taskId,
+					householdId,
+					categoryId,
+					title,
+					notes,
+					assignedTo,
+					dueDate,
+					recType,
+					recInterval,
+					recUnit,
+					seasonalMonth,
+					seasonalDay,
+					userId,
+					now,
+					now
+				);
+
+				insertedIds.push(taskId);
+				createdItems.push({ id: taskId, title, categoryId, dueDate });
+			}
+
+			if (createdItems.length > 0) {
+				hasDbModifications = true;
+				tasksCreatedCount = createdItems.length;
+				undoSnapshot.tasks = undoSnapshot.tasks || {};
+				undoSnapshot.tasks.insertedIds = undoSnapshot.tasks.insertedIds || [];
+				undoSnapshot.tasks.insertedIds.push(...insertedIds);
+
+				executedActions.push({
+					type: 'create_task',
+					description: `${createdItems.length} Aufgabe${createdItems.length === 1 ? '' : 'n'} erstellt`,
+					details: createdItems
+				});
+				summaryParts.push(`${createdItems.length} Aufgabe${createdItems.length === 1 ? '' : 'n'} erstellt`);
+			}
+		}
+
+		// B) Aufgaben als erledigt markieren
+		if (tasksToComplete.length > 0) {
+			const completedItems: Array<{ id: string; title: string }> = [];
+			const completedUndoList: NonNullable<NonNullable<UndoSnapshotData['tasks']>['completedTasks']> = [];
+
+			const findById = db.prepare(
+				'SELECT * FROM tasks WHERE household_id = ? AND id = ? AND deleted = 0 AND is_completed = 0'
+			);
+			const findByTitle = db.prepare(
+				'SELECT * FROM tasks WHERE household_id = ? AND LOWER(title) LIKE LOWER(?) AND deleted = 0 AND is_completed = 0 LIMIT 1'
+			);
+			const insertCompStmt = db.prepare(`
+				INSERT INTO task_completions (id, task_id, household_id, completed_by, completed_at, due_date_at_completion, notes)
+				VALUES (?, ?, ?, ?, ?, ?, '')
+			`);
+			const markOnceStmt = db.prepare(
+				'UPDATE tasks SET is_completed = 1, completed_at = ?, completed_by = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+			);
+			const advanceRecStmt = db.prepare(
+				'UPDATE tasks SET due_date = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+			);
+
+			for (const t of tasksToComplete) {
+				let row: any = undefined;
+				if (t.id) {
+					row = findById.get(householdId, t.id);
+				}
+				if (!row && t.title) {
+					row = findByTitle.get(householdId, `%${t.title.trim()}%`);
+				}
+
+				if (row) {
+					const compId = randomUUID();
+					insertCompStmt.run(compId, row.id, householdId, userId, now, row.due_date);
+
+					completedUndoList.push({
+						taskId: row.id,
+						completionId: compId,
+						previousDueDate: row.due_date,
+						previousCompleted: row.is_completed,
+						previousCompletedAt: row.completed_at,
+						previousCompletedBy: row.completed_by
+					});
+
+					if (row.recurrence_type === 'once') {
+						markOnceStmt.run(now, userId, now, row.id, householdId);
+					} else {
+						const nextDue = calculateNextDueDate(
+							row.recurrence_type,
+							row.recurrence_interval,
+							row.recurrence_unit,
+							row.seasonal_month,
+							row.seasonal_day,
+							row.due_date
+						);
+						advanceRecStmt.run(nextDue, now, row.id, householdId);
+					}
+
+					completedItems.push({ id: row.id, title: row.title });
+				}
+			}
+
+			if (completedItems.length > 0) {
+				hasDbModifications = true;
+				tasksCompletedCount = completedItems.length;
+				undoSnapshot.tasks = undoSnapshot.tasks || {};
+				undoSnapshot.tasks.completedTasks = undoSnapshot.tasks.completedTasks || [];
+				undoSnapshot.tasks.completedTasks.push(...completedUndoList);
+
+				executedActions.push({
+					type: 'complete_task',
+					description: `${completedItems.length} Aufgabe${completedItems.length === 1 ? '' : 'n'} erledigt`,
+					details: completedItems
+				});
+				summaryParts.push(`${completedItems.length} Aufgabe${completedItems.length === 1 ? '' : 'n'} erledigt`);
+			}
+		}
+
+		// C) Aufgaben löschen
+		if (tasksToDelete.length > 0) {
+			const deletedItems: Array<{ id: string; title: string }> = [];
+			const deletedUndoList: NonNullable<NonNullable<UndoSnapshotData['tasks']>['deletedTasks']> = [];
+
+			const findById = db.prepare(
+				'SELECT * FROM tasks WHERE household_id = ? AND id = ? AND deleted = 0'
+			);
+			const findByTitle = db.prepare(
+				'SELECT * FROM tasks WHERE household_id = ? AND LOWER(title) LIKE LOWER(?) AND deleted = 0 LIMIT 1'
+			);
+			const softDeleteStmt = db.prepare(
+				'UPDATE tasks SET deleted = 1, updated_at = ? WHERE id = ? AND household_id = ?'
+			);
+
+			for (const t of tasksToDelete) {
+				let row: any = undefined;
+				if (t.id) {
+					row = findById.get(householdId, t.id);
+				}
+				if (!row && t.title) {
+					row = findByTitle.get(householdId, `%${t.title.trim()}%`);
+				}
+
+				if (row) {
+					deletedUndoList.push({
+						taskId: row.id,
+						previousDeleted: row.deleted
+					});
+					softDeleteStmt.run(now, row.id, householdId);
+					deletedItems.push({ id: row.id, title: row.title });
+				}
+			}
+
+			if (deletedItems.length > 0) {
+				hasDbModifications = true;
+				tasksDeletedCount = deletedItems.length;
+				undoSnapshot.tasks = undoSnapshot.tasks || {};
+				undoSnapshot.tasks.deletedTasks = undoSnapshot.tasks.deletedTasks || [];
+				undoSnapshot.tasks.deletedTasks.push(...deletedUndoList);
+
+				executedActions.push({
+					type: 'delete_task',
+					description: `${deletedItems.length} Aufgabe${deletedItems.length === 1 ? '' : 'n'} gelöscht`,
+					details: deletedItems
+				});
+				summaryParts.push(`${deletedItems.length} Aufgabe${deletedItems.length === 1 ? '' : 'n'} gelöscht`);
+			}
+		}
+
+		// D) Aufgaben auflisten (list_tasks) falls explizit aufgerufen
+		const listOptions = aiResult.taskList || aiResult.list_tasks;
+		if (listOptions) {
+			const listed = executeTaskList(householdId, listOptions);
+			executedActions.push({
+				type: 'list_tasks',
+				description: `${listed.length} Aufgabe${listed.length === 1 ? '' : 'n'} gefunden`,
+				details: listed
+			});
+		}
+
+		// 5. Undo-Snapshot in DB persistieren falls Modifikationen stattfanden
 		if (hasDbModifications) {
 			const summary = summaryParts.join(', ') || 'Assistent-Aktion ausgeführt';
 			db.prepare(
@@ -581,7 +1054,7 @@ export function executeAssistantPlan(
 		throw e;
 	}
 
-	// 5. SSE-Events publishen
+	// 6. SSE-Events publishen
 	if (mealplanUpdatedCount > 0 || aiResult.mealplanReschedule?.shift) {
 		publish(householdId, 'changed');
 		publish(householdId, 'mealplan');
@@ -590,8 +1063,12 @@ export function executeAssistantPlan(
 		publish(householdId, 'changed');
 		publish(householdId, 'list');
 	}
+	if (tasksCreatedCount > 0 || tasksCompletedCount > 0 || tasksDeletedCount > 0) {
+		publish(householdId, 'changed');
+		publish(householdId, 'tasks');
+	}
 
-	// 6. Karten zusammenstellen
+	// 7. Karten zusammenstellen
 	// A) Zutaten-Checkliste
 	if (aiResult.ingredientsChecklist && aiResult.ingredientsChecklist.items?.length) {
 		const items: IngredientItem[] = aiResult.ingredientsChecklist.items
@@ -682,6 +1159,7 @@ export function undoLastAction(
 	let mealPlanRestored = false;
 	let shoppingRestored = false;
 	let recipeRestored = false;
+	let tasksRestored = false;
 
 	db.exec('BEGIN');
 	try {
@@ -747,6 +1225,47 @@ export function undoLastAction(
 			recipeRestored = true;
 		}
 
+		// 4. Aufgaben wiederherstellen
+		if (snapshot.tasks) {
+			if (snapshot.tasks.insertedIds?.length) {
+				const delStmt = db.prepare('DELETE FROM tasks WHERE household_id = ? AND id = ?');
+				for (const id of snapshot.tasks.insertedIds) {
+					delStmt.run(householdId, id);
+				}
+				tasksRestored = true;
+			}
+			if (snapshot.tasks.completedTasks?.length) {
+				const delCompStmt = db.prepare('DELETE FROM task_completions WHERE id = ?');
+				const restoreTaskStmt = db.prepare(
+					'UPDATE tasks SET is_completed = ?, completed_at = ?, completed_by = ?, due_date = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+				);
+				for (const item of snapshot.tasks.completedTasks) {
+					if (item.completionId) {
+						delCompStmt.run(item.completionId);
+					}
+					restoreTaskStmt.run(
+						item.previousCompleted,
+						item.previousCompletedAt,
+						item.previousCompletedBy,
+						item.previousDueDate,
+						Date.now(),
+						item.taskId,
+						householdId
+					);
+				}
+				tasksRestored = true;
+			}
+			if (snapshot.tasks.deletedTasks?.length) {
+				const restoreDeletedStmt = db.prepare(
+					'UPDATE tasks SET deleted = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+				);
+				for (const item of snapshot.tasks.deletedTasks) {
+					restoreDeletedStmt.run(item.previousDeleted, Date.now(), item.taskId, householdId);
+				}
+				tasksRestored = true;
+			}
+		}
+
 		// Undo-Snapshot löschen
 		db.prepare('DELETE FROM assistant_undo_snapshots WHERE id = ?').run(row.id);
 		db.exec('COMMIT');
@@ -766,6 +1285,10 @@ export function undoLastAction(
 	}
 	if (recipeRestored) {
 		publish(householdId, 'changed');
+	}
+	if (tasksRestored) {
+		publish(householdId, 'changed');
+		publish(householdId, 'tasks');
 	}
 
 	return { ok: true, summary: `Rückgängig gemacht: ${row.summary}` };
@@ -818,6 +1341,57 @@ export function executeRecipeSaveDirect(
 	).run(undoId, householdId, userId, `Rezept "${saved.title}" gespeichert`, JSON.stringify(undoSnapshot), Date.now());
 
 	return { ok: true, recipe: saved, undoId };
+}
+
+export function executeTaskCreateDirect(
+	householdId: string,
+	userId: string,
+	tasks: AssistantTaskCreateInput[]
+): AssistantApiResponse {
+	const fakeAiResult: AssistantAiResult = {
+		reply: `${tasks.length} Aufgabe${tasks.length === 1 ? '' : 'n'} erstellt.`,
+		taskCreate: tasks
+	};
+	return executeAssistantPlan(householdId, userId, fakeAiResult);
+}
+
+export function executeTaskCompleteDirect(
+	householdId: string,
+	userId: string,
+	tasks: AssistantTaskCompleteInput[]
+): AssistantApiResponse {
+	const fakeAiResult: AssistantAiResult = {
+		reply: `${tasks.length} Aufgabe${tasks.length === 1 ? '' : 'n'} als erledigt markiert.`,
+		taskComplete: tasks
+	};
+	return executeAssistantPlan(householdId, userId, fakeAiResult);
+}
+
+export function executeTaskDeleteDirect(
+	householdId: string,
+	userId: string,
+	tasks: AssistantTaskDeleteInput[]
+): AssistantApiResponse {
+	const fakeAiResult: AssistantAiResult = {
+		reply: `${tasks.length} Aufgabe${tasks.length === 1 ? '' : 'n'} gelöscht.`,
+		taskDelete: tasks
+	};
+	return executeAssistantPlan(householdId, userId, fakeAiResult);
+}
+
+export function executeTaskListDirect(
+	householdId: string,
+	options?: { category?: string; dueStatus?: string }
+): Array<{
+	id: string;
+	title: string;
+	categoryName: string;
+	dueDate: string | null;
+	dueStatus: string;
+	assignedUserName: string | null;
+	notes: string;
+}> {
+	return executeTaskList(householdId, options);
 }
 
 // ----------------- Haupt-Pipeline mit Gemini -----------------

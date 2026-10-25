@@ -1284,7 +1284,7 @@
 	</aside>
 {/if}
 
-<AppTabs dueCount={store.dueSuggestions.length} />
+<AppTabs dueCount={store.dueSuggestions.length} tasksDueCount={data.tasksDueCount} />
 
 <!-- Modal: Eintrag einplanen / bearbeiten -->
 {#if showEntryModal && editingEntry}

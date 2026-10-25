@@ -503,7 +503,7 @@ import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 	</div>
 {/if}
 
-<AppTabs dueCount={dueSuggestions.length} />
+<AppTabs dueCount={dueSuggestions.length} tasksDueCount={data.tasksDueCount} />
 
 {#if toast}
 	<div class="toast" role="status">

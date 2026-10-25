@@ -66,12 +66,26 @@ flowchart LR
   - Gerichte-Gedächtnis: Automatische Erkennung vergangener Tage als gekocht + Folgetag-Notizfunktion
   - Vorschläge: **„💡 Lange nicht gekocht“** mit 1-Klick-Übernahme in den Essensplan
 
-### v3: Aufgaben
-- Einmalig, gleitend wiederkehrend („alle 2 Wochen ab Erledigung“), fest („jeden 1.“), saisonal („jedes Jahr im Oktober“)
-- Optional einer Person zugewiesen oder „egal wer“, keine Statistik
-- Gruppierung nach Bereichen (Haus, Garten, Auto, Papierkram …)
-- Anlegen per Sprache, die KI erkennt Fälligkeit und Wiederholung
-- Startseite „Heute / diese Woche / überfällig“, Push-Benachrichtigungen (iOS: nur als installierte PWA, ab iOS 16.4)
+### v3: Aufgaben — ERLEDIGT
+- **Aufgaben-Verwaltung (`/aufgaben`)**:
+  - Dritter Haupt-Tab in der Navigationsleiste mit Fälligkeits-Badge (Überfällig & Heute)
+  - Gruppierung nach Bereichen (Standard: *Haus & Haushalt, Garten, Auto, Finanzen & Papierkram, Allgemein* mit schlichten Linien-Icons)
+  - Neue Bereiche anlegen, Icons frei wählen, Bereiche bearbeiten oder mit Aufgaben-Umzug sicher löschen
+  - Filter nach Dringlichkeit (*Alle, Nur Fällige/Überfällige, Diese Woche*) und nach Personen (*Alle, Meine Aufgaben, Nicht zugewiesen* + dynamische Chips für Haushaltsmitglieder)
+  - Schnelleingabe per Text & Diktat (🎤) mit Gemini-Strukturierung (Titel, Bereich, Fälligkeit, Zuweisung, Wiederholung)
+  - Detailliertes Bottom-Sheet Modal zum Bearbeiten und Erstellen
+  - Wiederholungs-Engine:
+    - **Einmalig**: Einfaches Fälligkeitsdatum
+    - **Gleitend**: Alle $X$ Tage/Wochen ab tatsächlicher Erledigung
+    - **Fest**: Fester Turnus (z. B. jeden Monat am 1.)
+    - **Saisonal**: Zielmonat mit Stichtag, jährliche Wiederholung
+  - Abhaken mit Erledigungs-Historie (wer und wann) + automatisches Vorrücken wiederkehrender Termine
+  - Sofortiges Rückgängig-Toast (Undo) und aufklappbare Historie erledigter Aufgaben
+  - Universeller KI-Assistent (`create_task`, `list_tasks`, `complete_task`, `delete_task` mit Undo)
+  - Multi-Client Echtzeit-Sync via SSE (`tasks:updated`)
+
+### v3.1: Push-Benachrichtigungen (folgt)
+- Web-Push Benachrichtigungen für fällige und überfällige Aufgaben (iOS ab 16.4 PWA / Android)
 
 ### v4+: KI-Assistent & Kalender
 - Assistent über alle Daten („Was steht diese Woche an?“, „Plane 3 Abendessen“)
