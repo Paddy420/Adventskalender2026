@@ -13,7 +13,7 @@
 		onreactivate?: (task: Task) => void | Promise<void>;
 	} = $props();
 
-	let isOpen = $state(false);
+	let showDone = $state(false);
 	let reactivatingId = $state<string | null>(null);
 
 	const categoryMap = $derived(new Map<string, TaskCategory>(categories.map((c) => [c.id, c])));
@@ -30,51 +30,37 @@
 </script>
 
 {#if tasks.length > 0}
-	<section class="completed-section" aria-label="Erledigte Aufgaben">
-		<button
-			type="button"
-			class="completed-toggle"
-			aria-expanded={isOpen}
-			onclick={() => (isOpen = !isOpen)}
-		>
-			<span class="toggle-icon" class:is-open={isOpen}>
-				<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
-					<polyline points="9 18 15 12 9 6" />
-				</svg>
-			</span>
-			<span class="toggle-title">Erledigte Aufgaben</span>
-			<span class="toggle-count">{tasks.length}</span>
-		</button>
+	<section class="done-section" aria-label="Erledigte Aufgaben">
+		<div class="done-bar">
+			<button class="done-toggle" onclick={() => (showDone = !showDone)} aria-expanded={showDone}>
+				<span class="done-check-icon">✓</span>
+				<span>Erledigt ({tasks.length})</span>
+				<span class="chevron">{showDone ? '▴' : '▾'}</span>
+			</button>
+		</div>
 
-		{#if isOpen}
-			<div class="completed-list">
+		{#if showDone}
+			<ul class="done-list">
 				{#each tasks as task (task.id)}
 					{@const cat = task.category || (task.categoryId ? categoryMap.get(task.categoryId) : undefined)}
-					<div class="completed-item">
-						<div class="item-left">
-							<div class="checked-icon">
-								<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3">
+					<li class="done-item">
+						<div class="check checked">
+							<span class="circle checked">
+								<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3">
 									<polyline points="20 6 9 17 4 12" />
 								</svg>
-							</div>
-							<div class="item-info">
-								<span class="task-title">{task.title}</span>
-								<div class="item-meta">
+							</span>
+							<div class="done-info">
+								<span class="name">{task.title}</span>
+								<div class="meta-row">
 									{#if cat}
-										<span class="meta-tag">
-											<TaskIcon name={cat.icon} size={12} />
+										<span class="meta-cat">
+											<TaskIcon name={cat.icon} size={11} />
 											<span>{cat.name}</span>
 										</span>
 									{/if}
 									{#if task.completedAt}
-										<span class="meta-time">
-											✓ {formatCompletedAt(task.completedAt)}
-										</span>
-									{/if}
-									{#if task.completedBy}
-										<span class="meta-user">
-											👤 {task.completedBy}
-										</span>
+										<span class="meta-time">{formatCompletedAt(task.completedAt)}</span>
 									{/if}
 								</div>
 							</div>
@@ -82,187 +68,160 @@
 
 						<button
 							type="button"
-							class="reactivate-btn"
+							class="undo-inline-btn"
 							disabled={reactivatingId === task.id}
 							onclick={() => handleReactivate(task)}
-							title="Aufgabe wieder aktivieren"
+							title="Aufgabe wieder öffnen"
 						>
 							{#if reactivatingId === task.id}
-								...
+								…
 							{:else}
-								<span>↩</span>
-								<span class="btn-text">Wiederherstellen</span>
+								<span>Wiederherstellen</span>
 							{/if}
 						</button>
-					</div>
+					</li>
 				{/each}
-			</div>
+			</ul>
 		{/if}
 	</section>
 {/if}
 
 <style>
-	.completed-section {
-		margin-top: 1.5rem;
-		border-top: 1px solid var(--line);
-		padding-top: 0.75rem;
+	.done-section {
+		margin-top: 1.25rem;
+		display: grid;
+		gap: 0.45rem;
 	}
 
-	.completed-toggle {
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		width: 100%;
-		padding: 0.6rem 0.4rem;
-		background: transparent;
-		border: none;
-		cursor: pointer;
-		color: var(--muted);
-		font-size: 0.92rem;
-		font-weight: 600;
-		text-align: left;
-		border-radius: var(--radius-sm);
-		transition: background 0.15s, color 0.15s;
-	}
-
-	.completed-toggle:hover {
-		color: var(--text);
-		background: var(--surface-subtle);
-	}
-
-	.toggle-icon {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		transition: transform 0.2s ease;
-	}
-
-	.toggle-icon.is-open {
-		transform: rotate(90deg);
-	}
-
-	.toggle-title {
-		flex: 1;
-	}
-
-	.toggle-count {
-		background: var(--surface-subtle);
-		color: var(--muted);
-		font-size: 0.76rem;
-		font-weight: 600;
-		padding: 0.15rem 0.5rem;
-		border-radius: 999px;
-	}
-
-	.completed-list {
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
-		margin-top: 0.6rem;
-		padding-left: 0.25rem;
-	}
-
-	.completed-item {
+	.done-bar {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		gap: 0.75rem;
+		background: var(--surface-subtle);
+		border-radius: var(--radius-sm);
+		padding: 0.3rem 0.65rem;
+	}
+
+	.done-toggle {
+		border: none;
+		background: transparent;
+		padding: 0.25rem 0;
+		color: var(--muted);
+		font-size: 0.86rem;
+		font-weight: 600;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		cursor: pointer;
+		font-family: inherit;
+		width: 100%;
+		justify-content: flex-start;
+	}
+
+	.done-check-icon {
+		color: var(--accent);
+		font-weight: 700;
+	}
+
+	.chevron {
+		margin-left: auto;
+		font-size: 0.8rem;
+	}
+
+	.done-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
 		background: var(--card);
 		border: 1px solid var(--line);
-		border-radius: var(--radius-sm);
-		padding: 0.65rem 0.85rem;
-		opacity: 0.82;
-		transition: opacity 0.15s ease;
+		border-radius: var(--radius);
+		overflow: hidden;
+		box-shadow: var(--shadow-sm);
 	}
 
-	.completed-item:hover {
-		opacity: 1;
-	}
-
-	.item-left {
+	.done-item {
 		display: flex;
-		align-items: flex-start;
-		gap: 0.6rem;
+		align-items: center;
+		justify-content: space-between;
+		border-top: 1px solid var(--line);
+		padding-right: 0.75rem;
+	}
+
+	.done-item:first-child {
+		border-top: none;
+	}
+
+	.check {
+		flex: 1;
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		border: none;
+		background: transparent;
+		padding: 0.65rem 0.85rem;
+		text-align: left;
+		cursor: default;
+	}
+
+	.circle {
+		width: 22px;
+		height: 22px;
+		flex: none;
+		border: 2px solid var(--accent);
+		background: var(--accent);
+		border-radius: 50%;
+		display: grid;
+		place-items: center;
+		font-size: 0.75rem;
+		color: #fff;
+	}
+
+	.done-info {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
 		min-width: 0;
 		flex: 1;
 	}
 
-	.checked-icon {
-		width: 20px;
-		height: 20px;
-		border-radius: 6px;
-		background: var(--accent);
-		color: #ffffff;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		flex-shrink: 0;
-		margin-top: 2px;
-	}
-
-	.item-info {
-		display: flex;
-		flex-direction: column;
-		gap: 0.25rem;
-		min-width: 0;
-	}
-
-	.task-title {
-		font-size: 0.9rem;
+	.name {
+		font-size: 0.94rem;
 		font-weight: 500;
-		color: var(--muted);
 		text-decoration: line-through;
+		color: var(--muted);
 		word-break: break-word;
 	}
 
-	.item-meta {
+	.meta-row {
 		display: flex;
-		flex-wrap: wrap;
 		align-items: center;
-		gap: 0.4rem;
-		font-size: 0.75rem;
+		gap: 0.45rem;
+		font-size: 0.72rem;
 		color: var(--muted);
 	}
 
-	.meta-tag {
+	.meta-cat {
 		display: inline-flex;
 		align-items: center;
 		gap: 0.2rem;
-		background: var(--surface-subtle);
-		padding: 0.1rem 0.35rem;
-		border-radius: 4px;
 	}
 
-	.reactivate-btn {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.3rem;
-		padding: 0.35rem 0.65rem;
-		background: var(--surface-subtle);
+	.undo-inline-btn {
+		font-size: 0.76rem;
+		font-weight: 600;
+		padding: 0.3rem 0.65rem;
+		border-radius: 8px;
+		background: var(--card);
 		border: 1px solid var(--line);
-		border-radius: var(--radius-sm);
-		color: var(--text);
-		font-size: 0.78rem;
-		font-weight: 500;
+		color: var(--accent);
 		cursor: pointer;
-		flex-shrink: 0;
+		white-space: nowrap;
 		transition: background 0.15s, border-color 0.15s;
+		font-family: inherit;
 	}
 
-	.reactivate-btn:hover:not(:disabled) {
+	.undo-inline-btn:hover {
 		background: var(--accent-soft);
 		border-color: var(--accent);
-		color: var(--accent);
-	}
-
-	.reactivate-btn:disabled {
-		opacity: 0.5;
-		cursor: not-allowed;
-	}
-
-	@media (max-width: 480px) {
-		.btn-text {
-			display: none;
-		}
 	}
 </style>
