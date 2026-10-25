@@ -9,6 +9,7 @@ const client = apiKey ? new GoogleGenAI({ apiKey }) : null;
 
 export const aiEnabled = () => !!client;
 export const aiModel = () => MODEL;
+export const getAiClient = () => client;
 
 const categoryList = CATEGORIES.map((c) => `${c.id} (${c.label})`).join(', ');
 

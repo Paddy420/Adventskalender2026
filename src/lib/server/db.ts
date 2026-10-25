@@ -96,6 +96,17 @@ const MIGRATIONS: string[] = [
 		updated_at INTEGER NOT NULL
 	);
 	CREATE INDEX meal_plan_household_date ON meal_plan_entries(household_id, date_str);
+	`,
+	`
+	CREATE TABLE assistant_undo_snapshots (
+		id TEXT PRIMARY KEY,
+		household_id TEXT NOT NULL REFERENCES households(id),
+		user_id TEXT NOT NULL REFERENCES users(id),
+		summary TEXT NOT NULL,
+		snapshot_json TEXT NOT NULL,
+		created_at INTEGER NOT NULL
+	);
+	CREATE INDEX assistant_undo_household ON assistant_undo_snapshots(household_id, created_at);
 	`
 ];
 
