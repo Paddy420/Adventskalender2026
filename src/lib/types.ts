@@ -84,3 +84,52 @@ export interface ParsedItem {
 	qty?: string;
 	category?: string;
 }
+
+export interface TaskCategory {
+	id: string;
+	householdId: string;
+	name: string;
+	icon: string;
+	sortOrder: number;
+	createdAt: number;
+}
+
+export type TaskRecurrenceType = 'once' | 'sliding' | 'fixed' | 'seasonal';
+export type TaskRecurrenceUnit = 'days' | 'weeks' | 'months' | 'years';
+
+export interface Task {
+	id: string;
+	householdId: string;
+	categoryId: string;
+	title: string;
+	notes: string;
+	assignedTo: string | null;
+	dueDate: string | null; // 'YYYY-MM-DD'
+	recurrenceType: TaskRecurrenceType;
+	recurrenceInterval: number | null;
+	recurrenceUnit: TaskRecurrenceUnit | null;
+	seasonalMonth: number | null; // 1-12
+	seasonalDay: number | null; // 1-31
+	isCompleted: boolean;
+	completedAt: number | null;
+	completedBy: string | null;
+	deleted: boolean;
+	createdBy: string | null;
+	createdAt: number;
+	updatedAt: number;
+	category?: TaskCategory;
+	assignedUserName?: string | null;
+	dueStatus?: 'overdue' | 'today' | 'this_week' | 'later' | 'none';
+}
+
+export interface TaskCompletion {
+	id: string;
+	taskId: string;
+	householdId: string;
+	completedBy: string | null;
+	completedByName?: string | null;
+	completedAt: number;
+	dueDateAtCompletion: string | null;
+	taskTitle?: string;
+	notes: string;
+}

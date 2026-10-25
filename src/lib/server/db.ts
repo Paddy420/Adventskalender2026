@@ -107,6 +107,51 @@ const MIGRATIONS: string[] = [
 		created_at INTEGER NOT NULL
 	);
 	CREATE INDEX assistant_undo_household ON assistant_undo_snapshots(household_id, created_at);
+	`,
+	`
+	CREATE TABLE task_categories (
+		id TEXT PRIMARY KEY,
+		household_id TEXT NOT NULL REFERENCES households(id),
+		name TEXT NOT NULL,
+		icon TEXT NOT NULL DEFAULT 'check-square',
+		sort_order INTEGER NOT NULL DEFAULT 0,
+		created_at INTEGER NOT NULL
+	);
+	CREATE INDEX task_categories_household ON task_categories(household_id, sort_order);
+
+	CREATE TABLE tasks (
+		id TEXT PRIMARY KEY,
+		household_id TEXT NOT NULL REFERENCES households(id),
+		category_id TEXT NOT NULL REFERENCES task_categories(id),
+		title TEXT NOT NULL,
+		notes TEXT NOT NULL DEFAULT '',
+		assigned_to TEXT REFERENCES users(id),
+		due_date TEXT,
+		recurrence_type TEXT NOT NULL DEFAULT 'once',
+		recurrence_interval INTEGER,
+		recurrence_unit TEXT,
+		seasonal_month INTEGER,
+		seasonal_day INTEGER,
+		is_completed INTEGER NOT NULL DEFAULT 0,
+		completed_at INTEGER,
+		completed_by TEXT REFERENCES users(id),
+		deleted INTEGER NOT NULL DEFAULT 0,
+		created_by TEXT REFERENCES users(id),
+		created_at INTEGER NOT NULL,
+		updated_at INTEGER NOT NULL
+	);
+	CREATE INDEX tasks_household_due ON tasks(household_id, deleted, is_completed, due_date);
+
+	CREATE TABLE task_completions (
+		id TEXT PRIMARY KEY,
+		task_id TEXT NOT NULL REFERENCES tasks(id) ON DELETE CASCADE,
+		household_id TEXT NOT NULL REFERENCES households(id),
+		completed_by TEXT REFERENCES users(id),
+		completed_at INTEGER NOT NULL,
+		due_date_at_completion TEXT,
+		notes TEXT NOT NULL DEFAULT ''
+	);
+	CREATE INDEX task_completions_household ON task_completions(household_id, completed_at);
 	`
 ];
 
