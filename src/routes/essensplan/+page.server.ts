@@ -13,7 +13,7 @@ export const load: PageServerLoad = ({ locals, url }) => {
 	const days = Math.min(60, Math.max(1, parseInt(url.searchParams.get('days') || '21', 10)));
 
 	const entries = getMealPlan(user.householdId, start, days);
-	const suggestions = getSuggestedRecipes(user.householdId, 5);
+	const suggestions = getSuggestedRecipes(user.householdId, 10);
 	const recipes = listRecipes(user.householdId);
 
 	return {

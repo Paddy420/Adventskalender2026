@@ -385,7 +385,7 @@ export function moveMealPlanEntry(
 	}
 }
 
-export function getSuggestedRecipes(householdId: string, limit = 5): Recipe[] {
+export function getSuggestedRecipes(householdId: string, limit = 10): Recipe[] {
 	const all = listRecipes(householdId);
 	if (!all.length) return [];
 

@@ -51,6 +51,16 @@
 	const daysCount = 10;
 	// svelte-ignore state_referenced_locally
 	let suggestions = $state(data.suggestions);
+	let suggestionsCollapsed = $state(false);
+
+	const visibleSuggestions = $derived.by(() => {
+		const plannedRecipeIds = new Set(
+			entries
+				.filter((e) => !e.isSkipped && e.recipeId && e.dateStr >= startDate)
+				.map((e) => e.recipeId)
+		);
+		return suggestions.filter((s) => !plannedRecipeIds.has(s.id));
+	});
 	// svelte-ignore state_referenced_locally
 	let recipes = $state<Recipe[]>(data.recipes);
 
@@ -926,7 +936,11 @@
 	<title>{activeView === 'plan' ? 'Wochenplan' : 'Rezepte'} · Haushaltsplaner</title>
 </svelte:head>
 
-<main class="page stack">
+<main
+	class="page stack"
+	class:has-sticky-suggestions={activeView === 'plan' && visibleSuggestions.length > 0 && !suggestionsCollapsed}
+	class:has-sticky-suggestions-collapsed={activeView === 'plan' && visibleSuggestions.length > 0 && suggestionsCollapsed}
+>
 	<header class="topbar">
 		<h1>{activeView === 'plan' ? 'Wochenplan' : 'Rezepte'}</h1>
 		<div class="header-actions">
@@ -981,32 +995,6 @@
 	</div>
 
 	{#if activeView === 'plan'}
-		<!-- Vorschläge: Lange nicht gekocht -->
-		{#if suggestions.length}
-			<section class="card stack suggestion-box">
-				<div class="sugg-header">
-					<span>💡 <strong>Idee:</strong></span>
-					<button
-						type="button"
-						class="link-btn small muted"
-						onclick={() => {
-							sortBy = 'last_cooked';
-							setView('recipes');
-						}}
-					>
-						Alle ›
-					</button>
-				</div>
-				<div class="sugg-chips">
-					{#each suggestions as s}
-						<button class="sugg-chip" onclick={() => openNewForDate(startDate, s.id)}>
-							+ {s.title}
-						</button>
-					{/each}
-				</div>
-			</section>
-		{/if}
-
 		<!-- Button nach oben: Vergangene Tage laden / ausblenden -->
 		<div class="past-days-toggle-row">
 			{#if pastDaysCount === 0}
@@ -1019,7 +1007,7 @@
 					<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 						<polyline points="18 15 12 9 6 15" />
 					</svg>
-					<span>Frühere Tage anzeigen (Gestern)</span>
+					<span>Frühere Tage anzeigen</span>
 				</button>
 			{:else}
 				<div class="past-days-expanded-bar">
@@ -1226,6 +1214,75 @@
 		{/if}
 	{/if}
 </main>
+
+<!-- Sticky Rezeptideen Bar am unteren Bildschirmrand -->
+{#if activeView === 'plan' && visibleSuggestions.length > 0}
+	<aside class="sticky-suggestions-wrap" aria-label="Rezeptideen">
+		{#if suggestionsCollapsed}
+			<button
+				type="button"
+				class="sticky-suggestions-pill-btn"
+				onclick={() => (suggestionsCollapsed = false)}
+				aria-label="Rezeptideen ausklappen ({visibleSuggestions.length} verfügbar)"
+				title="Rezeptideen ausklappen"
+			>
+				<span class="sugg-badge-icon">💡</span>
+				<span class="sugg-badge-text">Rezeptideen</span>
+				<span class="sugg-count-badge">{visibleSuggestions.length}</span>
+				<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+					<polyline points="18 15 12 9 6 15" />
+				</svg>
+			</button>
+		{:else}
+			<div class="sticky-suggestions-card">
+				<div class="sticky-sugg-header">
+					<div class="sticky-sugg-title">
+						<span class="sugg-badge-icon">💡</span>
+						<strong>Rezeptideen</strong>
+						<span class="sugg-count-badge">{visibleSuggestions.length}</span>
+					</div>
+					<div class="sticky-sugg-actions">
+						<button
+							type="button"
+							class="link-btn small muted"
+							onclick={() => {
+								sortBy = 'last_cooked';
+								setView('recipes');
+							}}
+						>
+							Alle Rezepte ›
+						</button>
+						<button
+							type="button"
+							class="ghost-icon-btn sm sugg-collapse-btn"
+							onclick={() => (suggestionsCollapsed = true)}
+							aria-label="Rezeptideen minimieren"
+							title="Minimieren"
+						>
+							<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+								<polyline points="6 9 12 15 18 9" />
+							</svg>
+						</button>
+					</div>
+				</div>
+
+				<div class="sticky-sugg-chips-scroll" role="region" aria-label="Rezeptvorschläge">
+					{#each visibleSuggestions as s (s.id)}
+						<button
+							type="button"
+							class="sticky-sugg-chip"
+							onclick={() => openPlanModal(s)}
+							title="„{s.title}“ einplanen"
+						>
+							<span class="chip-plus">+</span>
+							<span class="chip-title">{s.title}</span>
+						</button>
+					{/each}
+				</div>
+			</div>
+		{/if}
+	</aside>
+{/if}
 
 <AppTabs dueCount={store.dueSuggestions.length} />
 
@@ -1739,7 +1796,20 @@
 	<div class="sheet stack">
 		<div class="sheet-handle"></div>
 		<div class="sheet-header">
-			<h2>„{planModalRecipe.title}“ einplanen</h2>
+			<div class="sheet-title-col">
+				<h2>„{planModalRecipe.title}“ einplanen</h2>
+				<button
+					type="button"
+					class="link-btn small text-left"
+					onclick={() => {
+						const rec = planModalRecipe;
+						planModalRecipe = null;
+						if (rec) viewingRecipe = rec;
+					}}
+				>
+					📖 Rezept ansehen
+				</button>
+			</div>
 			<button type="button" class="close-btn" onclick={() => (planModalRecipe = null)}>✕</button>
 		</div>
 
