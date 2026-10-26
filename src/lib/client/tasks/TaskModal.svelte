@@ -2,6 +2,7 @@
 	import type { Task, TaskCategory, TaskRecurrenceType, TaskRecurrenceUnit } from '#lib/types.ts';
 	import TaskIcon from './TaskIcon.svelte';
 	import { getTodayDateStr } from './taskUtils.ts';
+	import { sheetDismiss } from '../gestures/index.ts';
 
 	let {
 		open = false,
@@ -190,6 +191,7 @@
 
 	<div
 		class="sheet stack"
+		use:sheetDismiss={{ ondismiss: onclose }}
 		role="dialog"
 		aria-modal="true"
 		aria-labelledby="task-sheet-title"

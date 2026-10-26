@@ -1,19 +1,22 @@
 <script lang="ts">
 	import type { Task, TaskCategory } from '#lib/types.ts';
 	import { computeDueStatus, formatDueDate, formatRecurrence } from './taskUtils.ts';
+	import SwipeRow from '../gestures/SwipeRow.svelte';
 
 	let {
 		task,
 		category,
 		assignedName,
 		oncomplete,
-		onedit
+		onedit,
+		ondelete
 	}: {
 		task: Task;
 		category?: TaskCategory;
 		assignedName?: string | null;
 		oncomplete?: (task: Task) => void;
 		onedit?: (task: Task) => void;
+		ondelete?: (task: Task) => void;
 	} = $props();
 
 	let isCompleting = $state(false);
@@ -47,125 +50,130 @@
 	}
 </script>
 
-<li
-	class="task-row"
-	class:is-overdue={dueStatus === 'overdue'}
-	class:is-today={dueStatus === 'today'}
-	class:is-completing={isCompleting || task.isCompleted}
+<SwipeRow
+	as="li"
+	class="task-row-wrapper"
+	onswiperight={oncomplete ? () => oncomplete(task) : undefined}
+	onswipeleft={ondelete ? () => ondelete(task) : undefined}
+	leftLabel="Erledigt"
+	rightLabel="Löschen"
 >
-	<!-- Checkbox links: exakt zentriert auf Zeile 1 des Titels -->
-	<button
-		type="button"
-		class="check-btn"
-		onclick={handleCheckboxClick}
-		aria-label={`Aufgabe „${task.title}“ abhaken`}
+	<div
+		class="task-row"
+		class:is-overdue={dueStatus === 'overdue'}
+		class:is-today={dueStatus === 'today'}
+		class:is-completing={isCompleting || task.isCompleted}
 	>
-		<span class="circle" class:checked={task.isCompleted || isCompleting}>
-			{#if task.isCompleted || isCompleting}
-				<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3">
-					<polyline points="20 6 9 17 4 12" />
-				</svg>
-			{/if}
-		</span>
-	</button>
-
-	<!-- Hauptinhalt: Klick öffnet Bearbeiten-Modal -->
-	<button
-		type="button"
-		class="task-body"
-		onclick={handleEditClick}
-		aria-label={`Aufgabe „${task.title}“ bearbeiten`}
-	>
-		<div class="title-row">
-			<span class="name" class:checked={task.isCompleted || isCompleting}>
-				{task.title}
+		<!-- Checkbox links: exakt zentriert auf Zeile 1 des Titels -->
+		<button
+			type="button"
+			class="check-btn"
+			onclick={handleCheckboxClick}
+			aria-label={`Aufgabe „${task.title}“ abhaken`}
+		>
+			<span class="circle" class:checked={task.isCompleted || isCompleting}>
+				{#if task.isCompleted || isCompleting}
+					<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="3">
+						<polyline points="20 6 9 17 4 12" />
+					</svg>
+				{/if}
 			</span>
-		</div>
+		</button>
 
-		{#if hasNotes}
-			<p class="notes-line">
-				<svg class="notes-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-					<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-					<polyline points="14 2 14 8 20 8" />
-					<line x1="16" y1="13" x2="8" y2="13" />
-					<line x1="16" y1="17" x2="8" y2="17" />
-				</svg>
-				<span class="notes-text">{task.notes!.trim()}</span>
-			</p>
-		{/if}
-
-		{#if hasMeta}
-			<div class="meta-row">
-				{#if task.dueDate && dueDateFormatted}
-					<span
-						class="due-pill"
-						class:overdue={dueStatus === 'overdue'}
-						class:today={dueStatus === 'today'}
-						class:soon={dueStatus === 'this_week'}
-					>
-						<svg class="pill-icon" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-							<rect width="18" height="18" x="3" y="4" rx="2" />
-							<line x1="16" x2="16" y1="2" y2="6" />
-							<line x1="8" x2="8" y1="2" y2="6" />
-							<line x1="3" x2="21" y1="10" y2="10" />
-						</svg>
-						<span>{dueDateFormatted}</span>
-					</span>
-				{/if}
-
-				{#if recurrenceFormatted}
-					<span class="info-pill" title="Wiederholung">
-						<svg class="pill-icon" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-							<path d="m17 2 4 4-4 4" />
-							<path d="M3 11v-1a4 4 0 0 1 4-4h14" />
-							<path d="m7 22-4-4 4-4" />
-							<path d="M21 13v1a4 4 0 0 1-4 4H3" />
-						</svg>
-						<span>{recurrenceFormatted}</span>
-					</span>
-				{/if}
-
-				{#if displayName}
-					<span class="info-pill" title="Zuständig: {displayName}">
-						<svg class="pill-icon" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-							<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-							<circle cx="12" cy="7" r="4" />
-						</svg>
-						<span>{displayName}</span>
-					</span>
-				{/if}
+		<!-- Hauptinhalt: Klick öffnet Bearbeiten-Modal -->
+		<button
+			type="button"
+			class="task-body"
+			onclick={handleEditClick}
+			aria-label={`Aufgabe „${task.title}“ bearbeiten`}
+		>
+			<div class="title-row">
+				<span class="name" class:checked={task.isCompleted || isCompleting}>
+					{task.title}
+				</span>
 			</div>
-		{/if}
-	</button>
 
-	<!-- 3-Punkte-Button rechts: exakt zentriert auf Zeile 1 des Titels -->
-	<button
-		type="button"
-		class="more-btn"
-		onclick={handleEditClick}
-		aria-label={`Aufgabe „${task.title}“ bearbeiten`}
-	>
-		<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-			<circle cx="12" cy="12" r="1.5" />
-			<circle cx="19" cy="12" r="1.5" />
-			<circle cx="5" cy="12" r="1.5" />
-		</svg>
-	</button>
-</li>
+			{#if hasNotes}
+				<p class="notes-line">
+					<svg class="notes-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+						<polyline points="14 2 14 8 20 8" />
+						<line x1="16" y1="13" x2="8" y2="13" />
+						<line x1="16" y1="17" x2="8" y2="17" />
+					</svg>
+					<span class="notes-text">{task.notes!.trim()}</span>
+				</p>
+			{/if}
+
+			{#if hasMeta}
+				<div class="meta-row">
+					{#if task.dueDate && dueDateFormatted}
+						<span
+							class="due-pill"
+							class:overdue={dueStatus === 'overdue'}
+							class:today={dueStatus === 'today'}
+							class:soon={dueStatus === 'this_week'}
+						>
+							<svg class="pill-icon" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+								<rect width="18" height="18" x="3" y="4" rx="2" />
+								<line x1="16" x2="16" y1="2" y2="6" />
+								<line x1="8" x2="8" y1="2" y2="6" />
+								<line x1="3" x2="21" y1="10" y2="10" />
+							</svg>
+							<span>{dueDateFormatted}</span>
+						</span>
+					{/if}
+
+					{#if recurrenceFormatted}
+						<span class="info-pill" title="Wiederholung">
+							<svg class="pill-icon" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="m17 2 4 4-4 4" />
+								<path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+								<path d="m7 22-4-4 4-4" />
+								<path d="M21 13v1a4 4 0 0 1-4 4H3" />
+							</svg>
+							<span>{recurrenceFormatted}</span>
+						</span>
+					{/if}
+
+					{#if displayName}
+						<span class="info-pill" title="Zuständig: {displayName}">
+							<svg class="pill-icon" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+								<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+								<circle cx="12" cy="7" r="4" />
+							</svg>
+							<span>{displayName}</span>
+						</span>
+					{/if}
+				</div>
+			{/if}
+		</button>
+
+		<!-- 3-Punkte-Button rechts: exakt zentriert auf Zeile 1 des Titels -->
+		<button
+			type="button"
+			class="more-btn"
+			onclick={handleEditClick}
+			aria-label={`Aufgabe „${task.title}“ bearbeiten`}
+		>
+			<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+				<circle cx="12" cy="12" r="1.5" />
+				<circle cx="19" cy="12" r="1.5" />
+				<circle cx="5" cy="12" r="1.5" />
+			</svg>
+		</button>
+	</div>
+</SwipeRow>
 
 <style>
 	.task-row {
 		display: flex;
 		align-items: center;
-		border-top: 1px solid var(--line);
 		transition: background 0.15s ease, opacity 0.2s ease;
 		background: transparent;
 		padding: 0.75rem 0.85rem;
 		gap: 0.75rem;
-	}
-
-	.task-row:first-child {
-		border-top: none;
+		width: 100%;
 	}
 
 	.task-row:hover {

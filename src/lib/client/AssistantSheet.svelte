@@ -5,6 +5,7 @@
 	import RescheduleCard from './cards/RescheduleCard.svelte';
 	import RecipeCard from './cards/RecipeCard.svelte';
 	import ActionCard from './cards/ActionCard.svelte';
+	import { sheetDismiss } from './gestures/index.ts';
 
 	let inputText = $state('');
 	let messagesContainer: HTMLElement | null = $state(null);
@@ -66,7 +67,14 @@
 		}}
 		role="presentation"
 	>
-		<div class="sheet-container" role="dialog" aria-modal="true" aria-label="KI-Assistent">
+		<div
+			class="sheet-container"
+			use:sheetDismiss={{ ondismiss: () => assistant.close() }}
+			role="dialog"
+			aria-modal="true"
+			aria-label="KI-Assistent"
+		>
+			<div class="sheet-drag-handle" aria-hidden="true"></div>
 			<!-- Header -->
 			<div class="sheet-header">
 				<div class="header-left">
@@ -341,6 +349,15 @@
 			border-radius: 20px;
 			height: 80vh;
 		}
+	}
+
+	.sheet-drag-handle {
+		width: 38px;
+		height: 4px;
+		border-radius: 999px;
+		background: var(--line);
+		margin: 0.5rem auto 0.2rem;
+		flex-shrink: 0;
 	}
 
 	.sheet-header {

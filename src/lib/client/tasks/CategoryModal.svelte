@@ -2,6 +2,7 @@
 	import type { TaskCategory } from '#lib/types.ts';
 	import { TASK_ICONS, DEFAULT_TASK_ICON } from './taskIcons.ts';
 	import TaskIcon from './TaskIcon.svelte';
+	import { sheetDismiss } from '../gestures/index.ts';
 
 	let {
 		open = false,
@@ -105,6 +106,7 @@
 
 	<div
 		class="sheet stack"
+		use:sheetDismiss={{ ondismiss: onclose }}
 		role="dialog"
 		aria-modal="true"
 		aria-labelledby="category-sheet-title"

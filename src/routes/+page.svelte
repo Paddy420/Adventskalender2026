@@ -4,7 +4,8 @@
 	import { CATEGORIES, DEFAULT_CATEGORY, isCategory, normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
 	import { getListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
-import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
+	import { SwipeRow, sheetDismiss } from '#lib/client/gestures/index.ts';
+	import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 
 	let { data }: PageProps = $props();
 
@@ -126,6 +127,14 @@ import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 		editing = null;
 		showToast(`„${item.name}“ gelöscht`, () =>
 			store.add([{ name: item.name, qty: item.qty, category: item.category }])
+		);
+	}
+
+	function deleteListItem(item: ListItem) {
+		const backup = { ...item };
+		store.remove(item.id);
+		showToast(`„${item.name}“ gelöscht`, () =>
+			store.add([{ name: backup.name, qty: backup.qty, category: backup.category }])
 		);
 	}
 
@@ -316,21 +325,30 @@ import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 					<h2><span>{g.icon}</span> {g.label}</h2>
 					<ul>
 						{#each g.items as item (item.id)}
-							<li class:flash={flash.has(item.id)}>
-								<button class="check" onclick={() => store.toggle(item)} aria-label="{item.name} abhaken">
-									<span class="circle"></span>
-									<span class="name">{item.name}</span>
-									{#if item.qty}<span class="qty">{item.qty}</span>{/if}
-									{#if memberName(item.createdBy)}<span class="by">{memberName(item.createdBy)}</span>{/if}
-								</button>
-								<button class="more" onclick={() => (editing = { ...item })} aria-label="{item.name} bearbeiten">
-									<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-										<circle cx="12" cy="12" r="1.5" />
-										<circle cx="19" cy="12" r="1.5" />
-										<circle cx="5" cy="12" r="1.5" />
-									</svg>
-								</button>
-							</li>
+							<SwipeRow
+								as="li"
+								class={flash.has(item.id) ? 'flash' : ''}
+								onswiperight={() => store.toggle(item)}
+								onswipeleft={() => deleteListItem(item)}
+								leftLabel="Abhaken"
+								rightLabel="Löschen"
+							>
+								<div class="shopping-item-inner">
+									<button class="check" onclick={() => store.toggle(item)} aria-label="{item.name} abhaken">
+										<span class="circle"></span>
+										<span class="name">{item.name}</span>
+										{#if item.qty}<span class="qty">{item.qty}</span>{/if}
+										{#if memberName(item.createdBy)}<span class="by">{memberName(item.createdBy)}</span>{/if}
+									</button>
+									<button class="more" onclick={() => (editing = { ...item })} aria-label="{item.name} bearbeiten">
+										<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+											<circle cx="12" cy="12" r="1.5" />
+											<circle cx="19" cy="12" r="1.5" />
+											<circle cx="5" cy="12" r="1.5" />
+										</svg>
+									</button>
+								</div>
+							</SwipeRow>
 						{/each}
 					</ul>
 				</section>
@@ -350,13 +368,22 @@ import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 				{#if showDone}
 					<ul class="done-list">
 						{#each done as item (item.id)}
-							<li>
-								<button class="check checked" onclick={() => store.toggle(item)} aria-label="{item.name} wieder öffnen">
-									<span class="circle">✓</span>
-									<span class="name">{item.name}</span>
-									{#if item.qty}<span class="qty">{item.qty}</span>{/if}
-								</button>
-							</li>
+							<SwipeRow
+								as="li"
+								onswiperight={() => store.toggle(item)}
+								onswipeleft={() => deleteListItem(item)}
+								leftLabel="Zurück"
+								rightLabel="Löschen"
+								leftColor="var(--muted)"
+							>
+								<div class="shopping-item-inner">
+									<button class="check checked" onclick={() => store.toggle(item)} aria-label="{item.name} wieder öffnen">
+										<span class="circle">✓</span>
+										<span class="name">{item.name}</span>
+										{#if item.qty}<span class="qty">{item.qty}</span>{/if}
+									</button>
+								</div>
+							</SwipeRow>
 						{/each}
 					</ul>
 				{/if}
@@ -521,7 +548,7 @@ import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 
 {#if editing}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (editing = null)}></div>
-	<form class="sheet stack" onsubmit={saveEdit}>
+	<form class="sheet stack" use:sheetDismiss={{ ondismiss: () => (editing = null) }} onsubmit={saveEdit}>
 		<div class="sheet-handle"></div>
 		<div class="sheet-header">
 			<h2>Artikel anpassen</h2>
@@ -546,7 +573,7 @@ import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
 
 {#if editingProduct}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (editingProduct = null)}></div>
-	<form class="sheet stack" onsubmit={saveProduct}>
+	<form class="sheet stack" use:sheetDismiss={{ ondismiss: () => (editingProduct = null) }} onsubmit={saveProduct}>
 		<div class="sheet-handle"></div>
 		<div class="sheet-header">
 			<h2>{isNewProduct ? 'Neuer Stammartikel' : 'Artikel anpassen'}</h2>

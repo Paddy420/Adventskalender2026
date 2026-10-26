@@ -218,9 +218,17 @@
 	async function handleDeleteTask(taskId: string) {
 		const t = taskStore.tasks.find((x) => x.id === taskId);
 		const title = t?.title || 'Aufgabe';
+		const backup = t ? { ...t } : null;
 		await taskStore.deleteTask(taskId);
 		isTaskModalOpen = false;
-		showToast(`„${title}“ gelöscht`);
+		showToast(
+			`„${title}“ gelöscht`,
+			backup
+				? async () => {
+						await taskStore.saveTask({ ...backup, deleted: false });
+				  }
+				: undefined
+		);
 	}
 
 	async function handleTaskComplete(task: Task) {
@@ -368,6 +376,7 @@
 									assignedName={data.members.find((m) => m.id === task.assignedTo)?.name}
 									oncomplete={handleTaskComplete}
 									onedit={(t) => openEditTaskModal(t)}
+									ondelete={(t) => handleDeleteTask(t.id)}
 								/>
 							{/each}
 						</ul>
@@ -394,6 +403,7 @@
 								assignedName={data.members.find((m) => m.id === task.assignedTo)?.name}
 								oncomplete={handleTaskComplete}
 								onedit={(t) => openEditTaskModal(t)}
+								ondelete={(t) => handleDeleteTask(t.id)}
 							/>
 						{/each}
 					</ul>
