@@ -416,8 +416,8 @@
 			tasks={taskStore.completedTasks}
 			categories={taskStore.categories}
 			onreactivate={async (t) => {
-				await taskStore.reactivateTask(t.id);
-				showToast(`„${t.title}“ wiederhergestellt`);
+				await taskStore.reactivateTask(t);
+				showToast(`„${t.title || (t as any).taskTitle || 'Aufgabe'}“ wiederhergestellt`);
 			}}
 		/>
 	{:else}

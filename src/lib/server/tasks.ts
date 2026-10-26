@@ -437,48 +437,174 @@ export function getTask(
 }
 
 export function listCompletedTasks(householdId: string, limit = 50): TaskCompletion[] {
-	const sql = `
+	const sqlCompletions = `
 		SELECT
-			c.id,
+			c.id AS completion_id,
 			c.task_id,
 			c.household_id,
 			c.completed_by,
 			u.name AS completed_by_name,
 			c.completed_at,
 			c.due_date_at_completion,
-			t.title AS task_title,
-			c.notes
+			c.notes AS completion_notes,
+			t.title,
+			t.category_id,
+			t.notes AS task_notes,
+			t.assigned_to,
+			t.due_date,
+			t.recurrence_type,
+			t.recurrence_interval,
+			t.recurrence_unit,
+			t.seasonal_month,
+			t.seasonal_day,
+			t.is_completed,
+			t.deleted,
+			t.created_by,
+			t.created_at,
+			t.updated_at,
+			cat.id AS cat_id,
+			cat.name AS cat_name,
+			cat.icon AS cat_icon,
+			cat.sort_order AS cat_sort_order,
+			cat.created_at AS cat_created_at
 		FROM task_completions c
 		JOIN tasks t ON t.id = c.task_id
+		LEFT JOIN task_categories cat ON cat.id = t.category_id
 		LEFT JOIN users u ON u.id = c.completed_by
-		WHERE c.household_id = ?
+		WHERE c.household_id = ? AND t.deleted = 0
 		ORDER BY c.completed_at DESC
 		LIMIT ?
 	`;
 
-	interface CompletionRow {
-		id: string;
+	interface JoinedCompletionRow {
+		completion_id: string | null;
 		task_id: string;
 		household_id: string;
 		completed_by: string | null;
 		completed_by_name: string | null;
-		completed_at: number;
+		completed_at: number | null;
 		due_date_at_completion: string | null;
-		task_title: string;
-		notes: string;
+		completion_notes: string;
+		title: string;
+		category_id: string;
+		task_notes: string;
+		assigned_to: string | null;
+		due_date: string | null;
+		recurrence_type: TaskRecurrenceType;
+		recurrence_interval: number | null;
+		recurrence_unit: TaskRecurrenceUnit | null;
+		seasonal_month: number | null;
+		seasonal_day: number | null;
+		is_completed: number;
+		deleted: number;
+		created_by: string | null;
+		created_at: number;
+		updated_at: number;
+		cat_id: string | null;
+		cat_name: string | null;
+		cat_icon: string | null;
+		cat_sort_order: number | null;
+		cat_created_at: number | null;
 	}
 
-	const rows = db.prepare(sql).all(householdId, limit) as unknown as CompletionRow[];
-	return rows.map((r) => ({
-		id: r.id,
+	const rows = db.prepare(sqlCompletions).all(householdId, limit) as unknown as JoinedCompletionRow[];
+
+	// Fallback für Aufgaben mit is_completed = 1, die keinen task_completions Eintrag haben
+	const existingTaskIds = new Set(rows.map((r) => r.task_id));
+	const sqlFallback = `
+		SELECT
+			NULL AS completion_id,
+			t.id AS task_id,
+			t.household_id,
+			t.completed_by,
+			u.name AS completed_by_name,
+			t.completed_at,
+			t.due_date AS due_date_at_completion,
+			'' AS completion_notes,
+			t.title,
+			t.category_id,
+			t.notes AS task_notes,
+			t.assigned_to,
+			t.due_date,
+			t.recurrence_type,
+			t.recurrence_interval,
+			t.recurrence_unit,
+			t.seasonal_month,
+			t.seasonal_day,
+			t.is_completed,
+			t.deleted,
+			t.created_by,
+			t.created_at,
+			t.updated_at,
+			cat.id AS cat_id,
+			cat.name AS cat_name,
+			cat.icon AS cat_icon,
+			cat.sort_order AS cat_sort_order,
+			cat.created_at AS cat_created_at
+		FROM tasks t
+		LEFT JOIN task_categories cat ON cat.id = t.category_id
+		LEFT JOIN users u ON u.id = t.completed_by
+		WHERE t.household_id = ? AND t.deleted = 0 AND t.is_completed = 1
+		ORDER BY t.completed_at DESC
+		LIMIT ?
+	`;
+	const fallbackRows = db.prepare(sqlFallback).all(householdId, limit) as unknown as JoinedCompletionRow[];
+	for (const fr of fallbackRows) {
+		if (!existingTaskIds.has(fr.task_id)) {
+			rows.push(fr);
+			existingTaskIds.add(fr.task_id);
+		}
+	}
+
+	// Nach completed_at DESC sortieren
+	rows.sort((a, b) => (b.completed_at || 0) - (a.completed_at || 0));
+
+	// Deduplizieren nach task_id
+	const seenTasks = new Set<string>();
+	const dedupedRows: JoinedCompletionRow[] = [];
+	for (const r of rows) {
+		if (!seenTasks.has(r.task_id)) {
+			seenTasks.add(r.task_id);
+			dedupedRows.push(r);
+		}
+		if (dedupedRows.length >= limit) break;
+	}
+
+	return dedupedRows.map((r) => ({
+		id: r.task_id,
+		completionId: r.completion_id || undefined,
 		taskId: r.task_id,
 		householdId: r.household_id,
+		categoryId: r.category_id,
+		category: r.cat_id
+			? {
+					id: r.cat_id,
+					householdId: r.household_id,
+					name: r.cat_name || '',
+					icon: r.cat_icon || 'check-square',
+					sortOrder: r.cat_sort_order || 0,
+					createdAt: r.cat_created_at || 0
+			  }
+			: undefined,
+		title: r.title,
+		taskTitle: r.title,
+		notes: r.task_notes ?? '',
+		assignedTo: r.assigned_to,
+		dueDate: r.due_date,
+		dueDateAtCompletion: r.due_date_at_completion,
+		recurrenceType: r.recurrence_type,
+		recurrenceInterval: r.recurrence_interval,
+		recurrenceUnit: r.recurrence_unit,
+		seasonalMonth: r.seasonal_month,
+		seasonalDay: r.seasonal_day,
+		isCompleted: true,
 		completedBy: r.completed_by,
 		completedByName: r.completed_by_name ?? null,
-		completedAt: r.completed_at,
-		dueDateAtCompletion: r.due_date_at_completion,
-		taskTitle: r.task_title,
-		notes: r.notes ?? ''
+		completedAt: r.completed_at ?? r.updated_at,
+		deleted: Boolean(r.deleted),
+		createdBy: r.created_by,
+		createdAt: r.created_at,
+		updatedAt: r.updated_at
 	}));
 }
 
@@ -740,28 +866,41 @@ export function completeTask(
 }
 
 export function undoCompleteTask(
-	taskId: string,
+	idOrTaskId: string,
 	householdId: string,
 	refDateStr: string = getTodayStr()
 ): Task {
 	interface CompletionRow {
 		id: string;
+		task_id: string;
 		due_date_at_completion: string | null;
 	}
 
+	// 1. Letzte Completion per completion_id ODER per task_id ermitteln
 	const lastCompletion = db
 		.prepare(
-			`SELECT id, due_date_at_completion FROM task_completions
-			 WHERE task_id = ? AND household_id = ?
+			`SELECT id, task_id, due_date_at_completion FROM task_completions
+			 WHERE (id = ? OR task_id = ?) AND household_id = ?
 			 ORDER BY completed_at DESC, rowid DESC LIMIT 1`
 		)
-		.get(taskId, householdId) as CompletionRow | undefined;
+		.get(idOrTaskId, idOrTaskId, householdId) as CompletionRow | undefined;
 
-	if (!lastCompletion) {
+	const taskId = lastCompletion ? lastCompletion.task_id : idOrTaskId;
+
+	// 2. Task-Eintrag prüfen
+	const taskRow = db
+		.prepare(`SELECT id, is_completed, due_date FROM tasks WHERE id = ? AND household_id = ? AND deleted = 0`)
+		.get(taskId, householdId) as { id: string; is_completed: number; due_date: string | null } | undefined;
+
+	if (!lastCompletion && (!taskRow || taskRow.is_completed === 0)) {
 		throw new Error('Keine Erledigung zum Rückgängigmachen gefunden');
 	}
 
 	const now = Date.now();
+	const restoredDueDate = lastCompletion
+		? lastCompletion.due_date_at_completion
+		: (taskRow?.due_date ?? null);
+
 	db.prepare(
 		`UPDATE tasks SET
 			is_completed = 0,
@@ -770,9 +909,11 @@ export function undoCompleteTask(
 			due_date = ?,
 			updated_at = ?
 		WHERE id = ? AND household_id = ?`
-	).run(lastCompletion.due_date_at_completion, now, taskId, householdId);
+	).run(restoredDueDate, now, taskId, householdId);
 
-	db.prepare('DELETE FROM task_completions WHERE id = ?').run(lastCompletion.id);
+	if (lastCompletion) {
+		db.prepare('DELETE FROM task_completions WHERE id = ?').run(lastCompletion.id);
+	}
 
 	broadcastEvent(householdId, { type: 'tasks:updated' });
 	return getTask(taskId, householdId, refDateStr)!;

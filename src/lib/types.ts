@@ -120,16 +120,26 @@ export interface Task {
 	category?: TaskCategory;
 	assignedUserName?: string | null;
 	dueStatus?: 'overdue' | 'today' | 'this_week' | 'later' | 'none';
+	completionId?: string;
 }
 
 export interface TaskCompletion {
 	id: string;
+	completionId?: string;
 	taskId: string;
 	householdId: string;
+	categoryId?: string;
+	category?: TaskCategory;
+	title?: string;
+	taskTitle?: string;
+	isCompleted?: boolean;
 	completedBy: string | null;
 	completedByName?: string | null;
 	completedAt: number;
 	dueDateAtCompletion: string | null;
-	taskTitle?: string;
+	dueDate?: string | null;
+	recurrenceType?: TaskRecurrenceType;
+	recurrenceInterval?: number | null;
+	recurrenceUnit?: TaskRecurrenceUnit | null;
 	notes: string;
 }

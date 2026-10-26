@@ -19,8 +19,9 @@
 	const categoryMap = $derived(new Map<string, TaskCategory>(categories.map((c) => [c.id, c])));
 
 	async function handleReactivate(task: Task) {
+		const targetId = task.id || (task as any).taskId;
 		if (reactivatingId) return;
-		reactivatingId = task.id;
+		reactivatingId = targetId;
 		try {
 			await onreactivate?.(task);
 		} finally {
@@ -41,17 +42,24 @@
 
 		{#if showDone}
 			<ul class="done-list">
-				{#each tasks as task (task.id)}
+				{#each tasks as task (task.completionId ? `${task.id}-${task.completionId}` : task.id)}
 					{@const cat = task.category || (task.categoryId ? categoryMap.get(task.categoryId) : undefined)}
+					{@const taskId = task.id || (task as any).taskId}
 					<li class="done-item">
-						<div class="check checked">
+						<button
+							type="button"
+							class="check checked"
+							disabled={reactivatingId === taskId}
+							onclick={() => handleReactivate(task)}
+							title="Aufgabe wieder öffnen"
+						>
 							<span class="circle checked">
 								<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3">
 									<polyline points="20 6 9 17 4 12" />
 								</svg>
 							</span>
 							<div class="done-info">
-								<span class="name">{task.title}</span>
+								<span class="name">{task.title || (task as any).taskTitle || ''}</span>
 								<div class="meta-row">
 									{#if cat}
 										<span class="meta-cat">
@@ -64,16 +72,16 @@
 									{/if}
 								</div>
 							</div>
-						</div>
+						</button>
 
 						<button
 							type="button"
 							class="undo-inline-btn"
-							disabled={reactivatingId === task.id}
+							disabled={reactivatingId === taskId}
 							onclick={() => handleReactivate(task)}
 							title="Aufgabe wieder öffnen"
 						>
-							{#if reactivatingId === task.id}
+							{#if reactivatingId === taskId}
 								…
 							{:else}
 								<span>Wiederherstellen</span>
@@ -160,7 +168,8 @@
 		background: transparent;
 		padding: 0.65rem 0.85rem;
 		text-align: left;
-		cursor: default;
+		cursor: pointer;
+		font-family: inherit;
 	}
 
 	.circle {

@@ -161,36 +161,53 @@ export class TaskStore {
 	}
 
 	async reactivateTask(taskOrId: Task | string): Promise<void> {
-		const taskId = typeof taskOrId === 'string' ? taskOrId : taskOrId.id;
-		const compIndex = this.completedTasks.findIndex((t) => t.id === taskId);
-		if (compIndex === -1) return;
+		const targetId = typeof taskOrId === 'string' ? taskOrId : ((taskOrId as any).taskId || taskOrId.id);
+		const compIndex = this.completedTasks.findIndex(
+			(t) => t.id === targetId || (t as any).taskId === targetId || (t as any).completionId === targetId
+		);
 
-		const original = { ...this.completedTasks[compIndex] };
+		let actualTaskId = targetId;
+		if (compIndex !== -1) {
+			const original = { ...this.completedTasks[compIndex] };
+			actualTaskId = (original as any).taskId || original.id || targetId;
 
-		// Optimistic Update
-		const restoredTask: Task = {
-			...original,
-			isCompleted: false,
-			completedAt: null,
-			completedBy: null
-		};
+			// Optimistic Update
+			const restoredTask: Task = {
+				...original,
+				id: actualTaskId,
+				title: original.title || (original as any).taskTitle || '',
+				isCompleted: false,
+				completedAt: null,
+				completedBy: null
+			};
 
-		this.completedTasks.splice(compIndex, 1);
-		this.tasks.unshift(restoredTask);
+			this.completedTasks.splice(compIndex, 1);
+
+			const existingIndex = this.tasks.findIndex((t) => t.id === actualTaskId);
+			if (existingIndex >= 0) {
+				this.tasks[existingIndex] = { ...this.tasks[existingIndex], isCompleted: false };
+			} else {
+				this.tasks.unshift(restoredTask);
+			}
+		}
 
 		// Dismiss undo toast if it was for this task
-		if (this.undoToast?.taskId === taskId) {
+		if (this.undoToast?.taskId === actualTaskId || this.undoToast?.taskId === targetId) {
 			this.dismissUndo();
 		}
 
 		try {
-			await fetch(`/api/tasks/${taskId}/undo`, {
+			const res = await fetch(`/api/tasks/${actualTaskId}/undo`, {
 				method: 'POST',
 				headers: { 'content-type': 'application/json' }
 			});
+			if (!res.ok) {
+				throw new Error(`Undo fehlgeschlagen (${res.status})`);
+			}
 			void this.refresh();
 		} catch {
-			/* keep optimistic update */
+			/* reload on error or keep state in sync */
+			void this.refresh();
 		}
 	}
 
