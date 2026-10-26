@@ -23,6 +23,36 @@
 	// Filter-Zustand
 	let dueFilter = $state<'all' | 'due' | 'week'>('all');
 	let assigneeFilter = $state<string>('all');
+	let categoryFilter = $state<string>('all');
+
+	// Akkordeon-Zustand (gemerkt in localStorage)
+	const COLLAPSED_STORAGE_KEY = 'haushalt_tasks_collapsed_categories';
+	let collapsedCategories = $state<Record<string, boolean>>({});
+
+	function toggleCategory(catId: string) {
+		const next = !collapsedCategories[catId];
+		collapsedCategories = { ...collapsedCategories, [catId]: next };
+		try {
+			localStorage.setItem(COLLAPSED_STORAGE_KEY, JSON.stringify(collapsedCategories));
+		} catch {
+			/* ignore */
+		}
+	}
+
+	function setCategoryFilter(catId: string) {
+		categoryFilter = catId;
+		if (catId !== 'all') {
+			// Automatisch aufklappen, falls zuvor zugeklappt
+			if (collapsedCategories[catId]) {
+				collapsedCategories = { ...collapsedCategories, [catId]: false };
+				try {
+					localStorage.setItem(COLLAPSED_STORAGE_KEY, JSON.stringify(collapsedCategories));
+				} catch {
+					/* ignore */
+				}
+			}
+		}
+	}
 
 	// Toast-Benachrichtigung
 	let toast = $state<{ text: string; undo?: () => void } | null>(null);
@@ -47,6 +77,15 @@
 		const v = params.get('view') || params.get('tab');
 		if (v === 'bereiche' || v === 'categories') {
 			activeView = 'categories';
+		}
+
+		try {
+			const saved = localStorage.getItem(COLLAPSED_STORAGE_KEY);
+			if (saved) {
+				collapsedCategories = JSON.parse(saved);
+			}
+		} catch {
+			/* ignore storage errors */
 		}
 
 		if (data.categories) {
@@ -151,11 +190,33 @@
 		}
 	}
 
+	// Kategorie-Filter Daten (Chips)
+	const filterCategories = $derived.by(() => {
+		const cats = [...taskStore.categories].sort((a, b) => a.sortOrder - b.sortOrder);
+		return cats.map((cat) => {
+			const tasksInCat = activeTasks.filter((t) => t.categoryId === cat.id);
+			const dueInCat = tasksInCat.filter((t) => {
+				const st = t.dueStatus || computeDueStatus(t.dueDate);
+				return st === 'overdue' || st === 'today';
+			}).length;
+			return {
+				id: cat.id,
+				name: cat.name,
+				icon: cat.icon,
+				count: tasksInCat.length,
+				dueCount: dueInCat
+			};
+		});
+	});
+
 	// Gruppierung nach Kategorien/Bereichen
 	const categoriesWithTasks = $derived.by(() => {
 		const cats = [...taskStore.categories].sort((a, b) => a.sortOrder - b.sortOrder);
+		const targetCats = categoryFilter === 'all'
+			? cats
+			: cats.filter((c) => c.id === categoryFilter);
 
-		return cats.map((cat) => {
+		return targetCats.map((cat) => {
 			const catTasks = filteredTasks
 				.filter((t) => t.categoryId === cat.id)
 				.sort((a, b) => {
@@ -169,21 +230,41 @@
 				});
 
 			const allTasksInCat = activeTasks.filter((t) => t.categoryId === cat.id);
+			const dueTasksInCat = allTasksInCat.filter((t) => {
+				const st = t.dueStatus || computeDueStatus(t.dueDate);
+				return st === 'overdue' || st === 'today';
+			});
 
 			return {
 				category: cat,
 				tasks: catTasks,
-				totalCount: allTasksInCat.length
+				totalCount: allTasksInCat.length,
+				dueCount: dueTasksInCat.length
 			};
 		});
 	});
 
 	// Aufgaben ohne gültige Kategorie
 	const unassignedCategoryTasks = $derived.by(() => {
+		if (categoryFilter !== 'all' && categoryFilter !== 'unassigned') {
+			return [];
+		}
 		const catIds = new Set(taskStore.categories.map((c) => c.id));
 		return filteredTasks
 			.filter((t) => !catIds.has(t.categoryId))
 			.sort((a, b) => urgencyRank(a) - urgencyRank(b));
+	});
+
+	// Erledigte Aufgaben (gefiltert nach aktuellem Kategorie-Filter)
+	const filteredCompletedTasks = $derived.by(() => {
+		if (categoryFilter === 'all') {
+			return taskStore.completedTasks;
+		}
+		if (categoryFilter === 'unassigned') {
+			const catIds = new Set(taskStore.categories.map((c) => c.id));
+			return taskStore.completedTasks.filter((t) => !t.categoryId || !catIds.has(t.categoryId));
+		}
+		return taskStore.completedTasks.filter((t) => t.categoryId === categoryFilter);
 	});
 
 	// Aktionen
@@ -318,13 +399,21 @@
 	</div>
 
 	{#if activeView === 'tasks'}
-		<!-- Filterleiste (Fälligkeit & Personen) -->
+		{@const hasTasksToShow = categoriesWithTasks.some((c) => c.tasks.length > 0) || unassignedCategoryTasks.length > 0}
+		<!-- Filterleiste (Fälligkeit, Personen & Bereiche) -->
 		<TaskFilters
 			currentUserId={data.user.id}
 			members={data.members}
+			categories={filterCategories}
 			bind:dueFilter
 			bind:assigneeFilter
+			bind:categoryFilter
 			{counts}
+			onchange={(f) => {
+				if (f.category) {
+					setCategoryFilter(f.category);
+				}
+			}}
 		/>
 
 		<!-- Leer-Zustände -->
@@ -336,7 +425,7 @@
 					Aktuell stehen keine Aufgaben im Haushalt an. Tippe unten ein, was zu tun ist.
 				</p>
 			</div>
-		{:else if filteredTasks.length === 0}
+		{:else if !hasTasksToShow}
 			<div class="empty-state-card">
 				<p class="big">Keine Aufgaben gefunden</p>
 				<p class="muted small">Für die gewählten Filter gibt es aktuell keine offenen Aufgaben.</p>
@@ -346,6 +435,7 @@
 					onclick={() => {
 						dueFilter = 'all';
 						assigneeFilter = 'all';
+						setCategoryFilter('all');
 					}}
 				>
 					Filter zurücksetzen
@@ -353,26 +443,84 @@
 			</div>
 		{/if}
 
-		<!-- Nach Bereichen gruppierte Aufgabenliste -->
+		<!-- Nach Bereichen gruppierte Aufgabenliste (aufklappbare Akkordeons) -->
 		<div class="groups-container">
 			{#each categoriesWithTasks as item (item.category.id)}
+				{@const isCollapsed = Boolean(collapsedCategories[item.category.id])}
 				{#if item.tasks.length > 0}
-					<section class="group">
-						<div class="group-header">
-							<h2>
+					<section class="group" class:collapsed={isCollapsed}>
+						<button
+							type="button"
+							class="group-header group-toggle"
+							onclick={() => toggleCategory(item.category.id)}
+							aria-expanded={!isCollapsed}
+						>
+							<div class="group-title">
 								<span class="group-icon-bubble">
 									<TaskIcon name={item.category.icon} size={15} />
 								</span>
-								<span>{item.category.name}</span>
+								<span class="group-name">{item.category.name}</span>
 								<span class="group-count">{item.tasks.length}</span>
-							</h2>
-						</div>
+								{#if item.dueCount > 0}
+									<span class="group-due-badge" title="{item.dueCount} fällig">
+										⚠️ {item.dueCount}
+									</span>
+								{/if}
+							</div>
+							<span class="group-chevron" aria-hidden="true">{isCollapsed ? '▾' : '▴'}</span>
+						</button>
 
+						{#if !isCollapsed}
+							<ul class="task-items-list">
+								{#each item.tasks as task (task.id)}
+									<TaskCard
+										{task}
+										category={item.category}
+										assignedName={data.members.find((m) => m.id === task.assignedTo)?.name}
+										oncomplete={handleTaskComplete}
+										onedit={(t) => openEditTaskModal(t)}
+										ondelete={(t) => handleDeleteTask(t.id)}
+									/>
+								{/each}
+							</ul>
+						{/if}
+					</section>
+				{/if}
+			{/each}
+
+			{#if unassignedCategoryTasks.length > 0}
+				{@const isCollapsedUnassigned = Boolean(collapsedCategories['unassigned'])}
+				{@const unassignedDueCount = unassignedCategoryTasks.filter((t) => {
+					const st = t.dueStatus || computeDueStatus(t.dueDate);
+					return st === 'overdue' || st === 'today';
+				}).length}
+				<section class="group" class:collapsed={isCollapsedUnassigned}>
+					<button
+						type="button"
+						class="group-header group-toggle"
+						onclick={() => toggleCategory('unassigned')}
+						aria-expanded={!isCollapsedUnassigned}
+					>
+						<div class="group-title">
+							<span class="group-icon-bubble">
+								<TaskIcon name="check-square" size={15} />
+							</span>
+							<span class="group-name">Weitere Aufgaben</span>
+							<span class="group-count">{unassignedCategoryTasks.length}</span>
+							{#if unassignedDueCount > 0}
+								<span class="group-due-badge" title="{unassignedDueCount} fällig">
+									⚠️ {unassignedDueCount}
+								</span>
+							{/if}
+						</div>
+						<span class="group-chevron" aria-hidden="true">{isCollapsedUnassigned ? '▾' : '▴'}</span>
+					</button>
+
+					{#if !isCollapsedUnassigned}
 						<ul class="task-items-list">
-							{#each item.tasks as task (task.id)}
+							{#each unassignedCategoryTasks as task (task.id)}
 								<TaskCard
 									{task}
-									category={item.category}
 									assignedName={data.members.find((m) => m.id === task.assignedTo)?.name}
 									oncomplete={handleTaskComplete}
 									onedit={(t) => openEditTaskModal(t)}
@@ -380,40 +528,14 @@
 								/>
 							{/each}
 						</ul>
-					</section>
-				{/if}
-			{/each}
-
-			{#if unassignedCategoryTasks.length > 0}
-				<section class="group">
-					<div class="group-header">
-						<h2>
-							<span class="group-icon-bubble">
-								<TaskIcon name="check-square" size={15} />
-							</span>
-							<span>Weitere Aufgaben</span>
-							<span class="group-count">{unassignedCategoryTasks.length}</span>
-						</h2>
-					</div>
-
-					<ul class="task-items-list">
-						{#each unassignedCategoryTasks as task (task.id)}
-							<TaskCard
-								{task}
-								assignedName={data.members.find((m) => m.id === task.assignedTo)?.name}
-								oncomplete={handleTaskComplete}
-								onedit={(t) => openEditTaskModal(t)}
-								ondelete={(t) => handleDeleteTask(t.id)}
-							/>
-						{/each}
-					</ul>
+					{/if}
 				</section>
 			{/if}
 		</div>
 
-		<!-- Erledigte Aufgaben (aufklappbar wie "Im Wagen" beim Einkauf) -->
+		<!-- Erledigte Aufgaben (aufklappbar wie "Im Wagen" beim Einkauf, gefiltert nach Bereich) -->
 		<CompletedSection
-			tasks={taskStore.completedTasks}
+			tasks={filteredCompletedTasks}
 			categories={taskStore.categories}
 			onreactivate={async (t) => {
 				await taskStore.reactivateTask(t);
@@ -525,10 +647,22 @@
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		padding: 0.1rem 0.2rem 0.35rem;
+		padding: 0.25rem 0.35rem 0.35rem;
+		width: 100%;
+		background: transparent;
+		border: none;
+		cursor: pointer;
+		font-family: inherit;
+		text-align: left;
+		border-radius: var(--radius-sm);
+		transition: background 0.15s;
 	}
 
-	.group-header h2 {
+	.group-header:hover {
+		background: var(--surface-subtle);
+	}
+
+	.group-title {
 		font-size: 0.74rem;
 		font-weight: 700;
 		text-transform: uppercase;
@@ -538,6 +672,11 @@
 		display: flex;
 		align-items: center;
 		gap: 0.35rem;
+		flex-wrap: wrap;
+	}
+
+	.group-name {
+		white-space: nowrap;
 	}
 
 	.group-icon-bubble {
@@ -554,6 +693,30 @@
 		padding: 0.05rem 0.38rem;
 		border-radius: 999px;
 		color: var(--muted);
+	}
+
+	.group-due-badge {
+		font-size: 0.68rem;
+		font-weight: 700;
+		background: var(--danger-soft);
+		color: var(--danger);
+		border: 1px solid color-mix(in srgb, var(--danger) 30%, transparent);
+		padding: 0.05rem 0.38rem;
+		border-radius: 999px;
+		letter-spacing: normal;
+		text-transform: none;
+	}
+
+	.group-chevron {
+		font-size: 0.82rem;
+		color: var(--muted);
+		margin-left: auto;
+		padding-left: 0.5rem;
+		font-weight: 700;
+	}
+
+	.group.collapsed {
+		opacity: 0.92;
 	}
 
 
