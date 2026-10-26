@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { onMount, onDestroy } from 'svelte';
+	import { onMount, onDestroy, tick } from 'svelte';
 	import type { PageProps } from './$types';
 	import type { Task, TaskCategory } from '#lib/types.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
@@ -52,6 +52,48 @@
 				}
 			}
 		}
+	}
+
+	const allCollapsed = $derived(
+		taskStore.categories.length > 0 &&
+		taskStore.categories.every((c) => Boolean(collapsedCategories[c.id]))
+	);
+
+	function toggleCollapseAll() {
+		const allCatIds = taskStore.categories.map((c) => c.id);
+		const anyOpen = allCatIds.some((id) => !collapsedCategories[id]);
+		const nextState: Record<string, boolean> = {};
+		for (const id of allCatIds) {
+			nextState[id] = anyOpen;
+		}
+		collapsedCategories = nextState;
+		try {
+			localStorage.setItem(COLLAPSED_STORAGE_KEY, JSON.stringify(collapsedCategories));
+		} catch {
+			/* ignore */
+		}
+	}
+
+	function jumpToCategory(catId: string) {
+		if (collapsedCategories[catId]) {
+			collapsedCategories = { ...collapsedCategories, [catId]: false };
+			try {
+				localStorage.setItem(COLLAPSED_STORAGE_KEY, JSON.stringify(collapsedCategories));
+			} catch {
+				/* ignore */
+			}
+		}
+		if (categoryFilter !== 'all' && categoryFilter !== catId) {
+			categoryFilter = 'all';
+		}
+		tick().then(() => {
+			const el = document.getElementById(`cat-group-${catId}`);
+			if (el) {
+				el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				el.classList.add('highlight-pulse');
+				setTimeout(() => el.classList.remove('highlight-pulse'), 1500);
+			}
+		});
 	}
 
 	// Toast-Benachrichtigung
@@ -124,6 +166,7 @@
 		let all = 0;
 		let due = 0;
 		let week = 0;
+		let me = 0;
 
 		for (const t of activeTasks) {
 			all++;
@@ -134,9 +177,12 @@
 			} else if (st === 'this_week') {
 				week++;
 			}
+			if (t.assignedTo === data.user.id) {
+				me++;
+			}
 		}
 
-		return { all, due, week };
+		return { all, due, week, me };
 	});
 
 	// Aufgabenfilterung
@@ -341,13 +387,40 @@
 <main class="page list-page">
 	<header class="topbar">
 		<div class="title-group">
-			<h1>{activeView === 'tasks' ? 'Aufgaben' : 'Bereiche'}</h1>
+			{#if activeView === 'categories'}
+				<button
+					type="button"
+					class="header-back-btn"
+					onclick={() => setView('tasks')}
+					aria-label="Zurück zu Aufgaben"
+					title="Zurück zu Aufgaben"
+				>
+					<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M19 12H5M12 19l-7-7 7-7" />
+					</svg>
+				</button>
+				<h1>Bereiche</h1>
+			{:else}
+				<h1>Aufgaben</h1>
+			{/if}
 		</div>
 
 		<div class="header-actions">
 			{#if activeView === 'tasks'}
 				<button type="button" class="primary sm pill-btn" onclick={() => openNewTaskModal()}>
 					+ Aufgabe
+				</button>
+				<button
+					type="button"
+					class="header-icon-btn"
+					onclick={() => setView('categories')}
+					aria-label="Bereiche verwalten"
+					title="Bereiche verwalten"
+				>
+					<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
+						<path d="M2 10h20" />
+					</svg>
 				</button>
 			{:else}
 				<button type="button" class="primary sm pill-btn" onclick={openNewCategoryModal}>
@@ -364,43 +437,9 @@
 		</div>
 	</header>
 
-	<!-- Claude-Style Segmented Pill Menu (wie Einkauf & Wochenplan) -->
-	<div class="view-pill-bar">
-		<div class="pill-nav" role="tablist" aria-label="Ansicht">
-			<button
-				type="button"
-				role="tab"
-				class="pill-nav-btn"
-				class:active={activeView === 'tasks'}
-				aria-selected={activeView === 'tasks'}
-				onclick={() => setView('tasks')}
-			>
-				<span>Aufgaben</span>
-				{#if counts.due > 0}
-					<span class="pill-badge due">{counts.due}</span>
-				{:else if activeTasks.length > 0}
-					<span class="pill-badge">{activeTasks.length}</span>
-				{/if}
-			</button>
-			<button
-				type="button"
-				role="tab"
-				class="pill-nav-btn"
-				class:active={activeView === 'categories'}
-				aria-selected={activeView === 'categories'}
-				onclick={() => setView('categories')}
-			>
-				<span>Bereiche</span>
-				{#if taskStore.categories.length > 0}
-					<span class="pill-badge">{taskStore.categories.length}</span>
-				{/if}
-			</button>
-		</div>
-	</div>
-
 	{#if activeView === 'tasks'}
 		{@const hasTasksToShow = categoriesWithTasks.some((c) => c.tasks.length > 0) || unassignedCategoryTasks.length > 0}
-		<!-- Filterleiste (Fälligkeit, Personen & Bereiche) -->
+		<!-- Filterleiste & Smart Cards (Konzepte 1, 3, 4) -->
 		<TaskFilters
 			currentUserId={data.user.id}
 			members={data.members}
@@ -409,11 +448,16 @@
 			bind:assigneeFilter
 			bind:categoryFilter
 			{counts}
+			{allCollapsed}
 			onchange={(f) => {
 				if (f.category) {
 					setCategoryFilter(f.category);
 				}
 			}}
+			onjump={jumpToCategory}
+			ontogglecollapseall={toggleCollapseAll}
+			onnewcategory={openNewCategoryModal}
+			onmanagecategories={() => setView('categories')}
 		/>
 
 		<!-- Leer-Zustände -->
@@ -448,7 +492,7 @@
 			{#each categoriesWithTasks as item (item.category.id)}
 				{@const isCollapsed = Boolean(collapsedCategories[item.category.id])}
 				{#if item.tasks.length > 0}
-					<section class="group" class:collapsed={isCollapsed}>
+					<section id="cat-group-{item.category.id}" class="group" class:collapsed={isCollapsed}>
 						<button
 							type="button"
 							class="group-header group-toggle"
@@ -494,7 +538,7 @@
 					const st = t.dueStatus || computeDueStatus(t.dueDate);
 					return st === 'overdue' || st === 'today';
 				}).length}
-				<section class="group" class:collapsed={isCollapsedUnassigned}>
+				<section id="cat-group-unassigned" class="group" class:collapsed={isCollapsedUnassigned}>
 					<button
 						type="button"
 						class="group-header group-toggle"
@@ -813,9 +857,42 @@
 		background: var(--accent-soft);
 	}
 
-	.pill-badge.due {
-		background: var(--danger-soft);
-		color: var(--danger);
-		font-weight: 700;
+
+
+	.header-back-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 32px;
+		height: 32px;
+		border-radius: var(--radius-sm);
+		border: 1px solid var(--line);
+		background: var(--card);
+		color: var(--text);
+		cursor: pointer;
+		transition: all 0.15s ease;
+		margin-right: 0.35rem;
+		flex-shrink: 0;
+	}
+
+	.header-back-btn:hover {
+		border-color: var(--accent);
+		color: var(--accent);
+	}
+
+	@keyframes highlightPulse {
+		0% {
+			background: color-mix(in srgb, var(--accent) 18%, transparent);
+			box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+		}
+		100% {
+			background: transparent;
+			box-shadow: 0 0 0 0 transparent;
+		}
+	}
+
+	:global(.group.highlight-pulse) {
+		animation: highlightPulse 1.4s ease-out;
+		border-radius: var(--radius);
 	}
 </style>
