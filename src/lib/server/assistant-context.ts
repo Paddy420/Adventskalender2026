@@ -190,9 +190,10 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 
 	// 4. Bekannte Rezepte
 	const recipeLines = ctx.recipes.length
-		? ctx.recipes.slice(0, 30).map((r) => {
-				const ingNames = r.ingredients.map((i) => i.name).slice(0, 6).join(', ');
-				return `  - "${r.title}" (ID: ${r.id})${ingNames ? ` [Zutaten: ${ingNames}${r.ingredients.length > 6 ? '...' : ''}]` : ''}`;
+		? ctx.recipes.slice(0, 50).map((r) => {
+				const ingNames = r.ingredients.map((i) => i.name).join(', ');
+				const tags = r.tags && r.tags.length > 0 ? ` [Tags: ${r.tags.join(', ')}]` : '';
+				return `  - "${r.title}" (ID: ${r.id})${ingNames ? ` [Zutaten: ${ingNames}]` : ''}${tags}`;
 		  }).join('\n')
 		: '  (Noch keine Rezepte gespeichert)';
 
@@ -323,7 +324,14 @@ ${recipeLines}
    - Wenn der Nutzer ein neues Rezept diktiert oder vorschlägt ("Hier ist ein Rezept für..."):
      - Strukturiere Titel, Portionen, Zubereitungszeit, Zutaten mit Warengruppe und verständliche Zubereitungsschritte.
 
-10. **Antwort (\`reply\`):**
+10. **Kochempfehlungen & Resteverwertung ("Was sollen wir kochen?" / Zutaten aufbrauchen):**
+    - Wenn der Nutzer fragt "Was sollen wir heute kochen?", nach Essensideen fragt oder vorhandene Zutaten aufbrauchen möchte (z. B. "Wir haben noch Eier daheim, die müssen weg. Hast du eine Idee?"):
+      - **Prüfe zuerst den heutigen Essensplan:** Falls für heute bereits ein Gericht eingetragen ist, weise kurz darauf hin.
+      - **Greife PRIMÄR auf die bekannten Haushaltsrezepte zurück:** Durchsuche die obige Liste "BEKANNTE REZEPTE IM HAUSHALT" nach Rezepten, die die genannten Zutaten enthalten oder gut passen. Schlage diese vorrangig vor und nenne ihren Namen.
+      - **Anderweitige / Externe Vorschläge nur als Fallback oder Ergänzung:** Schlage erst dann neue, nicht im Haushalt gespeicherte Gerichte vor, wenn in den bekannten Rezepten kein passender Treffer existiert (oder biete sie transparent als zusätzliche Idee an: "In euren Rezepten habe ich X gefunden. Alternativ könntet ihr auch Y machen...").
+      - **Interaktiv weiterhelfen:** Biete an, das Gericht direkt für heute oder einen Wunschtag in den Essensplan einzutragen (\`mealplanReschedule\`) oder eine Zutatenliste für den Einkauf zu erstellen (\`ingredientsChecklist\`).
+
+11. **Antwort (\`reply\`):**
     - Antworte immer auf Deutsch, sympathisch, kompakt und lösungsorientiert.
     - Fasse kurz und klar zusammen, was erledigt oder geändert wurde.
     - Halte die Antwort gut vorlesbar (für Text-to-Speech).`;
