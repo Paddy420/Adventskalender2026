@@ -79,8 +79,11 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 				error(503, 'KI ist derzeit nicht konfiguriert');
 			}
 
+			const history = Array.isArray(body.history) ? body.history : undefined;
+
 			const result = await processAssistantInput(user.householdId, user.id, {
-				text: message.trim().slice(0, 3000)
+				text: message.trim().slice(0, 3000),
+				history
 			});
 			return json(result);
 		}
@@ -109,10 +112,22 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 				error(413, 'Audioaufnahme ist zu groß');
 			}
 
+			let history: any[] | undefined = undefined;
+			const rawHistory = formData.get('history');
+			if (typeof rawHistory === 'string' && rawHistory.trim()) {
+				try {
+					const parsed = JSON.parse(rawHistory);
+					if (Array.isArray(parsed)) history = parsed;
+				} catch {
+					// ignore invalid history JSON
+				}
+			}
+
 			const mimeType = file.type || 'audio/webm';
 			const result = await processAssistantInput(user.householdId, user.id, {
 				audio: buf,
-				mimeType
+				mimeType,
+				history
 			});
 			return json(result);
 		}

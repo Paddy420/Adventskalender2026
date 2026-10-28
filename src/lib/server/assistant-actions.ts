@@ -115,6 +115,7 @@ export interface AssistantTaskListInput {
 
 export interface AssistantAiResult {
 	reply: string;
+	transcript?: string;
 	mealplanReschedule?: AssistantMealPlanAction;
 	shoppingAdd?: AssistantShoppingAdd[];
 	shoppingToggle?: AssistantShoppingToggle[];
@@ -189,6 +190,10 @@ export const ASSISTANT_RESPONSE_SCHEMA = {
 		reply: {
 			type: 'string',
 			description: 'Freundliche, prägnante Bestätigung oder Antwort auf Deutsch für den Nutzer. Wird ggf. per Sprache vorgelesen.'
+		},
+		transcript: {
+			type: 'string',
+			description: 'Bei Spracheingabe (Audio): Der erkannte gesprochene Text auf Deutsch. Bei reiner Texteingabe leer lassen.'
 		},
 		mealplanReschedule: {
 			type: 'object',
@@ -1071,8 +1076,14 @@ export function executeAssistantPlan(
 	// 7. Karten zusammenstellen
 	// A) Zutaten-Checkliste
 	if (aiResult.ingredientsChecklist && aiResult.ingredientsChecklist.items?.length) {
+		const openNorms = new Set(
+			(context?.shoppingItems ?? [])
+				.filter((s) => !s.checked)
+				.map((s) => normalizeName(s.name))
+		);
+
 		const items: IngredientItem[] = aiResult.ingredientsChecklist.items
-			.filter((i) => i.name && i.name.trim())
+			.filter((i) => i.name && i.name.trim() && !openNorms.has(normalizeName(i.name)))
 			.map((i) => {
 				const name = i.name.trim();
 				const cat = isCategory(i.category) ? i.category : guessCategory(name) || DEFAULT_CATEGORY;
@@ -1124,6 +1135,7 @@ export function executeAssistantPlan(
 
 	return {
 		reply: aiResult.reply,
+		transcript: aiResult.transcript?.trim() || null,
 		undoId: hasDbModifications ? undoId : null,
 		actions: executedActions.length > 0 ? executedActions : undefined,
 		cards: cards.length > 0 ? cards : undefined
@@ -1396,6 +1408,11 @@ export function executeTaskListDirect(
 
 // ----------------- Haupt-Pipeline mit Gemini -----------------
 
+export interface AssistantHistoryTurn {
+	role: 'user' | 'assistant';
+	text: string;
+}
+
 export async function processAssistantInput(
 	householdId: string,
 	userId: string,
@@ -1403,6 +1420,7 @@ export async function processAssistantInput(
 		text?: string;
 		audio?: Buffer;
 		mimeType?: string;
+		history?: AssistantHistoryTurn[];
 	}
 ): Promise<AssistantApiResponse> {
 	const client = getAiClient();
@@ -1410,10 +1428,24 @@ export async function processAssistantInput(
 		throw new Error('KI ist nicht konfiguriert');
 	}
 
-	const context = getAssistantContext(householdId);
+	const context = getAssistantContext(householdId, userId);
 	const systemPrompt = buildAssistantSystemPrompt(context);
 
-	const parts: any[] = [{ text: systemPrompt }];
+	const parts: any[] = [];
+
+	if (input.history && Array.isArray(input.history) && input.history.length > 0) {
+		const validHistory = input.history
+			.filter((h) => h && (h.role === 'user' || h.role === 'assistant') && typeof h.text === 'string' && h.text.trim())
+			.slice(-6);
+		if (validHistory.length > 0) {
+			const historyLines = validHistory
+				.map((h) => `${h.role === 'user' ? 'Nutzer' : 'Assistent'}: ${h.text.trim().slice(0, 600)}`)
+				.join('\n');
+			parts.push({
+				text: `Bisheriger Gesprächsverlauf (zur Einordnung von Rückfragen/Bezugnahmen):\n${historyLines}`
+			});
+		}
+	}
 
 	if (input.audio && input.mimeType) {
 		parts.push({
@@ -1422,11 +1454,16 @@ export async function processAssistantInput(
 				data: input.audio.toString('base64')
 			}
 		});
+		if (!input.text?.trim()) {
+			parts.push({
+				text: 'Bitte transkribiere diese Spracheingabe in das Feld `transcript` und führe die gewünschten Aktionen aus.'
+			});
+		}
 	}
 
 	if (input.text && input.text.trim()) {
 		parts.push({
-			text: `Benutzereingabe: ${input.text.trim()}`
+			text: `Aktuelle Benutzereingabe: ${input.text.trim()}`
 		});
 	}
 
@@ -1439,6 +1476,7 @@ export async function processAssistantInput(
 			}
 		],
 		config: {
+			systemInstruction: systemPrompt,
 			responseMimeType: 'application/json',
 			responseJsonSchema: ASSISTANT_RESPONSE_SCHEMA,
 			temperature: 0.1

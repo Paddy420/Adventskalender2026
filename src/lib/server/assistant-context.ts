@@ -24,6 +24,16 @@ export interface AssistantTaskSummary {
 	notes: string;
 }
 
+export interface AssistantMember {
+	id: string;
+	name: string;
+}
+
+export interface AssistantTaskCategory {
+	id: string;
+	name: string;
+}
+
 export interface AssistantContext {
 	todayStr: string;
 	weekday: string;
@@ -33,6 +43,9 @@ export interface AssistantContext {
 	shoppingItems: ListItem[];
 	recipes: Recipe[];
 	tasks: AssistantTaskSummary[];
+	currentUser?: AssistantMember | null;
+	members: AssistantMember[];
+	taskCategories: AssistantTaskCategory[];
 }
 
 export function getBerlinDateInfo(): {
@@ -130,12 +143,35 @@ export function getActiveTasks(householdId: string, todayStr: string): Assistant
 	}
 }
 
-export function getAssistantContext(householdId: string): AssistantContext {
+export function getHouseholdMembers(householdId: string): AssistantMember[] {
+	try {
+		return db
+			.prepare('SELECT id, name FROM users WHERE household_id = ? ORDER BY created_at ASC')
+			.all(householdId) as unknown as AssistantMember[];
+	} catch {
+		return [];
+	}
+}
+
+export function getHouseholdTaskCategories(householdId: string): AssistantTaskCategory[] {
+	try {
+		return db
+			.prepare('SELECT id, name FROM task_categories WHERE household_id = ? ORDER BY sort_order ASC, created_at ASC')
+			.all(householdId) as unknown as AssistantTaskCategory[];
+	} catch {
+		return [];
+	}
+}
+
+export function getAssistantContext(householdId: string, userId?: string): AssistantContext {
 	const { todayStr, weekday, timeStr, calendar } = getBerlinDateInfo();
 	const mealPlan = getMealPlan(householdId, todayStr, 14);
 	const listState = getState(householdId);
 	const recipes = listRecipes(householdId);
 	const tasks = getActiveTasks(householdId, todayStr);
+	const members = getHouseholdMembers(householdId);
+	const taskCategories = getHouseholdTaskCategories(householdId);
+	const currentUser = userId ? members.find((m) => m.id === userId) ?? null : null;
 
 	return {
 		todayStr,
@@ -145,7 +181,10 @@ export function getAssistantContext(householdId: string): AssistantContext {
 		mealPlan,
 		shoppingItems: listState.items,
 		recipes,
-		tasks
+		tasks,
+		currentUser,
+		members,
+		taskCategories
 	};
 }
 
@@ -157,7 +196,15 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		.map((c) => `  - ${c.dateStr} (${c.weekday}, ${c.relativeLabel})`)
 		.join('\n');
 
-	// 2. Aktueller Essensplan
+	// 2. Haushaltsmitglieder & Sprecher
+	const memberList = ctx.members?.length
+		? ctx.members.map((m) => `${m.name} (ID: ${m.id})`).join(', ')
+		: 'Nicht hinterlegt';
+	const speakerLine = ctx.currentUser
+		? `Aktuell spricht/schreibt: ${ctx.currentUser.name} (bei "ich"/"mir"/"mich" ist ${ctx.currentUser.name} gemeint)`
+		: 'Aktueller Sprecher: Unbekannt';
+
+	// 3. Aktueller Essensplan
 	const planMap = new Map<string, MealPlanEntry>();
 	for (const e of ctx.mealPlan) {
 		planMap.set(e.dateStr, e);
@@ -176,8 +223,8 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		return `  - ${c.dateStr} (${c.weekday}): ${entry.title}${extra}`;
 	}).join('\n');
 
-	// 3. Offene & kürzlich erledigte Einkaufsartikel
-	const openItems = ctx.shoppingItems.filter((i) => !i.checked);
+	// 4. Offene & kürzlich erledigte Einkaufsartikel
+	const openItems = ctx.shoppingItems.filter((i) => !i.checked).slice(0, 80);
 	const checkedItems = ctx.shoppingItems.filter((i) => i.checked).slice(-8);
 
 	const openLines = openItems.length
@@ -188,7 +235,7 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		? checkedItems.map((i) => `  - "${i.name}" [bereits abgehakt, ID: ${i.id}]`).join('\n')
 		: '  (Keine)';
 
-	// 4. Bekannte Rezepte
+	// 5. Bekannte Rezepte
 	const recipeLines = ctx.recipes.length
 		? ctx.recipes.slice(0, 50).map((r) => {
 				const ingNames = r.ingredients.map((i) => i.name).join(', ');
@@ -197,11 +244,15 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		  }).join('\n')
 		: '  (Noch keine Rezepte gespeichert)';
 
-	// 5. Haushaltsaufgaben
-	const overdueTasks = ctx.tasks.filter((t) => t.dueStatus === 'overdue');
-	const todayTasks = ctx.tasks.filter((t) => t.dueStatus === 'today');
-	const thisWeekTasks = ctx.tasks.filter((t) => t.dueStatus === 'this_week');
-	const laterOrNoDateTasks = ctx.tasks.filter((t) => t.dueStatus === 'later' || t.dueStatus === 'none');
+	// 6. Haushaltsaufgaben & Kategorien
+	const taskCatList = ctx.taskCategories?.length
+		? ctx.taskCategories.map((c) => c.name).join(', ')
+		: 'Haus & Haushalt, Garten, Auto, Finanzen & Papierkram, Allgemein';
+
+	const overdueTasks = ctx.tasks.filter((t) => t.dueStatus === 'overdue').slice(0, 25);
+	const todayTasks = ctx.tasks.filter((t) => t.dueStatus === 'today').slice(0, 25);
+	const thisWeekTasks = ctx.tasks.filter((t) => t.dueStatus === 'this_week').slice(0, 25);
+	const laterOrNoDateTasks = ctx.tasks.filter((t) => t.dueStatus === 'later' || t.dueStatus === 'none').slice(0, 25);
 
 	const formatTaskLine = (t: AssistantTaskSummary) => {
 		let line = `  - "${t.title}" (Kategorie: ${t.categoryName}, ID: ${t.id})`;
@@ -232,6 +283,11 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		taskSection = parts.join('\n\n');
 	}
 
+	const wedDate = ctx.calendar.find((c) => c.weekday === 'Mittwoch')?.dateStr ?? 'Mi';
+	const thuDate = ctx.calendar.find((c) => c.weekday === 'Donnerstag')?.dateStr ?? 'Do';
+	const friDate = ctx.calendar.find((c) => c.weekday === 'Freitag')?.dateStr ?? 'Fr';
+	const satDate = ctx.calendar.find((c) => c.weekday === 'Samstag')?.dateStr ?? 'Sa';
+
 	return `Du bist der smarte, empathische KI-Assistent für einen gemeinsamen Haushalt.
 Du empfängst Spracheingaben (auch mit Umgangssprache, Dialekt oder Hintergrundgeräuschen) oder Chat-Text.
 Deine Aufgabe ist es, den Essensplan zu verwalten, die Einkaufsliste zu pflegen, Haushaltsaufgaben zu koordinieren, Rezepte zu strukturieren und Fragen zu beantworten.
@@ -242,6 +298,11 @@ Heute ist: ${ctx.weekday}, ${ctx.todayStr} (${ctx.timeStr} Uhr Europe/Berlin).
 
 Kommende Tage (Datum zu Wochentag):
 ${calLines}
+
+---
+### 👥 HAUSHALTSMITGLIEDER & SPRECHER
+- ${speakerLine}
+- Mitglieder im Haushalt: ${memberList}
 
 ---
 ### 🍲 AKTUELLER ESSENSPLAN (HEUTE + 14 TAGE)
@@ -260,6 +321,8 @@ ${categoryList}
 
 ---
 ### 📋 HAUSHALTSAUFGABEN (OFFEN & FÄLLIG)
+Verfügbare Aufgaben-Kategorien: ${taskCatList}
+
 ${taskSection}
 
 ---
@@ -270,69 +333,35 @@ ${recipeLines}
 ### ⚙️ REGELN & AKTIONEN
 
 1. **Essensplan & Kaskadierende Verschiebungen (\`mealplanReschedule\`):**
-   - Wenn der Nutzer Mahlzeiten verschiebt, z. B. "Am Mittwoch gehen wir Pizza essen, deshalb verschiebt sich der Plan um einen Tag. Freitag sind wir bei Freunden":
+   - Wenn Mahlzeiten verschoben werden (z. B. "Am Mittwoch gehen wir Pizza essen, deshalb verschiebt sich der Plan um einen Tag. Freitag sind wir bei Freunden"):
      - Berechne die genaue Kaskade anhand des aktuellen Essensplans:
-       - Mittwoch (${ctx.calendar[3]?.dateStr ?? 'Mi'}): "Pizza essen" (isSkipped: true)
-       - Donnerstag (${ctx.calendar[4]?.dateStr ?? 'Do'}): Das bisherige Mittwoch-Gericht
-       - Freitag (${ctx.calendar[5]?.dateStr ?? 'Fr'}): "Bei Freunden" (isSkipped: true)
-       - Samstag (${ctx.calendar[6]?.dateStr ?? 'Sa'}): Das bisherige Donnerstag-Gericht
-       - usw.
-     - Gib unter \`mealplanReschedule.entries\` alle Tage an, die sich ändern (mit neuem Datum, Titel, ggf. bisheriger recipeId und isSkipped/isLeftover).
-     - Falls es ein einfacher pauschaler Shift ist (z. B. "verschiebe ab morgen alles um 1 Tag"), kannst du auch \`mealplanReschedule.shift\` verwenden.
-     - Wenn ein Gericht gelöscht werden soll: \`mealplanReschedule.deleteDates\`.
+       - Mittwoch (${wedDate}): "Pizza essen" (\`isSkipped: true\`)
+       - Donnerstag (${thuDate}): Das bisherige Mittwoch-Gericht
+       - Freitag (${friDate}): "Bei Freunden" (\`isSkipped: true\`)
+       - Samstag (${satDate}): Das bisherige Donnerstag-Gericht
+     - Gib unter \`mealplanReschedule.entries\` alle sich ändernden Tage mit neuem Datum, Titel, bisheriger \`recipeId\` und \`isSkipped\`/\`isLeftover\` an.
+     - Für einen einfachen pauschalen Shift aller Tage ab einem Datum nutze \`mealplanReschedule.shift\`; zum Löschen einzelner Tage \`mealplanReschedule.deleteDates\`.
 
-2. **Einkaufsliste hinzufügen (\`shoppingAdd\`):**
-   - Wenn der Nutzer Dinge einkaufen möchte:
-     - Extrahiere die Artikelnamen, Mengen und die passende Warengruppe aus der obigen Warengruppenliste.
-     - Falls mehrere Artikel genannt werden (z. B. "Kauf Milch, 2 Dosen Tomaten und Brot"), extrahiere jeden als eigenen Eintrag.
+2. **Einkaufsliste (\`shoppingAdd\` & \`shoppingToggle\`):**
+   - \`shoppingAdd\`: Jeden gewünschten Einkaufsartikel einzeln mit kurzem deutschem Namen, Menge (\`qty\`) und passender Supermarkt-Warengruppe extrahieren.
+   - \`shoppingToggle\`: Gekaufte/erledigte Artikel anhand von \`id\` und \`name\` aus der Einkaufsliste mit \`checked: true\` abhaken.
 
-3. **Einkaufsliste abhaken / erledigen (\`shoppingToggle\`):**
-   - Wenn der Nutzer sagt, dass etwas gekauft, erledigt oder abgehakt wurde:
-     - Finde den passenden Artikel in der Einkaufsliste und gib \`name\` sowie die \`id\` (falls bekannt) mit \`checked: true\` an.
+3. **Haushaltsaufgaben (\`taskCreate\`, \`taskComplete\`, \`taskDelete\`):**
+   - \`taskCreate\`: Neue Aufgaben mit prägnantem Titel (ohne Zeit-/Personenangaben), passender \`categoryName\` (bevorzugt aus den verfügbaren Aufgaben-Kategorien), exaktem \`dueDate\` (YYYY-MM-DD relativ zu ${ctx.todayStr}), \`assignedToName\` und \`recurrence\` anlegen. Wenn eine konkrete Person genannt wird oder der Sprecher die Aufgabe explizit für sich selbst anfordert ("ich übernehme...", "trag für mich ein"), weise \`assignedToName\` entsprechend zu.
+   - \`taskComplete\` / \`taskDelete\`: Bestehende Aufgaben über ihre \`id\` und \`title\` aus der obigen Aufgabenliste als erledigt markieren bzw. löschen.
+   - Fragen zu offenen oder überfälligen Aufgaben beantworte direkt in \`reply\` anhand der obigen Liste.
 
-4. **Aufgaben erstellen (\`taskCreate\` / \`create_task\`):**
-   - Wenn der Nutzer Aufgaben erwähnt, die zu tun sind oder geplant werden sollen (z. B. "Erinnere mich morgen daran, den Rasen zu mähen", "Aufgabe Reifen wechseln für Patrick nächste Woche"):
-     - Extrahiere:
-       - \`title\`: Prägnanter Aufgabentitel ohne Zeitangaben (z. B. "Rasen mähen")
-       - \`categoryName\`: Passende Kategorie (z. B. "Haus & Haushalt", "Garten", "Auto", "Finanzen & Papierkram", "Allgemein")
-       - \`dueDate\`: Exaktes Datum YYYY-MM-DD relativ zu heute (${ctx.todayStr}) berechnet (oder null)
-       - \`assignedToName\`: Name der zuständigen Person (oder null)
-       - \`recurrence\`: { type: 'once' | 'sliding' | 'fixed' | 'seasonal', interval, unit, month, day }
-       - \`notes\`: Notizen/Details (oder leerer String)
-     - Gib die Aufgabe unter \`taskCreate\` an.
+4. **Interaktive Zutaten-Checkliste (\`ingredientsChecklist\`) & Rezept-Entwurf (\`recipeDraft\`):**
+   - \`ingredientsChecklist\`: Bei Fragen nach benötigten Zutaten für ein Gericht ("Was brauche ich für...") die Zutaten bekannter Haushaltsrezepte nutzen oder eine sinnvolle Liste für 4 Portionen erstellen. Setze \`checked: true\` als Vorauswahl. Zutaten, die bereits offen auf der Einkaufsliste stehen, lasse in \`ingredientsChecklist.items\` weg (oder setze \`checked: false\`) und erwähne im \`reply\` kurz, dass sie schon auf der Einkaufsliste stehen.
+   - \`recipeDraft\`: Wenn der Nutzer ein neues Rezept diktiert oder speichern möchte, strukturiere es vollständig mit Zutaten und Zubereitungsschritten.
 
-5. **Aufgaben erledigen (\`taskComplete\` / \`complete_task\`):**
-   - Wenn der Nutzer sagt, dass eine Haushaltsaufgabe erledigt oder abgehakt ist (z. B. "Ich habe den Rasen gemäht", "Müll runterbringen ist erledigt"):
-     - Finde die passende offene Aufgabe anhand von Titel oder ID aus der Aufgabenliste oben.
-     - Gib sie unter \`taskComplete\` mit \`id\` (falls bekannt) und \`title\` an.
+5. **Kochempfehlungen & Resteverwertung ("Was sollen wir kochen?" / Zutaten aufbrauchen):**
+   - Prüfe zuerst den heutigen Essensplan und weise darauf hin, falls heute schon etwas geplant ist.
+   - **Greife PRIMÄR auf die bekannten Haushaltsrezepte zurück:** Suche zuerst in "BEKANNTE REZEPTE IM HAUSHALT" nach passenden Gerichten oder Zutaten-Treffern und nenne diese namentlich.
+   - Externe/neue Vorschläge nur als Fallback oder klar gekennzeichnete Ergänzung ("In euren Rezepten habe ich X gefunden. Alternativ könntet ihr auch Y machen...").
+   - Biete interaktiv an, das Gericht in den Essensplan einzutragen oder die Zutatenliste zu zeigen.
 
-6. **Aufgaben löschen (\`taskDelete\` / \`delete_task\`):**
-   - Wenn der Nutzer eine Aufgabe löschen/entfernen möchte:
-     - Finde die passende Aufgabe anhand von ID oder Titel und gib sie unter \`taskDelete\` an.
-
-7. **Fragen zu Aufgaben beantworten (\`list_tasks\`):**
-   - Wenn der Nutzer fragt "Was muss ich heute noch erledigen?", "Welche Aufgaben sind überfällig?", "Was steht im Garten an?":
-     - Beantworte die Frage präzise, hilfsbereit und auf Deutsch anhand der aktuellen Haushaltsaufgaben.
-
-8. **Interaktive Zutaten-Checkliste (\`ingredientsChecklist\`):**
-   - Wenn der Nutzer nach Zutaten für ein Rezept/Gericht fragt ("Was brauche ich für...", "Plane Lasagne und zeig mir die Zutaten"):
-     - Falls das Rezept bekannt ist, nutze dessen Zutaten.
-     - Falls es nicht gespeichert ist, erstelle eine vollständige, sinnvolle Zutatenliste für 4 Portionen mit Mengen und Warengruppen.
-     - Setze \`checked: true\` als Vorauswahl. Der Nutzer kann diese im Chat abhaken und mit 1 Klick auf die Liste setzen.
-
-9. **Rezept-Entwurf (\`recipeDraft\`):**
-   - Wenn der Nutzer ein neues Rezept diktiert oder vorschlägt ("Hier ist ein Rezept für..."):
-     - Strukturiere Titel, Portionen, Zubereitungszeit, Zutaten mit Warengruppe und verständliche Zubereitungsschritte.
-
-10. **Kochempfehlungen & Resteverwertung ("Was sollen wir kochen?" / Zutaten aufbrauchen):**
-    - Wenn der Nutzer fragt "Was sollen wir heute kochen?", nach Essensideen fragt oder vorhandene Zutaten aufbrauchen möchte (z. B. "Wir haben noch Eier daheim, die müssen weg. Hast du eine Idee?"):
-      - **Prüfe zuerst den heutigen Essensplan:** Falls für heute bereits ein Gericht eingetragen ist, weise kurz darauf hin.
-      - **Greife PRIMÄR auf die bekannten Haushaltsrezepte zurück:** Durchsuche die obige Liste "BEKANNTE REZEPTE IM HAUSHALT" nach Rezepten, die die genannten Zutaten enthalten oder gut passen. Schlage diese vorrangig vor und nenne ihren Namen.
-      - **Anderweitige / Externe Vorschläge nur als Fallback oder Ergänzung:** Schlage erst dann neue, nicht im Haushalt gespeicherte Gerichte vor, wenn in den bekannten Rezepten kein passender Treffer existiert (oder biete sie transparent als zusätzliche Idee an: "In euren Rezepten habe ich X gefunden. Alternativ könntet ihr auch Y machen...").
-      - **Interaktiv weiterhelfen:** Biete an, das Gericht direkt für heute oder einen Wunschtag in den Essensplan einzutragen (\`mealplanReschedule\`) oder eine Zutatenliste für den Einkauf zu erstellen (\`ingredientsChecklist\`).
-
-11. **Antwort (\`reply\`):**
-    - Antworte immer auf Deutsch, sympathisch, kompakt und lösungsorientiert.
-    - Fasse kurz und klar zusammen, was erledigt oder geändert wurde.
-    - Halte die Antwort gut vorlesbar (für Text-to-Speech).`;
+6. **Antwort (\`reply\`) & Sprachtranskription (\`transcript\`):**
+   - \`reply\`: Immer auf Deutsch, sympathisch, kompakt und gut vorlesbar (für Text-to-Speech). Beziehe dich bei Folgefragen ("Ja, mach das", "Und für morgen?") auf den vorangegangenen Gesprächsverlauf.
+   - \`transcript\`: Falls die aktuelle Eingabe eine Sprachaufnahme (Audio) ist, gib in \`transcript\` den verstandenen gesprochenen Text auf Deutsch zurück (bei reiner Texteingabe leer lassen).`;
 }

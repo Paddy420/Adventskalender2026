@@ -154,6 +154,36 @@ export class AssistantStore {
 		this.recordingDuration = 0;
 	}
 
+	#getRecentHistory(): Array<{ role: 'user' | 'assistant'; text: string }> {
+		return this.messages
+			.filter((m) => (m.role === 'user' || m.role === 'assistant') && m.status === 'done' && m.text.trim())
+			.slice(-6)
+			.map((m) => {
+				let text = m.text;
+				if (m.role === 'assistant' && m.cards && m.cards.length > 0) {
+					const cardSummaries: string[] = [];
+					for (const c of m.cards) {
+						if (c.type === 'ingredients') {
+							cardSummaries.push(`Zutaten-Checkliste: "${c.title}" (${c.items.length} Zutaten)`);
+						} else if (c.type === 'recipe') {
+							cardSummaries.push(`Rezept-Entwurf: "${c.recipe.title}"`);
+						} else if (c.type === 'reschedule') {
+							cardSummaries.push(`Essensplan-Verschiebung: ${c.summary}`);
+						} else if (c.type === 'action') {
+							cardSummaries.push(`Aktion: ${c.description}`);
+						}
+					}
+					if (cardSummaries.length > 0) {
+						text += `\n[Angehängte Karten: ${cardSummaries.join('; ')}]`;
+					}
+				}
+				return {
+					role: m.role as 'user' | 'assistant',
+					text
+				};
+			});
+	}
+
 	async stopRecording() {
 		if (this.status !== 'recording' || !this.#recorder) return;
 
@@ -164,6 +194,8 @@ export class AssistantStore {
 
 		this.status = 'processing';
 		this.audioLevel = 0;
+
+		const recentHistory = this.#getRecentHistory();
 
 		const userMsgId = generateId();
 		const userMsg: ChatMessage = {
@@ -190,6 +222,9 @@ export class AssistantStore {
 			const formData = new FormData();
 			const mime = blob.type || 'audio/webm';
 			formData.append('audio', blob, mime.includes('mp4') ? 'voice.mp4' : 'voice.webm');
+			if (recentHistory.length > 0) {
+				formData.append('history', JSON.stringify(recentHistory));
+			}
 
 			const res = await fetch('/api/assistant', {
 				method: 'POST',
@@ -202,11 +237,16 @@ export class AssistantStore {
 			}
 
 			const data: AssistantApiResponse = await res.json();
-			userMsg.status = 'done';
+			const nextUserText = data.transcript?.trim() ? `🎤 „${data.transcript.trim()}“` : userMsg.text;
+			this.messages = this.messages.map((m) =>
+				m.id === userMsgId ? { ...m, status: 'done', text: nextUserText } : m
+			);
 			this.#handleApiResponse(data);
 		} catch (err) {
 			console.error('Assistant voice error:', err);
-			userMsg.status = 'error';
+			this.messages = this.messages.map((m) =>
+				m.id === userMsgId ? { ...m, status: 'error' } : m
+			);
 			this.status = 'error';
 			this.errorMessage = (err as Error).message || 'Fehler beim Senden der Sprachnachricht.';
 		} finally {
@@ -232,6 +272,8 @@ export class AssistantStore {
 		this.stopSpeaking();
 		this.errorMessage = null;
 
+		const recentHistory = this.#getRecentHistory();
+
 		const userMsgId = generateId();
 		const userMsg: ChatMessage = {
 			id: userMsgId,
@@ -249,7 +291,7 @@ export class AssistantStore {
 			const res = await fetch('/api/assistant', {
 				method: 'POST',
 				headers: { 'content-type': 'application/json' },
-				body: JSON.stringify({ message: clean })
+				body: JSON.stringify({ message: clean, history: recentHistory })
 			});
 
 			if (!res.ok) {
@@ -258,11 +300,15 @@ export class AssistantStore {
 			}
 
 			const data: AssistantApiResponse = await res.json();
-			userMsg.status = 'done';
+			this.messages = this.messages.map((m) =>
+				m.id === userMsgId ? { ...m, status: 'done' } : m
+			);
 			this.#handleApiResponse(data);
 		} catch (err) {
 			console.error('Assistant message error:', err);
-			userMsg.status = 'error';
+			this.messages = this.messages.map((m) =>
+				m.id === userMsgId ? { ...m, status: 'error' } : m
+			);
 			this.status = 'error';
 			this.errorMessage = (err as Error).message || 'Nachricht konnte nicht verarbeitet werden.';
 		} finally {

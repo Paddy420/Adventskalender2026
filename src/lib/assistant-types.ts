@@ -90,6 +90,7 @@ export interface ChatMessage {
 
 export interface AssistantApiResponse {
 	reply: string;
+	transcript?: string | null;
 	undoId?: string | null;
 	actions?: Array<{
 		type: string;
