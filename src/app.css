@@ -1277,8 +1277,80 @@ code {
 
 .detail-submeta {
 	display: flex;
-	gap: 0.35rem;
-	margin-top: 0.2rem;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.45rem;
+	margin-top: 0.3rem;
+}
+
+.servings-stepper {
+	display: inline-flex;
+	align-items: center;
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	padding: 2px 4px;
+	gap: 0.2rem;
+}
+
+.servings-stepper .stepper-btn {
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	background: transparent;
+	border: none;
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: var(--text);
+	cursor: pointer;
+}
+
+.servings-stepper .stepper-btn:active {
+	background: var(--surface-subtle);
+}
+
+.servings-stepper .stepper-btn:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+
+.servings-stepper .servings-value {
+	font-size: 0.82rem;
+	padding: 0 0.25rem;
+	color: var(--text);
+}
+
+.servings-stepper .stepper-reset {
+	background: transparent;
+	border: none;
+	color: var(--muted);
+	font-size: 0.9rem;
+	cursor: pointer;
+	padding: 0 4px;
+	display: inline-flex;
+	align-items: center;
+}
+
+.wakelock-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+	font-size: 0.75rem;
+	font-weight: 500;
+	color: #d97706;
+	background: rgba(245, 158, 11, 0.12);
+	border: 1px solid rgba(245, 158, 11, 0.25);
+	padding: 2px 8px;
+	border-radius: 999px;
+}
+
+.qty-scaled {
+	color: var(--accent);
+	font-weight: 600;
 }
 
 .detail-action-bar {

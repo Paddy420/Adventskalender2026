@@ -35,6 +35,109 @@ export function mergeQuantities(existingQty: string, newQty: string): string {
 	return `${a} + ${b}`.slice(0, 30);
 }
 
+function parseAmount(str: string): number | null {
+	const s = str.trim().replace(',', '.');
+	if (s.includes('/')) {
+		const parts = s.split('/');
+		if (parts.length === 2) {
+			const num = parseFloat(parts[0]);
+			const den = parseFloat(parts[1]);
+			if (!isNaN(num) && !isNaN(den) && den !== 0) return num / den;
+		}
+	}
+	const val = parseFloat(s);
+	return isNaN(val) ? null : val;
+}
+
+function formatAmount(val: number): string {
+	if (val <= 0) return '';
+	const rounded = Math.round(val * 100) / 100;
+	const intPart = Math.floor(rounded);
+	const frac = Math.round((rounded - intPart) * 100) / 100;
+
+	const fracMap: Record<number, string> = {
+		0.25: '¼',
+		0.33: '⅓',
+		0.5: '½',
+		0.67: '⅔',
+		0.75: '¾'
+	};
+
+	if (fracMap[frac]) {
+		return intPart > 0 ? `${intPart} ${fracMap[frac]}` : fracMap[frac];
+	}
+
+	if (Number.isInteger(rounded)) return String(rounded);
+	const s = rounded.toFixed(2).replace(/\.?0+$/, '');
+	return s.replace('.', ',');
+}
+
+/** Skaliert Mengenangaben dynamisch anhand eines Faktors (z. B. Portionsanpassung). */
+export function scaleQuantity(qty: string | undefined | null, factor: number): string {
+	if (!qty || !qty.trim() || factor === 1 || factor <= 0) return qty || '';
+
+	// Bereich wie "2-3" oder "2 - 3"
+	const rangeMatch = qty.match(/^([\d.,\/]+)\s*[-–]\s*([\d.,\/]+)(\s*.*)$/);
+	if (rangeMatch) {
+		const a = parseAmount(rangeMatch[1]);
+		const b = parseAmount(rangeMatch[2]);
+		const unit = rangeMatch[3] || '';
+		if (a !== null && b !== null) {
+			return `${formatAmount(a * factor)}-${formatAmount(b * factor)}${unit}`;
+		}
+	}
+
+	// Gemischter Bruch wie "1 1/2 EL"
+	const mixedMatch = qty.match(/^(\d+)\s+([\d.,\/]+)(\s*.*)$/);
+	if (mixedMatch && mixedMatch[2].includes('/')) {
+		const a = parseFloat(mixedMatch[1]);
+		const b = parseAmount(mixedMatch[2]);
+		const unit = mixedMatch[3] || '';
+		if (!isNaN(a) && b !== null) {
+			return `${formatAmount((a + b) * factor)}${unit}`.trim();
+		}
+	}
+
+	// Reguläre Zahl + Einheit wie "400 g", "1.5 kg", "2"
+	const match = qty.match(/^([\d.,\/]+)(\s*.*)$/);
+	if (match) {
+		const amount = parseAmount(match[1]);
+		const rest = match[2] || '';
+		if (amount !== null) {
+			const scaled = amount * factor;
+			return `${formatAmount(scaled)}${rest}`.trim();
+		}
+	}
+
+	return qty;
+}
+
+/** Erkennt klassische Grundgewürze & Standardvorräte (Salz, Pfeffer, Wasser etc.), die oft schon da sind. */
+export function isBasicPantryItem(name: string): boolean {
+	const n = normalizeName(name);
+	const basic = [
+		'salz',
+		'pfeffer',
+		'wasser',
+		'öl',
+		'olivenöl',
+		'pflanzenöl',
+		'sonnenblumenöl',
+		'rapsöl',
+		'bratöl',
+		'zucker'
+	];
+	return (
+		basic.includes(n) ||
+		n.startsWith('salz ') ||
+		n.startsWith('pfeffer ') ||
+		n.endsWith(' salz') ||
+		n.endsWith(' pfeffer') ||
+		n === 'etwas salz' ||
+		n === 'etwas pfeffer'
+	);
+}
+
 /** Zerlegt eine Schnelleingabe wie "2 Paprika, Gouda" in Artikel. */
 export function parseQuickInput(text: string): ParsedItem[] {
 	return text

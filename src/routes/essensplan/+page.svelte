@@ -3,7 +3,7 @@
 	import type { PageProps } from './$types';
 	import { normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
-	import { getListStore, mergeQuantities } from '#lib/client/list.svelte.ts';
+	import { getListStore, mergeQuantities, scaleQuantity, isBasicPantryItem } from '#lib/client/list.svelte.ts';
 	import { dictateContinuous, dictationSupported, Recorder } from '#lib/client/voice.ts';
 	import type { MealPlanEntry, Recipe } from '#lib/types.ts';
 
@@ -28,7 +28,23 @@
 		const unsub = store.onRemoteChange(() => {
 			void reloadAll();
 		});
-		return () => unsub();
+
+		const handleVisibilityChange = () => {
+			if (typeof document !== 'undefined' && document.visibilityState === 'visible' && viewingRecipe) {
+				void requestWakeLock();
+			}
+		};
+		if (typeof document !== 'undefined') {
+			document.addEventListener('visibilitychange', handleVisibilityChange);
+		}
+
+		return () => {
+			unsub();
+			if (typeof document !== 'undefined') {
+				document.removeEventListener('visibilitychange', handleVisibilityChange);
+			}
+			void releaseWakeLock();
+		};
 	});
 
 	function setView(view: 'plan' | 'recipes') {
@@ -522,7 +538,7 @@
 								name: i.name.trim(),
 								qty: (i.qty || '').trim(),
 								category: i.category,
-								selected: true
+								selected: !isBasicPantryItem(i.name)
 							});
 						}
 					}
@@ -593,6 +609,109 @@
 
 	let showAddMenu = $state(false);
 	let viewingRecipe = $state<Recipe | null>(null);
+
+	// Screen Wake Lock & Portionsrechner
+	let viewingServings = $state(4);
+	const servingRatio = $derived(
+		viewingRecipe && viewingRecipe.servings > 0
+			? viewingServings / viewingRecipe.servings
+			: 1
+	);
+	let wakeLock: any = null;
+	let isWakeLocked = $state(false);
+
+	async function requestWakeLock() {
+		if (typeof navigator !== 'undefined' && 'wakeLock' in navigator) {
+			try {
+				wakeLock = await (navigator as any).wakeLock.request('screen');
+				isWakeLocked = true;
+				wakeLock.addEventListener('release', () => {
+					isWakeLocked = false;
+					wakeLock = null;
+				});
+			} catch {
+				isWakeLocked = false;
+				wakeLock = null;
+			}
+		}
+	}
+
+	async function releaseWakeLock() {
+		if (wakeLock) {
+			try {
+				await wakeLock.release();
+			} catch {
+				/* ignore */
+			}
+			wakeLock = null;
+			isWakeLocked = false;
+		}
+	}
+
+	$effect(() => {
+		if (viewingRecipe) {
+			viewingServings = viewingRecipe.servings || 4;
+			void requestWakeLock();
+			return () => {
+				void releaseWakeLock();
+			};
+		} else {
+			void releaseWakeLock();
+		}
+	});
+
+	// Foto / Bild Upload
+	let photoInputEl = $state<HTMLInputElement | null>(null);
+	let uploadingPhoto = $state(false);
+
+	function triggerPhotoUpload() {
+		photoInputEl?.click();
+	}
+
+	async function handlePhotoSelected(e: Event) {
+		const target = e.target as HTMLInputElement;
+		const file = target.files?.[0];
+		if (!file) return;
+		target.value = '';
+		showAddMenu = false;
+		uploadingPhoto = true;
+		showToast('Foto wird analysiert (Gemini liest Rezept) …');
+
+		try {
+			const res = await fetch('/api/recipes', {
+				method: 'POST',
+				headers: { 'content-type': file.type || 'image/jpeg' },
+				body: file
+			});
+			const resData = await res.json();
+			if (!res.ok) throw new Error(resData.message || 'Konnte Rezept nicht aus Foto extrahieren');
+
+			openEdit(
+				{
+					id: '',
+					householdId: '',
+					title: resData.recipe.title || 'Rezept aus Foto',
+					description: resData.recipe.description || '',
+					sourceUrl: '',
+					servings: resData.recipe.servings || 4,
+					prepTimeMinutes: resData.recipe.prepTimeMinutes || null,
+					ingredients: resData.recipe.ingredients || [],
+					instructions: resData.recipe.instructions || [],
+					notes: '',
+					tags: resData.recipe.tags || [],
+					lastCookedAt: null,
+					createdBy: null,
+					createdAt: Date.now(),
+					updatedAt: Date.now()
+				},
+				true
+			);
+		} catch (e) {
+			showToast((e as Error).message);
+		} finally {
+			uploadingPhoto = false;
+		}
+	}
 
 	let showImportModal = $state(false);
 	let importUrl = $state('');
@@ -874,23 +993,27 @@
 		await reloadAll();
 	}
 
-	function openIngredientModal(r: Recipe) {
+	let ingredientModalFactor = $state(1);
+
+	function openIngredientModal(r: Recipe, factor = 1) {
 		viewingRecipe = null;
 		ingredientModalRecipe = r;
+		ingredientModalFactor = factor;
 		const sel: Record<number, boolean> = {};
-		r.ingredients.forEach((_, idx) => {
-			sel[idx] = true;
+		r.ingredients.forEach((ing, idx) => {
+			sel[idx] = !isBasicPantryItem(ing.name);
 		});
 		selectedIngredients = sel;
 	}
 
 	function pushIngredientsToList() {
 		if (!ingredientModalRecipe) return;
+		const factor = ingredientModalFactor || 1;
 		const toAdd = ingredientModalRecipe.ingredients
 			.filter((_, idx) => selectedIngredients[idx])
 			.map((i) => ({
 				name: i.name,
-				qty: i.qty || '',
+				qty: scaleQuantity(i.qty || '', factor),
 				category: i.category
 			}));
 
@@ -899,6 +1022,7 @@
 			showToast(`${toAdd.length} Zutat${toAdd.length > 1 ? 'en' : ''} auf die Einkaufsliste gesetzt!`);
 		}
 		ingredientModalRecipe = null;
+		ingredientModalFactor = 1;
 	}
 
 	function openPlanModal(r: Recipe) {
@@ -1530,6 +1654,8 @@
 	</div>
 {/if}
 
+
+
 <!-- Modal: Feedback / Notiz für nächstes Mal -->
 {#if showFeedbackModal && feedbackRecipe}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showFeedbackModal = false)}></div>
@@ -1547,6 +1673,8 @@
 		</div>
 	</div>
 {/if}
+
+
 
 <!-- Modal: Zutaten des gesamten Plans auf Einkaufsliste übernehmen -->
 {#if showBatchIngredientsModal}
@@ -1569,6 +1697,8 @@
 	</div>
 {/if}
 
+
+
 <!-- Sheet: Rezept hinzufügen Auswahlmenü -->
 {#if showAddMenu}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showAddMenu = false)}></div>
@@ -1579,6 +1709,17 @@
 			<button type="button" class="close-btn" onclick={() => (showAddMenu = false)}>✕</button>
 		</div>
 		<div class="action-choice-list">
+			<button
+				class="action-choice-card"
+				onclick={triggerPhotoUpload}
+				disabled={uploadingPhoto}
+			>
+				<span class="choice-icon">📷</span>
+				<div>
+					<strong>Foto oder Screenshot</strong>
+					<span class="muted small">Kochbuchseite abfotografieren oder Rezept-Screenshot hochladen</span>
+				</div>
+			</button>
 			<button
 				class="action-choice-card"
 				onclick={() => {
@@ -1616,6 +1757,16 @@
 	</div>
 {/if}
 
+<input
+	type="file"
+	bind:this={photoInputEl}
+	accept="image/*"
+	style="display:none"
+	onchange={handlePhotoSelected}
+/>
+
+
+
 <!-- Sheet: Rezept-Leseansicht (Detailansicht zum Kochen) -->
 {#if viewingRecipe}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (viewingRecipe = null)}></div>
@@ -1625,9 +1776,38 @@
 			<div>
 				<h2>{viewingRecipe.title}</h2>
 				<div class="detail-submeta muted small">
-					<span>{viewingRecipe.servings} Portionen</span>
+					<div class="servings-stepper" aria-label="Portionen anpassen">
+						<button
+							type="button"
+							class="stepper-btn"
+							onclick={() => { if (viewingServings > 1) viewingServings--; }}
+							disabled={viewingServings <= 1}
+							aria-label="Eine Portion weniger"
+						>−</button>
+						<span class="servings-value"><strong>{viewingServings}</strong> Portionen</span>
+						<button
+							type="button"
+							class="stepper-btn"
+							onclick={() => { if (viewingServings < 24) viewingServings++; }}
+							disabled={viewingServings >= 24}
+							aria-label="Eine Portion mehr"
+						>+</button>
+						{#if viewingServings !== (viewingRecipe.servings || 4)}
+							<button
+								type="button"
+								class="stepper-reset"
+								onclick={() => { viewingServings = viewingRecipe?.servings || 4; }}
+								title="Auf Original ({viewingRecipe.servings || 4}) zurücksetzen"
+							>↺</button>
+						{/if}
+					</div>
+
 					{#if viewingRecipe.prepTimeMinutes}<span>· ⏱ {viewingRecipe.prepTimeMinutes} Min.</span>{/if}
 					<span>· {formatLastCooked(viewingRecipe.lastCookedAt)}</span>
+
+					{#if isWakeLocked}
+						<span class="wakelock-pill" title="Bildschirm bleibt beim Kochen aktiv">☀️ Display aktiv</span>
+					{/if}
 				</div>
 			</div>
 			<button type="button" class="close-btn" onclick={() => (viewingRecipe = null)}>✕</button>
@@ -1645,13 +1825,13 @@
 
 		<!-- Quick Action Bar in Detail View -->
 		<div class="detail-action-bar">
-			<button class="primary sm pill-btn" onclick={() => openIngredientModal(viewingRecipe!)}>
+			<button class="primary sm pill-btn" onclick={() => openIngredientModal(viewingRecipe!, servingRatio)}>
 				<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 					<circle cx="9" cy="21" r="1" />
 					<circle cx="20" cy="21" r="1" />
 					<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
 				</svg>
-				<span>Zutaten</span>
+				<span>Zutaten {viewingServings !== (viewingRecipe.servings || 4) ? `(${viewingServings} P.)` : ''}</span>
 			</button>
 			<button class="sm pill-btn" onclick={() => openPlanModal(viewingRecipe!)}>
 				📅 Einplanen
@@ -1666,12 +1846,13 @@
 
 		{#if viewingRecipe.ingredients.length}
 			<div class="detail-section">
-				<h3>Zutaten</h3>
+				<h3>Zutaten {#if viewingServings !== (viewingRecipe.servings || 4)}<span class="muted small">({viewingServings} Portionen)</span>{/if}</h3>
 				<ul class="detail-ingredients">
 					{#each viewingRecipe.ingredients as ing}
+						{@const scaledQty = scaleQuantity(ing.qty, servingRatio)}
 						<li>
 							<span class="ing-name">{ing.name}</span>
-							{#if ing.qty}<span class="qty">{ing.qty}</span>{/if}
+							{#if scaledQty}<span class="qty" class:qty-scaled={viewingServings !== (viewingRecipe.servings || 4)}>{scaledQty}</span>{/if}
 						</li>
 					{/each}
 				</ul>
@@ -1722,6 +1903,8 @@
 	</div>
 {/if}
 
+
+
 <!-- Modal: Freitext / Sprache beschreiben -->
 {#if showTextModal}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (showTextModal = false)}></div>
@@ -1768,18 +1951,26 @@
 	</div>
 {/if}
 
+
+
 <!-- Modal: Zutaten eines einzelnen Rezepts auf Einkaufsliste übernehmen -->
 {#if ingredientModalRecipe}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (ingredientModalRecipe = null)}></div>
 	<div class="sheet stack">
 		<div class="sheet-handle"></div>
 		<h2>🛒 Zutaten für „{ingredientModalRecipe.title}“</h2>
-		<p class="muted small">Wähle aus, welche Zutaten auf die Einkaufsliste sollen:</p>
+		<p class="muted small">
+			Wähle aus, was auf die Einkaufsliste soll
+			{#if ingredientModalFactor !== 1}
+				(für {Math.round((ingredientModalRecipe.servings || 4) * ingredientModalFactor)} Portionen angepasst)
+			{/if}:
+		</p>
 		<div class="ingredient-checklist">
 			{#each ingredientModalRecipe.ingredients as ing, idx}
+				{@const scaledQty = scaleQuantity(ing.qty, ingredientModalFactor)}
 				<label class="checkbox-label">
 					<input type="checkbox" bind:checked={selectedIngredients[idx]} />
-					<span><strong>{ing.qty ? `${ing.qty} ` : ''}</strong>{ing.name}</span>
+					<span><strong>{scaledQty ? `${scaledQty} ` : ''}</strong>{ing.name}</span>
 				</label>
 			{/each}
 		</div>
@@ -1789,6 +1980,8 @@
 		</div>
 	</div>
 {/if}
+
+
 
 <!-- Modal: Rezept im Wochenplan einplanen (Visuelle Tages-Auswahl) -->
 {#if planModalRecipe}
@@ -1849,6 +2042,8 @@
 		</div>
 	</div>
 {/if}
+
+
 
 <!-- Modal / Sheet: Rezept bearbeiten -->
 {#if editingRecipe}

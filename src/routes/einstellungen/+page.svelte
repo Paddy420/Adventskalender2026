@@ -60,6 +60,31 @@
 	</section>
 
 	<section class="card stack">
+		<h2>Datensicherung & Backup</h2>
+		<p class="small muted">
+			Lade eine vollständige Sicherung aller Daten (Einkaufsliste, Essensplan, Rezepte, Aufgaben und Historie) als SQLite-Datei herunter.
+		</p>
+		<p class="small muted">
+			Tägliche automatische Sicherungen werden zusätzlich im Server-Ordner <code>data/backups/</code> aufbewahrt.
+		</p>
+		<div>
+			<a
+				href="/api/backup"
+				download
+				class="primary pill-btn inline-flex"
+				style="text-decoration:none; display:inline-flex; align-items:center; gap:0.5rem; padding:0.6rem 1rem; border-radius:999px; font-weight:600;"
+			>
+				<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+					<polyline points="7 10 12 15 17 10" />
+					<line x1="12" y1="15" x2="12" y2="3" />
+				</svg>
+				<span>Datenbank herunterladen (.db)</span>
+			</a>
+		</div>
+	</section>
+
+	<section class="card stack">
 		<h2>Passwort ändern</h2>
 		<form method="POST" action="?/password" class="stack">
 			{#if form?.pwError}<p class="error">{form.pwError}</p>{/if}

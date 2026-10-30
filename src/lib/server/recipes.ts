@@ -369,3 +369,8 @@ export async function parseRecipeFromAudio(audio: Buffer, mimeType: string): Pro
 	if (!aiEnabled()) throw new Error('KI ist nicht konfiguriert');
 	return extractRecipe([{ inlineData: { mimeType, data: audio.toString('base64') } }]);
 }
+
+export async function parseRecipeFromImage(image: Buffer, mimeType: string): Promise<Partial<Recipe>> {
+	if (!aiEnabled()) throw new Error('KI ist nicht konfiguriert');
+	return extractRecipe([{ inlineData: { mimeType, data: image.toString('base64') } }]);
+}

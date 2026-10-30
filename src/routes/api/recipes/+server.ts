@@ -5,6 +5,7 @@ import {
 	getRecipe,
 	listRecipes,
 	parseRecipeFromAudio,
+	parseRecipeFromImage,
 	parseRecipeFromText,
 	parseRecipeFromUrl,
 	recordRecipeCooked,
@@ -40,6 +41,19 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			return json({ ok: true, recipe: parsed });
 		} catch (e) {
 			error(422, (e as Error).message || 'Konnte Audio-Rezept nicht verarbeiten');
+		}
+	}
+
+	// Foto / Bild-Upload direkt parsen
+	if (contentType.startsWith('image/')) {
+		const buf = Buffer.from(await request.arrayBuffer());
+		if (!buf.length) error(400, 'Kein Bild empfangen');
+		try {
+			const mime = contentType.split(';')[0] || 'image/jpeg';
+			const parsed = await parseRecipeFromImage(buf, mime);
+			return json({ ok: true, recipe: parsed });
+		} catch (e) {
+			error(422, (e as Error).message || 'Konnte Bild nicht analysieren');
 		}
 	}
 
