@@ -2613,11 +2613,29 @@ details summary {
 	justify-content: center;
 }
 
-.dish-adopt-btn {
-	white-space: nowrap;
-	font-size: 0.8rem;
-	padding: 0.4rem 0.75rem;
-	font-weight: 600;
+.dish-plan-icon-btn {
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	border: 1px solid var(--accent);
+	background: var(--accent-soft);
+	color: var(--accent);
+	cursor: pointer;
+	flex-shrink: 0;
+	transition: background 0.15s, transform 0.1s, border-color 0.15s, color 0.15s;
+}
+
+.dish-plan-icon-btn:hover {
+	background: var(--accent);
+	color: #fff;
+}
+
+.dish-plan-icon-btn:active {
+	transform: scale(0.92);
 }
 
 .picker-freitext-bottom {
