@@ -934,6 +934,45 @@ code {
 	flex: none;
 }
 
+.sort-toggle-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.3rem;
+	height: 38px;
+	padding: 0 0.75rem;
+	border-radius: 999px;
+	background: var(--card);
+	border: 1px solid var(--line);
+	box-shadow: var(--shadow-sm);
+	font-size: 0.8rem;
+	font-weight: 550;
+	color: var(--text);
+	cursor: pointer;
+	flex: none;
+	white-space: nowrap;
+	transition: background 0.15s, border-color 0.15s;
+}
+
+.sort-toggle-btn:hover {
+	border-color: var(--accent);
+}
+
+.sort-toggle-btn .sort-icon {
+	font-weight: 700;
+	color: var(--accent);
+}
+
+@media (max-width: 440px) {
+	.sort-toggle-btn .sort-text {
+		display: none;
+	}
+	.sort-toggle-btn {
+		padding: 0;
+		width: 38px;
+	}
+}
+
 .category-chips {
 	display: flex;
 	gap: 0.38rem;

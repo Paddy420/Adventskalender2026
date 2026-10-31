@@ -42,6 +42,7 @@ export interface Recipe {
 	notes: string;
 	tags: string[];
 	lastCookedAt: number | null;
+	cookedCount?: number;
 	createdBy: string | null;
 	createdAt: number;
 	updatedAt: number;

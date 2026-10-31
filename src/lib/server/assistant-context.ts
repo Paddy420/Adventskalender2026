@@ -39,7 +39,9 @@ export interface AssistantContext {
 	weekday: string;
 	timeStr: string;
 	calendar: CalendarDay[];
+	pastCalendar: CalendarDay[];
 	mealPlan: MealPlanEntry[];
+	pastMealPlan: MealPlanEntry[];
 	shoppingItems: ListItem[];
 	recipes: Recipe[];
 	tasks: AssistantTaskSummary[];
@@ -53,6 +55,7 @@ export function getBerlinDateInfo(): {
 	weekday: string;
 	timeStr: string;
 	calendar: CalendarDay[];
+	pastCalendar: CalendarDay[];
 } {
 	const now = new Date();
 	const todayStr = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(now);
@@ -79,7 +82,23 @@ export function getBerlinDateInfo(): {
 		calendar.push({ dateStr, weekday: w, relativeLabel: rel });
 	}
 
-	return { todayStr, weekday, timeStr, calendar };
+	const pastCalendar: CalendarDay[] = [];
+	for (let i = -21; i < 0; i++) {
+		const dateStr = addDaysToStr(todayStr, i);
+		const [y, m, d] = dateStr.split('-').map(Number);
+		const dObj = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+		const w = new Intl.DateTimeFormat('de-DE', { timeZone: 'Europe/Berlin', weekday: 'long' }).format(dObj);
+		let rel = '';
+		if (i === -1) rel = 'gestern';
+		else if (i === -2) rel = 'vorgestern';
+		else if (i >= -7) rel = `letzten ${w} (vor ${Math.abs(i)} Tagen)`;
+		else if (i >= -14) rel = `vorletzte Woche ${w} (vor ${Math.abs(i)} Tagen)`;
+		else rel = `vor ${Math.abs(i)} Tagen (${w})`;
+
+		pastCalendar.push({ dateStr, weekday: w, relativeLabel: rel });
+	}
+
+	return { todayStr, weekday, timeStr, calendar, pastCalendar };
 }
 
 export function getActiveTasks(householdId: string, todayStr: string): AssistantTaskSummary[] {
@@ -164,7 +183,8 @@ export function getHouseholdTaskCategories(householdId: string): AssistantTaskCa
 }
 
 export function getAssistantContext(householdId: string, userId?: string): AssistantContext {
-	const { todayStr, weekday, timeStr, calendar } = getBerlinDateInfo();
+	const { todayStr, weekday, timeStr, calendar, pastCalendar } = getBerlinDateInfo();
+	const pastMealPlan = getMealPlan(householdId, addDaysToStr(todayStr, -21), 21);
 	const mealPlan = getMealPlan(householdId, todayStr, 14);
 	const listState = getState(householdId);
 	const recipes = listRecipes(householdId);
@@ -178,7 +198,9 @@ export function getAssistantContext(householdId: string, userId?: string): Assis
 		weekday,
 		timeStr,
 		calendar,
+		pastCalendar,
 		mealPlan,
+		pastMealPlan,
 		shoppingItems: listState.items,
 		recipes,
 		tasks,
@@ -204,7 +226,31 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		? `Aktuell spricht/schreibt: ${ctx.currentUser.name} (bei "ich"/"mir"/"mich" ist ${ctx.currentUser.name} gemeint)`
 		: 'Aktueller Sprecher: Unbekannt';
 
-	// 3. Aktueller Essensplan
+	// 3. Vergangener Essensplan (Rückblick der letzten 21 Tage)
+	const pastPlanMap = new Map<string, MealPlanEntry>();
+	for (const e of ctx.pastMealPlan || []) {
+		pastPlanMap.set(e.dateStr, e);
+	}
+
+	const pastEntriesWithData = ctx.pastCalendar
+		.map((c) => {
+			const entry = pastPlanMap.get(c.dateStr);
+			if (!entry) return null;
+			let extra = '';
+			if (entry.isSkipped) extra = ' (Auswärts gegessen / Nicht gekocht)';
+			else if (entry.isLeftover) extra = ' (Reste gegessen)';
+			else if (entry.cooked) extra = ' (Gekocht)';
+			if (entry.recipeId) extra += ` [Rezept-ID: ${entry.recipeId}]`;
+			if (entry.note) extra += ` [Notiz: ${entry.note}]`;
+			return `  - ${c.dateStr} (${c.weekday}, ${c.relativeLabel}): ${entry.title}${extra}`;
+		})
+		.filter(Boolean);
+
+	const pastPlanLines = pastEntriesWithData.length
+		? pastEntriesWithData.join('\n')
+		: '  (Keine Einträge für die vergangenen 21 Tage vorhanden)';
+
+	// 4. Aktueller Essensplan (Heute + 14 Tage)
 	const planMap = new Map<string, MealPlanEntry>();
 	for (const e of ctx.mealPlan) {
 		planMap.set(e.dateStr, e);
@@ -223,7 +269,7 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		return `  - ${c.dateStr} (${c.weekday}): ${entry.title}${extra}`;
 	}).join('\n');
 
-	// 4. Offene & kürzlich erledigte Einkaufsartikel
+	// 5. Offene & kürzlich erledigte Einkaufsartikel
 	const openItems = ctx.shoppingItems.filter((i) => !i.checked).slice(0, 80);
 	const checkedItems = ctx.shoppingItems.filter((i) => i.checked).slice(-8);
 
@@ -235,16 +281,21 @@ export function buildAssistantSystemPrompt(ctx: AssistantContext): string {
 		? checkedItems.map((i) => `  - "${i.name}" [bereits abgehakt, ID: ${i.id}]`).join('\n')
 		: '  (Keine)';
 
-	// 5. Bekannte Rezepte
+	// 6. Bekannte Rezepte (mit Häufigkeit & wann zuletzt gekocht)
+	const nowMs = Date.now();
 	const recipeLines = ctx.recipes.length
-		? ctx.recipes.slice(0, 50).map((r) => {
+		? ctx.recipes.slice(0, 60).map((r) => {
 				const ingNames = r.ingredients.map((i) => i.name).join(', ');
 				const tags = r.tags && r.tags.length > 0 ? ` [Tags: ${r.tags.join(', ')}]` : '';
-				return `  - "${r.title}" (ID: ${r.id})${ingNames ? ` [Zutaten: ${ingNames}]` : ''}${tags}`;
+				const lastCookedStr = r.lastCookedAt
+					? `Zuletzt gekocht: vor ${Math.max(0, Math.floor((nowMs - r.lastCookedAt) / 86400_000))} Tagen (${new Date(r.lastCookedAt).toISOString().slice(0, 10)})`
+					: 'Noch nie gekocht';
+				const cookedCountStr = `${r.cookedCount ?? 0}x gekocht`;
+				return `  - "${r.title}" (ID: ${r.id}) [${cookedCountStr}, ${lastCookedStr}]${ingNames ? ` [Zutaten: ${ingNames}]` : ''}${tags}`;
 		  }).join('\n')
 		: '  (Noch keine Rezepte gespeichert)';
 
-	// 6. Haushaltsaufgaben & Kategorien
+	// 7. Haushaltsaufgaben & Kategorien
 	const taskCatList = ctx.taskCategories?.length
 		? ctx.taskCategories.map((c) => c.name).join(', ')
 		: 'Haus & Haushalt, Garten, Auto, Finanzen & Papierkram, Allgemein';
@@ -305,7 +356,12 @@ ${calLines}
 - Mitglieder im Haushalt: ${memberList}
 
 ---
-### 🍲 AKTUELLER ESSENSPLAN (HEUTE + 14 TAGE)
+### 🍳 RÜCKBLICK: ESSENSPLAN & GEKOCHTE MAHLZEITEN (LETZTE 3 WOCHEN)
+(Hier siehst du, was der Haushalt in den vergangenen 21 Tagen gegessen bzw. gekocht hat. Nutze dies, um Fragen wie "Was haben wir letzte Woche / gestern gekocht?" präzise zu beantworten und bei neuen Rezeptideen Wiederholungen auszuschließen!)
+${pastPlanLines}
+
+---
+### 🍲 AKTUELLER & KOMMENDER ESSENSPLAN (HEUTE + 14 TAGE)
 ${planLines}
 
 ---
@@ -355,7 +411,10 @@ ${recipeLines}
    - \`ingredientsChecklist\`: Bei Fragen nach benötigten Zutaten für ein Gericht ("Was brauche ich für...") die Zutaten bekannter Haushaltsrezepte nutzen oder eine sinnvolle Liste für 4 Portionen erstellen. Setze \`checked: true\` als Vorauswahl. Zutaten, die bereits offen auf der Einkaufsliste stehen, lasse in \`ingredientsChecklist.items\` weg (oder setze \`checked: false\`) und erwähne im \`reply\` kurz, dass sie schon auf der Einkaufsliste stehen.
    - \`recipeDraft\`: Wenn der Nutzer ein neues Rezept diktiert oder speichern möchte, strukturiere es vollständig mit Zutaten und Zubereitungsschritten.
 
-5. **Kochempfehlungen & Resteverwertung ("Was sollen wir kochen?" / Zutaten aufbrauchen):**
+5. **Kochempfehlungen & Resteverwertung ("Was sollen wir kochen?" / Zutaten aufbrauchen / Vergangenes):**
+   - **Rückblick & Historie:** Wenn der Nutzer fragt "Was haben wir letzte Woche / gestern / vor ein paar Tagen gekocht?" (oder z.B. "Wann gab es zuletzt Lasagne?"), beantworte dies direkt, sympathisch und präzise aus dem obigen Rückblick der vergangenen Mahlzeiten bzw. den bekannten Rezeptdaten.
+   - **Wiederholungen vermeiden:** Prüfe vor Rezeptvorschlägen IMMER den Rückblick der letzten Tage! Schlage NIEMALS Gerichte vor, die in den vergangenen 3–7 Tagen bereits gegessen wurden oder im aktuellen Plan für heute/morgen stehen, es sei denn der Nutzer bittet explizit darum (z. B. "Reste von gestern essen").
+   - **Smarte Vorschläge:** Bevorzuge bewährte Haushaltsrezepte, die schon lange nicht mehr gekocht wurden, oder neue/unprobierte Rezepte.
    - Prüfe zuerst den heutigen Essensplan und weise darauf hin, falls heute schon etwas geplant ist.
    - **Greife PRIMÄR auf die bekannten Haushaltsrezepte zurück:** Suche zuerst in "BEKANNTE REZEPTE IM HAUSHALT" nach passenden Gerichten oder Zutaten-Treffern und nenne diese namentlich.
    - Externe/neue Vorschläge nur als Fallback oder klar gekennzeichnete Ergänzung ("In euren Rezepten habe ich X gefunden. Alternativ könntet ihr auch Y machen...").

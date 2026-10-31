@@ -152,6 +152,18 @@ const MIGRATIONS: string[] = [
 		notes TEXT NOT NULL DEFAULT ''
 	);
 	CREATE INDEX task_completions_household ON task_completions(household_id, completed_at);
+	`,
+	`
+	ALTER TABLE recipes ADD COLUMN cooked_count INTEGER NOT NULL DEFAULT 0;
+	CREATE INDEX IF NOT EXISTS meal_plan_entries_recipe ON meal_plan_entries(household_id, recipe_id);
+	UPDATE recipes SET cooked_count = (
+		SELECT COUNT(*) FROM meal_plan_entries 
+		WHERE meal_plan_entries.household_id = recipes.household_id 
+		  AND meal_plan_entries.recipe_id = recipes.id 
+		  AND meal_plan_entries.cooked = 1 
+		  AND meal_plan_entries.is_skipped = 0
+	);
+	UPDATE recipes SET cooked_count = 1 WHERE cooked_count = 0 AND last_cooked_at IS NOT NULL;
 	`
 ];
 

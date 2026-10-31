@@ -19,6 +19,7 @@ interface RecipeRow {
 	notes: string;
 	tags_json: string;
 	last_cooked_at: number | null;
+	cooked_count?: number;
 	created_by: string | null;
 	created_at: number;
 	updated_at: number;
@@ -46,6 +47,7 @@ function toRecipe(r: RecipeRow): Recipe {
 		notes: r.notes,
 		tags: parseJsonSafe<string[]>(r.tags_json, []),
 		lastCookedAt: r.last_cooked_at,
+		cookedCount: r.cooked_count ?? 0,
 		createdBy: r.created_by,
 		createdAt: r.created_at,
 		updatedAt: r.updated_at
@@ -174,7 +176,7 @@ export function updateRecipeNotes(householdId: string, id: string, notes: string
 }
 
 export function recordRecipeCooked(householdId: string, id: string, cookedAt = Date.now()): void {
-	db.prepare('UPDATE recipes SET last_cooked_at = ?, updated_at = ? WHERE id = ? AND household_id = ?').run(
+	db.prepare('UPDATE recipes SET last_cooked_at = ?, cooked_count = cooked_count + 1, updated_at = ? WHERE id = ? AND household_id = ?').run(
 		cookedAt,
 		Date.now(),
 		id,

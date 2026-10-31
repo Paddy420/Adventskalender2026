@@ -72,9 +72,18 @@ export function syncRecipeLastCooked(householdId: string, recipeId: string): voi
 		lastCookedTs = new Date(y, m - 1, d, 20, 0, 0).getTime();
 	}
 
+	const countRow = db
+		.prepare(
+			`SELECT COUNT(*) AS c FROM meal_plan_entries
+			 WHERE household_id = ? AND recipe_id = ? AND cooked = 1 AND is_skipped = 0`
+		)
+		.get(householdId, recipeId) as { c: number } | undefined;
+
+	const cookedCount = countRow?.c ?? (lastCookedTs ? 1 : 0);
+
 	db.prepare(
-		'UPDATE recipes SET last_cooked_at = ?, updated_at = ? WHERE id = ? AND household_id = ?'
-	).run(lastCookedTs, Date.now(), recipeId, householdId);
+		'UPDATE recipes SET last_cooked_at = ?, cooked_count = ?, updated_at = ? WHERE id = ? AND household_id = ?'
+	).run(lastCookedTs, cookedCount, Date.now(), recipeId, householdId);
 }
 
 export function autoMarkPastDays(householdId: string): void {
@@ -93,7 +102,11 @@ export function autoMarkPastDays(householdId: string): void {
 	try {
 		const updateEntry = db.prepare('UPDATE meal_plan_entries SET cooked = 1, updated_at = ? WHERE id = ?');
 		const updateRecipe = db.prepare(
-			'UPDATE recipes SET last_cooked_at = MAX(COALESCE(last_cooked_at, 0), ?), updated_at = ? WHERE id = ? AND household_id = ?'
+			`UPDATE recipes SET 
+				last_cooked_at = MAX(COALESCE(last_cooked_at, 0), ?), 
+				cooked_count = cooked_count + 1, 
+				updated_at = ? 
+			WHERE id = ? AND household_id = ?`
 		);
 		for (const r of pastRows) {
 			updateEntry.run(now, r.id);
@@ -246,8 +259,8 @@ export function setMealPlanEntryCooked(householdId: string, id: string, cooked: 
 		id
 	);
 
-	if (cooked && row.recipe_id) {
-		recordRecipeCooked(householdId, row.recipe_id);
+	if (row.recipe_id) {
+		syncRecipeLastCooked(householdId, row.recipe_id);
 	}
 
 	publish(householdId, 'changed');
@@ -389,13 +402,30 @@ export function getSuggestedRecipes(householdId: string, limit = 10): Recipe[] {
 	const all = listRecipes(householdId);
 	if (!all.length) return [];
 
-	// Nach am längsten nicht gekocht (oder nie gekocht) sortieren
+	const now = Date.now();
+	const dayMs = 86400_000;
+
+	// Smarte Empfehlung: Rezepte, die gerne & oft gekocht wurden, aber deren Zubereitung möglichst lange her ist.
+	// - Vor 1-2 Tagen: harter Ausschluss / ganz nach unten
+	// - Vor 3-4 Tagen: starker Abzug
+	// - Vor 5-7 Tagen: leichter Abzug
+	// - Ab 8 Tagen: Beliebtheits-Bonus (cookedCount) + Zeit-Bonus
+	// - Noch nie gekocht: Solider Basiswert (ca. Rang eines 1-2x bewährten Rezepts vor 3-4 Wochen)
 	return all
+		.slice()
 		.sort((a, b) => {
-			if (!a.lastCookedAt && !b.lastCookedAt) return 0;
-			if (!a.lastCookedAt) return -1;
-			if (!b.lastCookedAt) return 1;
-			return a.lastCookedAt - b.lastCookedAt;
+			const score = (r: Recipe) => {
+				const count = r.cookedCount ?? 0;
+				if (!r.lastCookedAt) {
+					return 35;
+				}
+				const daysAgo = Math.max(0, Math.floor((now - r.lastCookedAt) / dayMs));
+				if (daysAgo <= 2) return -1000;
+				if (daysAgo <= 4) return -200;
+				if (daysAgo <= 7) return -20;
+				return count * 15 + Math.min(daysAgo, 60);
+			};
+			return score(b) - score(a);
 		})
 		.slice(0, limit);
 }

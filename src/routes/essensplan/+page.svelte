@@ -22,8 +22,12 @@
 			activeView = 'recipes';
 		}
 		const sortParam = params.get('sort');
-		if (sortParam === 'last_cooked' || sortParam === 'newest' || sortParam === 'title') {
+		if (sortParam === 'recommended' || sortParam === 'last_cooked' || sortParam === 'frequency' || sortParam === 'newest' || sortParam === 'title') {
 			sortBy = sortParam;
+		}
+		const orderParam = params.get('order');
+		if (orderParam === 'asc' || orderParam === 'desc') {
+			sortOrder = orderParam;
 		}
 		const unsub = store.onRemoteChange(() => {
 			void reloadAll();
@@ -192,6 +196,7 @@
 			notes: '',
 			tags: [],
 			lastCookedAt: null,
+			cookedCount: 0,
 			createdBy: null,
 			createdAt: Date.now(),
 			updatedAt: Date.now()
@@ -615,9 +620,42 @@
 	}
 
 	// --- Rezepte State & Funktionen ---
+	type RecipeSortKey = 'recommended' | 'last_cooked' | 'frequency' | 'title' | 'newest';
+	type RecipeSortOrder = 'asc' | 'desc';
+
 	let searchQuery = $state('');
 	let selectedTag = $state('all');
-	let sortBy = $state<'title' | 'last_cooked' | 'newest'>('title');
+	let sortBy = $state<RecipeSortKey>('recommended');
+	let sortOrder = $state<RecipeSortOrder>('desc');
+
+	function toggleSortOrder() {
+		sortOrder = sortOrder === 'asc' ? 'desc' : 'asc';
+	}
+
+	function onSortByChange(newSort: RecipeSortKey) {
+		sortBy = newSort;
+		if (newSort === 'last_cooked' || newSort === 'title') {
+			sortOrder = 'asc';
+		} else {
+			sortOrder = 'desc';
+		}
+	}
+
+	const sortOrderLabel = $derived.by(() => {
+		if (sortBy === 'last_cooked') {
+			return sortOrder === 'asc' ? 'Am längsten her' : 'Kürzlich gekocht';
+		}
+		if (sortBy === 'frequency') {
+			return sortOrder === 'desc' ? 'Am häufigsten' : 'Am seltensten';
+		}
+		if (sortBy === 'title') {
+			return sortOrder === 'asc' ? 'A → Z' : 'Z → A';
+		}
+		if (sortBy === 'newest') {
+			return sortOrder === 'desc' ? 'Neueste zuerst' : 'Älteste zuerst';
+		}
+		return sortOrder === 'desc' ? 'Beste Empfehlung' : 'Niedrigste Empfehlung';
+	});
 
 	const allTags = $derived.by(() => {
 		const set = new Set<string>();
@@ -640,17 +678,50 @@
 			return true;
 		});
 
-		if (sortBy === 'title') {
-			list = [...list].sort((a, b) => a.title.localeCompare(b.title, 'de'));
+		if (sortBy === 'recommended') {
+			const now = Date.now();
+			const dayMs = 86400_000;
+			const calcScore = (r: Recipe) => {
+				const count = r.cookedCount ?? 0;
+				if (!r.lastCookedAt) return 35;
+				const daysAgo = Math.max(0, Math.floor((now - r.lastCookedAt) / dayMs));
+				if (daysAgo <= 2) return -1000;
+				if (daysAgo <= 4) return -200;
+				if (daysAgo <= 7) return -20;
+				return count * 15 + Math.min(daysAgo, 60);
+			};
+			list = [...list].sort((a, b) => {
+				const diff = calcScore(b) - calcScore(a);
+				return sortOrder === 'desc' ? diff : -diff;
+			});
 		} else if (sortBy === 'last_cooked') {
 			list = [...list].sort((a, b) => {
 				if (!a.lastCookedAt && !b.lastCookedAt) return 0;
-				if (!a.lastCookedAt) return -1;
-				if (!b.lastCookedAt) return 1;
-				return a.lastCookedAt - b.lastCookedAt;
+				if (sortOrder === 'asc') {
+					if (!a.lastCookedAt) return -1;
+					if (!b.lastCookedAt) return 1;
+					return a.lastCookedAt - b.lastCookedAt;
+				} else {
+					if (!a.lastCookedAt) return 1;
+					if (!b.lastCookedAt) return -1;
+					return b.lastCookedAt - a.lastCookedAt;
+				}
+			});
+		} else if (sortBy === 'frequency') {
+			list = [...list].sort((a, b) => {
+				const diff = (b.cookedCount ?? 0) - (a.cookedCount ?? 0);
+				return sortOrder === 'desc' ? diff : -diff;
+			});
+		} else if (sortBy === 'title') {
+			list = [...list].sort((a, b) => {
+				const diff = a.title.localeCompare(b.title, 'de');
+				return sortOrder === 'asc' ? diff : -diff;
 			});
 		} else if (sortBy === 'newest') {
-			list = [...list].sort((a, b) => b.createdAt - a.createdAt);
+			list = [...list].sort((a, b) => {
+				const diff = b.createdAt - a.createdAt;
+				return sortOrder === 'desc' ? diff : -diff;
+			});
 		}
 
 		return list;
@@ -749,6 +820,7 @@
 					notes: '',
 					tags: resData.recipe.tags || [],
 					lastCookedAt: null,
+					cookedCount: 0,
 					createdBy: null,
 					createdAt: Date.now(),
 					updatedAt: Date.now()
@@ -849,6 +921,7 @@
 					notes: '',
 					tags: resData.recipe.tags || [],
 					lastCookedAt: null,
+					cookedCount: 0,
 					createdBy: null,
 					createdAt: Date.now(),
 					updatedAt: Date.now()
@@ -892,6 +965,7 @@
 					notes: '',
 					tags: resData.recipe.tags || [],
 					lastCookedAt: null,
+					cookedCount: 0,
 					createdBy: null,
 					createdAt: Date.now(),
 					updatedAt: Date.now()
@@ -933,6 +1007,7 @@
 					notes: '',
 					tags: resData.recipe.tags || [],
 					lastCookedAt: null,
+					cookedCount: 0,
 					createdBy: null,
 					createdAt: Date.now(),
 					updatedAt: Date.now()
@@ -962,6 +1037,7 @@
 			notes: '',
 			tags: [],
 			lastCookedAt: null,
+			cookedCount: 0,
 			createdBy: null,
 			createdAt: Date.now(),
 			updatedAt: Date.now()
@@ -1326,12 +1402,39 @@
 						placeholder="Rezept oder Zutat suchen …"
 						aria-label="Rezepte suchen"
 					/>
+					{#if searchQuery}
+						<button
+							type="button"
+							class="search-clear-btn"
+							onclick={() => (searchQuery = '')}
+							aria-label="Suche leeren"
+						>
+							✕
+						</button>
+					{/if}
 				</div>
-				<select class="compact-select" bind:value={sortBy} aria-label="Sortierung">
-					<option value="title">A–Z</option>
-					<option value="last_cooked">Selten gekocht</option>
-					<option value="newest">Neueste</option>
+				<select
+					class="compact-select"
+					bind:value={sortBy}
+					onchange={(e) => onSortByChange(e.currentTarget.value as RecipeSortKey)}
+					aria-label="Sortierung"
+				>
+					<option value="recommended">⭐ Empfehlung</option>
+					<option value="last_cooked">🕒 Zuletzt gekocht</option>
+					<option value="frequency">🔥 Häufigkeit</option>
+					<option value="title">🔤 Name</option>
+					<option value="newest">🆕 Erstellt</option>
 				</select>
+				<button
+					type="button"
+					class="sort-toggle-btn"
+					onclick={toggleSortOrder}
+					title={`Richtung: ${sortOrderLabel} (Klicken zum Umkehren)`}
+					aria-label={`Richtung: ${sortOrderLabel} (Klicken zum Umkehren)`}
+				>
+					<span class="sort-icon">{sortOrder === 'asc' ? '↑' : '↓'}</span>
+					<span class="sort-text">{sortOrderLabel}</span>
+				</button>
 			</div>
 
 			{#if allTags.length}
@@ -1350,12 +1453,57 @@
 
 		{#if filteredRecipes.length === 0}
 			<div class="empty-state-card">
-				<div class="empty-icon">🍳</div>
-				<p class="big">Noch keine Rezepte gefunden</p>
-				<p class="muted small">
-					Füge eure Lieblingsgerichte per Sprache, Link-Import oder manuell hinzu.
-				</p>
-				<button class="primary sm pill-btn" onclick={() => (showAddMenu = true)}>+ Erstes Rezept anlegen</button>
+				{#if recipes.length === 0}
+					<div class="empty-icon">🍳</div>
+					<p class="big">Noch keine Rezepte angelegt</p>
+					<p class="muted small">
+						Füge eure Lieblingsgerichte per Foto, Sprache, Link-Import oder manuell hinzu.
+					</p>
+					<button class="primary sm pill-btn" onclick={() => (showAddMenu = true)}>+ Erstes Rezept anlegen</button>
+				{:else}
+					<div class="empty-icon">🔍</div>
+					<p class="big">Kein Rezept gefunden</p>
+					<p class="muted small">
+						{#if searchQuery.trim()}
+							Kein Treffer für „{searchQuery.trim()}“.
+						{:else}
+							Keine Rezepte mit den gewählten Filtern.
+						{/if}
+					</p>
+					<div class="picker-actions-row">
+						{#if searchQuery.trim()}
+							<button
+								type="button"
+								class="primary sm pill-btn"
+								onclick={() => createRecipeFromFreitext(searchQuery)}
+							>
+								+ Rezept erstellen
+							</button>
+							<button
+								type="button"
+								class="ghost-btn sm pill-btn"
+								onclick={() => { searchQuery = ''; selectedTag = 'all'; }}
+							>
+								Suche leeren
+							</button>
+						{:else}
+							<button
+								type="button"
+								class="ghost-btn sm pill-btn"
+								onclick={() => (selectedTag = 'all')}
+							>
+								Filter zurücksetzen
+							</button>
+							<button
+								type="button"
+								class="primary sm pill-btn"
+								onclick={() => (showAddMenu = true)}
+							>
+								+ Rezept anlegen
+							</button>
+						{/if}
+					</div>
+				{/if}
 			</div>
 		{:else}
 			<div class="recipe-grid">
@@ -1388,7 +1536,7 @@
 
 						<div class="recipe-footer">
 							<span class="recipe-meta" onclick={() => (viewingRecipe = r)} role="presentation">
-								{r.ingredients.length} Zutaten · {formatLastCooked(r.lastCookedAt)}
+								{r.ingredients.length} Zutaten · <span title={r.lastCookedAt ? `Zuletzt am ${new Date(r.lastCookedAt).toLocaleDateString('de-DE')}` : 'Noch nie gekocht'}>{formatLastCooked(r.lastCookedAt)}</span> · {r.cookedCount ?? 0}× gekocht
 							</span>
 							<div class="recipe-quick-btns">
 								<button class="pill-action" title="Zutaten auf Einkaufsliste" onclick={() => openIngredientModal(r)}>
@@ -1437,7 +1585,7 @@
 							type="button"
 							class="link-btn small muted"
 							onclick={() => {
-								sortBy = 'last_cooked';
+								sortBy = 'recommended';
 								setView('recipes');
 							}}
 						>
@@ -1720,6 +1868,9 @@
 										{#if r.lastCookedAt}
 											<span>• {formatLastCooked(r.lastCookedAt)}</span>
 										{/if}
+										{#if r.cookedCount}
+											<span>• {r.cookedCount}× gekocht</span>
+										{/if}
 									</div>
 								{/if}
 							</div>
@@ -1922,7 +2073,8 @@
 					</div>
 
 					{#if viewingRecipe.prepTimeMinutes}<span>· ⏱ {viewingRecipe.prepTimeMinutes} Min.</span>{/if}
-					<span>· {formatLastCooked(viewingRecipe.lastCookedAt)}</span>
+					<span title={viewingRecipe.lastCookedAt ? `Zuletzt am ${new Date(viewingRecipe.lastCookedAt).toLocaleDateString('de-DE')}` : 'Noch nie gekocht'}>· {formatLastCooked(viewingRecipe.lastCookedAt)}</span>
+					<span>· {viewingRecipe.cookedCount ?? 0}× gekocht</span>
 
 					{#if isWakeLocked}
 						<span class="wakelock-pill" title="Bildschirm bleibt beim Kochen aktiv">☀️ Display aktiv</span>
