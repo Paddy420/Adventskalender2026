@@ -123,22 +123,37 @@
 		dishSearchQuery = '';
 	}
 
-	function selectRecipe(recipe: Recipe) {
-		if (editingEntry) {
-			editingEntry.recipeId = recipe.id;
-			editingEntry.title = recipe.title;
-		}
+	async function selectRecipe(recipe: Recipe) {
+		if (!editingEntry) return;
+		const targetDate = editingEntry.dateStr;
+		const h = formatDayHeader(targetDate);
+		const payload = {
+			...editingEntry,
+			title: recipe.title,
+			recipeId: recipe.id,
+			isSkipped: false
+		};
 		closeDishPicker();
+		showEntryModal = false;
+		editingEntry = null;
+		await saveEntryDirect(payload, `„${recipe.title}“ für ${h.label} übernommen!`);
 	}
 
-	function selectFreitext(text: string) {
+	async function selectFreitext(text: string) {
 		const trimmed = text.trim();
-		if (!trimmed) return;
-		if (editingEntry) {
-			editingEntry.recipeId = '';
-			editingEntry.title = trimmed;
-		}
+		if (!trimmed || !editingEntry) return;
+		const targetDate = editingEntry.dateStr;
+		const h = formatDayHeader(targetDate);
+		const payload = {
+			...editingEntry,
+			title: trimmed,
+			recipeId: '',
+			isSkipped: false
+		};
 		closeDishPicker();
+		showEntryModal = false;
+		editingEntry = null;
+		await saveEntryDirect(payload, `„${trimmed}“ für ${h.label} übernommen!`);
 	}
 
 	function handleDishSearchKeydown(e: KeyboardEvent) {
@@ -148,14 +163,14 @@
 			if (!q) return;
 			const exact = filteredRecipesForPicker.find((r) => r.title.toLowerCase() === q.toLowerCase());
 			if (exact) {
-				selectRecipe(exact);
+				void selectRecipe(exact);
 				return;
 			}
 			if (filteredRecipesForPicker.length === 1) {
-				selectRecipe(filteredRecipesForPicker[0]);
+				void selectRecipe(filteredRecipesForPicker[0]);
 				return;
 			}
-			selectFreitext(q);
+			void selectFreitext(q);
 		} else if (e.key === 'Escape') {
 			closeDishPicker();
 		}
@@ -463,8 +478,11 @@
 		dragOverDate = null;
 	}
 
-	async function saveEntryDirect(payload: Partial<MealPlanEntry> & { dateStr: string; title: string }) {
-		await mutatePlan(payload, 'POST', '/api/mealplan', 'Gespeichert', 'Fehler beim Speichern');
+	async function saveEntryDirect(
+		payload: Partial<MealPlanEntry> & { dateStr: string; title: string },
+		successToast = 'Gespeichert'
+	) {
+		await mutatePlan(payload, 'POST', '/api/mealplan', successToast, 'Fehler beim Speichern');
 	}
 
 	async function submitEntryForm(e: Event) {
@@ -1597,11 +1615,11 @@
 		<div class="dish-picker-list">
 			{#if filteredRecipesForPicker.length === 0}
 				<div class="picker-empty-state">
-					<p class="muted small">Kein Rezept gefunden.</p>
+					<p class="muted small">Kein passendes Rezept gefunden.</p>
 					{#if dishSearchQuery.trim()}
 						<button
 							type="button"
-							class="primary sm"
+							class="primary sm pill-btn"
 							onclick={() => selectFreitext(dishSearchQuery)}
 						>
 							„{dishSearchQuery.trim()}“ übernehmen
@@ -1611,11 +1629,13 @@
 			{:else}
 				<div class="dish-recipe-items">
 					{#each filteredRecipesForPicker as r (r.id)}
-						<button
-							type="button"
+						<div
 							class="dish-recipe-item"
 							class:selected={editingEntry?.recipeId === r.id}
+							role="button"
+							tabindex="0"
 							onclick={() => selectRecipe(r)}
+							onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && selectRecipe(r)}
 						>
 							<div class="dish-item-main">
 								<div class="dish-item-title-row">
@@ -1636,15 +1656,32 @@
 								{/if}
 							</div>
 							<div class="dish-item-action">
-								{#if editingEntry?.recipeId === r.id}
-									<span class="selected-check">✓</span>
-								{:else}
-									<span class="muted">›</span>
-								{/if}
+								<button
+									type="button"
+									class="primary sm pill-btn dish-adopt-btn"
+									onclick={(e) => {
+										e.stopPropagation();
+										void selectRecipe(r);
+									}}
+								>
+									Rezept übernehmen
+								</button>
 							</div>
-						</button>
+						</div>
 					{/each}
 				</div>
+
+				{#if dishSearchQuery.trim() && !filteredRecipesForPicker.some((r) => r.title.toLowerCase() === dishSearchQuery.trim().toLowerCase())}
+					<div class="picker-freitext-bottom">
+						<button
+							type="button"
+							class="ghost-btn sm freitext-fallback-btn"
+							onclick={() => selectFreitext(dishSearchQuery)}
+						>
+							✏️ „{dishSearchQuery.trim()}“ als Freitext übernehmen
+						</button>
+					</div>
+				{/if}
 			{/if}
 		</div>
 
