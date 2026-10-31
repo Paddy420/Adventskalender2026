@@ -2638,30 +2638,19 @@ details summary {
 	transform: scale(0.92);
 }
 
-.picker-freitext-bottom {
-	margin-top: 0.6rem;
-	padding-top: 0.6rem;
-	border-top: 1px dashed var(--line);
+.picker-actions-row,
+.picker-actions-bottom {
 	display: flex;
+	gap: 0.5rem;
+	align-items: center;
 	justify-content: center;
+	flex-wrap: wrap;
 }
 
-.freitext-fallback-btn {
-	width: 100%;
-	justify-content: center;
-	font-size: 0.85rem;
-	padding: 0.55rem;
-	color: var(--text);
-	border: 1px dashed var(--line);
-	background: var(--surface-subtle);
-	border-radius: var(--radius-sm);
-	cursor: pointer;
-	transition: background 0.15s, border-color 0.15s;
-}
-
-.freitext-fallback-btn:hover {
-	background: var(--card);
-	border-color: var(--accent);
+.picker-actions-bottom {
+	margin-top: 0.75rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid var(--line);
 }
 
 .selected-check {

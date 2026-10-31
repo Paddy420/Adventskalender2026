@@ -156,6 +156,48 @@
 		await saveEntryDirect(payload, `„${trimmed}“ für ${h.label} übernommen!`);
 	}
 
+	let pendingMealPlanLink = $state<{
+		id?: string;
+		dateStr: string;
+		title: string;
+		mealType: 'dinner' | 'lunch' | 'any';
+		isLeftover: boolean;
+		isSkipped: boolean;
+		note: string;
+	} | null>(null);
+
+	function createRecipeFromFreitext(titleStr: string) {
+		const title = titleStr.trim();
+		if (!title) return;
+		if (editingEntry) {
+			pendingMealPlanLink = { ...editingEntry, title };
+		} else {
+			pendingMealPlanLink = null;
+		}
+		closeDishPicker();
+		showEntryModal = false;
+		editingEntry = null;
+
+		isNewRecipe = true;
+		editingRecipe = {
+			id: '',
+			householdId: '',
+			title,
+			description: '',
+			sourceUrl: '',
+			servings: 4,
+			prepTimeMinutes: null,
+			ingredients: [{ name: '', qty: '', category: 'sonstiges' }],
+			instructions: [''],
+			notes: '',
+			tags: [],
+			lastCookedAt: null,
+			createdBy: null,
+			createdAt: Date.now(),
+			updatedAt: Date.now()
+		};
+	}
+
 	function handleDishSearchKeydown(e: KeyboardEvent) {
 		if (e.key === 'Enter') {
 			e.preventDefault();
@@ -969,7 +1011,25 @@
 				body: JSON.stringify(editingRecipe)
 			});
 			if (!res.ok) throw new Error('Speichern fehlgeschlagen');
-			showToast(`Rezept „${editingRecipe.title}“ gespeichert`);
+			const json = await res.json();
+			const savedRecipe = json.recipe;
+
+			if (pendingMealPlanLink && savedRecipe) {
+				const link = pendingMealPlanLink;
+				pendingMealPlanLink = null;
+				await saveEntryDirect(
+					{
+						...link,
+						title: savedRecipe.title,
+						recipeId: savedRecipe.id,
+						isSkipped: false
+					},
+					`Rezept „${savedRecipe.title}“ gespeichert & im Plan verknüpft!`
+				);
+			} else {
+				showToast(`Rezept „${editingRecipe.title}“ gespeichert`);
+			}
+
 			editingRecipe = null;
 			await reloadAll();
 		} catch (e) {
@@ -1494,6 +1554,16 @@
 							Zum Rezept ›
 						</button>
 					</div>
+				{:else if editingEntry.title.trim()}
+					<div class="recipe-linked-info">
+						<button
+							type="button"
+							class="link-btn small muted"
+							onclick={() => createRecipeFromFreitext(editingEntry!.title)}
+						>
+							+ Als Rezept anlegen
+						</button>
+					</div>
 				{/if}
 			</div>
 		{/if}
@@ -1606,13 +1676,22 @@
 				<div class="picker-empty-state">
 					<p class="muted small">Kein passendes Rezept gefunden.</p>
 					{#if dishSearchQuery.trim()}
-						<button
-							type="button"
-							class="primary sm pill-btn"
-							onclick={() => selectFreitext(dishSearchQuery)}
-						>
-							„{dishSearchQuery.trim()}“ übernehmen
-						</button>
+						<div class="picker-actions-row">
+							<button
+								type="button"
+								class="ghost-btn sm pill-btn"
+								onclick={() => selectFreitext(dishSearchQuery)}
+							>
+								Als Text planen
+							</button>
+							<button
+								type="button"
+								class="primary sm pill-btn"
+								onclick={() => createRecipeFromFreitext(dishSearchQuery)}
+							>
+								+ Als Rezept anlegen
+							</button>
+						</div>
 					{/if}
 				</div>
 			{:else}
@@ -1668,13 +1747,20 @@
 				</div>
 
 				{#if dishSearchQuery.trim() && !filteredRecipesForPicker.some((r) => r.title.toLowerCase() === dishSearchQuery.trim().toLowerCase())}
-					<div class="picker-freitext-bottom">
+					<div class="picker-actions-bottom">
 						<button
 							type="button"
-							class="ghost-btn sm freitext-fallback-btn"
+							class="ghost-btn sm pill-btn"
 							onclick={() => selectFreitext(dishSearchQuery)}
 						>
-							✏️ „{dishSearchQuery.trim()}“ als Freitext übernehmen
+							Als Text planen
+						</button>
+						<button
+							type="button"
+							class="primary sm pill-btn"
+							onclick={() => createRecipeFromFreitext(dishSearchQuery)}
+						>
+							+ Als Rezept anlegen
 						</button>
 					</div>
 				{/if}
@@ -2080,7 +2166,7 @@
 
 <!-- Modal / Sheet: Rezept bearbeiten -->
 {#if editingRecipe}
-	<div class="sheet-backdrop" role="presentation" onclick={() => (editingRecipe = null)}></div>
+	<div class="sheet-backdrop" role="presentation" onclick={() => { editingRecipe = null; pendingMealPlanLink = null; }}></div>
 	<form class="sheet stack recipe-editor" onsubmit={saveRecipeForm}>
 		<div class="sheet-handle"></div>
 		<div class="sheet-header">
@@ -2155,7 +2241,7 @@
 		</label>
 
 		<div class="row">
-			<button type="button" onclick={() => (editingRecipe = null)}>Abbrechen</button>
+			<button type="button" onclick={() => { editingRecipe = null; pendingMealPlanLink = null; }}>Abbrechen</button>
 			<button class="primary" type="submit">Speichern</button>
 		</div>
 	</form>
