@@ -495,8 +495,17 @@
 							{#if isOnList(p.name)}
 								<span class="status-pill on-list" title="Steht bereits auf der Einkaufsliste">✓ Liste</span>
 							{:else}
-								<button class="quick-add-btn" onclick={() => addProductToList(p)} aria-label="{p.name} auf Einkaufsliste setzen">
-									+
+								<button
+									type="button"
+									class="quick-add-btn"
+									onclick={() => addProductToList(p)}
+									aria-label="{p.name} auf Einkaufsliste setzen"
+									title="Auf Einkaufsliste setzen"
+								>
+									<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<line x1="12" y1="5" x2="12" y2="19" />
+										<line x1="5" y1="12" x2="19" y2="12" />
+									</svg>
 								</button>
 							{/if}
 						</li>
