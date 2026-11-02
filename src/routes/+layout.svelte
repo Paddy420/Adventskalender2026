@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import AssistantFAB from '#lib/client/AssistantFAB.svelte';
 	import AssistantSheet from '#lib/client/AssistantSheet.svelte';
+	import Toast from '#lib/client/Toast.svelte';
 	import { assistant } from '#lib/client/assistant.svelte.ts';
 
 	let { data, children }: LayoutProps = $props();
@@ -27,3 +28,5 @@
 	<AssistantFAB />
 	<AssistantSheet />
 {/if}
+
+<Toast />

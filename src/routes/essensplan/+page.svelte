@@ -3,6 +3,7 @@
 	import type { PageProps } from './$types';
 	import { normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
+	import { toast } from '#lib/client/toast.svelte.ts';
 	import { getListStore, mergeQuantities, scaleQuantity, isBasicPantryItem } from '#lib/client/list.svelte.ts';
 	import { dictateContinuous, dictationSupported, Recorder } from '#lib/client/voice.ts';
 	import type { MealPlanEntry, Recipe } from '#lib/types.ts';
@@ -84,13 +85,8 @@
 	// svelte-ignore state_referenced_locally
 	let recipes = $state<Recipe[]>(data.recipes);
 
-	let toast = $state<string | null>(null);
-	let toastTimer: ReturnType<typeof setTimeout>;
-
-	function showToast(msg: string) {
-		clearTimeout(toastTimer);
-		toast = msg;
-		toastTimer = setTimeout(() => (toast = null), 4000);
+	function showToast(msg: string, undo?: () => void | Promise<void>) {
+		toast.show(msg, undo);
 	}
 
 	// --- Wochenplan Modals & State ---
@@ -1114,15 +1110,28 @@
 	}
 
 	async function deleteRecipe(id: string) {
-		if (!confirm('Rezept wirklich löschen?')) return;
+		const target = recipes.find((r) => r.id === id);
+		const backup = target ? { ...target } : null;
+		editingRecipe = null;
+		viewingRecipe = null;
 		try {
 			await fetch(`/api/recipes?id=${id}`, { method: 'DELETE' });
-			showToast('Rezept gelöscht');
-			editingRecipe = null;
-			viewingRecipe = null;
 			await reloadAll();
+			toast.show(
+				backup ? `„${backup.title}“ gelöscht` : 'Rezept gelöscht',
+				backup
+					? async () => {
+							await fetch('/api/recipes', {
+								method: 'POST',
+								headers: { 'content-type': 'application/json' },
+								body: JSON.stringify(backup)
+							});
+							await reloadAll();
+					  }
+					: undefined
+			);
 		} catch {
-			showToast('Löschen fehlgeschlagen');
+			toast.show('Löschen fehlgeschlagen');
 		}
 	}
 
@@ -1204,7 +1213,7 @@
 </svelte:head>
 
 <main
-	class="page stack"
+	class="page list-page stack"
 	class:has-sticky-suggestions={activeView === 'plan' && visibleSuggestions.length > 0 && !suggestionsCollapsed}
 	class:has-sticky-suggestions-collapsed={activeView === 'plan' && visibleSuggestions.length > 0 && suggestionsCollapsed}
 >
@@ -2397,10 +2406,4 @@
 			<button class="primary" type="submit">Speichern</button>
 		</div>
 	</form>
-{/if}
-
-{#if toast}
-	<div class="toast" role="status">
-		<span>{toast}</span>
-	</div>
 {/if}

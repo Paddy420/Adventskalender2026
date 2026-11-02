@@ -3,6 +3,7 @@
 	import type { PageProps } from './$types';
 	import type { Task, TaskCategory } from '#lib/types.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
+	import { toast } from '#lib/client/toast.svelte.ts';
 	import {
 		taskStore,
 		TaskIcon,
@@ -95,14 +96,8 @@
 		});
 	}
 
-	// Toast-Benachrichtigung
-	let toast = $state<{ text: string; undo?: () => void } | null>(null);
-	let toastTimer: ReturnType<typeof setTimeout>;
-
 	function showToast(text: string, undo?: () => void) {
-		clearTimeout(toastTimer);
-		toast = { text, undo };
-		toastTimer = setTimeout(() => (toast = null), 5000);
+		toast.show(text, undo);
 	}
 
 	// Modals
@@ -386,39 +381,11 @@
 <main class="page list-page">
 	<header class="topbar">
 		<div class="title-group">
-			{#if activeView === 'categories'}
-				<button
-					type="button"
-					class="header-back-btn"
-					onclick={() => setView('tasks')}
-					aria-label="Zurück zu Aufgaben"
-					title="Zurück zu Aufgaben"
-				>
-					<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-						<path d="M19 12H5M12 19l-7-7 7-7" />
-					</svg>
-				</button>
-				<h1>Bereiche</h1>
-			{:else}
-				<h1>Aufgaben</h1>
-			{/if}
+			<h1>{activeView === 'tasks' ? 'Aufgaben' : 'Bereiche'}</h1>
 		</div>
 
 		<div class="header-actions">
-			{#if activeView === 'tasks'}
-				<button
-					type="button"
-					class="header-icon-btn"
-					onclick={() => setView('categories')}
-					aria-label="Bereiche verwalten"
-					title="Bereiche verwalten"
-				>
-					<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-						<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
-						<path d="M2 10h20" />
-					</svg>
-				</button>
-			{:else}
+			{#if activeView === 'categories'}
 				<button type="button" class="primary sm pill-btn" onclick={openNewCategoryModal}>
 					+ Bereich
 				</button>
@@ -427,11 +394,43 @@
 			<a href="/einstellungen" class="header-icon-btn" aria-label="Einstellungen" title="Einstellungen">
 				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 					<circle cx="12" cy="12" r="3" />
-					<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+					<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
 				</svg>
 			</a>
 		</div>
 	</header>
+
+	<!-- Claude-style Pill Menu: Clean & No Emojis -->
+	<div class="view-pill-bar">
+		<div class="pill-nav" role="tablist" aria-label="Ansicht">
+			<button
+				type="button"
+				role="tab"
+				class="pill-nav-btn"
+				class:active={activeView === 'tasks'}
+				aria-selected={activeView === 'tasks'}
+				onclick={() => setView('tasks')}
+			>
+				<span>Aufgaben</span>
+				{#if activeTasks.length > 0}
+					<span class="pill-badge">{activeTasks.length}</span>
+				{/if}
+			</button>
+			<button
+				type="button"
+				role="tab"
+				class="pill-nav-btn"
+				class:active={activeView === 'categories'}
+				aria-selected={activeView === 'categories'}
+				onclick={() => setView('categories')}
+			>
+				<span>Bereiche</span>
+				{#if taskStore.categories.length > 0}
+					<span class="pill-badge">{taskStore.categories.length}</span>
+				{/if}
+			</button>
+		</div>
+	</div>
 
 	{#if activeView === 'tasks'}
 		{@const hasTasksToShow = categoriesWithTasks.some((c) => c.tasks.length > 0) || unassignedCategoryTasks.length > 0}
@@ -633,21 +632,19 @@
 	{/if}
 </main>
 
-<!-- Task FAB (+ Aufgabe), vertikal gestapelt direkt über dem KI-Assistent FAB -->
-{#if activeView === 'tasks'}
-	<button
-		type="button"
-		class="task-fab"
-		onclick={() => openNewTaskModal()}
-		title="Neue Aufgabe erstellen"
-		aria-label="Neue Aufgabe erstellen"
-	>
-		<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-			<line x1="12" y1="5" x2="12" y2="19" />
-			<line x1="5" y1="12" x2="19" y2="12" />
-		</svg>
-	</button>
-{/if}
+<!-- Task FAB (+), vertikal gestapelt direkt über dem KI-Assistent FAB -->
+<button
+	type="button"
+	class="task-fab"
+	onclick={() => (activeView === 'tasks' ? openNewTaskModal() : openNewCategoryModal())}
+	title={activeView === 'tasks' ? 'Neue Aufgabe erstellen' : 'Neuen Bereich erstellen'}
+	aria-label={activeView === 'tasks' ? 'Neue Aufgabe erstellen' : 'Neuen Bereich erstellen'}
+>
+	<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+		<line x1="12" y1="5" x2="12" y2="19" />
+		<line x1="5" y1="12" x2="19" y2="12" />
+	</svg>
+</button>
 
 <!-- Modals -->
 <TaskModal
@@ -670,21 +667,6 @@
 	onsave={handleSaveCategory}
 	ondelete={handleDeleteCategory}
 />
-
-<!-- Toast Benachrichtigung -->
-{#if toast}
-	<div class="toast" role="status">
-		<span>{toast.text}</span>
-		{#if toast.undo}
-			<button
-				onclick={() => {
-					toast?.undo?.();
-					toast = null;
-				}}>Rückgängig</button
-			>
-		{/if}
-	</div>
-{/if}
 
 <!-- Bottom Navigation -->
 <AppTabs tasksDueCount={counts.due} />
@@ -862,29 +844,6 @@
 		color: var(--accent);
 		border-color: var(--accent);
 		background: var(--accent-soft);
-	}
-
-
-
-	.header-back-btn {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		width: 32px;
-		height: 32px;
-		border-radius: var(--radius-sm);
-		border: 1px solid var(--line);
-		background: var(--card);
-		color: var(--text);
-		cursor: pointer;
-		transition: all 0.15s ease;
-		margin-right: 0.35rem;
-		flex-shrink: 0;
-	}
-
-	.header-back-btn:hover {
-		border-color: var(--accent);
-		color: var(--accent);
 	}
 
 	@keyframes highlightPulse {

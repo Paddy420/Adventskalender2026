@@ -4,6 +4,7 @@
 	import { CATEGORIES, DEFAULT_CATEGORY, isCategory, normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
 	import ShoppingAddModal from '#lib/client/ShoppingAddModal.svelte';
+	import { toast } from '#lib/client/toast.svelte.ts';
 	import { getListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
 	import { SwipeRow, sheetDismiss } from '#lib/client/gestures/index.ts';
 	import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
@@ -40,8 +41,6 @@
 	let inputEl: HTMLInputElement | undefined = $state();
 	let isAddModalOpen = $state(false);
 	let flash = $state<Set<string>>(new Set());
-	let toast = $state<{ text: string; undo?: () => void } | null>(null);
-	let toastTimer: ReturnType<typeof setTimeout>;
 	let editing = $state<ListItem | null>(null);
 	let showDone = $state(false);
 
@@ -55,6 +54,10 @@
 		} else {
 			openNewProduct();
 		}
+	}
+
+	function showToast(text: string, undo?: () => void) {
+		toast.show(text, undo);
 	}
 
 	const dueSuggestions = $derived(store.dueSuggestions);
@@ -75,12 +78,6 @@
 		})).filter((g) => g.items.length)
 	);
 	const suggestions = $derived(store.suggestions(input));
-
-	function showToast(text: string, undo?: () => void) {
-		clearTimeout(toastTimer);
-		toast = { text, undo };
-		toastTimer = setTimeout(() => (toast = null), 5000);
-	}
 
 	function highlight(ids: string[]) {
 		flash = new Set(ids);
@@ -246,16 +243,15 @@
 
 	async function deleteProduct() {
 		if (!editingProduct) return;
-		const name = editingProduct.name;
-		if (confirm(`„${name}“ wirklich löschen?`)) {
-			const ok = await store.deleteProduct(name);
-			if (!ok) {
-				showToast('Löschen fehlgeschlagen (keine Verbindung)');
-				return;
-			}
-			showToast(`„${name}“ gelöscht`);
-			editingProduct = null;
+		const backup = { ...editingProduct };
+		const name = backup.name;
+		editingProduct = null;
+		const ok = await store.deleteProduct(name);
+		if (!ok) {
+			toast.show('Löschen fehlgeschlagen (keine Verbindung)');
+			return;
 		}
+		toast.show(`„${name}“ gelöscht`, () => store.saveProduct(backup));
 	}
 
 	const getCat = (id: string) => CATEGORIES.find((c) => c.id === id) ?? { label: 'Sonstiges', icon: '🛒' };
@@ -539,20 +535,6 @@
 />
 
 <AppTabs dueCount={dueSuggestions.length} tasksDueCount={data.tasksDueCount} />
-
-{#if toast}
-	<div class="toast" role="status">
-		<span>{toast.text}</span>
-		{#if toast.undo}
-			<button
-				onclick={() => {
-					toast?.undo?.();
-					toast = null;
-				}}>Rückgängig</button
-			>
-		{/if}
-	</div>
-{/if}
 
 {#if editing}
 	<div class="sheet-backdrop" role="presentation" onclick={() => (editing = null)}></div>
