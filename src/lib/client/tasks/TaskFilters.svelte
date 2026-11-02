@@ -68,418 +68,417 @@
 	);
 </script>
 
-<!-- Konzept 4: Apple-Reminders-Style Smart Summary Cards -->
-<div class="smart-dashboard" class:has-me={showMeCard} role="region" aria-label="Aufgaben-Übersicht">
-	<!-- Alle / Offen -->
-	<button
-		type="button"
-		class="smart-card"
-		class:active={dueFilter === 'all' && assigneeFilter !== 'me'}
-		onclick={() => {
-			setDue('all');
-			if (assigneeFilter === 'me') setAssignee('all');
-		}}
-		aria-label="Alle offenen Aufgaben anzeigen"
-	>
-		<div class="card-head">
-			<span class="card-badge-icon icon-neutral">📋</span>
-			<span class="card-val">{counts?.all ?? 0}</span>
-		</div>
-		<div class="card-name">Offen</div>
-	</button>
-
-	<!-- Fällig (mit Akzent & Alert) -->
-	<button
-		type="button"
-		class="smart-card card-due"
-		class:active={dueFilter === 'due'}
-		class:has-alert={(counts?.due ?? 0) > 0}
-		onclick={() => setDue(dueFilter === 'due' ? 'all' : 'due')}
-		aria-label="Fällige Aufgaben filtern"
-	>
-		<div class="card-head">
-			<span class="card-badge-icon icon-alert">⚠️</span>
-			<span class="card-val val-alert">{counts?.due ?? 0}</span>
-		</div>
-		<div class="card-name">Fällig</div>
-	</button>
-
-	<!-- Diese Woche -->
-	<button
-		type="button"
-		class="smart-card card-week"
-		class:active={dueFilter === 'week'}
-		onclick={() => setDue(dueFilter === 'week' ? 'all' : 'week')}
-		aria-label="Aufgaben dieser Woche filtern"
-	>
-		<div class="card-head">
-			<span class="card-badge-icon icon-week">📅</span>
-			<span class="card-val">{counts?.week ?? 0}</span>
-		</div>
-		<div class="card-name">Diese Woche</div>
-	</button>
-
-	<!-- Meine Aufgaben -->
-	{#if showMeCard}
+<!-- Moderne Pill-Filter-Leiste & Utilities -->
+<div class="task-filter-container" role="region" aria-label="Aufgaben-Filter">
+	<!-- 1. Horizontale Pill-Filterzeile für Status & Zuständigkeit -->
+	<div class="status-pills-bar" role="toolbar" aria-label="Status und Fälligkeit">
+		<!-- Alle -->
 		<button
 			type="button"
-			class="smart-card card-me"
-			class:active={assigneeFilter === 'me'}
-			onclick={() => setAssignee(assigneeFilter === 'me' ? 'all' : 'me')}
-			aria-label="Meine Aufgaben filtern"
+			class="filter-pill"
+			class:active={dueFilter === 'all' && assigneeFilter === 'all'}
+			onclick={() => {
+				setDue('all');
+				if (assigneeFilter !== 'all') setAssignee('all');
+			}}
+			aria-label="Alle Aufgaben anzeigen"
 		>
-			<div class="card-head">
-				<span class="card-badge-icon icon-me">👤</span>
-				<span class="card-val">{counts?.me ?? 0}</span>
-			</div>
-			<div class="card-name">Meine</div>
+			<span class="pill-name">Alle</span>
+			{#if counts?.all !== undefined}
+				<span class="pill-badge">{counts.all}</span>
+			{/if}
 		</button>
-	{/if}
-</div>
 
-<!-- Konzept 1 & 3: Einzeilige Filterleiste mit Bereichs-Dropdown + Personen-Filter + Quick-Jump -->
-<div class="filter-toolbar">
-	<!-- Bereichs-Picker Dropdown -->
-	<div class="picker-wrapper">
-		{#if !selectedCategory}
+		<!-- Fällig -->
+		<button
+			type="button"
+			class="filter-pill pill-due"
+			class:active={dueFilter === 'due'}
+			class:has-alert={(counts?.due ?? 0) > 0}
+			onclick={() => setDue(dueFilter === 'due' ? 'all' : 'due')}
+			aria-label="Fällige Aufgaben filtern"
+		>
+			<span class="pill-icon">⚠️</span>
+			<span class="pill-name">Fällig</span>
+			{#if counts?.due !== undefined}
+				<span class="pill-badge badge-alert">{counts.due}</span>
+			{/if}
+		</button>
+
+		<!-- Diese Woche -->
+		<button
+			type="button"
+			class="filter-pill"
+			class:active={dueFilter === 'week'}
+			onclick={() => setDue(dueFilter === 'week' ? 'all' : 'week')}
+			aria-label="Aufgaben dieser Woche filtern"
+		>
+			<span class="pill-icon">📅</span>
+			<span class="pill-name">Diese Woche</span>
+			{#if counts?.week !== undefined}
+				<span class="pill-badge">{counts.week}</span>
+			{/if}
+		</button>
+
+		<!-- Meine Aufgaben -->
+		{#if showMeCard}
 			<button
 				type="button"
-				class="picker-btn"
-				class:open={isDropdownOpen}
-				onclick={() => (isDropdownOpen = !isDropdownOpen)}
-				aria-expanded={isDropdownOpen}
-				aria-haspopup="true"
+				class="filter-pill"
+				class:active={assigneeFilter === 'me'}
+				onclick={() => setAssignee(assigneeFilter === 'me' ? 'all' : 'me')}
+				aria-label="Meine Aufgaben filtern"
 			>
-				<span class="picker-icon">
-					<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-						<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
-					</svg>
-				</span>
-				<span class="picker-text">Alle Bereiche</span>
-				<span class="picker-chevron" aria-hidden="true">{isDropdownOpen ? '▴' : '▾'}</span>
+				<span class="pill-icon">👤</span>
+				<span class="pill-name">Meine</span>
+				{#if counts?.me !== undefined}
+					<span class="pill-badge">{counts.me}</span>
+				{/if}
 			</button>
-		{:else}
-			<div class="picker-active-group">
+		{/if}
+
+		<!-- Weitere Haushaltsmitglieder & Unzugeordnet (falls mehr als 1 Mitglied) -->
+		{#if members.length > 1}
+			<button
+				type="button"
+				class="filter-pill"
+				class:active={assigneeFilter === 'unassigned'}
+				onclick={() => setAssignee(assigneeFilter === 'unassigned' ? 'all' : 'unassigned')}
+				aria-label="Unzugeordnete Aufgaben filtern"
+			>
+				<span class="pill-name">Frei</span>
+			</button>
+
+			{#each members as m (m.id)}
+				{#if m.id !== currentUserId}
+					<button
+						type="button"
+						class="filter-pill"
+						class:active={assigneeFilter === m.id}
+						onclick={() => setAssignee(assigneeFilter === m.id ? 'all' : m.id)}
+						aria-label="Aufgaben für {m.name} filtern"
+					>
+						<span class="pill-name">{m.name}</span>
+					</button>
+				{/if}
+			{/each}
+		{/if}
+	</div>
+
+	<!-- 2. Utility-Zeile: Bereichs-Dropdown + Akkordeon Auf-/Zuklappen -->
+	<div class="filter-utility-bar">
+		<!-- Bereichs-Picker Dropdown -->
+		<div class="picker-wrapper">
+			{#if !selectedCategory}
 				<button
 					type="button"
-					class="picker-btn active"
+					class="picker-btn"
 					class:open={isDropdownOpen}
 					onclick={() => (isDropdownOpen = !isDropdownOpen)}
 					aria-expanded={isDropdownOpen}
 					aria-haspopup="true"
 				>
 					<span class="picker-icon">
-						<TaskIcon name={selectedCategory.icon} size={14} />
+						<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+							<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
+						</svg>
 					</span>
-					<span class="picker-text">{selectedCategory.name}</span>
-					{#if selectedCategory.count !== undefined}
-						<span class="picker-count">({selectedCategory.count})</span>
-					{/if}
+					<span class="picker-text">Alle Bereiche</span>
 					<span class="picker-chevron" aria-hidden="true">{isDropdownOpen ? '▴' : '▾'}</span>
 				</button>
-				<button
-					type="button"
-					class="picker-clear-btn"
-					onclick={() => setCategory('all')}
-					title="Filter aufheben"
-					aria-label="Filter aufheben"
-				>
-					✕
-				</button>
-			</div>
-		{/if}
-
-		{#if isDropdownOpen}
-			<!-- svelte-ignore a11y_click_events_have_key_events -->
-			<div
-				class="dropdown-backdrop"
-				onclick={() => (isDropdownOpen = false)}
-				role="presentation"
-			></div>
-
-			<div class="dropdown-sheet" role="menu">
-				<div class="dropdown-top-title">
-					<span>Bereich wählen</span>
-				</div>
-
-				<div class="dropdown-scroll-list">
-					<!-- Alle Bereiche -->
+			{:else}
+				<div class="picker-active-group">
 					<button
 						type="button"
-						class="dropdown-entry"
-						class:selected={categoryFilter === 'all'}
-						onclick={() => {
-							setCategory('all');
-							isDropdownOpen = false;
-						}}
+						class="picker-btn active"
+						class:open={isDropdownOpen}
+						onclick={() => (isDropdownOpen = !isDropdownOpen)}
+						aria-expanded={isDropdownOpen}
+						aria-haspopup="true"
 					>
-						<span class="entry-left">
-							<span class="entry-icon">
-								<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-									<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
-								</svg>
-							</span>
-							<span class="entry-label">Alle Bereiche</span>
+						<span class="picker-icon">
+							<TaskIcon name={selectedCategory.icon} size={14} />
 						</span>
-						<span class="entry-right">
-							{#if counts?.all !== undefined}
-								<span class="entry-badge">{counts.all}</span>
-							{/if}
-							{#if categoryFilter === 'all'}
-								<span class="entry-check">✓</span>
-							{/if}
-						</span>
+						<span class="picker-text">{selectedCategory.name}</span>
+						{#if selectedCategory.count !== undefined}
+							<span class="picker-count">({selectedCategory.count})</span>
+						{/if}
+						<span class="picker-chevron" aria-hidden="true">{isDropdownOpen ? '▴' : '▾'}</span>
 					</button>
+					<button
+						type="button"
+						class="picker-clear-btn"
+						onclick={() => setCategory('all')}
+						title="Filter aufheben"
+						aria-label="Filter aufheben"
+					>
+						✕
+					</button>
+				</div>
+			{/if}
 
-					<div class="dropdown-sep"></div>
+			{#if isDropdownOpen}
+				<!-- svelte-ignore a11y_click_events_have_key_events -->
+				<div
+					class="dropdown-backdrop"
+					onclick={() => (isDropdownOpen = false)}
+					role="presentation"
+				></div>
 
-					<!-- Einzelne Bereiche -->
-					{#each categories as cat (cat.id)}
-						<div class="dropdown-entry-row">
-							<button
-								type="button"
-								class="dropdown-entry"
-								class:selected={categoryFilter === cat.id}
-								onclick={() => {
-									setCategory(cat.id);
-									isDropdownOpen = false;
-								}}
-							>
-								<span class="entry-left">
-									<span class="entry-icon">
-										<TaskIcon name={cat.icon} size={15} />
-									</span>
-									<span class="entry-label">{cat.name}</span>
+				<div class="dropdown-sheet" role="menu">
+					<div class="dropdown-top-title">
+						<span>Bereich wählen</span>
+					</div>
+
+					<div class="dropdown-scroll-list">
+						<!-- Alle Bereiche -->
+						<button
+							type="button"
+							class="dropdown-entry"
+							class:selected={categoryFilter === 'all'}
+							onclick={() => {
+								setCategory('all');
+								isDropdownOpen = false;
+							}}
+						>
+							<span class="entry-left">
+								<span class="entry-icon">
+									<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+										<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" />
+									</svg>
 								</span>
-								<span class="entry-right">
-									{#if cat.dueCount !== undefined && cat.dueCount > 0}
-										<span class="entry-due-badge" title="{cat.dueCount} fällig">⚠️ {cat.dueCount}</span>
-									{/if}
-									{#if cat.count !== undefined}
-										<span class="entry-badge">{cat.count}</span>
-									{/if}
-									{#if categoryFilter === cat.id}
-										<span class="entry-check">✓</span>
-									{/if}
-								</span>
-							</button>
+								<span class="entry-label">Alle Bereiche</span>
+							</span>
+							<span class="entry-right">
+								{#if counts?.all !== undefined}
+									<span class="entry-badge">{counts.all}</span>
+								{/if}
+								{#if categoryFilter === 'all'}
+									<span class="entry-check">✓</span>
+								{/if}
+							</span>
+						</button>
 
-							<!-- Konzept 3: Anchor Jump direkt zum Bereich -->
-							{#if onjump}
+						<div class="dropdown-sep"></div>
+
+						<!-- Einzelne Bereiche -->
+						{#each categories as cat (cat.id)}
+							<div class="dropdown-entry-row">
 								<button
 									type="button"
-									class="anchor-jump-action"
-									onclick={(e) => {
-										e.stopPropagation();
-										onjump?.(cat.id);
+									class="dropdown-entry"
+									class:selected={categoryFilter === cat.id}
+									onclick={() => {
+										setCategory(cat.id);
 										isDropdownOpen = false;
 									}}
-									title="Zu „{cat.name}“ scrollen"
-									aria-label="Zu „{cat.name}“ scrollen"
 								>
-									↳
+									<span class="entry-left">
+										<span class="entry-icon">
+											<TaskIcon name={cat.icon} size={15} />
+										</span>
+										<span class="entry-label">{cat.name}</span>
+									</span>
+									<span class="entry-right">
+										{#if cat.dueCount !== undefined && cat.dueCount > 0}
+											<span class="entry-due-badge" title="{cat.dueCount} fällig">⚠️ {cat.dueCount}</span>
+										{/if}
+										{#if cat.count !== undefined}
+											<span class="entry-badge">{cat.count}</span>
+										{/if}
+										{#if categoryFilter === cat.id}
+											<span class="entry-check">✓</span>
+										{/if}
+									</span>
+								</button>
+
+								<!-- Konzept 3: Anchor Jump direkt zum Bereich -->
+								{#if onjump}
+									<button
+										type="button"
+										class="anchor-jump-action"
+										onclick={(e) => {
+											e.stopPropagation();
+											onjump?.(cat.id);
+											isDropdownOpen = false;
+										}}
+										title="Zu „{cat.name}“ scrollen"
+										aria-label="Zu „{cat.name}“ scrollen"
+									>
+										↳
+									</button>
+								{/if}
+							</div>
+						{/each}
+
+						<div class="dropdown-sep"></div>
+
+						<div class="dropdown-footer-actions">
+							{#if onnewcategory}
+								<button
+									type="button"
+									class="footer-action-btn"
+									onclick={() => {
+										isDropdownOpen = false;
+										onnewcategory?.();
+									}}
+								>
+									<span class="action-symbol">+</span>
+									<span>Neuer Bereich</span>
+								</button>
+							{/if}
+							{#if onmanagecategories}
+								<button
+									type="button"
+									class="footer-action-btn"
+									onclick={() => {
+										isDropdownOpen = false;
+										onmanagecategories?.();
+									}}
+								>
+									<span class="action-symbol">⚙️</span>
+									<span>Bereiche verwalten</span>
 								</button>
 							{/if}
 						</div>
-					{/each}
-
-					<div class="dropdown-sep"></div>
-
-					<div class="dropdown-footer-actions">
-						{#if onnewcategory}
-							<button
-								type="button"
-								class="footer-action-btn"
-								onclick={() => {
-									isDropdownOpen = false;
-									onnewcategory?.();
-								}}
-							>
-								<span class="action-symbol">+</span>
-								<span>Neuer Bereich</span>
-							</button>
-						{/if}
-						{#if onmanagecategories}
-							<button
-								type="button"
-								class="footer-action-btn"
-								onclick={() => {
-									isDropdownOpen = false;
-									onmanagecategories?.();
-								}}
-							>
-								<span class="action-symbol">⚙️</span>
-								<span>Bereiche verwalten</span>
-							</button>
-						{/if}
 					</div>
 				</div>
-			</div>
+			{/if}
+		</div>
+
+		<!-- Akkordeon Alle aufklappen / zuklappen -->
+		{#if ontogglecollapseall}
+			<button
+				type="button"
+				class="collapse-all-btn"
+				onclick={ontogglecollapseall}
+				title={allCollapsed ? 'Alle Bereiche aufklappen' : 'Alle Bereiche einklappen'}
+				aria-label={allCollapsed ? 'Alle Bereiche aufklappen' : 'Alle Bereiche einklappen'}
+			>
+				<span class="collapse-icon" aria-hidden="true">{allCollapsed ? '⊞' : '⊟'}</span>
+				<span class="collapse-lbl">{allCollapsed ? 'Aufklappen' : 'Zuklappen'}</span>
+			</button>
 		{/if}
 	</div>
-
-	<!-- Personen-Chips (falls mehr als 1 Mitglied) -->
-	{#if members.length > 1}
-		<div class="assignee-scroll-group" role="toolbar" aria-label="Zuständigkeit">
-			<button
-				type="button"
-				class="chip-subtle"
-				class:active={assigneeFilter === 'all'}
-				onclick={() => setAssignee('all')}
-			>
-				Alle
-			</button>
-			<button
-				type="button"
-				class="chip-subtle"
-				class:active={assigneeFilter === 'unassigned'}
-				onclick={() => setAssignee(assigneeFilter === 'unassigned' ? 'all' : 'unassigned')}
-			>
-				Frei
-			</button>
-			{#each members as m (m.id)}
-				<button
-					type="button"
-					class="chip-subtle"
-					class:active={assigneeFilter === m.id}
-					onclick={() => setAssignee(assigneeFilter === m.id ? 'all' : m.id)}
-				>
-					{m.name}
-				</button>
-			{/each}
-		</div>
-	{/if}
-
-	<!-- Konzept 3: Akkordeon Alle aufklappen / zuklappen -->
-	{#if ontogglecollapseall}
-		<button
-			type="button"
-			class="collapse-all-btn"
-			onclick={ontogglecollapseall}
-			title={allCollapsed ? 'Alle Bereiche aufklappen' : 'Alle Bereiche einklappen'}
-			aria-label={allCollapsed ? 'Alle Bereiche aufklappen' : 'Alle Bereiche einklappen'}
-		>
-			<span class="collapse-icon" aria-hidden="true">{allCollapsed ? '⊞' : '⊟'}</span>
-			<span class="collapse-lbl">{allCollapsed ? 'Aufklappen' : 'Zuklappen'}</span>
-		</button>
-	{/if}
 </div>
 
 <style>
-	/* === 1. SMART DASHBOARD CARDS (Konzept 4) === */
-	.smart-dashboard {
-		display: grid;
-		grid-template-columns: repeat(3, 1fr);
-		gap: 0.45rem;
-		margin: 0.2rem 0 0.75rem;
-	}
-
-	.smart-dashboard.has-me {
-		grid-template-columns: repeat(4, 1fr);
-	}
-
-	@media (max-width: 340px) {
-		.smart-dashboard.has-me {
-			grid-template-columns: repeat(2, 1fr);
-		}
-	}
-
-	.smart-card {
+	/* === 1. CONTAINER & PILL FILTER ROW === */
+	.task-filter-container {
 		display: flex;
 		flex-direction: column;
-		justify-content: space-between;
-		background: var(--card);
+		gap: 0.45rem;
+		margin: 0.15rem 0 0.85rem;
+	}
+
+	.status-pills-bar {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		overflow-x: auto;
+		scrollbar-width: none;
+		-webkit-overflow-scrolling: touch;
+		padding: 0.1rem 0;
+	}
+
+	.status-pills-bar::-webkit-scrollbar {
+		display: none;
+	}
+
+	.filter-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		padding: 0.34rem 0.65rem;
+		border-radius: 9999px;
 		border: 1px solid var(--line);
-		border-radius: 13px;
-		padding: 0.5rem 0.55rem;
-		text-align: left;
+		background: var(--card);
+		color: var(--muted);
+		font-size: 0.8rem;
+		font-weight: 550;
 		cursor: pointer;
+		white-space: nowrap;
 		transition: all 0.15s ease;
 		box-shadow: var(--shadow-sm);
 		user-select: none;
-		min-height: 56px;
+		flex-shrink: 0;
 	}
 
-	.smart-card:hover {
-		border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
-		transform: translateY(-1px);
-	}
-
-	.smart-card:active {
-		transform: scale(0.98);
-	}
-
-	.card-head {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: 0.2rem;
-		width: 100%;
-	}
-
-	.card-badge-icon {
-		font-size: 0.88rem;
-		line-height: 1;
-	}
-
-	.card-val {
-		font-size: 1.15rem;
-		font-weight: 700;
+	.filter-pill:hover {
 		color: var(--text);
+		border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+	}
+
+	.filter-pill:active {
+		transform: scale(0.97);
+	}
+
+	.filter-pill.active {
+		background: var(--accent);
+		color: #ffffff;
+		border-color: var(--accent);
+		font-weight: 600;
+		box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 30%, transparent);
+	}
+
+	.pill-icon {
+		font-size: 0.82rem;
 		line-height: 1;
+	}
+
+	.pill-name {
+		line-height: 1.2;
+	}
+
+	.pill-badge {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		padding: 0.05rem 0.4rem;
+		border-radius: 9999px;
+		background: var(--surface-subtle);
+		color: var(--muted);
+		font-size: 0.72rem;
+		font-weight: 700;
+		line-height: 1.1;
 		font-variant-numeric: tabular-nums;
 	}
 
-	.card-name {
-		font-size: 0.68rem;
-		font-weight: 600;
-		color: var(--muted);
-		text-transform: uppercase;
-		letter-spacing: 0.03em;
-		margin-top: 0.35rem;
-		white-space: nowrap;
-		overflow: hidden;
-		text-overflow: ellipsis;
+	.filter-pill.active .pill-badge {
+		background: rgba(255, 255, 255, 0.25);
+		color: #ffffff;
 	}
 
-	/* Card Active States */
-	.smart-card.active {
-		background: color-mix(in srgb, var(--accent) 9%, var(--card));
-		border-color: var(--accent);
-		box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 18%, transparent);
-	}
-
-	.smart-card.active .card-name {
-		color: var(--accent);
-	}
-
-	/* Fällig Card Alert */
-	.smart-card.card-due.has-alert:not(.active) {
+	/* Fällig Alert Styling */
+	.filter-pill.pill-due.has-alert:not(.active) {
 		border-color: color-mix(in srgb, var(--danger) 45%, var(--line));
-		background: color-mix(in srgb, var(--danger) 4%, var(--card));
-	}
-
-	.smart-card.card-due.has-alert .val-alert {
+		background: color-mix(in srgb, var(--danger) 5%, var(--card));
 		color: var(--danger);
 	}
 
-	.smart-card.card-due.active {
-		background: color-mix(in srgb, var(--danger) 10%, var(--card));
+	.filter-pill.pill-due.has-alert:not(.active) .pill-badge {
+		background: var(--danger-soft);
+		color: var(--danger);
+	}
+
+	.filter-pill.pill-due.active {
+		background: var(--danger);
 		border-color: var(--danger);
-		box-shadow: 0 2px 8px color-mix(in srgb, var(--danger) 22%, transparent);
+		color: #ffffff;
+		box-shadow: 0 2px 8px color-mix(in srgb, var(--danger) 30%, transparent);
 	}
 
-	.smart-card.card-due.active .card-name,
-	.smart-card.card-due.active .val-alert {
-		color: var(--danger);
+	.filter-pill.pill-due.active .pill-badge {
+		background: rgba(255, 255, 255, 0.25);
+		color: #ffffff;
 	}
 
-	/* === 2. FILTER TOOLBAR & DROPDOWN (Konzept 1 & 3) === */
-	.filter-toolbar {
+	/* === 2. UTILITY ROW (Bereichs-Dropdown & Akkordeon-Toggle) === */
+	.filter-utility-bar {
 		display: flex;
 		align-items: center;
+		justify-content: space-between;
 		gap: 0.45rem;
-		margin-bottom: 0.85rem;
 		position: relative;
 	}
 
@@ -755,50 +754,6 @@
 	.action-symbol {
 		font-size: 0.85rem;
 		line-height: 1;
-	}
-
-	/* Personen-Chips */
-	.assignee-scroll-group {
-		display: flex;
-		align-items: center;
-		gap: 0.3rem;
-		overflow-x: auto;
-		scrollbar-width: none;
-		-webkit-overflow-scrolling: touch;
-		padding: 0.1rem 0;
-	}
-
-	.assignee-scroll-group::-webkit-scrollbar {
-		display: none;
-	}
-
-	.chip-subtle {
-		display: inline-flex;
-		align-items: center;
-		padding: 0.3rem 0.65rem;
-		border-radius: 9999px;
-		border: 1px solid var(--line);
-		background: transparent;
-		color: var(--muted);
-		font-size: 0.78rem;
-		font-weight: 500;
-		cursor: pointer;
-		white-space: nowrap;
-		transition: all 0.15s ease;
-		user-select: none;
-	}
-
-	.chip-subtle:hover {
-		color: var(--text);
-		border-color: var(--muted);
-	}
-
-	.chip-subtle.active {
-		background: var(--card);
-		color: var(--text);
-		border-color: var(--text);
-		font-weight: 600;
-		box-shadow: var(--shadow-sm);
 	}
 
 	/* Akkordeon Alle auf-/zuklappen Button */

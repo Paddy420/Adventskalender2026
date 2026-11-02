@@ -11,7 +11,6 @@
 		CategoryModal,
 		TaskFilters,
 		CompletedSection,
-		TaskQuickInput,
 		computeDueStatus
 	} from '#lib/client/tasks/index.ts';
 
@@ -407,9 +406,6 @@
 
 		<div class="header-actions">
 			{#if activeView === 'tasks'}
-				<button type="button" class="primary sm pill-btn" onclick={() => openNewTaskModal()}>
-					+ Aufgabe
-				</button>
 				<button
 					type="button"
 					class="header-icon-btn"
@@ -637,13 +633,20 @@
 	{/if}
 </main>
 
-<!-- Sticky Floating Composer (wie in Einkaufsliste) -->
+<!-- Task FAB (+ Aufgabe), vertikal gestapelt direkt über dem KI-Assistent FAB -->
 {#if activeView === 'tasks'}
-	<TaskQuickInput
-		categories={taskStore.categories}
-		members={data.members}
-		onShowToast={(msg) => showToast(msg)}
-	/>
+	<button
+		type="button"
+		class="task-fab"
+		onclick={() => openNewTaskModal()}
+		title="Neue Aufgabe erstellen"
+		aria-label="Neue Aufgabe erstellen"
+	>
+		<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+			<line x1="12" y1="5" x2="12" y2="19" />
+			<line x1="5" y1="12" x2="19" y2="12" />
+		</svg>
+	</button>
 {/if}
 
 <!-- Modals -->
@@ -687,6 +690,10 @@
 <AppTabs tasksDueCount={counts.due} />
 
 <style>
+	main.list-page {
+		padding-bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 8rem);
+	}
+
 	.group-header {
 		display: flex;
 		align-items: center;
@@ -894,5 +901,44 @@
 	:global(.group.highlight-pulse) {
 		animation: highlightPulse 1.4s ease-out;
 		border-radius: var(--radius);
+	}
+
+	/* Task FAB (+ Button), vertikal über dem KI-Assistent FAB gestapelt */
+	.task-fab {
+		position: fixed;
+		right: 1rem;
+		bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 0.9rem + 48px + 0.65rem);
+		width: 48px;
+		height: 48px;
+		border-radius: 50%;
+		border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+		background: var(--accent);
+		color: #ffffff;
+		box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent), var(--shadow-md);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		z-index: 40;
+		cursor: pointer;
+		padding: 0;
+		transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s, background 0.2s;
+	}
+
+	@media (min-width: 641px) {
+		.task-fab {
+			right: 1.5rem;
+			bottom: calc(1.5rem + 56px + 0.75rem);
+			width: 56px;
+			height: 56px;
+		}
+	}
+
+	.task-fab:hover {
+		transform: scale(1.06);
+		background: color-mix(in srgb, var(--accent) 88%, #000);
+	}
+
+	.task-fab:active {
+		transform: scale(0.94);
 	}
 </style>
