@@ -1220,7 +1220,7 @@
 	<title>{activeView === 'plan' ? 'Wochenplan' : 'Rezepte'} · Haushaltsplaner</title>
 </svelte:head>
 
-<main class="page list-page stack">
+<main class="page list-page">
 	<header class="topbar">
 		<h1>{activeView === 'plan' ? 'Wochenplan' : 'Rezepte'}</h1>
 		<div class="header-actions">

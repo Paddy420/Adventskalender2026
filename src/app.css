@@ -55,6 +55,7 @@ body {
 	background: var(--bg);
 	color: var(--text);
 	-webkit-tap-highlight-color: transparent;
+	overflow-x: hidden;
 }
 
 h1 {
@@ -252,6 +253,8 @@ code {
 .page {
 	max-width: 600px;
 	margin: 0 auto;
+	min-width: 0;
+	width: 100%;
 	padding: calc(env(safe-area-inset-top) + 0.75rem) 0.9rem calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 1.5rem);
 }
 
@@ -979,6 +982,8 @@ code {
 	overflow-x: auto;
 	scrollbar-width: none;
 	padding-bottom: 0.15rem;
+	min-width: 0;
+	max-width: 100%;
 }
 
 .chip {
@@ -1543,6 +1548,10 @@ code {
 	display: flex;
 	flex-direction: column;
 	gap: 0.45rem;
+	min-width: 0;
+	max-width: 100%;
+	width: 100%;
+	overflow: hidden;
 }
 
 .top-suggestions-header {
@@ -1590,6 +1599,10 @@ code {
 	scrollbar-width: none;
 	-webkit-overflow-scrolling: touch;
 	padding: 0.1rem 0.15rem 0.35rem;
+	min-width: 0;
+	max-width: 100%;
+	width: 100%;
+	overscroll-behavior-x: contain;
 }
 
 .top-suggestions-scroll::-webkit-scrollbar {
