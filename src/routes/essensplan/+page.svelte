@@ -1220,11 +1220,7 @@
 	<title>{activeView === 'plan' ? 'Wochenplan' : 'Rezepte'} · Haushaltsplaner</title>
 </svelte:head>
 
-<main
-	class="page list-page stack"
-	class:has-sticky-suggestions={activeView === 'plan' && visibleSuggestions.length > 0 && !suggestionsCollapsed}
-	class:has-sticky-suggestions-collapsed={activeView === 'plan' && visibleSuggestions.length > 0 && suggestionsCollapsed}
->
+<main class="page list-page stack">
 	<header class="topbar">
 		<h1>{activeView === 'plan' ? 'Wochenplan' : 'Rezepte'}</h1>
 		<div class="header-actions">
@@ -1279,6 +1275,58 @@
 	</div>
 
 	{#if activeView === 'plan'}
+		<!-- Inspirations-Leiste: Rezeptideen im oberen Content-Flow -->
+		{#if visibleSuggestions.length > 0}
+			<section class="top-suggestions-section" aria-label="Rezeptideen">
+				<div class="top-suggestions-header">
+					<div class="top-suggestions-title">
+						<span class="sugg-badge-icon">💡</span>
+						<strong>Rezeptideen</strong>
+						<span class="chip-badge">{visibleSuggestions.length}</span>
+					</div>
+					<button
+						type="button"
+						class="sugg-toggle-btn"
+						onclick={() => (suggestionsCollapsed = !suggestionsCollapsed)}
+						aria-label={suggestionsCollapsed ? 'Rezeptideen anzeigen' : 'Rezeptideen ausblenden'}
+					>
+						{suggestionsCollapsed ? 'Anzeigen' : 'Ausblenden'}
+					</button>
+				</div>
+
+				{#if !suggestionsCollapsed}
+					<div class="top-suggestions-scroll" role="region" aria-label="Rezeptvorschläge">
+						{#each visibleSuggestions as s (s.id)}
+							<div class="suggestion-card">
+								<button
+									type="button"
+									class="suggestion-card-main"
+									onclick={() => openPlanModal(s)}
+									title="„{s.title}“ ansehen & einplanen"
+								>
+									<span class="suggestion-title">{s.title}</span>
+									{#if s.prepTimeMinutes}
+										<span class="suggestion-meta">⏱ {s.prepTimeMinutes}m</span>
+									{/if}
+								</button>
+								<button
+									type="button"
+									class="suggestion-add-btn"
+									onclick={() => openPlanModal(s)}
+									title="„{s.title}“ einplanen"
+									aria-label="„{s.title}“ einplanen"
+								>
+									<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="12" y1="5" x2="12" y2="19" />
+										<line x1="5" y1="12" x2="19" y2="12" />
+									</svg>
+								</button>
+							</div>
+						{/each}
+					</div>
+				{/if}
+			</section>
+		{/if}
 		<!-- Button nach oben: Vergangene Tage laden / ausblenden -->
 		<div class="past-days-toggle-row">
 			{#if pastDaysCount === 0}
@@ -1585,75 +1633,6 @@
 		<line x1="5" y1="12" x2="19" y2="12" />
 	</svg>
 </button>
-
-<!-- Sticky Rezeptideen Bar am unteren Bildschirmrand -->
-{#if activeView === 'plan' && visibleSuggestions.length > 0}
-	<aside class="sticky-suggestions-wrap" aria-label="Rezeptideen">
-		{#if suggestionsCollapsed}
-			<button
-				type="button"
-				class="sticky-suggestions-pill-btn"
-				onclick={() => (suggestionsCollapsed = false)}
-				aria-label="Rezeptideen ausklappen ({visibleSuggestions.length} verfügbar)"
-				title="Rezeptideen ausklappen"
-			>
-				<span class="sugg-badge-icon">💡</span>
-				<span class="sugg-badge-text">Rezeptideen</span>
-				<span class="sugg-count-badge">{visibleSuggestions.length}</span>
-				<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-					<polyline points="18 15 12 9 6 15" />
-				</svg>
-			</button>
-		{:else}
-			<div class="sticky-suggestions-card">
-				<div class="sticky-sugg-header">
-					<div class="sticky-sugg-title">
-						<span class="sugg-badge-icon">💡</span>
-						<strong>Rezeptideen</strong>
-						<span class="sugg-count-badge">{visibleSuggestions.length}</span>
-					</div>
-					<div class="sticky-sugg-actions">
-						<button
-							type="button"
-							class="link-btn small muted"
-							onclick={() => {
-								sortBy = 'recommended';
-								setView('recipes');
-							}}
-						>
-							Alle Rezepte ›
-						</button>
-						<button
-							type="button"
-							class="ghost-icon-btn sm sugg-collapse-btn"
-							onclick={() => (suggestionsCollapsed = true)}
-							aria-label="Rezeptideen minimieren"
-							title="Minimieren"
-						>
-							<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-								<polyline points="6 9 12 15 18 9" />
-							</svg>
-						</button>
-					</div>
-				</div>
-
-				<div class="sticky-sugg-chips-scroll" role="region" aria-label="Rezeptvorschläge">
-					{#each visibleSuggestions as s (s.id)}
-						<button
-							type="button"
-							class="sticky-sugg-chip"
-							onclick={() => openPlanModal(s)}
-							title="„{s.title}“ einplanen"
-						>
-							<span class="chip-plus">+</span>
-							<span class="chip-title">{s.title}</span>
-						</button>
-					{/each}
-				</div>
-			</div>
-		{/if}
-	</aside>
-{/if}
 
 <AppTabs dueCount={store.dueSuggestions.length} tasksDueCount={data.tasksDueCount} />
 

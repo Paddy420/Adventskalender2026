@@ -60,6 +60,7 @@
 		toast.show(text, undo);
 	}
 
+	let dueCollapsed = $state(false);
 	const dueSuggestions = $derived(store.dueSuggestions);
 
 	const memberName = (id: string | null) =>
@@ -322,6 +323,57 @@
 	</div>
 
 	{#if activeView === 'list'}
+		<!-- Inspirations-Leiste: Fällige Vorräte im oberen Content-Flow -->
+		{#if dueSuggestions.length > 0}
+			<section class="top-suggestions-section" aria-label="Fällige Vorräte">
+				<div class="top-suggestions-header">
+					<div class="top-suggestions-title">
+						<span class="sugg-badge-icon">💡</span>
+						<strong>Fällige Vorräte</strong>
+						<span class="chip-badge">{dueSuggestions.length}</span>
+					</div>
+					<button
+						type="button"
+						class="sugg-toggle-btn"
+						onclick={() => (dueCollapsed = !dueCollapsed)}
+						aria-label={dueCollapsed ? 'Fällige Vorräte anzeigen' : 'Fällige Vorräte ausblenden'}
+					>
+						{dueCollapsed ? 'Anzeigen' : 'Ausblenden'}
+					</button>
+				</div>
+
+				{#if !dueCollapsed}
+					<div class="top-suggestions-scroll" role="region" aria-label="Fällige Vorräte Vorschläge">
+						{#each dueSuggestions as p (p.name)}
+							<div class="suggestion-card">
+								<button
+									type="button"
+									class="suggestion-card-main"
+									onclick={() => addEntries([{ name: p.name }])}
+									title="„{p.name}“ auf Einkaufsliste setzen"
+								>
+									<span class="suggestion-title">{p.name}</span>
+									<span class="suggestion-meta">fällig</span>
+								</button>
+								<button
+									type="button"
+									class="suggestion-add-btn"
+									onclick={() => addEntries([{ name: p.name }])}
+									title="„{p.name}“ auf Einkaufsliste setzen"
+									aria-label="„{p.name}“ auf Einkaufsliste setzen"
+								>
+									<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+										<line x1="12" y1="5" x2="12" y2="19" />
+										<line x1="5" y1="12" x2="19" y2="12" />
+									</svg>
+								</button>
+							</div>
+						{/each}
+					</div>
+				{/if}
+			</section>
+		{/if}
+
 		<!-- Einkaufsliste Ansicht -->
 		{#if store.loaded && !open.length && !done.length}
 			<div class="empty-hero">
