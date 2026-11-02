@@ -243,6 +243,7 @@
 		display: flex;
 		flex-direction: column;
 		justify-content: center;
+		align-items: flex-start;
 		gap: 0.25rem;
 		touch-action: manipulation;
 		-webkit-tap-highlight-color: transparent;
@@ -251,6 +252,8 @@
 	.title-row {
 		display: flex;
 		align-items: center;
+		width: 100%;
+		text-align: left;
 	}
 
 	.name {
