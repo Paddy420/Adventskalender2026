@@ -256,7 +256,7 @@ code {
 }
 
 .list-page {
-	padding-bottom: calc(var(--bottom-nav-h) + 5.2rem + env(safe-area-inset-bottom));
+	padding-bottom: calc(var(--bottom-nav-h) + 6.5rem + env(safe-area-inset-bottom));
 }
 
 .auth {
@@ -1969,7 +1969,7 @@ code {
 	inset: 0;
 	background: rgb(0 0 0 / 0.4);
 	backdrop-filter: blur(2px);
-	z-index: 40;
+	z-index: 50;
 }
 
 .sheet {
@@ -1984,7 +1984,7 @@ code {
 	background: var(--card);
 	border-radius: 22px 22px 0 0;
 	padding: 0.7rem 1.05rem calc(1.1rem + env(safe-area-inset-bottom));
-	z-index: 50;
+	z-index: 55;
 	box-shadow: 0 -8px 30px rgb(0 0 0 / 0.18);
 }
 
@@ -2175,7 +2175,7 @@ details summary {
 	position: fixed;
 	left: 50%;
 	transform: translateX(-50%);
-	bottom: calc(var(--bottom-nav-h) + 4.8rem + env(safe-area-inset-bottom));
+	bottom: calc(var(--bottom-nav-h) + 1.2rem + env(safe-area-inset-bottom));
 	background: #1c2420;
 	color: #fff;
 	padding: 0.6rem 0.95rem;
@@ -2186,7 +2186,7 @@ details summary {
 	align-items: center;
 	max-width: calc(100% - 2rem);
 	box-shadow: var(--shadow-md);
-	z-index: 35;
+	z-index: 45;
 	white-space: nowrap;
 }
 
@@ -2196,6 +2196,53 @@ details summary {
 	color: #6ee7b7;
 	font-weight: 650;
 	padding: 0.1rem 0.25rem;
+}
+
+/* Secondary Stacked FAB (e.g. + Task, + Shopping item) vertically stacked above Assistant FAB */
+.fab-secondary,
+.shopping-fab,
+.task-fab {
+	position: fixed;
+	right: 1rem;
+	bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 0.9rem + 48px + 0.65rem);
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+	background: var(--accent);
+	color: #ffffff;
+	box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent), var(--shadow-md);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 40;
+	cursor: pointer;
+	padding: 0;
+	transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s, background 0.2s;
+}
+
+@media (min-width: 641px) {
+	.fab-secondary,
+	.shopping-fab,
+	.task-fab {
+		right: 1.5rem;
+		bottom: calc(1.5rem + 56px + 0.75rem);
+		width: 56px;
+		height: 56px;
+	}
+}
+
+.fab-secondary:hover,
+.shopping-fab:hover,
+.task-fab:hover {
+	transform: scale(1.06);
+	background: color-mix(in srgb, var(--accent) 88%, #000);
+}
+
+.fab-secondary:active,
+.shopping-fab:active,
+.task-fab:active {
+	transform: scale(0.94);
 }
 
 /* ==========================================================================

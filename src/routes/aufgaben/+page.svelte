@@ -902,43 +902,4 @@
 		animation: highlightPulse 1.4s ease-out;
 		border-radius: var(--radius);
 	}
-
-	/* Task FAB (+ Button), vertikal über dem KI-Assistent FAB gestapelt */
-	.task-fab {
-		position: fixed;
-		right: 1rem;
-		bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 0.9rem + 48px + 0.65rem);
-		width: 48px;
-		height: 48px;
-		border-radius: 50%;
-		border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-		background: var(--accent);
-		color: #ffffff;
-		box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent), var(--shadow-md);
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		z-index: 40;
-		cursor: pointer;
-		padding: 0;
-		transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s, background 0.2s;
-	}
-
-	@media (min-width: 641px) {
-		.task-fab {
-			right: 1.5rem;
-			bottom: calc(1.5rem + 56px + 0.75rem);
-			width: 56px;
-			height: 56px;
-		}
-	}
-
-	.task-fab:hover {
-		transform: scale(1.06);
-		background: color-mix(in srgb, var(--accent) 88%, #000);
-	}
-
-	.task-fab:active {
-		transform: scale(0.94);
-	}
 </style>

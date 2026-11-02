@@ -1,10 +1,7 @@
 <script lang="ts">
-	import { page } from '$app/state';
 	import { assistant } from './assistant.svelte.ts';
 
 	let isSpaceDown = $state(false);
-
-	const hasComposer = $derived(page.url.pathname === '/');
 
 	function isInputElement(el: Element | null): boolean {
 		if (!el) return false;
@@ -58,7 +55,6 @@
 <button
 	type="button"
 	class="assistant-fab"
-	class:has-composer={hasComposer}
 	class:is-recording={assistant.status === 'recording'}
 	class:is-processing={assistant.status === 'processing'}
 	class:is-open={assistant.isOpen}
@@ -108,11 +104,7 @@
 		z-index: 40;
 		cursor: pointer;
 		padding: 0;
-		transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s, background 0.2s, bottom 0.2s;
-	}
-
-	.assistant-fab.has-composer {
-		bottom: calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 4.2rem);
+		transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s, background 0.2s;
 	}
 
 	@media (min-width: 641px) {
@@ -121,9 +113,6 @@
 			bottom: 1.5rem;
 			width: 56px;
 			height: 56px;
-		}
-		.assistant-fab.has-composer {
-			bottom: 1.5rem;
 		}
 	}
 

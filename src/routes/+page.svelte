@@ -3,6 +3,7 @@
 	import type { PageProps } from './$types';
 	import { CATEGORIES, DEFAULT_CATEGORY, isCategory, normalizeName } from '#lib/categories.ts';
 	import AppTabs from '#lib/client/AppTabs.svelte';
+	import ShoppingAddModal from '#lib/client/ShoppingAddModal.svelte';
 	import { getListStore, parseQuickInput } from '#lib/client/list.svelte.ts';
 	import { SwipeRow, sheetDismiss } from '#lib/client/gestures/index.ts';
 	import type { ListItem, ParsedItem, Product } from '#lib/types.ts';
@@ -37,11 +38,24 @@
 
 	let input = $state('');
 	let inputEl: HTMLInputElement | undefined = $state();
+	let isAddModalOpen = $state(false);
 	let flash = $state<Set<string>>(new Set());
 	let toast = $state<{ text: string; undo?: () => void } | null>(null);
 	let toastTimer: ReturnType<typeof setTimeout>;
 	let editing = $state<ListItem | null>(null);
 	let showDone = $state(false);
+
+	function openAddModal() {
+		isAddModalOpen = true;
+	}
+
+	function handleFabClick() {
+		if (activeView === 'list') {
+			openAddModal();
+		} else {
+			openNewProduct();
+		}
+	}
 
 	const dueSuggestions = $derived(store.dueSuggestions);
 
@@ -78,6 +92,10 @@
 		highlight([...added, ...existing]);
 		if (existing.length && !added.length) {
 			showToast('Steht schon auf der Liste');
+		} else if (added.length === 1) {
+			showToast(`„${entries[0].name}“ hinzugefügt`);
+		} else if (added.length > 1) {
+			showToast(`${added.length} Artikel hinzugefügt`);
 		}
 	}
 
@@ -314,8 +332,11 @@
 				<div class="empty-icon">🛒</div>
 				<p class="big">Alles eingekauft!</p>
 				<p class="muted small">
-					Tippe unten ein, was fehlt. Mehrere Artikel einfach mit Komma trennen.
+					Tippe unten auf das <strong>+</strong>, um Artikel hinzuzufügen. Mehrere Artikel einfach mit Komma trennen.
 				</p>
+				<button type="button" class="primary sm pill-btn" onclick={openAddModal}>
+					+ Artikel hinzufügen
+				</button>
 			</div>
 		{/if}
 
@@ -486,49 +507,27 @@
 	{/if}
 </main>
 
-<!-- Floating Composer: Sticky am unteren Bildschirmrand -->
-{#if activeView === 'list'}
-	<div class="composer">
-		{#if suggestions.length}
-			<div class="suggestions">
-				{#each suggestions as s (s.name)}
-					<button type="button" onclick={() => pick(s.name)}>+ {s.name}</button>
-				{/each}
-			</div>
-		{:else if dueSuggestions.length}
-			<div class="suggestions due-bar">
-				<span class="due-pill-hint">Fällig</span>
-				{#each dueSuggestions as p (p.name)}
-					<button
-						type="button"
-						class="due-pill-chip"
-						onclick={() => addEntries([{ name: p.name, qty: p.defaultQty || '', category: p.category }])}
-						title="{p.name} auf Liste setzen"
-					>
-						+ {p.name}
-					</button>
-				{/each}
-			</div>
-		{/if}
+<!-- Shopping FAB (+), vertikal gestapelt direkt über dem KI-Assistent FAB -->
+<button
+	type="button"
+	class="shopping-fab"
+	onclick={handleFabClick}
+	title={activeView === 'list' ? 'Artikel zur Einkaufsliste hinzufügen' : 'Neuen Stammartikel anlegen'}
+	aria-label={activeView === 'list' ? 'Artikel hinzufügen' : 'Neuen Stammartikel anlegen'}
+>
+	<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+		<line x1="12" y1="5" x2="12" y2="19" />
+		<line x1="5" y1="12" x2="19" y2="12" />
+	</svg>
+</button>
 
-		<form class="composer-pill" onsubmit={submit}>
-			<input
-				bind:this={inputEl}
-				bind:value={input}
-				placeholder="Was fehlt? (z. B. Milch, 2 Äpfel)"
-				enterkeyhint="done"
-				autocomplete="off"
-				aria-label="Artikel hinzufügen"
-			/>
-			<button type="submit" class="composer-icon-btn add" disabled={!input.trim()} aria-label="Hinzufügen">
-				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
-					<line x1="12" y1="5" x2="12" y2="19" />
-					<line x1="5" y1="12" x2="19" y2="12" />
-				</svg>
-			</button>
-		</form>
-	</div>
-{/if}
+<ShoppingAddModal
+	open={isAddModalOpen}
+	{dueSuggestions}
+	getsuggestions={(q) => store.suggestions(q)}
+	onadd={addEntries}
+	onclose={() => (isAddModalOpen = false)}
+/>
 
 <AppTabs dueCount={dueSuggestions.length} tasksDueCount={data.tasksDueCount} />
 
