@@ -251,7 +251,7 @@
 			toast.show('Löschen fehlgeschlagen (keine Verbindung)');
 			return;
 		}
-		toast.show(`„${name}“ gelöscht`, () => store.saveProduct(backup));
+		toast.show(`„${name}“ gelöscht`, () => { void store.saveProduct(backup); });
 	}
 
 	const getCat = (id: string) => CATEGORIES.find((c) => c.id === id) ?? { label: 'Sonstiges', icon: '🛒' };
@@ -432,14 +432,14 @@
 					class:active={!stapleOnlyFilter && categoryFilter === 'all'}
 					onclick={() => { stapleOnlyFilter = false; categoryFilter = 'all'; }}
 				>
-					Alle ({store.products.length})
+					Alle <span class="chip-badge">{store.products.length}</span>
 				</button>
 				<button
 					class="chip"
 					class:active={stapleOnlyFilter}
 					onclick={() => { stapleOnlyFilter = !stapleOnlyFilter; }}
 				>
-					★ Stammartikel ({store.products.filter((p) => p.isStaple).length})
+					★ Stammartikel <span class="chip-badge">{store.products.filter((p) => p.isStaple).length}</span>
 				</button>
 				{#each CATEGORIES as cat (cat.id)}
 					{@const count = store.products.filter((p) => p.category === cat.id).length}
@@ -449,7 +449,7 @@
 							class:active={categoryFilter === cat.id}
 							onclick={() => { categoryFilter = categoryFilter === cat.id ? 'all' : cat.id; }}
 						>
-							{cat.icon} {cat.label} ({count})
+							{cat.icon} {cat.label} <span class="chip-badge">{count}</span>
 						</button>
 					{/if}
 				{/each}

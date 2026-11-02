@@ -983,14 +983,29 @@ code {
 
 .chip {
 	flex: none;
-	border-radius: 999px;
-	padding: 0.36rem 0.75rem;
+	border-radius: 9999px;
+	padding: 0.34rem 0.68rem;
 	background: var(--card);
 	border: 1px solid var(--line);
 	font-size: 0.8rem;
 	font-weight: 550;
 	color: var(--muted);
 	white-space: nowrap;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	transition: all 0.15s ease;
+	user-select: none;
+	box-shadow: var(--shadow-sm);
+}
+
+.chip:hover {
+	color: var(--text);
+	border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+}
+
+.chip:active {
+	transform: scale(0.97);
 }
 
 .chip.active {
@@ -998,6 +1013,27 @@ code {
 	border-color: var(--accent);
 	color: #fff;
 	font-weight: 600;
+	box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.chip-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.05rem 0.4rem;
+	border-radius: 9999px;
+	background: var(--surface-subtle);
+	color: var(--muted);
+	font-size: 0.72rem;
+	font-weight: 700;
+	line-height: 1.1;
+	font-variant-numeric: tabular-nums;
+	margin-left: 0.35rem;
+}
+
+.chip.active .chip-badge {
+	background: rgba(255, 255, 255, 0.25);
+	color: #ffffff;
 }
 
 /* Vorrat: Due Horizontal Scroller */
@@ -1520,6 +1556,13 @@ code {
 	padding: 0 0.75rem 0.35rem;
 	display: flex;
 	justify-content: center;
+}
+
+@media (max-width: 640px) {
+	.sticky-suggestions-wrap {
+		padding-right: 4.8rem;
+		justify-content: flex-start;
+	}
 }
 
 .sticky-suggestions-card {

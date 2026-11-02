@@ -1,13 +1,13 @@
 export interface ToastItem {
 	text: string;
-	undo?: () => void | Promise<void>;
+	undo?: () => unknown | Promise<unknown>;
 }
 
 class ToastStore {
 	current = $state<ToastItem | null>(null);
 	private timer: ReturnType<typeof setTimeout> | null = null;
 
-	show(text: string, undo?: () => void | Promise<void>, durationMs = 4500) {
+	show(text: string, undo?: () => unknown | Promise<unknown>, durationMs = 4500) {
 		if (this.timer) {
 			clearTimeout(this.timer);
 			this.timer = null;
