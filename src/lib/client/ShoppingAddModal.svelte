@@ -152,7 +152,27 @@
 
 <style>
 	.shopping-add-sheet {
+		width: 100%;
+		max-width: min(600px, 100vw);
+		box-sizing: border-box;
+		overflow-x: hidden;
+		min-width: 0;
 		padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));
+	}
+
+	.sheet-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.5rem;
+		min-width: 0;
+		width: 100%;
+	}
+
+	.sheet-header h2 {
+		min-width: 0;
+		font-size: 1.15rem;
+		margin: 0;
 	}
 
 	.add-input-bar {
@@ -164,6 +184,10 @@
 		border-radius: var(--radius-sm);
 		padding: 0.3rem 0.35rem 0.3rem 0.75rem;
 		transition: border-color 0.15s, box-shadow 0.15s;
+		min-width: 0;
+		max-width: 100%;
+		width: 100%;
+		box-sizing: border-box;
 	}
 
 	.add-input-bar:focus-within {
@@ -173,6 +197,7 @@
 
 	.add-input-bar input {
 		flex: 1;
+		min-width: 0;
 		border: none;
 		background: transparent;
 		padding: 0.5rem 0.2rem;
@@ -196,14 +221,26 @@
 		cursor: not-allowed;
 	}
 
+	.suggestion-section,
+	.due-section {
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+		min-width: 0;
+		max-width: 100%;
+		width: 100%;
+		overflow: hidden;
+	}
+
 	.section-label {
 		font-size: 0.8rem;
 		font-weight: 600;
 		color: var(--muted);
-		margin-bottom: 0.4rem;
+		margin-bottom: 0.1rem;
 		display: flex;
 		align-items: center;
 		gap: 0.35rem;
+		min-width: 0;
 	}
 
 	.due-dot {
@@ -212,15 +249,20 @@
 		border-radius: 50%;
 		background: #eab308;
 		display: inline-block;
+		flex-shrink: 0;
 	}
 
 	.chips-scroll {
 		display: flex;
 		gap: 0.4rem;
 		overflow-x: auto;
+		min-width: 0;
+		max-width: 100%;
+		width: 100%;
 		padding-bottom: 0.25rem;
 		scrollbar-width: none;
 		-webkit-overflow-scrolling: touch;
+		overscroll-behavior-x: contain;
 	}
 
 	.chips-scroll::-webkit-scrollbar {
@@ -259,5 +301,8 @@
 	.hint-text {
 		text-align: center;
 		margin-top: 0.3rem;
+		min-width: 0;
+		max-width: 100%;
+		word-break: break-word;
 	}
 </style>
