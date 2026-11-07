@@ -19,6 +19,7 @@ ENV PORT=3000
 ENV HOST=0.0.0.0
 ENV PROTOCOL_HEADER=x-forwarded-proto
 ENV HOST_HEADER=x-forwarded-host
+ENV BODY_SIZE_LIMIT=25M
 ENV DATA_DIR=/app/data
 
 COPY package.json ./

@@ -792,47 +792,131 @@
 		photoInputEl?.click();
 	}
 
+	async function prepareImageForUpload(file: File): Promise<Blob | File> {
+		if (typeof window === 'undefined' || typeof document === 'undefined') return file;
+		// Wenn Bild bereits kompakt ist (< 1.5MB), direkt senden
+		if (file.size <= 1.5 * 1024 * 1024) return file;
+		try {
+			return await new Promise<Blob | File>((resolve) => {
+				const img = new Image();
+				const url = URL.createObjectURL(file);
+				img.onload = () => {
+					URL.revokeObjectURL(url);
+					const maxDim = 1800;
+					let { width, height } = img;
+					if (width > maxDim || height > maxDim) {
+						if (width > height) {
+							height = Math.round((height * maxDim) / width);
+							width = maxDim;
+						} else {
+							width = Math.round((width * maxDim) / height);
+							height = maxDim;
+						}
+					}
+					const canvas = document.createElement('canvas');
+					canvas.width = width;
+					canvas.height = height;
+					const ctx = canvas.getContext('2d');
+					if (!ctx) return resolve(file);
+					ctx.drawImage(img, 0, 0, width, height);
+					canvas.toBlob(
+						(blob) => {
+							if (blob && blob.size < file.size) {
+								resolve(new File([blob], file.name.replace(/\.[^.]+$/, '.jpg'), { type: 'image/jpeg' }));
+							} else {
+								resolve(file);
+							}
+						},
+						'image/jpeg',
+						0.85
+					);
+				};
+				img.onerror = () => {
+					URL.revokeObjectURL(url);
+					resolve(file);
+				};
+				img.src = url;
+			});
+		} catch {
+			return file;
+		}
+	}
+
 	async function handlePhotoSelected(e: Event) {
 		const target = e.target as HTMLInputElement;
-		const file = target.files?.[0];
-		if (!file) return;
+		const files = Array.from(target.files || []);
+		if (!files.length) return;
 		target.value = '';
 		showAddMenu = false;
 		uploadingPhoto = true;
-		showToast('Foto wird analysiert (Gemini liest Rezept) …');
+
+		const count = files.length;
+		showToast(
+			count > 1
+				? `${count} Screenshots werden analysiert (Gemini liest Rezept) …`
+				: 'Foto wird analysiert (Gemini liest Rezept) …'
+		);
 
 		try {
+			const formData = new FormData();
+			for (const file of files) {
+				const processed = await prepareImageForUpload(file);
+				formData.append('images', processed, file.name);
+			}
+
 			const res = await fetch('/api/recipes', {
 				method: 'POST',
-				headers: { 'content-type': file.type || 'image/jpeg' },
-				body: file
+				body: formData
 			});
 			const resData = await res.json();
-			if (!res.ok) throw new Error(resData.message || 'Konnte Rezept nicht aus Foto extrahieren');
+			if (!res.ok) throw new Error(resData.message || 'Konnte Rezept nicht aus den Screenshots extrahieren');
 
-			openEdit(
-				{
-					id: '',
-					householdId: '',
-					title: resData.recipe.title || 'Rezept aus Foto',
-					description: resData.recipe.description || '',
-					sourceUrl: '',
-					servings: resData.recipe.servings || 4,
-					prepTimeMinutes: resData.recipe.prepTimeMinutes || null,
-					ingredients: resData.recipe.ingredients || [],
-					instructions: resData.recipe.instructions || [],
-					notes: '',
-					tags: resData.recipe.tags || [],
-					lastCookedAt: null,
-					cookedCount: 0,
-					createdBy: null,
-					createdAt: Date.now(),
-					updatedAt: Date.now()
-				},
-				true
-			);
+			const parsed = resData.recipe;
+			if (editingRecipe) {
+				if (!editingRecipe.title || isNewRecipe) editingRecipe.title = parsed.title || editingRecipe.title;
+				if (parsed.description) editingRecipe.description = parsed.description;
+				if (parsed.servings) editingRecipe.servings = parsed.servings;
+				if (parsed.prepTimeMinutes) editingRecipe.prepTimeMinutes = parsed.prepTimeMinutes;
+				if (parsed.ingredients?.length) {
+					const existing = editingRecipe.ingredients.filter((i) => i.name.trim());
+					editingRecipe.ingredients =
+						existing.length > 0 && !isNewRecipe ? [...existing, ...parsed.ingredients] : parsed.ingredients;
+				}
+				if (parsed.instructions?.length) {
+					const existing = editingRecipe.instructions.filter((s) => s.trim());
+					editingRecipe.instructions =
+						existing.length > 0 && !isNewRecipe ? [...existing, ...parsed.instructions] : parsed.instructions;
+				}
+				if (parsed.tags?.length) {
+					editingRecipe.tags = Array.from(new Set([...(editingRecipe.tags || []), ...parsed.tags]));
+				}
+				showToast(count > 1 ? `Rezeptdaten aus ${count} Screenshots eingefügt!` : 'Rezeptdaten aus Foto eingefügt!');
+			} else {
+				openEdit(
+					{
+						id: '',
+						householdId: '',
+						title: parsed.title || (count > 1 ? 'Rezept aus Screenshots' : 'Rezept aus Foto'),
+						description: parsed.description || '',
+						sourceUrl: '',
+						servings: parsed.servings || 4,
+						prepTimeMinutes: parsed.prepTimeMinutes || null,
+						ingredients: parsed.ingredients || [],
+						instructions: parsed.instructions || [],
+						notes: '',
+						tags: parsed.tags || [],
+						lastCookedAt: null,
+						cookedCount: 0,
+						createdBy: null,
+						createdAt: Date.now(),
+						updatedAt: Date.now()
+					},
+					true
+				);
+				showToast(count > 1 ? `Rezept aus ${count} Screenshots erstellt!` : 'Rezept aus Foto erstellt!');
+			}
 		} catch (e) {
-			showToast((e as Error).message);
+			showToast((e as Error).message || 'Konnte Rezept nicht analysieren');
 		} finally {
 			uploadingPhoto = false;
 		}
@@ -1997,8 +2081,8 @@
 			>
 				<span class="choice-icon">📷</span>
 				<div>
-					<strong>Foto oder Screenshot</strong>
-					<span class="muted small">Kochbuchseite abfotografieren oder Rezept-Screenshot hochladen</span>
+					<strong>Fotos oder Screenshots</strong>
+					<span class="muted small">Rezept-Screenshots oder Kochbuchseiten (auch mehrere gleichzeitig)</span>
 				</div>
 			</button>
 			<button
@@ -2042,6 +2126,7 @@
 	type="file"
 	bind:this={photoInputEl}
 	accept="image/*"
+	multiple
 	style="display:none"
 	onchange={handlePhotoSelected}
 />
@@ -2334,9 +2419,14 @@
 		<div class="sheet-handle"></div>
 		<div class="sheet-header">
 			<h2>{isNewRecipe ? 'Neues Rezept' : 'Rezept bearbeiten'}</h2>
-			{#if !isNewRecipe && editingRecipe.id}
-				<button type="button" class="danger-link" onclick={() => deleteRecipe(editingRecipe!.id)}>Löschen</button>
-			{/if}
+			<div style="display: flex; align-items: center; gap: 0.5rem;">
+				<button type="button" class="sm pill-btn" onclick={triggerPhotoUpload} disabled={uploadingPhoto} title="Screenshots oder Fotos scannen">
+					📷 {uploadingPhoto ? 'Lese …' : 'Screenshots scannen'}
+				</button>
+				{#if !isNewRecipe && editingRecipe.id}
+					<button type="button" class="danger-link" onclick={() => deleteRecipe(editingRecipe!.id)}>Löschen</button>
+				{/if}
+			</div>
 		</div>
 
 		<label>

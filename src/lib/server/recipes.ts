@@ -372,7 +372,17 @@ export async function parseRecipeFromAudio(audio: Buffer, mimeType: string): Pro
 	return extractRecipe([{ inlineData: { mimeType, data: audio.toString('base64') } }]);
 }
 
-export async function parseRecipeFromImage(image: Buffer, mimeType: string): Promise<Partial<Recipe>> {
+export async function parseRecipeFromImages(
+	images: { buffer: Buffer; mimeType: string }[]
+): Promise<Partial<Recipe>> {
 	if (!aiEnabled()) throw new Error('KI ist nicht konfiguriert');
-	return extractRecipe([{ inlineData: { mimeType, data: image.toString('base64') } }]);
+	if (!images.length) throw new Error('Keine Bilder empfangen');
+	const parts = images.map((img) => ({
+		inlineData: { mimeType: img.mimeType, data: img.buffer.toString('base64') }
+	}));
+	return extractRecipe(parts);
+}
+
+export async function parseRecipeFromImage(image: Buffer, mimeType: string): Promise<Partial<Recipe>> {
+	return parseRecipeFromImages([{ buffer: image, mimeType }]);
 }

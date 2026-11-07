@@ -165,7 +165,7 @@ export async function extractRecipe(
 			}
 		],
 		config: {
-			systemInstruction: `Analysiere die Eingabe (Text, Webseite, Foto/Screenshot eines Rezepts oder gesprochene Sprache) und extrahiere daraus ein strukturiertes deutschsprachiges Kochrezept. Ordne jeder Zutat eine passende Supermarkt-Warengruppe zu (${categoryList}).`,
+			systemInstruction: `Analysiere die Eingabe (Text, Webseite, ein oder mehrere Fotos/Screenshots eines Rezepts oder gesprochene Sprache). Falls mehrere Bilder übergeben wurden, füge alle Informationen (z.B. Zutatenliste auf einem Screenshot, Zubereitungsschritte auf einem weiteren Screenshot) zu einem einzigen vollständigen deutschsprachigen Kochrezept zusammen. Ordne jeder Zutat eine passende Supermarkt-Warengruppe zu (${categoryList}).`,
 			responseMimeType: 'application/json',
 			responseJsonSchema: recipeSchema,
 			temperature: 0.1

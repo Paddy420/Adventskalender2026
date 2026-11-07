@@ -6,6 +6,7 @@ import {
 	listRecipes,
 	parseRecipeFromAudio,
 	parseRecipeFromImage,
+	parseRecipeFromImages,
 	parseRecipeFromText,
 	parseRecipeFromUrl,
 	recordRecipeCooked,
@@ -44,13 +45,39 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 		}
 	}
 
-	// Foto / Bild-Upload direkt parsen
+	// Foto / Bild-Upload direkt parsen (mehrere Screenshots oder einzelnes Bild via Multipart)
+	if (contentType.includes('multipart/form-data')) {
+		const formData = await request.formData();
+		const imageFiles = [
+			...formData.getAll('images'),
+			...formData.getAll('files'),
+			...formData.getAll('file'),
+			...formData.getAll('image')
+		].filter((f): f is File => f instanceof File && f.size > 0);
+
+		if (!imageFiles.length) error(400, 'Keine Bilder empfangen');
+
+		try {
+			const images = await Promise.all(
+				imageFiles.map(async (file) => ({
+					buffer: Buffer.from(await file.arrayBuffer()),
+					mimeType: file.type || 'image/jpeg'
+				}))
+			);
+			const parsed = await parseRecipeFromImages(images);
+			return json({ ok: true, recipe: parsed });
+		} catch (e) {
+			error(422, (e as Error).message || 'Konnte Screenshots nicht analysieren');
+		}
+	}
+
+	// Foto / Bild-Upload direkt parsen (Fallback für Raw Binary)
 	if (contentType.startsWith('image/')) {
 		const buf = Buffer.from(await request.arrayBuffer());
 		if (!buf.length) error(400, 'Kein Bild empfangen');
 		try {
 			const mime = contentType.split(';')[0] || 'image/jpeg';
-			const parsed = await parseRecipeFromImage(buf, mime);
+			const parsed = await parseRecipeFromImages([{ buffer: buf, mimeType: mime }]);
 			return json({ ok: true, recipe: parsed });
 		} catch (e) {
 			error(422, (e as Error).message || 'Konnte Bild nicht analysieren');
@@ -59,6 +86,22 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 
 	const body = await request.json().catch(() => null);
 	if (!body) error(400, 'JSON Body erwartet');
+
+	if (body.action === 'parse-images' && Array.isArray(body.images)) {
+		const images = body.images
+			.filter((img: { data?: string; mimeType?: string }) => typeof img?.data === 'string' && img.data.length > 0)
+			.map((img: { data: string; mimeType?: string }) => ({
+				buffer: Buffer.from(img.data, 'base64'),
+				mimeType: img.mimeType || 'image/jpeg'
+			}));
+		if (!images.length) error(400, 'Keine Bilder übergeben');
+		try {
+			const parsed = await parseRecipeFromImages(images);
+			return json({ ok: true, recipe: parsed });
+		} catch (e) {
+			error(422, (e as Error).message || 'Konnte Bilder nicht analysieren');
+		}
+	}
 
 	if (body.action === 'import-url') {
 		const urlStr = String(body.url ?? '').trim();
