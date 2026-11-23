@@ -3,7 +3,7 @@ import { Volume2, VolumeX, Sparkles, Loader2 } from 'lucide-react';
 import type { AuthStatusResponse, CalendarResponse, DoorData } from './types';
 import { fetchAuthStatus, fetchCalendar } from './utils/api';
 import { loadProgress, saveProgress, type ProgressState } from './utils/storage';
-import { playDoorChime, playLockedTap } from './utils/chime';
+import { playDoorCreak, playLockedRattle } from './utils/chime';
 import { Snowfall } from './components/Snowfall';
 import { WinterBackdrop } from './components/WinterBackdrop';
 import { FairyLights } from './components/FairyLights';
@@ -107,7 +107,7 @@ export function App() {
   const handleLockedTap = useCallback(
     (door: DoorData) => {
       if (progress.soundEnabled) {
-        playLockedTap();
+        playLockedRattle();
       }
       const daysLabel = door.daysUntilUnlock === 1 ? 'noch 1 Tag' : `noch ${door.daysUntilUnlock} Tage`;
       showToast(`Türchen ${door.day} öffnet sich am ${door.day}. Dezember – ${daysLabel} Geduld ✨`);
@@ -119,7 +119,7 @@ export function App() {
     (door: DoorData) => {
       if (!door.unlocked) return;
       if (progress.soundEnabled) {
-        playDoorChime();
+        playDoorCreak();
       }
 
       setOpeningDoorDay(door.day);
