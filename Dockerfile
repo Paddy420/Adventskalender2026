@@ -17,17 +17,12 @@ ENV NODE_ENV=production
 ENV TZ=Europe/Berlin
 ENV PORT=3000
 ENV HOST=0.0.0.0
-ENV PROTOCOL_HEADER=x-forwarded-proto
-ENV HOST_HEADER=x-forwarded-host
-ENV BODY_SIZE_LIMIT=25M
-ENV DATA_DIR=/app/data
 
 COPY package.json ./
 COPY --from=builder /app/node_modules ./node_modules
-COPY --from=builder /app/build ./build
-
-RUN mkdir -p /app/data
+COPY --from=builder /app/dist ./dist
+COPY --from=builder /app/content ./content
 
 EXPOSE 3000
 
-CMD ["node", "build/index.js"]
+CMD ["node", "dist/server/index.js"]

@@ -1,7 +1,6 @@
 node_modules
-.svelte-kit
-build
-data
+dist
 .git
 .env
-.env.*
+.env.local
+*.log
