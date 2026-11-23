@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { KeyRound, Sparkles, Loader2 } from 'lucide-react';
+import { KeyRound, Sparkles, Loader2, Eye, EyeOff } from 'lucide-react';
 import { loginWithCode } from '../utils/api';
 
 interface LoginGateProps {
@@ -9,6 +9,7 @@ interface LoginGateProps {
 
 export function LoginGate({ title, onAuthenticated }: LoginGateProps) {
   const [code, setCode] = useState('');
+  const [showCode, setShowCode] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -55,14 +56,22 @@ export function LoginGate({ title, onAuthenticated }: LoginGateProps) {
               <KeyRound className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-amber-300/60" />
               <input
                 id="access-code"
-                type="password"
+                type={showCode ? 'text' : 'password'}
                 autoComplete="current-password"
                 autoFocus
                 value={code}
                 onChange={(e) => setCode(e.target.value)}
                 placeholder="Persönlicher Zugangscode…"
-                className="w-full rounded-2xl border border-amber-200/20 bg-[#081123]/90 py-3.5 pr-4 pl-11 text-base text-amber-50 placeholder-amber-100/35 outline-none transition focus:border-amber-400/60 focus:ring-2 focus:ring-amber-400/25"
+                className="w-full rounded-2xl border border-amber-200/20 bg-[#081123]/90 py-3.5 pr-11 pl-11 text-base text-amber-50 placeholder-amber-100/35 outline-none transition focus:border-amber-400/60 focus:ring-2 focus:ring-amber-400/25"
               />
+              <button
+                type="button"
+                onClick={() => setShowCode((s) => !s)}
+                aria-label={showCode ? 'Code verbergen' : 'Code anzeigen'}
+                className="absolute top-1/2 right-3 -translate-y-1/2 rounded-lg p-1.5 text-amber-200/55 transition hover:text-amber-100"
+              >
+                {showCode ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+              </button>
             </div>
           </div>
 

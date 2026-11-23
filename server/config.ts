@@ -81,10 +81,16 @@ export function resolveAudioFile(day: number, audioDir = AUDIO_DIR): AudioFileIn
 }
 
 const FALLBACK_COOKIE_SECRET = crypto.randomBytes(32).toString('hex');
+export const DEFAULT_ACCESS_CODE = 'svenja2026';
+export const DEFAULT_PREVIEW_SECRET = 'advent-preview-2026';
 
 export function getEnvConfig() {
-  const accessCode = (process.env.ACCESS_CODE ?? '').trim();
-  const previewSecret = (process.env.PREVIEW_SECRET ?? '').trim();
+  const rawAccessCode = process.env.ACCESS_CODE?.trim();
+  const accessCode =
+    rawAccessCode === 'none' || rawAccessCode === 'off'
+      ? ''
+      : rawAccessCode || DEFAULT_ACCESS_CODE;
+  const previewSecret = (process.env.PREVIEW_SECRET ?? '').trim() || DEFAULT_PREVIEW_SECRET;
   const cookieSecret = (process.env.COOKIE_SECRET ?? '').trim() || accessCode || FALLBACK_COOKIE_SECRET;
   const port = Number(process.env.PORT ?? 3000) || 3000;
   const host = process.env.HOST ?? '0.0.0.0';

@@ -17,8 +17,8 @@ In `content/calendar.config.json` kannst du Titel, Untertitel/Begrüßung, Jahr,
 
 | Variable | Beschreibung |
 | --- | --- |
-| `ACCESS_CODE` | Persönlicher Zugangscode für deine Frau (wird nach einmaliger Eingabe für 60 Tage im Browser-Cookie gemerkt). Wenn leer, ist die App ohne Code erreichbar. |
-| `PREVIEW_SECRET` | Geheimer Token für deinen Vorschau-Modus, um vor dem 1. Dezember jedes Datum & alle Türchen zu testen. |
+| `ACCESS_CODE` | Persönlicher Zugangscode für Svenja (Standard: `svenja2026`, per ENV überschreibbar; wird 60 Tage im Browser-Cookie gemerkt). |
+| `PREVIEW_SECRET` | Geheimer Token für deinen Vorschau-Modus (Standard: `advent-preview-2026`, per ENV überschreibbar). |
 | `COOKIE_SECRET` | Optionales Secret zum Signieren der Session-Cookies (Fallback: `ACCESS_CODE`). |
 
 ## 4. Vorschau-Modus zum Testen

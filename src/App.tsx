@@ -5,6 +5,7 @@ import { fetchAuthStatus, fetchCalendar } from './utils/api';
 import { loadProgress, saveProgress, type ProgressState } from './utils/storage';
 import { playDoorChime, playLockedTap } from './utils/chime';
 import { Snowfall } from './components/Snowfall';
+import { WinterBackdrop } from './components/WinterBackdrop';
 import { FairyLights } from './components/FairyLights';
 import { LoginGate } from './components/LoginGate';
 import { CountdownBanner } from './components/CountdownBanner';
@@ -135,7 +136,7 @@ export function App() {
       openTimerRef.current = window.setTimeout(() => {
         setActiveDoorDay(door.day);
         setOpeningDoorDay(null);
-      }, 540);
+      }, 780);
     },
     [progress.soundEnabled, updateProgress],
   );
@@ -225,7 +226,8 @@ export function App() {
   }, [calendar, progress.openedDoors]);
 
   return (
-    <div className="relative min-h-dvh pb-14">
+    <div className="relative min-h-dvh pb-20">
+      <WinterBackdrop />
       <Snowfall />
 
       {calendar?.previewMode && (

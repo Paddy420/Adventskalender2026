@@ -9,6 +9,6 @@ services:
       - TZ=Europe/Berlin
       - PORT=3000
       - HOST=0.0.0.0
-      - ACCESS_CODE=${ACCESS_CODE:-}
-      - PREVIEW_SECRET=${PREVIEW_SECRET:-}
+      - ACCESS_CODE=${ACCESS_CODE:-svenja2026}
+      - PREVIEW_SECRET=${PREVIEW_SECRET:-advent-preview-2026}
       - COOKIE_SECRET=${COOKIE_SECRET:-}

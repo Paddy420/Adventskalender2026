@@ -1,5 +1,17 @@
 import { useState, type CSSProperties } from 'react';
-import { Lock, Headphones, Check, Sparkles, Star } from 'lucide-react';
+import {
+  Lock,
+  Headphones,
+  Check,
+  Sparkles,
+  Star,
+  TreePine,
+  Snowflake,
+  Gift,
+  Bell,
+  Moon,
+  Heart,
+} from 'lucide-react';
 import type { DoorData } from '../types';
 
 interface AdventDoorProps {
@@ -12,15 +24,54 @@ interface AdventDoorProps {
 }
 
 const SPARKLES = [
-  { tx: '-38px', ty: '-44px', size: 10 },
-  { tx: '40px', ty: '-42px', size: 12 },
-  { tx: '-48px', ty: '6px', size: 9 },
-  { tx: '48px', ty: '8px', size: 11 },
-  { tx: '-26px', ty: '42px', size: 8 },
-  { tx: '30px', ty: '40px', size: 10 },
-  { tx: '0px', ty: '-52px', size: 13 },
-  { tx: '4px', ty: '48px', size: 9 },
+  { tx: '-42px', ty: '-48px', size: 10 },
+  { tx: '44px', ty: '-44px', size: 12 },
+  { tx: '-52px', ty: '6px', size: 9 },
+  { tx: '52px', ty: '8px', size: 11 },
+  { tx: '-30px', ty: '46px', size: 8 },
+  { tx: '34px', ty: '44px', size: 10 },
+  { tx: '0px', ty: '-56px', size: 13 },
+  { tx: '4px', ty: '52px', size: 9 },
 ];
+
+// Harmonious storybook Christmas palette across the 24 doors
+const LOCKED_PALETTES = [
+  'from-[#152642] via-[#0f1d35] to-[#0a1324] border-sky-200/18 hover:border-amber-200/35', // Winter night blue
+  'from-[#132c2a] via-[#0e2120] to-[#091616] border-emerald-200/18 hover:border-amber-200/35', // Pine forest green
+  'from-[#2d1621] via-[#201019] to-[#140a10] border-rose-200/18 hover:border-amber-200/35', // Warm mulled-wine bordeaux
+  'from-[#1e1d3b] via-[#15162d] to-[#0d0e1e] border-indigo-200/18 hover:border-amber-200/35', // Deep starlight indigo
+];
+
+const UNLOCKED_PALETTES = [
+  'from-[#1f2e4a] via-[#17233a] to-[#10182a]',
+  'from-[#1a3732] via-[#122825] to-[#0b1a18]',
+  'from-[#3b1c28] via-[#2b141e] to-[#1c0d14]',
+  'from-[#282447] via-[#1d1b36] to-[#131226]',
+];
+
+function DoorMotif({ day, unlocked }: { day: number; unlocked: boolean }) {
+  const cls = `pointer-events-none absolute -right-1.5 -bottom-1.5 h-12 w-12 sm:h-14 sm:w-14 transition-opacity duration-300 ${
+    unlocked ? 'text-amber-300/16' : 'text-amber-100/8'
+  }`;
+
+  if (day === 24) {
+    return <Star className={`${cls} text-amber-300/25`} strokeWidth={1.3} />;
+  }
+  switch (day % 6) {
+    case 0:
+      return <TreePine className={cls} strokeWidth={1.25} />;
+    case 1:
+      return <Snowflake className={cls} strokeWidth={1.25} />;
+    case 2:
+      return <Bell className={cls} strokeWidth={1.25} />;
+    case 3:
+      return <Gift className={cls} strokeWidth={1.25} />;
+    case 4:
+      return <Moon className={cls} strokeWidth={1.25} />;
+    default:
+      return <Heart className={cls} strokeWidth={1.25} />;
+  }
+}
 
 export function AdventDoor({
   door,
@@ -34,6 +85,7 @@ export function AdventDoor({
   const [showSparkles, setShowSparkles] = useState(false);
 
   const isSpecial24 = door.day === 24;
+  const paletteIdx = (door.day * 3) % LOCKED_PALETTES.length;
 
   const handleClick = () => {
     if (!door.unlocked) {
@@ -43,10 +95,8 @@ export function AdventDoor({
       return;
     }
 
-    if (!isOpened) {
-      setShowSparkles(true);
-      window.setTimeout(() => setShowSparkles(false), 900);
-    }
+    setShowSparkles(true);
+    window.setTimeout(() => setShowSparkles(false), 950);
     onOpenDoor(door);
   };
 
@@ -62,7 +112,7 @@ export function AdventDoor({
       className={`door-scene relative aspect-square select-none ${wiggling ? 'animate-door-wiggle' : ''}`}
       onAnimationEnd={() => setWiggling(false)}
     >
-      {/* Sparkle burst on first open */}
+      {/* Sparkle burst on open */}
       {showSparkles && (
         <div
           aria-hidden="true"
@@ -79,7 +129,7 @@ export function AdventDoor({
               <span
                 key={i}
                 style={style}
-                className="sparkle-particle absolute rounded-full bg-amber-200 shadow-[0_0_12px_3px_rgba(251,191,36,0.9)]"
+                className="sparkle-particle absolute rounded-full bg-amber-200 shadow-[0_0_14px_4px_rgba(251,191,36,0.95)]"
               />
             );
           })}
@@ -90,16 +140,18 @@ export function AdventDoor({
       <div
         className={`absolute inset-0 overflow-hidden rounded-2xl border transition-all duration-500 ${
           door.unlocked
-            ? 'border-amber-300/35 bg-gradient-to-br from-amber-500/35 via-amber-700/25 to-[#1b1409] shadow-[inset_0_0_32px_rgba(251,191,36,0.4)]'
+            ? isOpening
+              ? 'border-amber-300/70 bg-gradient-to-br from-amber-300/55 via-amber-500/40 to-[#241707] shadow-[0_0_40px_rgba(251,191,36,0.45),inset_0_0_36px_rgba(254,243,199,0.55)]'
+              : 'border-amber-300/35 bg-gradient-to-br from-amber-500/35 via-amber-700/25 to-[#1b1409] shadow-[inset_0_0_32px_rgba(251,191,36,0.4)]'
             : 'border-slate-700/40 bg-[#081020]'
         }`}
       >
         {door.unlocked && (
           <div className="flex h-full w-full flex-col items-center justify-center p-2 text-center">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-300/25 shadow-[0_0_24px_rgba(251,191,36,0.65)]">
-              <Headphones className="h-5 w-5 text-amber-200" />
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-200/30 shadow-[0_0_26px_rgba(251,191,36,0.75)]">
+              <Headphones className="h-5 w-5 text-amber-100" />
             </div>
-            <span className="mt-1.5 line-clamp-2 text-[11px] font-medium leading-tight text-amber-100/95">
+            <span className="mt-1.5 line-clamp-2 text-[11px] font-medium leading-tight text-amber-50">
               {door.title ?? `Kapitel ${door.day}`}
             </span>
           </div>
@@ -119,18 +171,18 @@ export function AdventDoor({
         }
         className={`door-leaf group absolute inset-0 z-10 w-full cursor-pointer rounded-2xl text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 ${leafTransformClass}`}
       >
-        {/* Front Face of the Door */}
+        {/* Front Face of the Door (100% opaque so interior never bleeds through) */}
         <div
           className={`door-front absolute inset-0 flex flex-col items-center justify-center overflow-hidden rounded-2xl border p-2 transition-all duration-300 ${
             !door.unlocked
               ? isSpecial24
-                ? 'border-amber-300/30 bg-gradient-to-br from-[#1b2944] via-[#121e36] to-[#0b1325] shadow-[0_8px_24px_rgba(0,0,0,0.45)] hover:border-amber-300/45'
-                : 'border-slate-400/15 bg-gradient-to-br from-[#14233d] via-[#0f1b32] to-[#0a1324] shadow-[0_8px_22px_rgba(0,0,0,0.4)] hover:border-slate-300/25'
+                ? 'border-amber-300/45 bg-gradient-to-br from-[#351b26] via-[#221428] to-[#12162a] shadow-[0_10px_28px_rgba(245,158,11,0.12)] hover:border-amber-300/65'
+                : `bg-gradient-to-br ${LOCKED_PALETTES[paletteIdx]} shadow-[0_8px_22px_rgba(0,0,0,0.42)]`
               : door.isToday && !isOpened
-                ? 'animate-today-glow border-amber-300/80 bg-gradient-to-br from-[#3a2810] via-[#271b0d] to-[#1a1209]'
+                ? 'animate-today-glow border-amber-300/85 bg-gradient-to-br from-[#452e11] via-[#2c1d0c] to-[#1a1208]'
                 : isOpened
-                  ? 'border-amber-300/40 bg-gradient-to-br from-[#282018] via-[#1c1a1c] to-[#121829] shadow-[0_10px_28px_rgba(0,0,0,0.45)]'
-                  : 'border-amber-300/50 bg-gradient-to-br from-[#23222b] via-[#192236] to-[#11192b] shadow-[0_10px_28px_rgba(245,158,11,0.16)] hover:border-amber-300/75 hover:brightness-110'
+                  ? `border-amber-300/45 bg-gradient-to-br ${UNLOCKED_PALETTES[paletteIdx]} shadow-[0_10px_28px_rgba(0,0,0,0.45)]`
+                  : `border-amber-300/55 bg-gradient-to-br ${UNLOCKED_PALETTES[paletteIdx]} shadow-[0_10px_28px_rgba(245,158,11,0.18)] hover:border-amber-300/80 hover:brightness-110`
           }`}
         >
           {/* Decorative inner frame */}
@@ -138,30 +190,33 @@ export function AdventDoor({
             aria-hidden="true"
             className={`pointer-events-none absolute inset-1.5 rounded-xl border ${
               door.unlocked
-                ? 'border-amber-300/25'
+                ? 'border-amber-300/28'
                 : isSpecial24
-                  ? 'border-amber-300/20'
-                  : 'border-amber-100/8'
+                  ? 'border-amber-300/30'
+                  : 'border-amber-100/10'
             }`}
           />
+
+          {/* Subtle Christmas embossed motif */}
+          <DoorMotif day={door.day} unlocked={door.unlocked} />
 
           {/* Top badge (Today / Completed / Locked) */}
           <div className="absolute top-2 right-2 left-2 flex items-center justify-between">
             {door.isToday && door.unlocked ? (
-              <span className="inline-flex items-center gap-0.5 rounded-full bg-amber-300/20 px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-amber-200">
-                <Sparkles className="h-2.5 w-2.5" />
+              <span className="inline-flex items-center gap-0.5 rounded-full bg-amber-300/25 px-1.5 py-0.5 text-[10px] font-semibold tracking-wide text-amber-100">
+                <Sparkles className="h-2.5 w-2.5 text-amber-200" />
                 Heute
               </span>
             ) : isSpecial24 ? (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-medium text-amber-300/75">
-                <Star className="h-3 w-3 fill-amber-300/40" />
+              <span className="inline-flex items-center gap-0.5 text-[10px] font-medium text-amber-300/90">
+                <Star className="h-3 w-3 fill-amber-300/60" />
               </span>
             ) : (
               <span />
             )}
 
             {!door.unlocked ? (
-              <Lock className="h-3.5 w-3.5 text-slate-400/50" />
+              <Lock className="h-3.5 w-3.5 text-amber-100/35" />
             ) : isCompleted ? (
               <span
                 title="Angehört"
@@ -181,15 +236,15 @@ export function AdventDoor({
 
           {/* Door Number */}
           <span
-            className={`font-serif-display font-bold tracking-tight transition-transform duration-300 group-hover:scale-105 ${
+            className={`font-serif-display relative z-10 font-bold tracking-tight transition-transform duration-300 group-hover:scale-105 ${
               isSpecial24 ? 'text-4xl sm:text-5xl' : 'text-3xl sm:text-4xl'
             } ${
               !door.unlocked
                 ? isSpecial24
-                  ? 'text-amber-200/65'
-                  : 'text-amber-100/45'
+                  ? 'text-amber-200/85 drop-shadow-[0_0_10px_rgba(251,191,36,0.28)]'
+                  : 'text-amber-100/55'
                 : door.isToday && !isOpened
-                  ? 'text-amber-200 drop-shadow-[0_0_14px_rgba(251,191,36,0.55)]'
+                  ? 'text-amber-200 drop-shadow-[0_0_14px_rgba(251,191,36,0.6)]'
                   : 'text-amber-100'
             }`}
           >
@@ -202,7 +257,9 @@ export function AdventDoor({
             className={`absolute top-1/2 right-2.5 h-2 w-2 -translate-y-1/2 rounded-full transition ${
               door.unlocked
                 ? 'bg-amber-300 shadow-[0_0_8px_rgba(251,191,36,0.85)]'
-                : 'bg-slate-500/45'
+                : isSpecial24
+                  ? 'bg-amber-300/50'
+                  : 'bg-amber-100/25'
             }`}
           />
         </div>
