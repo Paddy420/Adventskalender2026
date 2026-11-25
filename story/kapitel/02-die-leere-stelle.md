@@ -4,7 +4,7 @@ Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kr�
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 
-Svenja legte beide Hände um das warme Porzellan. Im nüchternen Tageslicht wirkte die letzte Nacht fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihre Kaffeetasse ins Schuhregal gestellt und ewig nicht mehr gefunden. Und der warme Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
+Svenja legte beide Hände um die warme Kaffeetasse. Im nüchternen Tageslicht wirkte die letzte Nacht fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der warme Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
 
 Einen winzigen Augenblick lang stutzte sie. Die Laterne vor der Tür schimmerte doch eigentlich kalt und weiß, gar nicht warm.
 

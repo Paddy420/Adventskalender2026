@@ -12,7 +12,7 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
   - Harmoniebedürftig – versucht es oft allen recht zu machen *(macht den Konflikt besonders schmerzhaft, wenn sie Patrick oder Freunde nicht vor den Kopf stoßen will, aber gleichzeitig um ihre ganze Ehe kämpft)*.
 - **Typische Alltags-Marotten:**
   - Hebt beim Gassi (im offenen Feld – Äcker und Wiesen, kein Wald) routinemäßig Müll vom Wegesrand auf *(Auslöser der Story in Türchen 1 – würde daher selbst niemals Müll/den Stein in die Natur oder einen Bach werfen, sondern nur in öffentliche Mülleimer/Container)*.
-  - Chaotisch / typischer ADHS-Kopf: verlegt ständig ihre Sachen und legt Dinge überall ab, nur nicht dort, wo sie hingehören – z. B. eine **Kaffeetasse ins Schuhregal** *(perfekte, realistische Erklärung in Türchen 2/3, warum sie bei der ersten Rückkehr des Steins zunächst an ihre eigene Schusseligkeit glaubt!)*.
+  - Chaotisch / typischer ADHS-Kopf: verlegt ständig ihre Sachen und legt Dinge überall ab, nur nicht dort, wo sie hingehören – z. B. ihr **Handy ins Schuhregal** *(perfekte, realistische Erklärung in Türchen 2/3, warum sie bei der ersten Rückkehr des Steins zunächst an ihre eigene Schusseligkeit glaubt!)*.
 - **Hintergrund / Aktuelle Lebensphase:**
   - Hat vor kurzem aufgehört zu kiffen *(Kontext für ihre innere Stärke/Veränderungsphase – nur bei Bedarf ganz subtil oder gar nicht explizit erwähnen)*.
 - **Was sie braucht, wenn es ihr schlecht geht:**
