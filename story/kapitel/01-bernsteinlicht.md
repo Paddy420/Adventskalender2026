@@ -1,4 +1,4 @@
-Türchen eins. Der Fund und der ungebetene Gast.
+Türchen eins. Bernsteinlicht.
 
 Der Novemberwind fegte über die weiten, dunklen Äcker und drückte das feuchte Gras an den Rand des Feldwegs. Der Regen hatte erst vor einer Stunde aufgehört, und unter Svenjas Stiefeln knirschte der nasse Schotter. Über den Wiesen hing ein grauer Himmel, der den späten Nachmittag schon in Dämmerung tauchte.
 

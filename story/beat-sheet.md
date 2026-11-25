@@ -31,7 +31,7 @@
 
 ### Block 1: Fund, Doppel-Patch, Isolation & Spur (Türchen 1–5)
 
-#### Türchen 1 – Der Fund & der ungebetene Gast *(Auftakt)*
+#### Türchen 1 – Bernsteinlicht *(Auftakt)*
 *Patrick-Status: Ehemann*
 - Knackiger Spätherbst-Gassi-Start mit May: Svenja hebt routiniert Müll am Wegesrand auf und findet im Matsch den milchig-trüben Stein in angelaufener Messingfassung (abgebrochene Öse, feiner Haarriss). Sie steckt ihn in die Manteltasche; May weicht kurz zurück und brummt leise Richtung Tasche (Svenja tut es ab).
 - Warme, eingespielte Alltagsszene zu Hause mit Patrick (10 Jahre Ehe spürbar): liebevoller **Begrüßungskuss** *(kurzer, warmer Impuls an der Hüfte → aktiviert und bindet den Stein)*, gemeinsames Abendessen am Wohnzimmertisch, kleine zärtliche Geste – er streicht ihr kurz über Stirn und Nasenrücken –, May mit einem angelegten und einem stehenden Ohr mittendrin.
