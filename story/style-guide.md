@@ -73,9 +73,10 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
    - **Nie** ein trockenes *„Am Tag zuvor war viel passiert…“*.
 3. **Kleine Kurve pro Kapitel:**
    - Jedes Türchen hat einen spürbaren Stimmungswechsel (z. B. Wärme → erster Riss; Hoffnung → Schock; Anspannung → kurzes Aufatmen → neuer Schock).
-4. **Scharfer Cliffhanger & subtile Magie (letzte 1–3 Sätze):**
+4. **Scharfer Cliffhanger (letzte 1–3 Sätze):**
    - Kurz, klar, nachhallend – endet auf einem Satz, einem Geräusch oder einem starken Bild. Nicht übererklären, sondern sauber abschneiden.
-   - **Rätselhaft statt berechenbar:** Magische Effekte und Spannungsbögen eher über unerwartete Alltags-Irritationen und kurze, unvollendete Vorahnungen (*„das konnte doch nicht...“*) aufbauen, statt sie mechanisch-offensichtlich herzuleiten.
+5. **Rätselhaft statt berechenbar (Spannung & Magie):**
+   - Wo es zur Szene passt, Spannung und magische Momente lieber subtil und unerwartet aufbauen statt mechanisch-offensichtlich herzuleiten – mit wechselnden Mitteln (z. B. über kleine Brüche in der Umgebung, irritierende Reaktionen oder das Verhalten anderer, beiläufige Alltags-Irritationen oder eine leise Andeutung).
 
 ---
 
