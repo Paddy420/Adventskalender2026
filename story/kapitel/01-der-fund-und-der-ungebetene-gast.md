@@ -2,7 +2,7 @@ Türchen eins. Der Fund und der ungebetene Gast.
 
 Der Novemberwind fegte über die weiten, dunklen Äcker und drückte das feuchte Gras an den Rand des Feldwegs. Der Regen hatte erst vor einer Stunde aufgehört, und unter Svenjas Stiefeln knirschte der nasse Schotter. Über den Wiesen hing ein grauer Himmel, der den späten Nachmittag schon in Dämmerung tauchte.
 
-Ein paar Schritte vor ihr trabte May durch die Pfützen. Ihr schwarzes Fell glänzte feucht, ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als könnte hinter jedem Grasbüschel ein kleines Abenteuer lauern. Kurz blieb die Hündin an einem Grashalm stehen, schnupperte gründlich und warf Svenja dann einen fröhlichen Blick über die Schulter zu, bevor sie weiterflitzte.
+Ein paar Schritte vor ihr trabte May durch die Pfützen. Ihr schwarzes Fell glänzte feucht, ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als könnte hinter jedem Grasbüschel ein kleines Abenteuer lauern. Kurz erstarrte die Hündin, fixierte ein Rascheln am Wegesrand und sprang mit beiden gestreckten Vorderpfoten voran direkt in den Matsch. Braune Spritzer flogen in alle Richtungen, doch die Maus war längst verschwunden. Mit schlammigen Pfoten und schief gelegtem Kopf warf May Svenja einen fröhlichen Blick über die Schulter zu, bevor sie weiterflitzte.
 
 Svenja zog den Schal enger um den Hals und atmete die kalte Luft ein, die nach nasser Erde und Holzrauch roch. Ein paar Meter weiter leuchtete etwas Silbernes im nassen Gras. Eine zerknüllte Verpackungsfolie, vom Wind in den Matsch gedrückt.
 
@@ -30,7 +30,7 @@ Er beugte sich vor und küsste sie, warm und vertraut, mit diesem leisen Lächel
 
 Die dampfenden Teller standen am Wohnzimmertisch, während draußen erneut feiner Nieselregen gegen die Scheibe prasselte. Wie fast jeden Abend saß Patrick auf der Couch und Svenja gegenüber auf dem Boden, die Beine bequem angewinkelt. Neben Patrick lag May, den Kopf auf den Pfoten, und wartete brav. Sie wusste längst, dass es nichts gab, bevor die beiden nicht fertig waren.
 
-Erst als Svenja und Patrick die Gabeln weglegten und nach den leeren Tellern griffen, kam Bewegung in die Hündin. Sofort sprang May von der Couch, tappte entschlossen über das Laminat zu ihrem leeren Napf und stieß ein hartnäckiges, vorwurfsvolles Fiepen aus.
+Erst als die beiden fertig waren und Patrick sich satt auf der Couch zurücklehnte, kam Bewegung in die Hündin. Sofort rückte May näher, legte ihren Kopf auf seine Brust und sah ihn mit diesem unwiderstehlichen Blick an. Als er nur grinste, schob sie sich dreist zwischen ihn und den Fernseher und stieß ihn fordernd mit der Pfote an.
 
 „Pünktlich auf die Sekunde“, sagte Svenja und schüttelte lachend den Kopf. „Sie tut wirklich jeden Abend so, als hätte sie seit drei Tagen nichts bekommen.“
 
@@ -38,15 +38,15 @@ Erst als Svenja und Patrick die Gabeln weglegten und nach den leeren Tellern gri
 
 Später lehnten sie sich noch eine Weile auf der Couch aneinander. Svenjas Nasenspitze war vom Wind noch immer kühl. Patrick legte den Arm um ihre Schultern und strich ihr ganz behutsam mit dem Finger zwischen den Augen über Stirn und Nasenrücken. Diese stille, vertraute Geste, bei der Svenja unwillkürlich die Augen schloss und tief ausatmete.
 
-Als die Teller längst in der Spülmaschine standen und das Haus langsam still wurde, fiel Svenja ein, dass ihr Handy noch in der Manteltasche steckte. Sie schlenderte in den Flur, griff in die rechte Tasche und zog zusammen mit dem Handy auch den kleinen Stein heraus. Gedankenverloren legte sie ihn auf die Kommode unter dem Spiegel.
+Als die Teller längst in der Spülmaschine standen und das Haus langsam still wurde, fiel Svenja ein, dass ihr Handy noch in der Manteltasche steckte. Sie schlenderte in den Flur, griff in die rechte Tasche und zog zusammen mit dem Handy auch den kleinen Stein heraus. Auf dem Rückweg legte sie ihn gedankenverloren auf den Küchentresen.
 
 Hinter ihr verstummte das leise Tappen von Mays Pfoten.
 
-Svenja drehte sich um. May stand auf der Schwelle zum Flur, den Körper steif, beide Ohren flach angelegt. Ihr Blick hing starr an der Kommode. Ein tiefes, dunkles Knurren rollte aus ihrer Kehle – ein Geräusch, das Svenja von ihrer Hündin kaum kannte. May wich zwei langsame Schritte zurück aufs Laminat, kratzte sich hektisch an der Schulter und blieb stehen.
+Svenja drehte sich um. May stand auf der Schwelle zur Küche, den Körper steif, beide Ohren flach angelegt. Ihr Blick hing starr am Küchentresen. Ein tiefes, dunkles Knurren rollte aus ihrer Kehle – ein Geräusch, das Svenja von ihrer Hündin kaum kannte. May wich zwei langsame Schritte zurück aufs Laminat, kratzte sich hektisch an der Schulter und blieb stehen.
 
 „May? Komm her, alles ist gut“, sagte Svenja leise.
 
-Doch May rührte sich nicht. Sie starrte weiter auf das kleine, trübe Ding auf der Kommode und brummte tief.
+Doch May rührte sich nicht. Sie starrte weiter auf das kleine, trübe Ding auf dem Tresen und brummte tief.
 
 Ein feiner Schauer lief Svenja über den Rücken. Plötzlich wirkte der Stein nicht mehr harmlos, sondern fremd und unangenehm. „Na gut“, murmelte sie. „Ich wollte das Ding sowieso nicht behalten.“
 
@@ -54,10 +54,14 @@ Sie griff danach. Der Stein war wieder eiskalt. Kurz schlüpfte sie in ihre Schu
 
 Drinnen war der Spuk sofort vorbei. May kam wedelnd über die Fliesen gelaufen, schob sich glücklich durch Svenjas Beine und trottete voraus ins Schlafzimmer. Dort rollte sie sich wie jeden Abend zufrieden zwischen Patricks Beinen zusammen und atmete ruhig.
 
-Nachdem Svenja sich die Zähne geputzt und das Licht im Bad gelöscht hatte, ging sie noch einmal kurz in den Flur, um dort das Licht auszumachen. Im Vorbeigehen streifte ihr Arm den Mantel am Haken – und sie stutzte.
+Nachdem Svenja oben im Bad die Zähne geputzt und das Licht gelöscht hatte, fiel ihr Blick im Vorbeigehen die Treppe hinunter. Unten im Flur schimmerte ein schwaches, warmes Licht. Sie stutzte kurz und drückte auf den Lichtschalter neben der Badezimmertür, um das Flurlicht unten auszumachen.
 
-Die rechte Manteltasche zog schwer nach unten.
+Stattdessen wurde der Flur plötzlich taghell.
+
+Verwirrt drückte sie den Schalter sofort wieder. Das grelle Licht erlosch – doch der feine, warme Schimmer tief unten im dunklen Flur war noch immer da.
+
+Mit klopfendem Herzen ging Svenja leise die Treppe hinunter. Je näher sie der Garderobe kam, desto deutlicher sah sie es. Der schwache, goldwarme Schein drang direkt durch den Stoff ihrer rechten Manteltasche.
 
 Einen Moment lang stand Svenja reglos im dämmrigen Flur. Dann schob sie langsam die Hand hinein.
 
-Ihre Finger stießen auf glattes, rundes Metall. Der Stein lag lautlos wieder in ihrer Tasche. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und als sie ihn zögernd ins schwache Flurlicht hob, glomm tief hinter dem milchigen Grau ein feines, bernsteinfarbenes Licht.
+Ihre Finger stießen auf glattes, rundes Metall. Der Stein lag lautlos wieder in ihrer Tasche. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und tief hinter dem milchigen Grau glomm ein feines, bernsteinfarbenes Licht.

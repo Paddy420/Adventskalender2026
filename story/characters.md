@@ -26,7 +26,7 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
   - **Anrede / Kosenamen:** Im Alltag nennen sie sich fast immer **„Schatz“** oder Patrick nennt Svenja **„mein Engel“**; Svenja nennt Patrick manchmal augenzwinkernd **„Paddypups“** *(starker emotionaler Kontrast, wenn Patrick im späteren Verlauf wieder zu einem höflichen „Svenja“ zurückfällt)*.
   - Macht Svenja **morgens immer Kaffee** *(warmer Alltags-Anker in Block 1; schmerzhafter Kontrast, wenn diese Selbstverständlichkeit bröckelt)*.
   - Sie essen **immer gemeinsam am Wohnzimmertisch zu Abend** – dabei sitzt **Patrick auf der Couch und Svenja auf dem Boden**.
-  - **Haus-Details (wichtig für Konsistenz):** Die Haustür öffnet per **Fingersensor** (keine Schlüssel, kein manuelles Abschließen abends); Böden sind **Fliesen** (Flur) und **Laminat** (Wohnbereich); Jacken/Mäntel hängen an **Haken** (keine Bügel).
+  - **Haus-Details (wichtig für Konsistenz):** Die Haustür öffnet per **Fingersensor** (keine Schlüssel, kein manuelles Abschließen abends); Böden sind **Fliesen** (Flur/Küche) und **Laminat** (Wohnbereich); Jacken/Mäntel hängen an **Haken** (keine Bügel, keine Flurkommode mit Spiegel – Ablage ist der **Küchentresen**); das **Bad liegt oben** und hat direkt vor der Tür einen **Lichtschalter für den Flur unten**.
   - Wenn es Svenja nicht gut geht, kümmert er sich ausgiebig und liebevoll um sie: nimmt sie einfach fest in den Arm und streichelt ihr sanft **mit dem Finger zwischen den Augen über Stirn und Nasenrücken**.
 - **Schlüssel-Payoff im Finale (Türchen 23):**
   - Am Nullpunkt (obwohl sein Kopf leer ist) bricht sein „Muskelgedächtnis“ durch: Als Svenja völlig aufgelöst vor ihm sitzt, kocht er ihr nicht nur instinktiv etwas Warmes, sondern streicht ihr – ohne selbst zu begreifen, *warum* seine Hand genau das tut – ganz behutsam über Stirn und Nasenrücken.
@@ -45,8 +45,8 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
   - **Begrüßungs-Ritual:** Beim Heimkommen drängelt sich May immer zuerst vor, sodass Patrick meistens zuerst den Hund begrüßt und sie dabei liebevoll **„meine Prinzessin“** nennt.
   - **Schlafplatz:** Schläft im Bett am liebsten **zwischen Patricks Beinen** *(schönes intimes Alltagsdetail für Block 1)*.
   - **Stress-Signal:** Wenn sie gestresst oder unruhig ist, **kratzt sie sich** *(subtiles Zusatz-Signal in der Nähe des Steins neben dem Knurren/Zurückweichen)*.
-  - **Hunger & Füttern:** Während Svenja und Patrick zu Abend essen, liegt May **brav auf der Couch und wartet**, bis beide fertig sind *(sie bekommt vorher nichts)*. Erst danach (oder generell wenn sie Hunger hat) wird sie sehr aufdringlich und fordert lautstark/hartnäckig Aufmerksamkeit ein.
-  - **Gassi-Verhalten:** Buddelt/schüttelt keine Maisstängel o. Ä., kommt aber sofort neugierig angetrabt, wenn Svenja sich bückt, um zu inspizieren.
+  - **Hunger & Füttern:** Während Svenja und Patrick zu Abend essen, liegt May **brav auf der Couch und wartet**, bis beide fertig sind *(sie bekommt vorher nichts)*. Erst danach, wenn Patrick sich auf der Couch zurücklehnt, legt sie ihren Kopf auf seinen Schoß oder seine Brust, „flirtet“ ihn an, drückt sich zwischen ihn und den Fernseher oder stößt ihn fordernd mit der Pfote an.
+  - **Gassi-Verhalten:** Buddelt/schüttelt keine Maisstängel o. Ä., versucht aber begeistert Mäuse oder Insekten zu erwischen, indem sie **mit beiden gestreckten Vorderpfoten voran** springt *(sorgt im Matsch für herrlich dreckige Pfoten)*. Kommt sofort neugierig angetrabt, wenn Svenja sich bückt, um zu inspizieren.
 
 ---
 
