@@ -30,7 +30,7 @@ Er beugte sich vor und küsste sie, warm und vertraut, mit diesem leisen Lächel
 
 Die dampfenden Teller standen am Wohnzimmertisch, während draußen erneut feiner Nieselregen gegen die Scheibe prasselte. Wie fast jeden Abend saß Patrick auf der Couch und Svenja gegenüber auf dem Boden, die Beine bequem angewinkelt. Neben Patrick lag May, den Kopf auf den Pfoten, und wartete brav. Sie wusste längst, dass es nichts gab, bevor die beiden nicht fertig waren.
 
-Erst als die beiden fertig waren und Patrick sich satt auf der Couch zurücklehnte, kam Bewegung in die Hündin. Sofort rückte May näher, legte ihren Kopf auf seine Brust und sah ihn mit diesem unwiderstehlichen Blick an. Als er nur grinste, schob sie sich dreist zwischen ihn und den Fernseher und stieß ihn fordernd mit der Pfote an.
+Erst als die Teller leer waren und Patrick sich satt auf der Couch zurücklehnte, kam Bewegung in die Hündin. Sofort rückte May näher, legte ihren Kopf auf seine Brust und sah ihn mit diesem unwiderstehlichen Blick an. Als er nur grinste, schob sie sich dreist zwischen ihn und den Fernseher und stieß ihn fordernd mit der Pfote an.
 
 „Pünktlich auf die Sekunde“, sagte Svenja und schüttelte lachend den Kopf. „Sie tut wirklich jeden Abend so, als hätte sie seit drei Tagen nichts bekommen.“
 
@@ -42,7 +42,7 @@ Als die Teller längst in der Spülmaschine standen und das Haus langsam still w
 
 Hinter ihr verstummte das leise Tappen von Mays Pfoten.
 
-Svenja drehte sich um. May stand auf der Schwelle zur Küche, den Körper steif, beide Ohren flach angelegt. Ihr Blick hing starr am Küchentresen. Ein tiefes, dunkles Knurren rollte aus ihrer Kehle – ein Geräusch, das Svenja von ihrer Hündin kaum kannte. May wich zwei langsame Schritte zurück aufs Laminat, kratzte sich hektisch an der Schulter und blieb stehen.
+Svenja drehte sich um. May stand auf der Schwelle zur Küche, den Körper steif, beide Ohren flach angelegt. Ihr Blick hing starr am Küchentresen. Ein tiefes, dunkles Knurren rollte aus ihrer Kehle – ein Geräusch, das Svenja von ihrer Hündin kaum kannte. May wich zwei langsame Schritte zurück, kratzte sich hektisch an der Schulter und blieb stehen.
 
 „May? Komm her, alles ist gut“, sagte Svenja leise.
 
@@ -50,9 +50,9 @@ Doch May rührte sich nicht. Sie starrte weiter auf das kleine, trübe Ding auf 
 
 Ein feiner Schauer lief Svenja über den Rücken. Plötzlich wirkte der Stein nicht mehr harmlos, sondern fremd und unangenehm. „Na gut“, murmelte sie. „Ich wollte das Ding sowieso nicht behalten.“
 
-Sie griff danach. Der Stein war wieder eiskalt. Kurz schlüpfte sie in ihre Schuhe, öffnete die Haustür und trat in die schneidende Novembernacht. Sie hob den Deckel der schwarzen Mülltonne vor dem Haus, warf ihn tief hinein und ließ den Deckel dumpf zufallen.
+Sie griff danach. Der Stein war wieder eiskalt. Kurz schlüpfte sie in ihre Schuhe, öffnete das bodentiefe Küchenfenster und trat hinaus in die schneidende Novembernacht. Sie hob den Deckel der schwarzen Mülltonne vor dem Haus, warf ihn tief hinein und ließ den Deckel dumpf zufallen.
 
-Drinnen war der Spuk sofort vorbei. May kam wedelnd über die Fliesen gelaufen, schob sich glücklich durch Svenjas Beine und trottete voraus ins Schlafzimmer. Dort rollte sie sich wie jeden Abend zufrieden zwischen Patricks Beinen zusammen und atmete ruhig.
+Drinnen war der Spuk sofort vorbei. May kam wedelnd zu ihr gelaufen, schob sich glücklich durch Svenjas Beine und trottete voraus ins Schlafzimmer. Dort rollte sie sich wie jeden Abend zufrieden zwischen Patricks Beinen zusammen und atmete ruhig.
 
 Nachdem Svenja oben im Bad die Zähne geputzt und das Licht gelöscht hatte, fiel ihr Blick im Vorbeigehen die Treppe hinunter. Unten im Flur schimmerte ein schwaches, warmes Licht. Sie stutzte kurz und drückte auf den Lichtschalter neben der Badezimmertür, um das Flurlicht unten auszumachen.
 
@@ -60,8 +60,8 @@ Stattdessen wurde der Flur plötzlich taghell.
 
 Verwirrt drückte sie den Schalter sofort wieder. Das grelle Licht erlosch – doch der feine, warme Schimmer tief unten im dunklen Flur war noch immer da.
 
-Mit klopfendem Herzen ging Svenja leise die Treppe hinunter. Je näher sie der Garderobe kam, desto deutlicher sah sie es. Der schwache, goldwarme Schein drang direkt durch den Stoff ihrer rechten Manteltasche.
+Mit klopfendem Herzen ging Svenja leise die Treppe hinunter, begleitet von einer vagen, unbehaglichen Ahnung – das konnte doch nicht... Je näher sie der Garderobe kam, desto deutlicher sah sie es. Der schwache, goldwarme Schein drang direkt durch den Stoff ihrer rechten Manteltasche.
 
 Einen Moment lang stand Svenja reglos im dämmrigen Flur. Dann schob sie langsam die Hand hinein.
 
-Ihre Finger stießen auf glattes, rundes Metall. Der Stein lag lautlos wieder in ihrer Tasche. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und tief hinter dem milchigen Grau glomm ein feines, bernsteinfarbenes Licht.
+Ihre Finger stießen auf glattes, rundes Metall. Der Stein lag lautlos wieder in ihrer Tasche. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und tief hinter dem milchigen Grau leuchtete ein feines, bernsteinfarbenes Licht.
