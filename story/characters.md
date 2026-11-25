@@ -11,8 +11,8 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
   - Glaubt fest an das Gute im Menschen *(macht ihr Vertrauen in Dr. Arthur Brenner und ihr Mitgefühl nach seiner „halben Wahrheit“ in Türchen 14/15 zu 100 % authentisch)*.
   - Harmoniebedürftig – versucht es oft allen recht zu machen *(macht den Konflikt besonders schmerzhaft, wenn sie Patrick oder Freunde nicht vor den Kopf stoßen will, aber gleichzeitig um ihre ganze Ehe kämpft)*.
 - **Typische Alltags-Marotten:**
-  - Hebt beim Gassi (im offenen Feld – Äcker und Wiesen, kein Wald) routinemäßig Müll vom Wegesrand auf *(Auslöser der Story in Türchen 1)*.
-  - Chaotisch / typischer ADHS-Kopf: verlegt ständig ihre Sachen und legt Dinge überall ab, nur nicht dort, wo sie hingehören *(perfekte, realistische Erklärung in Türchen 2/3, warum sie bei der ersten Rückkehr des Steins zunächst an ihre eigene Schusseligkeit glaubt!)*.
+  - Hebt beim Gassi (im offenen Feld – Äcker und Wiesen, kein Wald) routinemäßig Müll vom Wegesrand auf *(Auslöser der Story in Türchen 1 – würde daher selbst niemals Müll/den Stein in die Natur oder einen Bach werfen, sondern nur in öffentliche Mülleimer/Container)*.
+  - Chaotisch / typischer ADHS-Kopf: verlegt ständig ihre Sachen und legt Dinge überall ab, nur nicht dort, wo sie hingehören – z. B. eine **Kaffeetasse ins Schuhregal** *(perfekte, realistische Erklärung in Türchen 2/3, warum sie bei der ersten Rückkehr des Steins zunächst an ihre eigene Schusseligkeit glaubt!)*.
 - **Hintergrund / Aktuelle Lebensphase:**
   - Hat vor kurzem aufgehört zu kiffen *(Kontext für ihre innere Stärke/Veränderungsphase – nur bei Bedarf ganz subtil oder gar nicht explizit erwähnen)*.
 - **Was sie braucht, wenn es ihr schlecht geht:**
@@ -23,8 +23,9 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
 ## 2. Patrick Noll (Ehemann)
 - **Rolle in der Story:** Vergisst die 10-jährige Beziehung rückwärts (`Ehemann` → `Langzeit-Partner` → `Frisch verliebt / Frisch zusammen` → `Freunde mit gewissen Vorzügen (F+) → ONS` → `Fremder / Nullpunkt als Übergangs-Mitbewohnerin`).
 - **Beziehungs-Alltag & Rituale:**
-  - **Anrede / Kosenamen:** Im Alltag nennen sie sich fast immer **„Schatz“** oder Patrick nennt Svenja **„mein Engel“**; Svenja nennt Patrick manchmal augenzwinkernd **„Paddypups“** *(starker emotionaler Kontrast, wenn Patrick im späteren Verlauf wieder zu einem höflichen „Svenja“ zurückfällt)*.
-  - Macht Svenja **morgens immer Kaffee** *(warmer Alltags-Anker in Block 1; schmerzhafter Kontrast, wenn diese Selbstverständlichkeit bröckelt)*.
+  - **Anrede / Kosenamen:** Im Alltag nennen sie sich fast immer **„Schatz“** / **„mein Schatz“** oder Patrick nennt Svenja **„mein Engel“** (morgens z. B. *„Guten Morgen, mein Engel“*); Svenja nennt Patrick manchmal augenzwinkernd **„Paddypups“** *(starker emotionaler Kontrast, wenn Patrick im späteren Verlauf wieder zu einem höflichen „Svenja“ zurückfällt)*.
+  - Macht Svenja **morgens immer French-Press-Kaffee** *(keine Kaffeemaschine! Warmer Alltags-Anker in Block 1; schmerzhafter Kontrast, wenn diese Selbstverständlichkeit bröckelt)*.
+  - **Job & Home-Office:** Patrick arbeitet hauptsächlich im **Home-Office** (oben im Arbeitszimmer) und fährt nur selten ins Büro (**maximal 2× in der gesamten Story** gezielt einsetzen, wenn es dramaturgisch nötig ist). An Büro-Tagen trägt er **Hemd und ist ordentlich gekleidet** – das gefällt Svenja sehr.
   - Sie essen **immer gemeinsam am Wohnzimmertisch zu Abend** – dabei sitzt **Patrick auf der Couch und Svenja auf dem Boden**.
   - **Haus-Details (wichtig für Konsistenz):** Die Haustür öffnet per **Fingersensor** (keine Schlüssel, kein manuelles Abschließen abends); Böden sind **Fliesen** (Flur/Küche) und **Laminat** (Wohnbereich – nur dezent erwähnen, nicht überbetonen); Jacken/Mäntel hängen an **Haken** (keine Bügel, keine Flurkommode mit Spiegel – Ablage ist der **Küchentresen**); aus der Küche führen **bodentiefe Fenster** kurz nach draußen zu den Mülltonnen; das **Bad liegt oben** und hat direkt vor der Tür einen **Lichtschalter für den Flur unten**.
   - Wenn es Svenja nicht gut geht, kümmert er sich ausgiebig und liebevoll um sie: nimmt sie einfach fest in den Arm und streichelt ihr sanft **mit dem Finger zwischen den Augen über Stirn und Nasenrücken**.
