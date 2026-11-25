@@ -65,15 +65,17 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
 
 ## 4. Kapitel-Aufbau & Spannungs-Formel
 
-1. **Gesprochene Kapitel-Ansage (immer im selben Format):**
-   - Erste Zeile jedes Kapitels: `Türchen eins. Der Fund.` *(ausgeschriebene Zahl, Punkt, Titel, Punkt – gefolgt von einer Leerzeile als kurze Einstimmungs-Pause)*.
+1. **Gesprochene Kapitel-Ansage & Titel (immer im selben Format):**
+   - Erste Zeile jedes Kapitels: `Türchen eins. Bernsteinlicht.` *(ausgeschriebene Zahl, Punkt, Titel, Punkt – gefolgt von einer Leerzeile als kurze Einstimmungs-Pause)*.
+   - **Kapiteltitel:** Kurz, stimmungsvoll, spoilerfrei und gern mit leicht magischem Klang statt nüchtern-funktionaler Doppeltitel (*„Bernsteinlicht“* statt *„Der Fund und der ungebetene Gast“*).
 2. **Starker Einstieg (Hook):**
    - Startet mitten in einer Szene, einem Geräusch, einem Bild oder direkt am letzten Cliffhanger.
    - **Nie** ein trockenes *„Am Tag zuvor war viel passiert…“*.
 3. **Kleine Kurve pro Kapitel:**
    - Jedes Türchen hat einen spürbaren Stimmungswechsel (z. B. Wärme → erster Riss; Hoffnung → Schock; Anspannung → kurzes Aufatmen → neuer Schock).
-4. **Scharfer Cliffhanger (letzte 1–3 Sätze):**
+4. **Scharfer Cliffhanger & subtile Magie (letzte 1–3 Sätze):**
    - Kurz, klar, nachhallend – endet auf einem Satz, einem Geräusch oder einem starken Bild. Nicht übererklären, sondern sauber abschneiden.
+   - **Rätselhaft statt berechenbar:** Magische Effekte und Spannungsbögen eher über unerwartete Alltags-Irritationen und kurze, unvollendete Vorahnungen (*„das konnte doch nicht...“*) aufbauen, statt sie mechanisch-offensichtlich herzuleiten.
 
 ---
 
@@ -89,13 +91,13 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
   - **Türchen 22–24:** ca. **1.200–1.500 Wörter** (~8–10 Min. Audio)
   - **Schutzregel gegen gehetzte Enden:** Die Wortzahlen sind Richtwerte, keine harte Obergrenze. **Lieber fünfzig bis hundert Wörter länger** schreiben, als ein Kapitelende oder den Cliffhanger zu raffen.
   - **Szenen-Limit:** Maximal **2–3 ausgespielte Szenen** pro Kapitel. Keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„zehn Minuten später“*, *„wenig später“*) – lieber kurze echte Dialoge oder die Zwischenszene streichen.
-  - **Alltags-Atmung (gegen Berechenbarkeit):** Pro Kapitel **1–2 zweckfreie Alltagsdetails** einbauen (kleine Neckerei, skurriler Gedanke, witziger Moment mit May), die nichts mit dem Plot zu tun haben.
+  - **Alltags-Atmung (gegen Berechenbarkeit):** Pro Kapitel **1–2 zweckfreie Alltagsdetails** einbauen (kleine Neckerei, skurriler Gedanke, witziger Moment mit May), die nichts mit dem Plot zu tun haben. Echte Haus- und Alltagsdetails (z. B. Fliesen, Laminat, ADHS-Momente) dabei **beiläufig und sparsam** einsetzen – kein „Checklisten-Gefühl“.
   - **Szenenwechsel fürs Ohr:**
     - **Harter Schnitt** (Leerzeile / 1,5–2 Sekunden Audio-Pause) bei klarem Kontrast (kalt → warm, laut → still, Tag → Nacht). Der erste Satz der neuen Szene setzt sofort ein klares akustisches, örtliches oder sinnliches Signal.
     - **Kurzer Zeitanker** (*„Als die Teller längst in der Spülmaschine standen…“*) nur bei Zeitsprüngen am **selben Ort**, damit der Hörer die Orientierung behält.
 - **Qualitätscheck vor jedem neuen Türchen:**
   - Schluss des vorherigen Kapitels gegenlesen (nahtloser Anschluss).
-  - Einmal gedanklich laut vorlesen (Stolperstellen, Ziffern, Abkürzungen, Redezuordnung, natürliche Dialoge im Perfekt/Präsens prüfen).
+  - Einmal gedanklich laut vorlesen: Stolperstellen, Ziffern, Abkürzungen, Redezuordnung und natürliche Dialoge im Perfekt/Präsens prüfen – und konsequent auf **Wortdopplungen** (auch gleiche Wortstämme wie *Daumen/Daumennagel*), **sperrige/ungewöhnliche Verbformen** (*„glomm“*) sowie **schiefe Bilder** (*„lautlos liegen“*) achten.
 
 ---
 
