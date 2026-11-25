@@ -64,4 +64,4 @@ Mit klopfendem Herzen ging Svenja leise die Treppe hinunter, begleitet von einer
 
 Einen Moment lang stand Svenja reglos im dämmrigen Flur. Dann schob sie langsam die Hand hinein.
 
-Ihre Finger stießen auf glattes, rundes Metall. Der Stein lag lautlos wieder in ihrer Tasche. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und tief hinter dem milchigen Grau leuchtete ein feines, bernsteinfarbenes Licht.
+Ihre Finger stießen auf glattes, rundes Metall. Der Stein war wieder da. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und tief hinter dem milchigen Grau leuchtete ein feines, bernsteinfarbenes Licht.
