@@ -76,12 +76,10 @@ Svenja lehnte die Stirn gegen seine Schulter und schloss die Augen. Seine Nähe 
 
 Spät in der Nacht atmete Patrick ruhig neben ihr, während May leise schnaufend zwischen seinen Beinen schlief. Svenja lag hellwach und starrte an die Decke. Sie hatte es nicht geträumt. Sie wusste genau, wie es gewesen war – und sie konnte es beweisen.
 
-Vorsichtig drehte sie sich zur Seite, griff nach ihrem Handy auf dem Nachttisch und öffnete die Fotogalerie. Normalerweise machten Patrick und sie im Urlaub kaum Bilder. Doch in Südafrika hatten sie hunderte Fotos geschossen – wie sie zusammen auf den Tafelberg geklettert waren, die ganzen Elefantenherden im Addo Elephant Park, ihre Wanderung neben den riesigen Tieren, sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
+Vorsichtig drehte sie sich zur Seite, griff nach ihrem Handy auf dem Nachttisch und öffnete die Fotogalerie. Normalerweise machten Patrick und sie kaum Bilder. Doch in Südafrika hatten sie hunderte Fotos geschossen – wie sie zusammen auf den Tafelberg geklettert waren, die ganzen Elefantenherden im Addo Elephant Park, ihre Wanderung neben den riesigen Tieren, sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
 
 Sie wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
 
 Mit rasendem Herzen öffnete sie ihren Chat mit Patrick und suchte nach dem Google-Drive-Link, den er damals für alle Südafrika-Fotos erstellt hatte. Nichts. Sie öffnete Google Drive direkt und durchsuchte jeden einzelnen Ordner.
 
 Er war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.
-
-Im kalten Licht des Handybildschirms starrte Svenja auf die leere Seite, während neben ihr im Dunkeln Patricks ruhiger Atem ging. Jedes einzelne Foto war fort.
