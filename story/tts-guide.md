@@ -7,30 +7,30 @@ Verbindlicher Leitfaden für den Agenten als **Hörbuch-Regisseur**, um Kapitel 
 ## 1. Grundprinzip: Regisseur (Agent) vs. Tontechniker (Skript)
 
 - **Original-Manuskript bleibt unberührt:** `story/kapitel/XX-*.md` bleibt sauberer, vorlesefertiger Fließtext ohne technische Tags oder Regie-Klammern.
-- **Der Agent macht die Regie:** Du liest das Kapitel im Kontext von `story/style-guide.md`, zerlegst es dramaturgisch in Szenen, schreibst maßgeschneiderte Regieanweisungen für jede Szene und pflegst Aussprache-Anpassungen im Manifest `story/tts/XX-*.json`.
-- **Das Render-Skript macht die Technik:** `scripts/render-tts.ts` rendert jede Szene deterministisch über die Gemini-TTS-API (`Algieba`), cached fertige Chunks lokal in `.tts-cache/`, normalisiert die Lautstärke, setzt exakte Szenenpausen und exportiert `content/audio/XX.mp3`.
+- **Der Agent macht die Regie:** Du liest das Kapitel im Kontext von `story/style-guide.md`, zerlegst es dramaturgisch in Szenen, formulierst kurze englische `style`-Angaben (passend zu `gemini-3.8-flash-tts`) und pflegst Aussprache-Anpassungen im Manifest `story/tts/XX-*.json`.
+- **Das Render-Skript macht die Technik:** `scripts/render-tts.ts` sendet das reine deutsche Transkript (`part.text`) sauber getrennt von der Regie (`part.speechMetadata.style`) an Gemini TTS (`Algieba`), cached Chunks in `.tts-cache/`, normalisiert die Lautstärke, setzt exakte Szenenpausen und exportiert `content/audio/XX.mp3`.
 
 ---
 
-## 2. Feste Basis-Persona (über alle 24 Türchen konstant)
+## 2. Fester Basis-Stil (`baseStyle`, auf Englisch)
 
-Damit die Stimme über alle 24 Tage wie **ein einziger, vertrauter Hörbuchsprecher** klingt, verwendet jedes Manifest dieselbe Basis-Persona im Feld `basePersona`:
+Laut Google-TTS-Doku für `gemini-3.8-flash-tts` gehören Stil-Anweisungen **nicht** als langer Regie-Aufsatz ins Textfeld, sondern kurz und prägnant in `speechMetadata.style` – **auf Englisch**, während das Transkript in `text` 100 % Deutsch bleibt.
 
-> `Du bist ein ruhiger, warmherziger deutscher Hörbuchsprecher. Du liest eine atmosphärische, märchenhaft-geheimnisvolle Weihnachtsgeschichte in natürlichem, entspanntem Tempo. Deine Stimme klingt nahbar, menschlich und unaufgeregt – nie reißerisch, nie übertrieben theatralisch, nie nach Werbesprecher. Dialoge spielst du subtil über Rhythmus, Wärme und Stimmfarbe an, ohne Stimmen zu karikieren.`
+Damit *Algieba* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprecher klingt, nutzt jedes Manifest denselben `baseStyle`:
 
-**Regel:** Ändere `basePersona` nicht willkürlich pro Kapitel. Stimmung und Dramatik entstehen über die **Szenen-Regie (`direction`)**, nicht durch eine neue Grundstimme.
+> `warm, calm German audiobook narrator, natural unhurried pace, intimate and understated, subtle character nuance in dialogue without caricature`
+
+**Regel:** `baseStyle` nicht willkürlich pro Kapitel umbauen. Szenenstimmung entsteht gezielt über das kurze Feld `style` pro Szene.
 
 ---
 
 ## 3. Szenen-Splitting (Dramaturgie & Chunk-Größe)
 
-Teile jedes Kapitel wie folgt in `scenes` auf:
-
-1. **Szene 0 (`ansage`):** Immer separat nur die erste Zeile (`Türchen eins. Bernsteinlicht.`) mit `pauseAfterMs: 1600`.
+1. **Szene 0 (`00-ansage`):** Immer separat nur die erste Zeile (`Türchen eins. Bernsteinlicht.`) mit `pauseAfterMs: 1600`.
 2. **Inhaltsszenen (`150–350 Wörter` pro Chunk):**
-   - Trenne an **echten Stimmungs-, Orts- oder Zeitwechseln** – nicht blind nach Wortzahl mitten im Dialog.
-   - Wenn eine ruhige Szene länger als ~380 Wörter ist, teile sie an einem natürlichen Absatzwechsel mit kurzem `pauseAfterMs` (z. B. `600–800`), damit die TTS-Stimme nicht abdriftet.
-   - **Cliffhanger-Regel:** Die letzten 1–3 Absätze vor dem Kapitelende dürfen (und sollen) ein eigener kurzer Chunk sein, damit Tempo und Spannung für den Schluss sauber heruntergefahren werden können (`pauseAfterMs: 0` am Kapitelende).
+   - Trenne an **echten Stimmungs-, Orts- oder Zeitwechseln** – nie mitten im Dialog.
+   - Ruhige Szenen über ~380 Wörter an einem natürlichen Absatzwechsel splitten (`pauseAfterMs: 600–800`), um Stimm-Drift am Ende langer Passagen zu vermeiden.
+   - **Cliffhanger-Regel:** Die letzten 1–3 Absätze als eigener kurzer Chunk, damit Tempo und Spannung gezielt gedrosselt werden können (`pauseAfterMs: 0` am Kapitelende).
 
 ### Pausen-Richtwerte (`pauseAfterMs`)
 
@@ -40,33 +40,32 @@ Teile jedes Kapitel wie folgt in `scenes` auf:
 | Weiterführung innerhalb derselben Szene (Split wegen Länge) | `500–800` ms |
 | Leichter Zeitsprung am selben Ort | `1100–1400` ms |
 | Harter Szenen-, Orts- oder Stimmungswechsel | `1600–2000` ms |
-| Letzte Szene (Kapitelende) | `0` ms (Skript ergänzt automatisch sanftes Ausklingen) |
+| Letzte Szene (Kapitelende) | `0` ms (Skript hängt automatisch 500 ms Ausklang an) |
 
 ---
 
-## 4. Szenen-Regie (`direction`) schreiben – Qualität statt Overacting
+## 4. Szenen-Stil (`style`) & Inline-Tags (doc-konform für `gemini-3.8-flash-tts`)
 
-Jede Szene bekommt eine kurze, präzise `direction` (2–4 Sätze, auf Deutsch oder Englisch konsistent gehalten – für deutsche Texte ist Deutsch ideal, da Aussprache und Melodie natürlich bleiben).
-
-**Was eine gute `direction` enthält:**
-1. **Grundstimmung & Atmosphäre** (z. B. *herbstlich-ruhig*, *warm und vertraut*, *schleichendes Unbehagen*, *gedämpft und angespannt*).
-2. **Tempo & Dynamik** (z. B. *gemächlich*, *leicht beschwingt im Dialog*, *spürbar langsamer werdend, mit bewussten Pausen vor dem letzten Satz*).
-3. **Hinweise zu den Figuren in dieser Szene** (z. B. *Patrick liebevoll und leicht neckend, Svenja schlagfertig und warm*; *Brenner ruhig, kultiviert, höflich-distanziert*).
-
-**Was du vermeiden solltest:**
-- Keine überladenen 10-Punkte-Regieanweisungen pro Szene (führt zu Stimm-Drift).
-- Keine harten Sprünge in der Grundstimme (z. B. nicht *„flüstere extrem gruselig wie im Horrorfilm“* – lieber *„leise, nah am Mikrofon, verhalten und spannungsvoll“*).
-- **Inline-Regie im Text extrem sparsam:** Der geschriebene Text (Redebegleitsätze wie *flüsterte*, *murmelte*, Gedankenstriche ` – `, `...`) erledigt 80 % der Betonung automatisch. Nur wenn eine konkrete Stelle nach dem Probehören nicht trägt, gezielt mit Pausen oder feiner Umformulierung im Manifest nachsteuern.
+- **`style` pro Szene (kurz, 1 Zeile auf Englisch, ca. 6–18 Wörter):**
+  - Beschreibt Stimmung, Tempo und emotionale Kurve dieser Szene – ohne lange Bullet-Listen (die laut Doku zu Voice-Drift führen).
+  - Gute Beispiele:
+    - `warm, inviting chapter opening, gentle pause after the first sentence`
+    - `cozy, affectionate warmth, playful banter, brief quiet wonder`
+    - `quiet, close, slower pace, hushed suspense building to awe`
+- **Inline-Tags im Transkript (`text`) – nur sehr sparsam und zwingend auf Englisch:**
+  - `gemini-3.8-flash-tts` unterstützt punktuelle Vocal-/Pausen-Tags in spitzen Klammern direkt im Text: `<short pause>`, `<long pause>`, `<sigh>`, `<whisper>`, `<laugh>`.
+  - **Faustregel:** Erst ohne Inline-Tags rendern – dein geschriebener Text (*flüsterte*, *murmelte*, Gedankenstriche ` – `, `...`) leistet bereits den Großteil. Inline-Tags nur gezielt nach dem Probehören setzen, wenn eine konkrete Stelle einen extra Akzent braucht.
+  - **Achtung Modell-Unterschied:** Falls testweise ein Legacy-Modell (`gemini-2.5-*` oder `gemini-3.1-*`) gewählt wird, formatiert `scripts/render-tts.ts` automatisch auf das klassische `DIRECTOR'S NOTES / TRANSCRIPT`-Schema um. Standard bleibt `gemini-3.8-flash-tts` mit `speechMetadata.style`.
 
 ---
 
 ## 5. Aussprache-Wörterbuch (`pronunciations`)
 
-Kritische Namen oder Begriffe werden **nicht** im Original-Manuskript verfremdet, sondern im Manifest (oder global im Skript) über `pronunciations` ersetzt, bevor der Text an Gemini TTS geht.
+Kritische Namen oder Begriffe werden **nicht** im Original-Manuskript verändert, sondern im Manifest über `pronunciations` ersetzt, bevor der Text an Gemini TTS geht (Wortgrenzen-sicher).
 
-Standard-Prüfkandidaten:
-- `May` → zunächst im Original testen; falls *Algieba* ins Englische kippt oder komisch betont, per Mapping (z. B. `"May": "Mäi"` oder `"Mei"`) feinjustieren.
-- `Paddypups`, `Gender-Pay-Gap`, englische Lehnwörter → beim ersten Hörtest prüfen und bei Bedarf ins Mapping aufnehmen.
+Prüfkandidaten beim ersten Hörtest:
+- `May` / `Mays` (falls *Algieba* englisch kippt → gezielt mappen)
+- `Paddypups`, `Gender-Pay-Gap`
 
 ---
 
@@ -80,13 +79,13 @@ Standard-Prüfkandidaten:
   "outputFile": "content/audio/01.mp3",
   "model": "gemini-3.8-flash-tts",
   "voice": "Algieba",
-  "basePersona": "Du bist ein ruhiger, warmherziger deutscher Hörbuchsprecher...",
+  "baseStyle": "warm, calm German audiobook narrator, natural unhurried pace, intimate and understated, subtle character nuance in dialogue without caricature",
   "pronunciations": {},
   "scenes": [
     {
       "id": "00-ansage",
       "label": "Kapitel-Ansage",
-      "direction": "Ruhig, warm, einladend mit kleiner Pause nach dem Punkt.",
+      "style": "warm, inviting chapter opening, gentle pause after the first sentence",
       "pauseAfterMs": 1600,
       "text": "Türchen eins. Bernsteinlicht."
     }
@@ -99,7 +98,6 @@ Standard-Prüfkandidaten:
 ## 7. Workflow & Feedback-Loop
 
 1. **Manifest erstellen:** Agent liest `story/kapitel/XX-*.md` und schreibt `story/tts/XX-*.json`.
-2. **Dry-Run prüfen:** `npm run tts:render -- story/tts/XX-*.json --dry-run` prüft Schema, Wortzahlen, Aussprache-Ersetzungen und Cache-Status ohne API-Kosten.
+2. **Dry-Run prüfen:** `npm run tts:render -- story/tts/XX-*.json --dry-run` prüft Schema, Wortzahlen, Request-Payload-Modus und Cache-Status ohne API-Kosten.
 3. **Rendern:** `npm run tts:render -- story/tts/XX-*.json` generiert nur fehlende/geänderte Chunks und baut `content/audio/XX.mp3`.
-4. **Probehören & gezielt nachschärfen:** Bei Feedback wie *„Szene 3 wirkt gehetzt“* ändert der Agent nur `direction` (oder `pauseAfterMs`) von Szene 3 und führt `npm run tts:render` erneut aus – alle anderen Szenen kommen sofort aus dem Cache.
-5. **Türchen-Titel synchronisieren:** `content/calendar.config.json` mit dem finalen Kapiteltitel aktualisieren (optional) und alles sauber über Worktree committen & pushen.
+4. **Probehören & gezielt nachschärfen:** Bei Feedback (z. B. *„Szene 4 zu hastig“*) passt der Agent nur `style`, `pauseAfterMs` oder gezielte `<short pause>`-Tags dieser Szene an und rendert erneut – alle anderen Szenen kommen aus dem Cache.

@@ -3,7 +3,7 @@ import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   applyPronunciations,
-  buildScenePrompt,
+  buildGenerateContentBody,
   computeSceneHash,
   encodePcmToMp3,
   normalizePcm,
@@ -23,34 +23,67 @@ describe('render-tts', () => {
     expect(manifest.scenes.length).toBeGreaterThanOrEqual(4);
   });
 
+  it('uses speechMetadata.style with clean verbatim transcript for Gemini 3.8 TTS', () => {
+    const manifest = validateManifest({
+      day: 1,
+      slug: 'test',
+      outputFile: 'content/audio/01.mp3',
+      model: 'gemini-3.8-flash-tts',
+      voice: 'Algieba',
+      baseStyle: 'warm German audiobook narrator',
+      scenes: [{ id: 's1', style: 'quiet suspense', pauseAfterMs: 1000, text: 'Hallo Welt.' }],
+    });
+
+    const body = buildGenerateContentBody(manifest, manifest.scenes[0]);
+    const part = body.contents[0].parts[0] as { text: string; speechMetadata?: { style: string } };
+    expect(part.text).toBe('Hallo Welt.');
+    expect(part.speechMetadata?.style).toBe('warm German audiobook narrator; quiet suspense');
+  });
+
+  it('falls back to legacy director notes block for Gemini 2.5 TTS', () => {
+    const manifest = validateManifest({
+      day: 1,
+      slug: 'test',
+      outputFile: 'content/audio/01.mp3',
+      model: 'gemini-2.5-flash-preview-tts',
+      voice: 'Algieba',
+      baseStyle: 'warm German audiobook narrator',
+      scenes: [{ id: 's1', style: 'quiet suspense', pauseAfterMs: 1000, text: 'Hallo Welt.' }],
+    });
+
+    const body = buildGenerateContentBody(manifest, manifest.scenes[0]);
+    const part = body.contents[0].parts[0] as { text: string; speechMetadata?: { style: string } };
+    expect(part.speechMetadata).toBeUndefined();
+    expect(part.text).toContain("[DIRECTOR'S NOTES]");
+    expect(part.text).toContain('Hallo Welt.');
+  });
+
   it('applies pronunciation replacements only on whole words', () => {
     const text = 'May lief über den Weg. Im Mai schien die Sonne, und Mays Ohr stand hoch.';
     const replaced = applyPronunciations(text, { May: 'Mäi', Mays: 'Mäis' });
     expect(replaced).toBe('Mäi lief über den Weg. Im Mai schien die Sonne, und Mäis Ohr stand hoch.');
   });
 
-  it('changes scene hash when direction, text, or voice changes', () => {
+  it('changes scene hash when style, text, or voice changes', () => {
     const base = validateManifest({
       day: 1,
       slug: 'test',
       outputFile: 'content/audio/01.mp3',
       model: 'gemini-3.8-flash-tts',
       voice: 'Algieba',
-      basePersona: 'Ruhig.',
-      scenes: [{ id: 's1', direction: 'Warm.', pauseAfterMs: 1000, text: 'Hallo Welt.' }],
+      baseStyle: 'warm German audiobook narrator',
+      scenes: [{ id: 's1', style: 'warm', pauseAfterMs: 1000, text: 'Hallo Welt.' }],
     });
 
     const h1 = computeSceneHash(base, base.scenes[0]);
-    const h2 = computeSceneHash(base, { ...base.scenes[0], direction: 'Leise und gespannt.' });
+    const h2 = computeSceneHash(base, { ...base.scenes[0], style: 'hushed suspense' });
     const h3 = computeSceneHash({ ...base, voice: 'Puck' }, base.scenes[0]);
 
     expect(h1).not.toBe(h2);
     expect(h1).not.toBe(h3);
-    expect(buildScenePrompt(base, base.scenes[0])).toContain('Hallo Welt.');
   });
 
   it('normalizes PCM, inserts exact silence between chunks, and encodes valid MP3 bytes', () => {
-    // Generate 0.2s sine wave at low volume
     const len = Math.round(PCM_SAMPLE_RATE * 0.2);
     const tone = new Int16Array(len);
     for (let i = 0; i < len; i++) {
@@ -76,7 +109,6 @@ describe('render-tts', () => {
 
     const mp3 = encodePcmToMp3(stitched, PCM_SAMPLE_RATE, 128);
     expect(mp3.byteLength).toBeGreaterThan(1000);
-    // Valid MP3 frame sync starts with 0xFF 0xE0..0xFF
     expect(mp3[0]).toBe(0xff);
     expect((mp3[1] & 0xe0) === 0xe0).toBe(true);
   });

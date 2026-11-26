@@ -7,7 +7,7 @@ import lamejs from '@breezystack/lamejs';
 export interface TtsScene {
   id: string;
   label?: string;
-  direction: string;
+  style: string;
   pauseAfterMs: number;
   text: string;
 }
@@ -19,7 +19,7 @@ export interface TtsManifest {
   outputFile: string;
   model: string;
   voice: string;
-  basePersona: string;
+  baseStyle: string;
   pronunciations?: Record<string, string>;
   scenes: TtsScene[];
 }
@@ -48,8 +48,8 @@ export function validateManifest(raw: unknown): TtsManifest {
   if (!m.voice || typeof m.voice !== 'string') {
     throw new Error('Manifest "voice" is required.');
   }
-  if (!m.basePersona || typeof m.basePersona !== 'string') {
-    throw new Error('Manifest "basePersona" is required.');
+  if (!m.baseStyle || typeof m.baseStyle !== 'string') {
+    throw new Error('Manifest "baseStyle" is required.');
   }
   if (!Array.isArray(m.scenes) || m.scenes.length === 0) {
     throw new Error('Manifest "scenes" must be a non-empty array.');
@@ -64,8 +64,8 @@ export function validateManifest(raw: unknown): TtsManifest {
       throw new Error(`Duplicate scene id: "${scene.id}".`);
     }
     seenIds.add(scene.id);
-    if (typeof scene.direction !== 'string' || !scene.direction.trim()) {
-      throw new Error(`Scene "${scene.id}" is missing a non-empty "direction".`);
+    if (typeof scene.style !== 'string' || !scene.style.trim()) {
+      throw new Error(`Scene "${scene.id}" is missing a non-empty "style".`);
     }
     if (typeof scene.text !== 'string' || !scene.text.trim()) {
       throw new Error(`Scene "${scene.id}" is missing non-empty "text".`);
@@ -93,23 +93,75 @@ export function applyPronunciations(
   return result;
 }
 
-export function buildScenePrompt(manifest: TtsManifest, scene: TtsScene): string {
+export function usesSpeechMetadata(model: string): boolean {
+  return /gemini-3\.8-/i.test(model);
+}
+
+export function buildSceneStyle(manifest: TtsManifest, scene: TtsScene): string {
+  return `${manifest.baseStyle.trim()}; ${scene.style.trim()}`;
+}
+
+export function buildGenerateContentBody(manifest: TtsManifest, scene: TtsScene) {
   const spokenText = applyPronunciations(scene.text.trim(), manifest.pronunciations);
-  return [
-    `[REGIE-ANWEISUNG – NICHT VORLESEN]`,
-    `Basis-Stimme: ${manifest.basePersona.trim()}`,
-    `Szenen-Regie: ${scene.direction.trim()}`,
-    `Lies ausschließlich den folgenden Text wortgetreu auf Deutsch vor:`,
+  const combinedStyle = buildSceneStyle(manifest, scene);
+
+  if (usesSpeechMetadata(manifest.model)) {
+    // Gemini 3.8 TTS schema: verbatim transcript in `text`, delivery style in `speechMetadata.style`
+    return {
+      contents: [
+        {
+          role: 'user',
+          parts: [
+            {
+              text: spokenText,
+              speechMetadata: {
+                style: combinedStyle,
+              },
+            },
+          ],
+        },
+      ],
+      generationConfig: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          voiceConfig: {
+            prebuiltVoiceConfig: {
+              voiceName: manifest.voice,
+            },
+          },
+        },
+      },
+    };
+  }
+
+  // Legacy Gemini 2.5 / 3.1 TTS schema: structured director's notes + transcript block
+  const legacyPrompt = [
+    `[DIRECTOR'S NOTES]`,
+    combinedStyle,
     ``,
+    `[TRANSCRIPT]`,
     spokenText,
   ].join('\n');
+
+  return {
+    contents: [{ role: 'user', parts: [{ text: legacyPrompt }] }],
+    generationConfig: {
+      responseModalities: ['AUDIO'],
+      speechConfig: {
+        voiceConfig: {
+          prebuiltVoiceConfig: {
+            voiceName: manifest.voice,
+          },
+        },
+      },
+    },
+  };
 }
 
 export function computeSceneHash(manifest: TtsManifest, scene: TtsScene): string {
   const payload = JSON.stringify({
     model: manifest.model,
-    voice: manifest.voice,
-    prompt: buildScenePrompt(manifest, scene),
+    body: buildGenerateContentBody(manifest, scene),
   });
   return crypto.createHash('sha256').update(payload).digest('hex').slice(0, 16);
 }
@@ -230,21 +282,7 @@ function int16ArrayToBuffer(samples: Int16Array): Buffer {
 
 async function synthesizeScene(manifest: TtsManifest, scene: TtsScene, apiKey: string): Promise<Int16Array> {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(manifest.model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const prompt = buildScenePrompt(manifest, scene);
-
-  const body = {
-    contents: [{ parts: [{ text: prompt }] }],
-    generationConfig: {
-      responseModalities: ['AUDIO'],
-      speechConfig: {
-        voiceConfig: {
-          prebuiltVoiceConfig: {
-            voiceName: manifest.voice,
-          },
-        },
-      },
-    },
-  };
+  const body = buildGenerateContentBody(manifest, scene);
 
   const maxAttempts = 3;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
@@ -301,10 +339,13 @@ async function main() {
   const manifestPath = path.resolve(process.cwd(), manifestArg);
   const manifest = validateManifest(JSON.parse(fs.readFileSync(manifestPath, 'utf8')));
   const cacheDir = path.join(CACHE_DIR, manifest.slug);
+  const modeLabel = usesSpeechMetadata(manifest.model)
+    ? 'speechMetadata.style (Gemini 3.8)'
+    : 'legacy prompt block (Gemini 2.5/3.1)';
 
   let totalWords = 0;
   console.log(`\n📖 Manifest: ${manifest.slug} (Tag ${manifest.day})`);
-  console.log(`🎙️  Model: ${manifest.model} | Voice: ${manifest.voice}`);
+  console.log(`🎙️  Model: ${manifest.model} | Voice: ${manifest.voice} | Schema: ${modeLabel}`);
   console.log(`📁 Output: ${manifest.outputFile}\n`);
 
   const plan = manifest.scenes.map((scene) => {
@@ -320,7 +361,7 @@ async function main() {
   for (const item of plan) {
     const status = item.willRender ? (item.cached ? 'RE-RENDER' : 'RENDER   ') : 'CACHED   ';
     console.log(
-      `  [${status}] ${item.scene.id.padEnd(28)} | ${String(item.words).padStart(4)} Wörter | Pause: ${String(item.scene.pauseAfterMs).padStart(4)}ms`,
+      `  [${status}] ${item.scene.id.padEnd(29)} | ${String(item.words).padStart(4)} Wörter | Pause: ${String(item.scene.pauseAfterMs).padStart(4)}ms`,
     );
   }
 
