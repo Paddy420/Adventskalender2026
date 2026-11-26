@@ -4,43 +4,41 @@ Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kr�
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 
-Svenja legte beide Hände um die warme Kaffeetasse. Gestern Nacht hatte sie den Stein vor Schreck einfach wieder in die Manteltasche fallen lassen, war hastig nach oben geschlichen und hatte sich die Decke über den Kopf gezogen. Im nüchternen Tageslicht wirkte das fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
+Svenja legte beide Hände um die warme Kaffeetasse. Gestern Nacht hatte sie den Stein vor Schreck einfach wieder in die Manteltasche fallen lassen, war hastig nach oben geschlichen und hatte sich die Decke über den Kopf gezogen. Merkwürdigerweise war sie trotzdem ziemlich schnell eingeschlafen, als May sich warm an sie gekuschelt hatte – doch ihr Schlaf war sehr unruhig gewesen. Im nüchternen Tageslicht wirkte der ganze Schreck fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
 
 Einen winzigen Augenblick lang stutzte sie. Die Laterne vor der Tür leuchtete doch eigentlich kalt und weiß, gar nicht warm.
 
-„Alles okay, Schatz?“, fragte Patrick und zog amüsiert eine Augenbraue hoch. „Du siehst aus, als wärst du noch halb im Traum.“
+„Alles okay, Schatz?“, fragte Patrick und zog amüsiert eine Augenbraue hoch. „Du siehst aus, als wärst du noch nicht ganz wach.“
 
-Sie blinzelte und schob den Gedanken hastig beiseite. „Alles gut“, sagte sie und nippte am Kaffee. „Bin nur noch nicht ganz wach.“
+Sie blinzelte und schob den Gedanken hastig beiseite. „Alles gut“, sagte sie und nippte am Kaffee. „Ich hab nur sehr wild geträumt heute Nacht.“
 
-Patrick schnappte sich seine Tasse für oben und beugte sich für einen schnellen Kuss zu ihr hinunter. „Ich hab gleich meinen ersten Termin. Bis später, mein Schatz.“ Kaum machte er einen Schritt Richtung Treppe, schob sich May mit wedelnder Rute zwischen seine Knie und drückte ihm die feuchte Nase gegen die Hand. „Ja, ja, meine Prinzessin“, lachte er und kraulte sie kurz. „Dich vergess ich doch nicht.“
+Patrick schnappte sich seine Tasse für oben und beugte sich für einen schnellen Kuss zu ihr hinunter. „Ich hab gleich meinen ersten Termin. Bis später, mein Schatz.“ Kaum machte er einen Schritt Richtung Treppe, schob sich May mit wedelnder Rute zwischen seine Knie und drückte ihm die feuchte Nase gegen die Hand. „Der Papa muss arbeiten, meine Schatzemaus“, lachte er und kraulte sie kurz. „Wir haben heute Morgen schon genug gekuschelt. Die Mama geht bestimmt gleich mit dir Gassi.“
 
-Als oben die Tür zum Arbeitszimmer ins Schloss fiel, wurde es still. Svenja stellte ihre Tasse ab und blickte hinüber zu ihrem Mantel am Haken. Einmal noch wollte sie dieses unbehagliche Gefühl im Bauch loswerden. Endgültig.
+Als Patricks Schritte oben verklangen und nur noch das leise Murmeln seines Termins durch die offene Tür des Arbeitszimmers drang, stellte Svenja ihre Tasse ab und blickte hinüber zu ihrem Mantel am Haken. Wenn sie den Stein jetzt einfach wegwarf – ganz bewusst, bei vollem Tageslicht –, dann hätte sie endlich Gewissheit. Und diese kleine, lästige Stimme in ihrem Kopf würde Ruhe geben.
 
-Draußen auf der ruhigen Dorfstraße war die Luft klar und beißend kühl. May trabte munter voraus, die Nase dicht am Gehweg, und blieb neugierig an jedem zweiten Gartenzaun stehen.
+Statt wie sonst hinaus in die Felder zu laufen, bog Svenja heute bewusst in Richtung Dorfmitte ab. Sie wollte an dem großen, grünen Straßenmülleimer neben der Bushaltestelle vorbeikommen.
 
-An der Ecke neben der Bushaltestelle stand ein großer, grüner Straßenmülleimer aus Metall. Svenja blieb davor stehen und zog den Stein aus der Manteltasche. Jetzt sah er völlig gewöhnlich aus – stumpf, milchig und eiskalt. Kein Schimmern, kein Pochen, nur ein Stück dreckiges Glas in angelaufenem Metall.
+Dort blieb sie stehen und zog den Stein aus der Manteltasche. Jetzt sah er völlig gewöhnlich aus – stumpf, milchig und eiskalt. Kein Schimmern, kein Pochen, nur ein Stück dreckiges Glas in angelaufenem Metall.
 
 Ohne zu zögern warf Svenja ihn tief durch den Einwurf.
 
 Ein hohles, klares Klonk hallte aus dem Inneren herauf, als der Stein zwischen zerknüllten Pappbechern auf dem Boden aufschlug.
 
-Svenja atmete auf. Zur Sicherheit drehte sie beide Manteltaschen komplett nach außen, schüttelte den Stoff aus und fuhr jede Naht entlang. Nichts.
+Svenja atmete auf. Zur Sicherheit drehte sie beide Manteltaschen komplett nach außen, schüttelte den Stoff aus und fuhr jede Naht entlang. Neben ihr saß May und musterte ihr Tun sehr interessiert und leicht angespannt. Doch da war nichts.
 
 „Erledigt“, murmelte sie. „Komm, May.“
 
-Wieder zu Hause schlüpfte Svenja aus ihren feuchten Stiefeln und ging in die Küche, um sich den letzten warmen Schluck aus der French Press einzugießen. Von oben drang das gedämpfte, beruhigende Murmeln von Patricks Stimme aus seinem Termin.
+Wieder zu Hause schlüpfte Svenja aus ihren feuchten Stiefeln und wartete auf das vertraute Getrappel, mit dem May sonst sofort die Treppe hinaufstürmte, um Patrick im Arbeitszimmer zu begrüßen. Doch es blieb still. May stand neben ihr im Flur, starrte angespannt in Richtung Küche und kratzte sich unruhig hinter dem Ohr.
 
-Erst als sie sich mit der Tasse umdrehte, fiel ihr auf, wie still es hinter ihr war. Normalerweise klebte May nach jedem Spaziergang an ihren Fersen und hoffte auf ein Leckerli. Doch heute saß die Hündin weit zurück an der Treppe, den Blick starr in die Küche gerichtet, und kratzte sich unruhig hinter dem Ohr.
+Svenja ahnte nichts Gutes.
 
-Svenja folgte ihrem Blick – und erstarrte.
-
-Direkt neben der French Press auf dem Küchentresen lag der Stein.
+Langsam trat sie in die Küche. Direkt neben der French Press auf dem Küchentresen lag der Stein.
 
 Sie schluckte schwer. Das war unmöglich. Sie hatte gehört, wie er in den Mülleimer gefallen war. Mit zitternden Fingern berührte sie den dunklen Rand – und zuckte zusammen. Der Stein war warm.
 
 Ohne ihn länger anzusehen, riss Svenja eine Küchenschublade auf, kramte eine leere Teedose aus Metall hervor und ließ den Stein hineinfallen. Dumpf klapperte er gegen den Boden. Sie drückte den Deckel fest darauf, schob die Dose ganz nach hinten und schloss das Fach wieder.
 
-Im selben Augenblick schnaubte May leise, stand auf und trottete entspannt ins Wohnzimmer.
+Im selben Augenblick schnaubte May leise, schüttelte sich und tappte nun endlich fröhlich die Treppe hinauf zu Patrick.
 
 Svenja stützte beide Hände auf den Tresen und starrte auf die geschlossene Schublade. Ihr Puls hämmerte noch immer.
 
