@@ -27,8 +27,8 @@ Verbindlicher Leitfaden für Ton, Sprache, Dramaturgie und Gemini-TTS-Optimierun
 
 Da eine einzige TTS-Stimme liest, müssen die Figuren über **Wortwahl, Satzbau und Rhythmus** sofort erkennbar sein:
 
-- **Svenja:** Lebendig, warm, herzlich, pragmatisch, manchmal leicht sprunghaft-alltagsnah.
-- **Patrick:** Ruhig, liebevoll, unaufgeregt, gern mal leicht neckend.
+- **Svenja:** Lebendig, warm, herzlich, pragmatisch, manchmal leicht sprunghaft-alltagsnah. Spricht echtes, ungeschminktes Alltagsdeutsch (*„verarschen“* statt braves *„veräppeln“*).
+- **Patrick:** Ruhig, liebevoll, unaufgeregt, gern mal leicht neckend. Solange ihre Beziehung noch intakt ist, nennen sich beide konsequent **„Schatz“ / „mein Engel“** statt beim Vornamen – damit der spätere Wechsel zum höflichen *„Svenja“* wirklich wehtut.
   - *Veränderung über die Story:* Je mehr er vergisst, desto kürzer, höflicher und vorsichtiger werden seine Sätze – bis hin zur fremden, aber dennoch sanften Höflichkeit am Nullpunkt.
 - **Doktor Arthur Brenner:** Kultiviert, bedacht, leicht altmodisch-gewählt, präzise und ruhige Sätze. **Strikt per „Sie“** (*„Frau Noll“*) – das schafft seriöse Distanz und verstärkt den Kontrast zu Vera.
 - **Vera Lindner:** Warmherzig, bodenständig, direkt, leicht schrullig, redet oft nebenbei beim Werkeln. **Schnelles, herzliches „Du“** mit Svenja.
@@ -92,12 +92,14 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
   - **Türchen 22–24:** ca. **1.200–1.500 Wörter** (~8–10 Min. Audio)
   - **Schutzregel gegen gehetzte Enden:** Die Wortzahlen sind Richtwerte, keine harte Obergrenze. **Lieber fünfzig bis hundert Wörter länger** schreiben, als ein Kapitelende oder den Cliffhanger zu raffen.
   - **Szenen-Limit:** Maximal **2–3 ausgespielte Szenen** pro Kapitel. Keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„zehn Minuten später“*, *„wenig später“*) – lieber kurze echte Dialoge oder die Zwischenszene streichen.
-  - **Alltags-Atmung (gegen Berechenbarkeit):** Pro Kapitel **1–2 zweckfreie Alltagsdetails** einbauen (kleine Neckerei, skurriler Gedanke, witziger Moment mit May), die nichts mit dem Plot zu tun haben. Echte Haus- und Alltagsdetails (z. B. Fliesen, Laminat, ADHS-Momente) dabei **beiläufig und sparsam** einsetzen – kein „Checklisten-Gefühl“.
+  - **Szenen-Abwechslung (keine Kapitel-Aufgüsse):** Aufeinanderfolgende Kapitel dürfen nicht dieselben Bilder, Settings oder Abläufe wiederholen (z. B. nicht zweimal in Folge *Regen ans Fenster + Spülmaschine + Couch/Boden* oder *Fingersensor + Fliesen + Küchenschwelle*). Jeder Tag braucht eine eigene, frische Szenen-Choreografie.
+  - **Alltags-Atmung (gegen Berechenbarkeit):** Pro Kapitel **1–2 zweckfreie Alltagsdetails** einbauen (kleine Neckerei, skurriler Gedanke, witziger Moment mit May), die nichts mit dem Plot zu tun haben. Echte Haus- und Alltagsdetails (z. B. Fliesen, Laminat, ADHS-Momente) dabei **beiläufig, sparsam und nur mit echter Funktion** einsetzen – kein „Checklisten-Gefühl“ und keine zufälligen Bodenbelag-Erwähnungen.
   - **Szenenwechsel fürs Ohr:**
     - **Harter Schnitt** (Leerzeile / 1,5–2 Sekunden Audio-Pause) bei klarem Kontrast (kalt → warm, laut → still, Tag → Nacht). Der erste Satz der neuen Szene setzt sofort ein klares akustisches, örtliches oder sinnliches Signal.
     - **Kurzer Zeitanker** (*„Als die Teller längst in der Spülmaschine standen…“*) nur bei Zeitsprüngen am **selben Ort**, damit der Hörer die Orientierung behält.
 - **Qualitätscheck vor jedem neuen Türchen:**
-  - Schluss des vorherigen Kapitels gegenlesen (nahtloser Anschluss).
+  - Schluss des vorherigen Kapitels gegenlesen (nahtloser Anschluss, keine wiederholten Szenen-Muster).
+  - **Raum- & Gesten-Logik prüfen:** Braucht die Figur diesen Ortswechsel wirklich (z. B. nicht fürs Handy nach unten laufen, wenn es auf dem Nachttisch liegt)? Passen emotionale Gesten zur Intensität der Szene (die **Stirn-Nasenrücken-Geste** strikt für echten Kummer/Zusammenbruch aufsparen, nicht bei leichter Irritation)?
   - Einmal gedanklich laut vorlesen: Stolperstellen, Ziffern, Abkürzungen, Redezuordnung und natürliche Dialoge im Perfekt/Präsens prüfen – und konsequent auf **Wortdopplungen** (auch gleiche Wortstämme wie *Daumen/Daumennagel*), **sperrige/ungewöhnliche Verbformen** (*„glomm“*) sowie **schiefe Bilder** (*„lautlos liegen“*) achten.
 
 ---
