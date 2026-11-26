@@ -1,4 +1,4 @@
-# Beat Sheet: Svenja Noll und der Stein der Erinnerungen
+# Beat Sheet: Svenja Noll und die verlorenen Jahre
 
 ## 1. Rahmen & Eckdaten
 - **Format:** 24 Audio-Kapitel (je ~6–8 Min., ca. 850–1.150 Wörter/Kapitel; Finale ~8–10 Min., ca. 1.200–1.500 Wörter; 23 Cliffhanger) in selbst programmierter Adventskalender-Web-App mit dezentem Soundscape und Kapitelbildern (bewusst **ohne** interaktive Mini-Rätsel für einen ungestörten Hörbuch-Fluss).

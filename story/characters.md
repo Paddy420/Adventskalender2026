@@ -1,4 +1,4 @@
-# Charakter-Bibel: Svenja Noll und der Stein der Erinnerungen
+# Charakter-Bibel: Svenja Noll und die verlorenen Jahre
 
 Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und kleine Wiedererkennungs-Details aller fünf Hauptfiguren als Referenz für das Ausformulieren der 24 Audio-Kapitel.
 

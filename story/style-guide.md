@@ -1,4 +1,4 @@
-# Style-Guide: Svenja Noll und der Stein der Erinnerungen
+# Style-Guide: Svenja Noll und die verlorenen Jahre
 
 Verbindlicher Leitfaden für Ton, Sprache, Dramaturgie und Gemini-TTS-Optimierung aller 24 Audio-Kapitel.
 
