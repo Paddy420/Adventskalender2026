@@ -39,7 +39,7 @@
 - Svenja wird das Ding unangenehm; sie wirft den Stein pragmatisch in die private Mülltonne vor der Tür. May ist sofort wieder entspannt und schläft abends wie immer zwischen Patricks Beinen.
 - **Cliffhanger:** Später am Abend (beim Jacke-Aufhängen / Schlafengehen) greift Svenja in ihre Manteltasche – **der Stein liegt lautlos wieder darin**, plötzlich **körperwarm**, spürbar schwerer und tief im Inneren schwach bernsteinfarben glimmend.
 
-#### Türchen 2 – Der Test & das verschwundene Mitbringsel *(Am nächsten Tag – Rückkehr-Beweis & Patch 1)*
+#### Türchen 2 – Elefanten *(Am nächsten Tag – Rückkehr-Beweis & Patch 1)*
 *Patrick-Status: Ehemann (Südafrika weg, Hochzeit noch da)*
 - **Sofortige Reaktion & Eskalation:** Svenja vermutet erst ihre typische Schusseligkeit *(sie verlegt ständig ihre Sachen, z. B. Handy im Schuhregal)* und macht tagsüber (Patrick arbeitet im Home-Office – morgens macht er ihr noch ganz selbstverständlich French-Press-Kaffee) einen bewussten Kontroll-Test: Sie wirft den Stein im Dorf tief in einen öffentlichen Straßenmülleimer *(als Müll-Aufheberin niemals in die Natur/Bach!)* und prüft ihre Taschen. Zurück zu Hause liegt er wieder auf dem Küchentresen. Verstört sperrt sie ihn in eine kleine **Metalldose** weg – darin gedämpft hat May endlich Ruhe.
 - Um sich abzulenken, will sie das Südafrika-Mitbringsel für ihren Arbeitskollegen Jan (den sie nur unregelmäßig sieht) einpacken – den **kleinen Elefanten aus einer Blechdose** (stand im Wohnzimmer auf dem Regal). Spurlos weg. Auch der **große schwarze Holzelefant** neben dem TV-Lowboard fehlt.
