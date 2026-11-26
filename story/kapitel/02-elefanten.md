@@ -42,15 +42,15 @@ Im selben Augenblick schnaubte May leise, schüttelte sich und tappte nun endlic
 
 Svenja stützte beide Hände auf den Tresen und starrte auf die geschlossene Schublade. Ihr Puls hämmerte noch immer.
 
-Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie endlich das Mitbringsel für ihren Arbeitskollegen Jan einpacken, den sie nur selten sah. Es war ein winziger, handgefertigter Elefant aus einer alten Blechdose – ein Andenken aus Südafrika.
+Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie endlich das Mitbringsel für ihren Arbeitskollegen Jan einpacken, den sie nur unregelmäßig sah. Es war ein winziger, handgefertigter Elefant aus einer alten Blechdose – ein Andenken aus Südafrika.
 
 Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgestellt hatte. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur.
 
 Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant.
 
-Die Stelle war leer. Nicht einmal ein Umriss im Staub war zu sehen. Von oben hörte sie Patrick noch immer in einem Termin sprechen, also schluckte sie ihre Frage vorerst hinunter und wartete bis zum Feierabend.
+Die Stelle war leer, als hätte dort nie etwas gestanden. Von oben hörte sie Patrick noch immer in einem Termin sprechen, also schluckte sie ihre Frage vorerst hinunter und wartete bis zum Feierabend.
 
-Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja umklammerte ihre Kaffeetasse und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
+Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja umklammerte ihre Teetasse und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
 
 „Sag mal, Schatz“, begann sie und bemühte sich um einen lockeren Ton. „Hast du unseren großen schwarzen Holzelefanten irgendwo anders hingestellt? Ich find auch den kleinen aus Blech für Jan nicht mehr.“
 
@@ -62,7 +62,7 @@ Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seine
 
 Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu verarschen, Schatz. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
 
-Er schüttelte sanft den Kopf. „Unsere letzte große Reise nach der Hochzeit war doch Belgien. Erinnerst du dich nicht? Das Airbnb mit Sauna und Whirlpool?“
+Er schüttelte sanft den Kopf. „Unsere letzte Reise ins Ausland nach der Hochzeit war doch Belgien. Erinnerst du dich nicht? Das Airbnb mit Sauna und Whirlpool?“
 
 In seinen Augen lag kein Scherz. Kein Augenzwinkern, kein zurückgehaltenes Grinsen. Er meinte jedes einzelne Wort ernst.
 
