@@ -16,13 +16,13 @@ Mit klammen Fingern drückte sie den Deckel wieder fest auf die Dose und schob d
 
 Es war kein wilder Traum gewesen. Es war nicht ihr Kopf. Es war der Stein.
 
-Am nächsten Morgen hatte sie sich kaum getraut, die Schublade noch einmal zu öffnen – doch da lag der Stein wieder kalt, stumpf und unscheinbar in seiner Dose, als hätte er sich schlafen gelegt. Drei Tage lang blieb alles still. Keine verschwundenen Dinge, kein bernsteinfarbenes Licht, kein seltsamer Satz von Patrick. Ganz vorsichtig begann Svenja schon, sich an die irrwitzige Hoffnung zu klammern, der Spuk sei vorübergezogen.
+Am nächsten Morgen lag der Stein wieder kalt, stumpf und unscheinbar in seiner Dose, als hätte er sich schlafen gelegt. Doch die Elefanten blieben verschwunden, und der Südafrika-Ordner tauchte nicht wieder auf. Drei Tage lang geschah nichts Neues. Keine weiteren fehlenden Dinge, kein bernsteinfarbenes Licht, kein seltsamer Satz von Patrick.
 
-Erst am Samstagmorgen, als kalte Novembersonne durch das Badezimmerfenster fiel und Svenja sich nach dem Duschen die Hände eincremte, stockte ihr Daumen.
+Erst am Samstagmorgen, als flache Novembersonne durch das Badezimmerfenster fiel und Svenja sich nach dem Duschen die Hände eincremte, stockte sie.
 
-Wo sonst das glatte Gold ihres Eherings saß, spürte sie nur nackte Haut.
+Wo sonst ihr Ehering saß, spürte sie nur nackte Haut. Auch ihr Verlobungsring war fort.
 
-Einen Moment lang starrte sie ungläubig auf ihre rechte Hand. Reflexartig suchte sie die kleine Ablage am Spiegel ab, schaute neben dem Zahnputzbecher nach und lief hinüber ins Schlafzimmer zum Nachttisch. Nichts.
+Einen Moment lang starrte sie ungläubig auf ihre Hände. Reflexartig suchte sie die kleine Ablage am Spiegel ab, schaute neben dem Zahnputzbecher nach und lief hinüber ins Schlafzimmer zum Nachttisch. Nichts.
 
 Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy neben dem Bett, öffnete die Galerie und tippte „Hochzeit“ in die Suchleiste.
 
