@@ -84,7 +84,7 @@ Durch das Fenster fiel blasse Morgensonne, doch Svenja fröstelte bis in die Kno
 
 Aber irgendjemand musste sich erinnern.
 
-Mit zitternden Fingern tippte sie auf Janinas Namen – ihre beste Freundin, ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
+Mit zitternden Fingern rief sie Janina an – ihre beste Freundin, ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
 
 „Hey“, meldete sich Janinas vertraute Stimme gut gelaunt. „Schön, dass du anrufst. Alles klar bei dir?“
 
