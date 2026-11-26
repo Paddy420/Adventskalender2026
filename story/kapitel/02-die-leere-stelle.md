@@ -44,25 +44,19 @@ Svenja stützte beide Hände auf den Tresen und starrte auf die geschlossene Sch
 
 Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie das Mitbringsel für ihren Arbeitskollegen Jan einpacken, den sie nur unregelmäßig sah – einen winzigen, handgefertigten Elefanten aus einer alten Blechdose, den sie aus Südafrika mitgebracht hatten.
 
-Sie ging ins Wohnzimmer zum Regal, auf dem die kleine Figur sonst stand. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur von ihm.
+Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgestellt hatte. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur von ihm.
 
-Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort stand sonst immer der große Holzelefant aus Südafrika.
+Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant aus Südafrika.
 
 Die Stelle war leer. Nicht einmal ein Umriss im Staub war zu sehen.
 
-Ein kaltes Ziehen breitete sich in ihrem Magen aus. Sie griff nach ihrem Handy und öffnete die Fotogalerie. Normalerweise machten Patrick und sie im Urlaub kaum Bilder. Doch in Südafrika, im Addo Elephant Park, hatten sie hunderte Fotos geschossen – ganze Herden, ihre Wanderung neben den riesigen Tieren, sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
-
-Sie wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
-
-Mit rasendem Herzen klappte sie den Laptop am Wohnzimmertisch auf und suchte den Bilderordner. Er war weg. Nicht im Papierkorb, sondern einfach verschwunden – als hätte es diese Reise nie gegeben.
-
 Am Abend prasselte wieder feiner Regen gegen die Fensterscheiben. Die Teller standen längst in der Spülmaschine. Patrick saß entspannt auf der Couch, May zusammengerollt neben ihm, und Svenja hockte wie immer auf dem Boden am Wohnzimmertisch, die Hände um eine Teetasse gelegt.
 
-„Sag mal, Schatz“, begann sie und bemühte sich um einen lockeren Ton. „Hast du unseren großen Holzelefanten irgendwo anders hingestellt? Und weißt du, wo der Südafrika-Ordner auf dem Laptop hin ist?“
+„Sag mal, Schatz“, begann sie und bemühte sich um einen lockeren Ton. „Hast du unseren großen schwarzen Holzelefanten irgendwo anders hingestellt? Ich find auch den kleinen aus Blech für Jan nicht mehr.“
 
 Patrick blickte vom Handy auf und runzelte die Stirn. „Welcher Holzelefant?“
 
-„Na der aus dem Urlaub“, sagte Svenja und versuchte zu lächeln. „Aus dem Addo Elephant Park. Ich find auch den kleinen aus Blech für meinen Kollegen nicht mehr.“
+„Na der aus dem Urlaub“, sagte Svenja und versuchte zu lächeln. „Aus dem Addo Elephant Park.“
 
 Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seinem Gesicht aus. „Schatz, wovon redest du? Wir waren doch noch nie in Südafrika.“
 
@@ -80,22 +74,14 @@ Patricks Lächeln verschwand, als er ihr blasses Gesicht sah. Sofort rutschte er
 
 Svenja lehnte die Stirn gegen seine Schulter und schloss die Augen. Seine Nähe war so warm und vertraut wie immer – und doch lief ihr ein eisiger Schauer über den Rücken.
 
-Spät in der Nacht atmete Patrick ruhig neben ihr, während May leise schnaufend zwischen seinen Beinen schlief. Svenja lag hellwach und starrte an die Decke.
+Spät in der Nacht atmete Patrick ruhig neben ihr, während May leise schnaufend zwischen seinen Beinen schlief. Svenja lag hellwach und starrte an die Decke. Sie hatte es nicht geträumt. Sie wusste genau, wie es gewesen war – und sie konnte es beweisen.
 
-Schließlich schlich sie aus dem Schlafzimmer, holte aus dem Regal im oberen Flur ihr altes, in Leinen gebundenes Tagebuch und knipste eine schwache Lampe an. Mit zitternden Fingern blätterte sie nach hinten.
+Leise schlich sie die Treppe hinunter ins dunkle Wohnzimmer, griff nach ihrem Handy und öffnete die Fotogalerie. Normalerweise machten Patrick und sie im Urlaub kaum Bilder. Doch in Südafrika, im Addo Elephant Park, hatten sie hunderte Fotos geschossen – ganze Herden, ihre Wanderung neben den riesigen Tieren, sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
 
-Da stand es. Schwarz auf weiß, in ihrer eigenen Handschrift.
+Sie wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
 
-Addo Elephant Park. Der rote Staub auf ihren Schuhen. Die heiße Sonne im Nacken. Und das unglaubliche Gefühl der warmen, rauen Haut, als sie den Elefanten umarmt hatte.
+Mit rasendem Herzen klappte sie den Laptop am Wohnzimmertisch auf und öffnete den großen Bilderordner.
 
-Svenja starrte auf die Zeilen, bis die Buchstaben verschwammen. Sie hatte es nicht geträumt. Sie war nicht verrückt.
+Er war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.
 
-Langsam klappte sie das Tagebuch zu und ging die Treppe hinunter. Die Fliesen der stillen Küche waren eiskalt unter ihren nackten Füßen.
-
-Ohne Licht zu machen, zog sie die Schublade auf, nahm die Metalldose heraus und hob den Deckel ab.
-
-Ein sanftes, goldenes Leuchten stieg ihr im Dunkeln entgegen. Das milchige Grau im Inneren des Steins hatte sich spürbar gelichtet. Feine, bernsteinfarbene Lichtschlieren zogen sich tief durch seinen Kern und pulsierten leise – heller als in der Nacht zuvor.
-
-Svenjas Atem stockte. Ihre Finger schlossen sich fest um die kalte Dose.
-
-Es war nicht ihr Kopf. Es war der Stein.
+In der völligen Stille des dunklen Wohnzimmers starrte Svenja auf den leeren Bildschirm. Jedes einzelne Foto war fort.

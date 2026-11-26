@@ -78,7 +78,7 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
 1. **Südafrika-Urlaub *(Türchen 3)*:**
    - Viele Safaris im **Addo Elephant Park**, unzählige Elefanten gesehen – sie sind sogar mit Elefanten spazieren gegangen und **Svenja hat einen Elefanten umarmt**.
    - **Besonderheit:** Sie haben dort extrem viele Fotos gemacht *(obwohl sie normalerweise kaum Fotos machen)* → das plötzliche Verschwinden des prall gefüllten Fotoordners trifft umso härter.
-   - **Souvenirs:** Ein **kleiner Elefant aus einer Blechdose** als Mitbringsel für ihren Arbeitskollegen **Jan** (den sie nur unregelmäßig sieht; stand im Wohnzimmer auf dem Regal) + ein **großer Holzelefant** für sie selbst im Wohnzimmer (**neben dem TV-Lowboard**) – beide spurlos verschwunden!
+   - **Souvenirs:** Ein **kleiner Elefant aus einer Blechdose** als Mitbringsel für ihren Arbeitskollegen **Jan** (den sie nur unregelmäßig sieht; stand im Wohnzimmer auf dem Regal) + ein **großer schwarzer Holzelefant** für sie selbst im Wohnzimmer (**neben dem TV-Lowboard**) – beide spurlos verschwunden!
 2. **Die Hochzeit *(Türchen 4)*:**
    - Emotionales **Ehegelübde** während der Trauung, bei dem Patrick beim Vortragen fast geweint hat.
    - Danach eine **fette Technoparty bis morgens um 5 Uhr**.
