@@ -1,6 +1,6 @@
 Türchen zwei. Elefanten.
 
-Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kräftige Duft von frischem Kaffee in der Küche ausbreitete. Durch das bodentiefe Fenster fiel graues Novemberlicht auf die Fliesen. An einem normalen Arbeitstag hätte er ihr den Kaffee längst im Becher zum Mitnehmen in die Hand gedrückt, doch heute hatte Svenja frei. Er goss zwei dampfende Tassen ein und schob eine davon über den Küchentresen zu ihr hinüber.
+Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kräftige Duft von frischem Kaffee in der Küche ausbreitete. Durch die große Glastür fiel graues Novemberlicht auf die Fliesen. An einem normalen Arbeitstag hätte er ihr den Kaffee längst im Becher zum Mitnehmen in die Hand gedrückt, doch heute hatte Svenja frei. Er goss zwei dampfende Tassen ein und schob eine davon über den Küchentresen zu ihr hinüber.
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 
@@ -44,7 +44,7 @@ Svenja stützte beide Hände auf den Tresen und starrte auf die geschlossene Sch
 
 Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie das Mitbringsel für ihren Arbeitskollegen Jan einpacken, den sie nur unregelmäßig sah – einen winzigen, handgefertigten Elefanten aus einer alten Blechdose, den sie aus Südafrika mitgebracht hatten.
 
-Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgestellt hatte. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur von ihm.
+Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgestellt hatte. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur.
 
 Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant aus Südafrika.
 
@@ -82,4 +82,4 @@ Sie wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Fin
 
 Mit rasendem Herzen öffnete sie ihren Chat mit Patrick und suchte nach dem Google-Drive-Link, den er damals für alle Südafrika-Fotos erstellt hatte. Nichts. Sie öffnete Google Drive direkt und durchsuchte jeden einzelnen Ordner.
 
-Er war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.
+Der Südafrika-Ordner war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.
