@@ -1,14 +1,14 @@
 Türchen zwei. Die leere Stelle.
 
-Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kräftige Duft von frischem Kaffee in der Küche ausbreitete. Durch das bodentiefe Fenster fiel graues Novemberlicht auf die Fliesen. Er goss zwei dampfende Tassen ein und schob eine davon über den Küchentresen zu Svenja.
+Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kräftige Duft von frischem Kaffee in der Küche ausbreitete. Durch das bodentiefe Fenster fiel graues Novemberlicht auf die Fliesen. An einem normalen Arbeitstag hätte er ihr den Kaffee längst im Becher zum Mitnehmen in die Hand gedrückt, doch heute hatte Svenja frei. Er goss zwei dampfende Tassen ein und schob eine davon über den Küchentresen zu ihr hinüber.
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 
-Svenja legte beide Hände um die warme Kaffeetasse. Im nüchternen Tageslicht wirkte die letzte Nacht fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der warme Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
+Svenja legte beide Hände um die warme Kaffeetasse. Gestern Nacht hatte sie den Stein vor Schreck einfach wieder in die Manteltasche fallen lassen, war hastig nach oben geschlichen und hatte sich die Decke über den Kopf gezogen. Im nüchternen Tageslicht wirkte das fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
 
-Einen winzigen Augenblick lang stutzte sie. Die Laterne vor der Tür schimmerte doch eigentlich kalt und weiß, gar nicht warm.
+Einen winzigen Augenblick lang stutzte sie. Die Laterne vor der Tür leuchtete doch eigentlich kalt und weiß, gar nicht warm.
 
-„Svenja?“, fragte Patrick und zog amüsiert eine Augenbraue hoch. „Alles okay? Du siehst aus, als wärst du noch halb im Traum.“
+„Alles okay, Schatz?“, fragte Patrick und zog amüsiert eine Augenbraue hoch. „Du siehst aus, als wärst du noch halb im Traum.“
 
 Sie blinzelte und schob den Gedanken hastig beiseite. „Alles gut“, sagte sie und nippte am Kaffee. „Bin nur noch nicht ganz wach.“
 
