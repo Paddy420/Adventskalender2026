@@ -19,6 +19,7 @@ export interface TtsManifest {
   outputFile: string;
   model: string;
   voice: string;
+  languageCode?: string;
   baseStyle: string;
   pronunciations?: Record<string, string>;
   scenes: TtsScene[];
@@ -26,6 +27,7 @@ export interface TtsManifest {
 
 export const PCM_SAMPLE_RATE = 24000;
 const MP3_BITRATE_KBPS = 128;
+const REQUEST_TIMEOUT_MS = 120_000;
 const CACHE_DIR = path.resolve(process.cwd(), '.tts-cache');
 
 export function validateManifest(raw: unknown): TtsManifest {
@@ -48,8 +50,11 @@ export function validateManifest(raw: unknown): TtsManifest {
   if (!m.voice || typeof m.voice !== 'string') {
     throw new Error('Manifest "voice" is required.');
   }
-  if (!m.baseStyle || typeof m.baseStyle !== 'string') {
-    throw new Error('Manifest "baseStyle" is required.');
+  if (m.languageCode !== undefined && (typeof m.languageCode !== 'string' || !m.languageCode.trim())) {
+    throw new Error('Manifest "languageCode" must be a non-empty BCP-47 string if provided.');
+  }
+  if (typeof m.baseStyle !== 'string') {
+    throw new Error('Manifest "baseStyle" must be a string.');
   }
   if (!Array.isArray(m.scenes) || m.scenes.length === 0) {
     throw new Error('Manifest "scenes" must be a non-empty array.');
@@ -78,35 +83,87 @@ export function validateManifest(raw: unknown): TtsManifest {
   return m as TtsManifest;
 }
 
+/**
+ * Single-pass, longest-key-first whole-word pronunciation replacement.
+ * Preserves inline Gemini 3.8 vocal tags like `<short pause>` untouched.
+ */
 export function applyPronunciations(
   text: string,
   pronunciations?: Record<string, string>,
 ): string {
   if (!pronunciations) return text;
-  let result = text;
-  for (const [source, replacement] of Object.entries(pronunciations)) {
-    if (!source) continue;
-    const escaped = source.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const regex = new RegExp(`(?<![\\p{L}\\p{N}_])${escaped}(?![\\p{L}\\p{N}_])`, 'gu');
-    result = result.replace(regex, replacement);
-  }
-  return result;
+  const entries = Object.entries(pronunciations)
+    .filter(([source]) => source.length > 0)
+    .sort(([a], [b]) => b.length - a.length);
+  if (entries.length === 0) return text;
+
+  const replacementMap = new Map(entries);
+  const pattern = entries
+    .map(([source]) => source.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .join('|');
+  const wordRegex = new RegExp(`(?<![\\p{L}\\p{N}_])(?:${pattern})(?![\\p{L}\\p{N}_])`, 'gu');
+
+  return text
+    .split(/(<[^>]+>)/g)
+    .map((segment) => {
+      if (segment.startsWith('<') && segment.endsWith('>')) return segment;
+      return segment.replace(wordRegex, (match) => replacementMap.get(match) ?? match);
+    })
+    .join('');
 }
 
+/**
+ * Gemini 3.8+ TTS models use structured `speechMetadata.style` on text parts.
+ * Only legacy Gemini 2.5 / 3.1 preview models use plain-text director prompt blocks.
+ */
 export function usesSpeechMetadata(model: string): boolean {
-  return /gemini-3\.8-/i.test(model);
+  return !/gemini-(?:2\.5|3\.1)\b/i.test(model);
+}
+
+export function isCustomVoiceId(voice: string): boolean {
+  return /^voice(?:key)?_/i.test(voice.trim());
 }
 
 export function buildSceneStyle(manifest: TtsManifest, scene: TtsScene): string {
-  return `${manifest.baseStyle.trim()}; ${scene.style.trim()}`;
+  const base = manifest.baseStyle.trim();
+  const sceneStyle = scene.style.trim();
+  if (!base) return sceneStyle;
+  return `${base}; ${sceneStyle}`;
+}
+
+type VoiceConfig =
+  | { voice: string; prebuiltVoiceConfig?: undefined }
+  | { prebuiltVoiceConfig: { voiceName: string }; voice?: undefined };
+
+interface SpeechConfig {
+  voiceConfig: VoiceConfig;
+  languageCode?: string;
+}
+
+function buildVoiceConfig(voice: string): VoiceConfig {
+  if (isCustomVoiceId(voice)) {
+    return { voice: voice.trim() };
+  }
+  return {
+    prebuiltVoiceConfig: {
+      voiceName: voice.trim(),
+    },
+  };
 }
 
 export function buildGenerateContentBody(manifest: TtsManifest, scene: TtsScene) {
   const spokenText = applyPronunciations(scene.text.trim(), manifest.pronunciations);
   const combinedStyle = buildSceneStyle(manifest, scene);
+  const speechConfig: SpeechConfig = {
+    voiceConfig: buildVoiceConfig(manifest.voice),
+  };
+  if (manifest.languageCode?.trim()) {
+    speechConfig.languageCode = manifest.languageCode.trim();
+  }
 
   if (usesSpeechMetadata(manifest.model)) {
-    // Gemini 3.8 TTS schema: verbatim transcript in `text`, delivery style in `speechMetadata.style`
+    // Gemini 3.8+ TTS schema: verbatim transcript in `text`, delivery style in `speechMetadata.style`,
+    // and explicit headerless 24kHz Linear PCM (`AUDIO_L16`) to avoid unary WAV RIFF headers.
     return {
       contents: [
         {
@@ -123,23 +180,24 @@ export function buildGenerateContentBody(manifest: TtsManifest, scene: TtsScene)
       ],
       generationConfig: {
         responseModalities: ['AUDIO'],
-        speechConfig: {
-          voiceConfig: {
-            prebuiltVoiceConfig: {
-              voiceName: manifest.voice,
-            },
+        responseFormat: {
+          audio: {
+            mimeType: 'AUDIO_L16',
+            sampleRate: PCM_SAMPLE_RATE,
           },
         },
+        speechConfig,
       },
     };
   }
 
-  // Legacy Gemini 2.5 / 3.1 TTS schema: structured director's notes + transcript block
+  // Legacy Gemini 2.5 / 3.1 TTS schema: explicit preamble + structured delimiter
   const legacyPrompt = [
-    `[DIRECTOR'S NOTES]`,
-    combinedStyle,
-    ``,
-    `[TRANSCRIPT]`,
+    'Synthesize speech for the transcript below using the style notes. Read ONLY the text under TRANSCRIPT aloud. Do not read the style notes.',
+    '',
+    `Style: ${combinedStyle}`,
+    '',
+    '#### TRANSCRIPT',
     spokenText,
   ].join('\n');
 
@@ -147,13 +205,7 @@ export function buildGenerateContentBody(manifest: TtsManifest, scene: TtsScene)
     contents: [{ role: 'user', parts: [{ text: legacyPrompt }] }],
     generationConfig: {
       responseModalities: ['AUDIO'],
-      speechConfig: {
-        voiceConfig: {
-          prebuiltVoiceConfig: {
-            voiceName: manifest.voice,
-          },
-        },
-      },
+      speechConfig,
     },
   };
 }
@@ -186,22 +238,37 @@ export function applyEdgeFades(samples: Int16Array, sampleRate = PCM_SAMPLE_RATE
 }
 
 /**
- * Gentle RMS normalization with peak limiting so scenes have consistent audiobook loudness
- * without clipping or over-amplifying quiet passages.
+ * Silence-gated RMS normalization with peak limiting.
+ * Ignores quiet silence/pause samples below `gateDb` when measuring active speech RMS,
+ * so pauses do not skew loudness while peak limiting prevents clipping.
  */
-export function normalizePcm(samples: Int16Array, targetRmsDb = -20, maxPeakDb = -1.5): Int16Array {
+export function normalizePcm(
+  samples: Int16Array,
+  targetRmsDb = -20,
+  maxPeakDb = -1.5,
+  gateDb = -45,
+): Int16Array {
   if (samples.length === 0) return new Int16Array(0);
 
-  let sumSq = 0;
+  const gateAmp = Math.pow(10, gateDb / 20);
+  let activeSumSq = 0;
+  let activeCount = 0;
+  let totalSumSq = 0;
   let peak = 0;
+
   for (let i = 0; i < samples.length; i++) {
     const norm = samples[i] / 32768;
-    sumSq += norm * norm;
+    const sq = norm * norm;
+    totalSumSq += sq;
     const abs = Math.abs(norm);
     if (abs > peak) peak = abs;
+    if (abs >= gateAmp) {
+      activeSumSq += sq;
+      activeCount++;
+    }
   }
 
-  const rms = Math.sqrt(sumSq / samples.length);
+  const rms = activeCount > 0 ? Math.sqrt(activeSumSq / activeCount) : Math.sqrt(totalSumSq / samples.length);
   if (rms < 1e-6 || peak < 1e-6) return new Int16Array(samples);
 
   const targetRms = Math.pow(10, targetRmsDb / 20);
@@ -216,6 +283,10 @@ export function normalizePcm(samples: Int16Array, targetRmsDb = -20, maxPeakDb =
   return out;
 }
 
+/**
+ * Applies edge fades per scene, inserts exact silences, and normalizes across the
+ * full chapter so intentional quiet/hushed scenes keep their natural dynamic contrast.
+ */
 export function stitchPcmChunks(
   chunks: Array<{ samples: Int16Array; pauseAfterMs: number }>,
   sampleRate = PCM_SAMPLE_RATE,
@@ -225,9 +296,9 @@ export function stitchPcmChunks(
   let totalLength = 0;
 
   for (let i = 0; i < chunks.length; i++) {
-    const processed = applyEdgeFades(normalizePcm(chunks[i].samples), sampleRate);
-    parts.push(processed);
-    totalLength += processed.length;
+    const faded = applyEdgeFades(chunks[i].samples, sampleRate);
+    parts.push(faded);
+    totalLength += faded.length;
 
     const pauseMs = i < chunks.length - 1 ? chunks[i].pauseAfterMs : trailingSilenceMs;
     if (pauseMs > 0) {
@@ -243,7 +314,7 @@ export function stitchPcmChunks(
     combined.set(part, offset);
     offset += part.length;
   }
-  return combined;
+  return normalizePcm(combined);
 }
 
 export function encodePcmToMp3(
@@ -280,30 +351,140 @@ function int16ArrayToBuffer(samples: Int16Array): Buffer {
   return Buffer.from(samples.buffer, samples.byteOffset, samples.byteLength);
 }
 
+/**
+ * Extracts signed 16-bit little-endian mono PCM from either a WAV (`RIFF`/`WAVE`) container
+ * or headerless raw L16 PCM bytes, validating sample rate and format.
+ */
+export function extractPcmFromAudioBuffer(
+  buf: Buffer,
+  mimeType?: string,
+  expectedSampleRate = PCM_SAMPLE_RATE,
+): Int16Array {
+  const isWav =
+    buf.byteLength >= 12 &&
+    buf.toString('ascii', 0, 4) === 'RIFF' &&
+    buf.toString('ascii', 8, 12) === 'WAVE';
+
+  if (isWav) {
+    let offset = 12;
+    let audioFormat: number | undefined;
+    let numChannels: number | undefined;
+    let sampleRate: number | undefined;
+    let bitsPerSample: number | undefined;
+    let dataSlice: Buffer | undefined;
+
+    while (offset + 8 <= buf.byteLength) {
+      const chunkId = buf.toString('ascii', offset, offset + 4);
+      const chunkSize = buf.readUInt32LE(offset + 4);
+      const chunkDataStart = offset + 8;
+      const chunkDataEnd = Math.min(chunkDataStart + chunkSize, buf.byteLength);
+
+      if (chunkId === 'fmt ' && chunkSize >= 16 && chunkDataEnd >= chunkDataStart + 16) {
+        audioFormat = buf.readUInt16LE(chunkDataStart);
+        numChannels = buf.readUInt16LE(chunkDataStart + 2);
+        sampleRate = buf.readUInt32LE(chunkDataStart + 4);
+        bitsPerSample = buf.readUInt16LE(chunkDataStart + 14);
+      } else if (chunkId === 'data') {
+        dataSlice = buf.subarray(chunkDataStart, chunkDataEnd);
+        break;
+      }
+
+      // RIFF chunks are padded to an even byte boundary
+      offset = chunkDataStart + chunkSize + (chunkSize % 2);
+    }
+
+    if (!dataSlice) {
+      throw new Error('WAV response is missing a "data" chunk.');
+    }
+    if (audioFormat !== undefined && audioFormat !== 1) {
+      throw new Error(`Unsupported WAV audio format ${audioFormat} (expected 1 / Linear PCM).`);
+    }
+    if (numChannels !== undefined && numChannels !== 1) {
+      throw new Error(`Unsupported WAV channel count ${numChannels} (expected 1 / mono).`);
+    }
+    if (bitsPerSample !== undefined && bitsPerSample !== 16) {
+      throw new Error(`Unsupported WAV bit depth ${bitsPerSample} (expected 16-bit PCM).`);
+    }
+    if (sampleRate !== undefined && sampleRate !== expectedSampleRate) {
+      throw new Error(`Unexpected WAV sample rate ${sampleRate} Hz (expected ${expectedSampleRate} Hz).`);
+    }
+
+    return bufferToInt16Array(dataSlice);
+  }
+
+  if (mimeType) {
+    const rateMatch = /rate=(\d+)/i.exec(mimeType);
+    if (rateMatch) {
+      const reportedRate = Number(rateMatch[1]);
+      if (reportedRate !== expectedSampleRate) {
+        throw new Error(`Unexpected PCM sample rate ${reportedRate} Hz in mimeType "${mimeType}" (expected ${expectedSampleRate} Hz).`);
+      }
+    }
+  }
+
+  return bufferToInt16Array(buf);
+}
+
+interface GeminiGenerateContentResponse {
+  error?: { code?: number; message?: string; status?: string };
+  candidates?: Array<{
+    content?: { parts?: Array<{ inlineData?: { mimeType?: string; data?: string } }> };
+  }>;
+}
+
+function parseRetryDelayMs(res: Response, attempt: number): number {
+  const retryAfter = res.headers.get('retry-after');
+  if (retryAfter) {
+    const seconds = Number(retryAfter);
+    if (Number.isFinite(seconds) && seconds > 0) {
+      return Math.min(seconds * 1000, 30_000);
+    }
+  }
+  return 1500 * Math.pow(2, attempt - 1);
+}
+
 async function synthesizeScene(manifest: TtsManifest, scene: TtsScene, apiKey: string): Promise<Int16Array> {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(manifest.model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(manifest.model)}:generateContent`;
   const body = buildGenerateContentBody(manifest, scene);
 
-  const maxAttempts = 3;
+  const maxAttempts = 4;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
-    });
+    let res: Response;
+    try {
+      res = await fetch(url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': apiKey,
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+      });
+    } catch (err) {
+      if (attempt < maxAttempts) {
+        const delayMs = 1500 * Math.pow(2, attempt - 1);
+        const msg = err instanceof Error ? err.message : String(err);
+        console.warn(`  [Retry ${attempt}/${maxAttempts}] Network/timeout error: ${msg}. Waiting ${delayMs}ms...`);
+        await new Promise((r) => setTimeout(r, delayMs));
+        continue;
+      }
+      throw err;
+    }
 
-    const data = (await res.json()) as {
-      error?: { code?: number; message?: string; status?: string };
-      candidates?: Array<{
-        content?: { parts?: Array<{ inlineData?: { mimeType?: string; data?: string } }> };
-      }>;
-    };
+    const rawText = await res.text();
+    let data: GeminiGenerateContentResponse | undefined;
+    try {
+      data = JSON.parse(rawText) as GeminiGenerateContentResponse;
+    } catch {
+      data = undefined;
+    }
 
-    if (!res.ok || data.error) {
-      const status = data.error?.code ?? res.status;
-      const msg = data.error?.message ?? res.statusText;
-      if (status >= 500 && attempt < maxAttempts) {
-        const delayMs = 1500 * attempt;
+    if (!res.ok || data?.error) {
+      const status = data?.error?.code ?? res.status;
+      const msg = data?.error?.message ?? (rawText.slice(0, 200).trim() || res.statusText);
+      const isRetryable = status === 429 || status >= 500;
+      if (isRetryable && attempt < maxAttempts) {
+        const delayMs = parseRetryDelayMs(res, attempt);
         console.warn(`  [Retry ${attempt}/${maxAttempts}] Transient error (${status}): ${msg}. Waiting ${delayMs}ms...`);
         await new Promise((r) => setTimeout(r, delayMs));
         continue;
@@ -311,13 +492,13 @@ async function synthesizeScene(manifest: TtsManifest, scene: TtsScene, apiKey: s
       throw new Error(`Gemini TTS API error (${status}) on scene "${scene.id}": ${msg}`);
     }
 
-    const inline = data.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+    const inline = data?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)?.inlineData;
     if (!inline?.data) {
       throw new Error(`Gemini TTS returned no audio data for scene "${scene.id}".`);
     }
 
-    const pcmBuffer = Buffer.from(inline.data, 'base64');
-    return bufferToInt16Array(pcmBuffer);
+    const audioBuffer = Buffer.from(inline.data, 'base64');
+    return extractPcmFromAudioBuffer(audioBuffer, inline.mimeType, PCM_SAMPLE_RATE);
   }
 
   throw new Error(`Failed to synthesize scene "${scene.id}" after ${maxAttempts} attempts.`);
@@ -325,12 +506,21 @@ async function synthesizeScene(manifest: TtsManifest, scene: TtsScene, apiKey: s
 
 async function main() {
   const args = process.argv.slice(2);
-  const manifestArg = args.find((a) => !a.startsWith('--'));
   const dryRun = args.includes('--dry-run');
   const force = args.includes('--force');
   const onlySceneIdx = args.indexOf('--scene');
-  const onlySceneId = onlySceneIdx >= 0 ? args[onlySceneIdx + 1] : undefined;
+  let onlySceneId: string | undefined;
 
+  if (onlySceneIdx >= 0) {
+    const candidate = args[onlySceneIdx + 1];
+    if (!candidate || candidate.startsWith('--')) {
+      console.error('❌ --scene benötigt eine Szenen-ID (z. B. --scene 02-zuhause-und-impuls).');
+      process.exit(1);
+    }
+    onlySceneId = candidate;
+  }
+
+  const manifestArg = args.find((a, idx) => !a.startsWith('--') && (onlySceneIdx < 0 || idx !== onlySceneIdx + 1));
   if (!manifestArg) {
     console.error('Usage: npm run tts:render -- <manifest.json> [--dry-run] [--force] [--scene <id>]');
     process.exit(1);
@@ -338,9 +528,16 @@ async function main() {
 
   const manifestPath = path.resolve(process.cwd(), manifestArg);
   const manifest = validateManifest(JSON.parse(fs.readFileSync(manifestPath, 'utf8')));
+
+  if (onlySceneId && !manifest.scenes.some((s) => s.id === onlySceneId)) {
+    const validIds = manifest.scenes.map((s) => s.id).join(', ');
+    console.error(`❌ Unbekannte Szene "${onlySceneId}". Verfügbare Szenen: ${validIds}`);
+    process.exit(1);
+  }
+
   const cacheDir = path.join(CACHE_DIR, manifest.slug);
   const modeLabel = usesSpeechMetadata(manifest.model)
-    ? 'speechMetadata.style (Gemini 3.8)'
+    ? 'speechMetadata.style + AUDIO_L16 (Gemini 3.8+)'
     : 'legacy prompt block (Gemini 2.5/3.1)';
 
   let totalWords = 0;
@@ -354,7 +551,7 @@ async function main() {
     const hash = computeSceneHash(manifest, scene);
     const cacheFile = path.join(cacheDir, `${scene.id}-${hash}.pcm`);
     const cached = fs.existsSync(cacheFile);
-    const willRender = force || (onlySceneId ? scene.id === onlySceneId : !cached);
+    const willRender = onlySceneId ? scene.id === onlySceneId || !cached : force || !cached;
     return { scene, words, hash, cacheFile, cached, willRender };
   });
 
@@ -395,7 +592,7 @@ async function main() {
     stitchedInput.push({ samples, pauseAfterMs: item.scene.pauseAfterMs });
   }
 
-  console.log('\n🎛️  Normalisiere, füge Szenenpausen ein und kodiere MP3...');
+  console.log('\n🎛️  Füge Szenenpausen ein, normalisiere Kapitel-Lautstärke und kodiere MP3...');
   const finalPcm = stitchPcmChunks(stitchedInput, PCM_SAMPLE_RATE);
   const mp3Buffer = encodePcmToMp3(finalPcm, PCM_SAMPLE_RATE, MP3_BITRATE_KBPS);
 
