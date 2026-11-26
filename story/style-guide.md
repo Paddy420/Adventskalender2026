@@ -83,7 +83,7 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
 ## 5. Konsistente Leitmotive & Wort-Korridore
 
 - **Vier wiederkehrende sinnliche Anker** (über alle 24 Kapitel wiedererkennbar benennen):
-  1. **Der Stein:** Anfangs eiskalt, stumpf und milchig-trüb; wird zunehmend wärmer, spürbar schwerer, pulsiert leise und glimmt bernsteinfarben – bis zum plötzlichen Absturz in Eiseskälte und Stille in Türchen 22.
+  1. **Der Stein:** Im Alltag meist kühl, stumpf und unauffällig; immer wenn die Magie arbeitet (nach einer Rückkehr, beim Löschen von Erinnerungen oder unter Spannung), wird er warm, spürbar schwerer und glimmt bernsteinfarben auf. Über den Zyklus klärt er sich schrittweise und diese Phasen werden zunehmend wärmer, heller und häufiger – bis zum plötzlichen Absturz in Eiseskälte und Stille am Nullpunkt.
   2. **May:** Ein Ohr angelegt, das andere steht *(sparsam dosieren, nicht in jedem Kapitel wiederholen, damit das Motiv frisch bleibt)*; schiebt sich bei Zuneigung durch die Beine; kratzt sich kurz bei Stress; brummt/knurrt tief bei Magie (Stein).
   3. **Arthurs Abstinenz-Münze:** Abgegriffenes Metall, leises rhythmisches Klicken zwischen den Fingern unter Stress (etabliert in Türchen 9, Krimi-Payoff in Türchen 17).
   4. **Veras Zimtstange:** Leises Klirren/Rühren am Rand der Keramiktasse und warmer Zimtduft (Türchen 10, 13, 20, 24).

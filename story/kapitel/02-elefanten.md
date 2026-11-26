@@ -18,7 +18,7 @@ Als Patricks Schritte oben verklangen und nur noch das leise Murmeln seines Term
 
 Statt wie sonst hinaus in die Felder zu laufen, bog Svenja heute bewusst in Richtung Dorfmitte ab. Sie wollte an dem großen, grünen Straßenmülleimer neben der Bushaltestelle vorbeikommen.
 
-Dort blieb sie stehen und zog den Stein aus der Manteltasche. Jetzt sah er völlig gewöhnlich aus – stumpf, milchig und eiskalt. Kein Schimmern, kein Pochen, nur ein Stück dreckiges Glas in angelaufenem Metall.
+Dort blieb sie stehen und zog den Stein aus der Manteltasche. Jetzt sah er völlig gewöhnlich aus – stumpf, milchig und eiskalt. Kein Schimmern, keine Wärme, nur ein Stück dreckiges Glas in angelaufenem Metall.
 
 Ohne zu zögern warf Svenja ihn tief durch den Einwurf.
 
@@ -48,7 +48,7 @@ Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgeste
 
 Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant aus Südafrika.
 
-Die Stelle war leer. Nicht einmal ein Umriss im Staub war zu sehen.
+Die Stelle war leer. Nicht einmal ein Umriss im Staub war zu sehen. Von oben hörte sie Patrick noch immer in einem Termin sprechen, also schluckte sie ihre Frage vorerst hinunter und wartete bis zum Feierabend.
 
 Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja hielt ihre Teetasse in beiden Händen und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
 
