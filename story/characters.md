@@ -83,7 +83,7 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
    - Emotionales **Ehegelübde** während der Trauung, bei dem Patrick beim Vortragen fast geweint hat.
    - Danach eine **fette Technoparty bis morgens um 5 Uhr**.
    - **Fotos:** Es hängen **keine** ausgedruckten Fotos an den Wänden *(Beweise laufen digital über Handy/Laptop sowie über echte Gegenstände wie Ehering und Holzelefant)*.
-   - *(Flitterwochen in Belgien als Patricks Echtzeit-Patch-Anker.)*
+   - *(Belgien – Airbnb mit Sauna und Whirlpool – als Patricks Echtzeit-Patch-Anker nach der Hochzeit.)*
 3. **May geholt – Mai 2023 *(Türchen 8)*:**
    - May ist 3,5 Jahre alt und stammt aus dem **Saarland von Hobby-Schäfern** (Bekannte einer guten Freundin).
    - Patrick re-framet das zu: *„May hast du doch schon mitgebracht, als wir zusammengekommen sind.“*

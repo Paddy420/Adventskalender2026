@@ -50,25 +50,25 @@ Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernse
 
 Die Stelle war leer. Nicht einmal ein Umriss im Staub war zu sehen.
 
-Am Abend prasselte wieder feiner Regen gegen die Fensterscheiben. Die Teller standen längst in der Spülmaschine. Patrick saß entspannt auf der Couch, May zusammengerollt neben ihm, und Svenja hockte wie immer auf dem Boden am Wohnzimmertisch, die Hände um eine Teetasse gelegt.
+Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja hielt ihre Teetasse in beiden Händen und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
 
 „Sag mal, Schatz“, begann sie und bemühte sich um einen lockeren Ton. „Hast du unseren großen schwarzen Holzelefanten irgendwo anders hingestellt? Ich find auch den kleinen aus Blech für Jan nicht mehr.“
 
 Patrick blickte vom Handy auf und runzelte die Stirn. „Welcher Holzelefant?“
 
-„Na der aus dem Urlaub“, sagte Svenja und versuchte zu lächeln. „Aus dem Addo Elephant Park.“
+„Na der aus dem Urlaub“, sagte Svenja und versuchte zu lächeln. „Aus Südafrika.“
 
-Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seinem Gesicht aus. „Schatz, wovon redest du? Wir waren doch noch nie in Südafrika.“
+Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seinem Gesicht aus. „Schatz, wovon redest du? Wir waren doch noch nie in Südafrika. Wenn du mir damit sagen willst, wo wir als Nächstes hinwollen, ist das aber ein ziemlich merkwürdiger Wink mit dem Zaunpfahl.“
 
-Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu veräppeln, Patrick. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
+Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu veräppeln, Schatz. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
 
-„Svenja, ehrlich“, erwiderte er sanft und schüttelte den Kopf. „Nach der Hochzeit haben wir doch nur unsere Flitterwochen in Belgien gemacht. Erinnerst du dich nicht? Dauerregen, Waffeln und dieses viel zu enge Hotelzimmer?“
+Er schüttelte sanft den Kopf. „Unsere letzte große Reise nach der Hochzeit war doch Belgien. Erinnerst du dich nicht? Das Airbnb mit Sauna und Whirlpool?“
 
 In seinen Augen lag kein Scherz. Kein Augenzwinkern, kein zurückgehaltenes Grinsen. Er meinte jedes einzelne Wort ernst.
 
 Ihr Hals wurde eng. Sie starrte ihn an, unfähig, etwas zu erwidern.
 
-Patricks Lächeln verschwand, als er ihr blasses Gesicht sah. Sofort rutschte er vor, griff nach ihrer Hand und zog sie behutsam zu sich auf die Couch. Er legte den Arm fest um ihre Schultern und strich ihr mit dem Finger ganz sanft zwischen den Augen über Stirn und Nasenrücken.
+Patricks Lächeln verschwand, als er ihr blasses Gesicht sah. Sofort rutschte er näher zu ihr, legte den Arm fest um ihre Schultern und strich ihr mit dem Finger ganz sanft zwischen den Augen über Stirn und Nasenrücken.
 
 „Hey, mein Engel, du bist ja ganz kalt“, murmelte er leise. „Du siehst richtig erschöpft aus. Du hast bestimmt einfach was Verrücktes geträumt.“
 
