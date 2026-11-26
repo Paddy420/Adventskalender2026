@@ -18,9 +18,9 @@ Es war kein wilder Traum gewesen. Es war nicht ihr Kopf. Es war der Stein.
 
 Am nächsten Morgen lag der Stein wieder kalt, stumpf und unscheinbar in seiner Dose, als hätte er sich schlafen gelegt. Doch die Elefanten blieben verschwunden, und der Südafrika-Ordner tauchte nicht wieder auf. Drei Tage lang geschah nichts Neues. Keine weiteren fehlenden Dinge, kein bernsteinfarbenes Licht, kein seltsamer Satz von Patrick.
 
-Erst am Samstagmorgen, als flache Novembersonne durch das Badezimmerfenster fiel und Svenja sich nach dem Duschen die Hände eincremte, stockte sie.
+Erst am Samstagmorgen, als die Novembersonne schwach durch die dichten Wolken schien und Svenja sich nach dem Duschen die Hände eincremte, stockte sie.
 
-Wo sonst ihr Ehering saß, spürte sie nur nackte Haut. Auch ihr Verlobungsring war fort.
+Wo sonst ihr Ehering saß, spürte sie nur nackte Haut. Auch ihr Verlobungsring war verschwunden.
 
 Einen Moment lang starrte sie ungläubig auf ihre Hände. Reflexartig suchte sie die kleine Ablage am Spiegel ab, schaute neben dem Zahnputzbecher nach und lief hinüber ins Schlafzimmer zum Nachttisch. Nichts.
 
@@ -28,9 +28,9 @@ Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy neben dem Bett, öff
 
 Kein einziger Treffer.
 
-Sie wischte zurück zu dem Sommer, in dem sie geheiratet hatten. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein Foto von diesem Tag.
+Sie wischte zurück bis in den Mai zweitausendfünfundzwanzig, als sie geheiratet hatten. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein Foto von diesem Tag.
 
-Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee aus der French Press herüber, während leise das Radio lief. Patrick stand hinter dem Tresen und schnitt Brötchen auf. Neben ihm saß May kerzengerade, die Ohren spitz nach vorn gerichtet, und fixierte die Käseplatte, als hinge ihr Leben davon ab. „Nein, meine Prinzessin“, lachte Patrick, „erst gibt es Frühstück für uns.“
+Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee aus der French Press und warmem Rührei herüber, während leise das Radio lief. Patrick stand hinter dem Tresen und schnitt Brötchen auf. Neben ihm saß May kerzengerade, die Ohren spitz nach vorn gerichtet, und fixierte die dampfende Pfanne auf dem Herd, als hinge ihr Leben davon ab. „Nein, meine Prinzessin“, lachte Patrick, „erst gibt es Frühstück für uns.“
 
 Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser.
 
@@ -42,13 +42,13 @@ Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. Sie lehnte sich an den T�
 
 Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, als würde tief in seinem Kopf ein winziger Schalter umgelegt. Dann blinzelte er und lächelte wieder ganz entspannt.
 
-„Hab ich das gesagt? Dann hab ich mich versprochen. Ich meinte unseren Kurztrip nach Belgien.“ Er legte das aufgeschnittene Brötchen auf einen Teller. „Schatz, wir sind doch gar nicht verheiratet. Wir sind einfach schon seit Jahren glücklich so zusammen.“
+„Hab ich das gesagt? Dann hab ich mich versprochen. Ich meinte unseren Kurztrip nach Belgien.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Erst der Wink mit dem Zaunpfahl für Südafrika und jetzt schon die Hochzeit? Schatz, wir sind doch gar nicht verheiratet – willst du mir heute etwa noch einen Antrag machen?“
 
 Für einen Augenblick schien die Luft im Raum zu gefrieren. Alle Vorsicht fiel von ihr ab. Sie trat rasch an den Tresen.
 
 „Doch, sind wir!“, platzte es aus ihr heraus. „Wir haben geheiratet. Vor all unseren Freunden.“
 
-Patrick legte das Messer ab und runzelte besorgt die Stirn. „Mein Engel, was ist denn los mit dir? Erst Südafrika, jetzt eine Hochzeit...“
+Patrick legte das Messer ab und runzelte besorgt die Stirn. „Mein Engel, was ist denn los mit dir? Das meinst du doch nicht wirklich ernst...“
 
 „Hör auf“, sagte sie, und ihre Stimme zitterte. „Du hast da vorn gestanden und dein Ehegelübde vorgelesen. Deine Stimme ist gekippt, du hast fast geweint, weil du so gerührt warst – erinnerst du dich denn gar nicht?“
 
