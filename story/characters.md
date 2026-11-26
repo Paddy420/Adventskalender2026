@@ -75,9 +75,9 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
 
 Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim Rückwärts-Vergessen (und als Flut der Rückkehr in Türchen 24):
 
-1. **Südafrika-Urlaub *(Türchen 3)*:**
-   - Viele Safaris im **Addo Elephant Park**, unzählige Elefanten gesehen – sie sind sogar mit Elefanten spazieren gegangen und **Svenja hat einen Elefanten umarmt**.
-   - **Besonderheit:** Sie haben dort extrem viele Fotos gemacht *(obwohl sie normalerweise kaum Fotos machen)* → das plötzliche Verschwinden des prall gefüllten Fotoordners trifft umso härter.
+1. **Südafrika-Urlaub *(Türchen 2)*:**
+   - Zusammen **auf den Tafelberg geklettert**, viele Safaris im **Addo Elephant Park**, unzählige Elefanten gesehen – sie sind sogar mit Elefanten spazieren gegangen und **Svenja hat einen Elefanten umarmt**.
+   - **Besonderheit:** Sie haben dort extrem viele Fotos gemacht *(obwohl sie normalerweise kaum Fotos machen)* und Patrick hat extra einen **Google-Drive-Link** für alle Südafrika-Fotos erstellt → das plötzliche Verschwinden der Fotos und des Links trifft umso härter.
    - **Souvenirs:** Ein **kleiner Elefant aus einer Blechdose** als Mitbringsel für ihren Arbeitskollegen **Jan** (den sie nur unregelmäßig sieht; stand im Wohnzimmer auf dem Regal) + ein **großer schwarzer Holzelefant** für sie selbst im Wohnzimmer (**neben dem TV-Lowboard**) – beide spurlos verschwunden!
 2. **Die Hochzeit *(Türchen 4)*:**
    - Emotionales **Ehegelübde** während der Trauung, bei dem Patrick beim Vortragen fast geweint hat.

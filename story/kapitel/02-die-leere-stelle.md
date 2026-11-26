@@ -60,7 +60,7 @@ Patrick blickte vom Handy auf und runzelte die Stirn. „Welcher Holzelefant?“
 
 Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seinem Gesicht aus. „Schatz, wovon redest du? Wir waren doch noch nie in Südafrika. Wenn du mir damit sagen willst, wo wir als Nächstes hinwollen, ist das aber ein ziemlich merkwürdiger Wink mit dem Zaunpfahl.“
 
-Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu veräppeln, Schatz. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
+Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu verarschen, Schatz. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
 
 Er schüttelte sanft den Kopf. „Unsere letzte große Reise nach der Hochzeit war doch Belgien. Erinnerst du dich nicht? Das Airbnb mit Sauna und Whirlpool?“
 
@@ -68,20 +68,20 @@ In seinen Augen lag kein Scherz. Kein Augenzwinkern, kein zurückgehaltenes Grin
 
 Ihr Hals wurde eng. Sie starrte ihn an, unfähig, etwas zu erwidern.
 
-Patricks Lächeln verschwand, als er ihr blasses Gesicht sah. Sofort rutschte er näher zu ihr, legte den Arm fest um ihre Schultern und strich ihr mit dem Finger ganz sanft zwischen den Augen über Stirn und Nasenrücken.
+Patricks Lächeln verschwand, als er ihr blasses Gesicht sah. Sofort rutschte er näher zu ihr und legte den Arm fest um ihre Schultern.
 
-„Hey, mein Engel, du bist ja ganz kalt“, murmelte er leise. „Du siehst richtig erschöpft aus. Du hast bestimmt einfach was Verrücktes geträumt.“
+„Hey, mein Engel, du bist ja ganz kalt“, murmelte er leise. „Du hast doch heute Morgen schon gesagt, dass du so wild geträumt hast. Vielleicht wirbelt dein Kopf das gerade einfach durcheinander.“
 
 Svenja lehnte die Stirn gegen seine Schulter und schloss die Augen. Seine Nähe war so warm und vertraut wie immer – und doch lief ihr ein eisiger Schauer über den Rücken.
 
 Spät in der Nacht atmete Patrick ruhig neben ihr, während May leise schnaufend zwischen seinen Beinen schlief. Svenja lag hellwach und starrte an die Decke. Sie hatte es nicht geträumt. Sie wusste genau, wie es gewesen war – und sie konnte es beweisen.
 
-Leise schlich sie die Treppe hinunter ins dunkle Wohnzimmer, griff nach ihrem Handy und öffnete die Fotogalerie. Normalerweise machten Patrick und sie im Urlaub kaum Bilder. Doch in Südafrika, im Addo Elephant Park, hatten sie hunderte Fotos geschossen – ganze Herden, ihre Wanderung neben den riesigen Tieren, sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
+Vorsichtig drehte sie sich zur Seite, griff nach ihrem Handy auf dem Nachttisch und öffnete die Fotogalerie. Normalerweise machten Patrick und sie im Urlaub kaum Bilder. Doch in Südafrika hatten sie hunderte Fotos geschossen – wie sie zusammen auf den Tafelberg geklettert waren, die ganzen Elefantenherden im Addo Elephant Park, ihre Wanderung neben den riesigen Tieren, sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
 
 Sie wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
 
-Mit rasendem Herzen klappte sie den Laptop am Wohnzimmertisch auf und öffnete den großen Bilderordner.
+Mit rasendem Herzen öffnete sie ihren Chat mit Patrick und suchte nach dem Google-Drive-Link, den er damals für alle Südafrika-Fotos erstellt hatte. Nichts. Sie öffnete Google Drive direkt und durchsuchte jeden einzelnen Ordner.
 
 Er war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.
 
-In der völligen Stille des dunklen Wohnzimmers starrte Svenja auf den leeren Bildschirm. Jedes einzelne Foto war fort.
+Im kalten Licht des Handybildschirms starrte Svenja auf die leere Seite, während neben ihr im Dunkeln Patricks ruhiger Atem ging. Jedes einzelne Foto war fort.
