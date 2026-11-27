@@ -12,7 +12,7 @@ Das milchige Grau im Inneren des Steins hatte sich spürbar gelichtet. Tief hint
 
 Mit klammen Fingern drückte sie den Deckel wieder fest zu und schob die Schublade zurück. Es war kein wilder Traum gewesen. Es war nicht ihr Kopf. Es war der Stein.
 
-Am nächsten Morgen lag der Stein wieder kalt und stumpf in seiner Dose. Die Elefanten blieben verschwunden, der Südafrika-Ordner tauchte nicht wieder auf – doch drei Tage lang geschah nichts Neues.
+Am nächsten Morgen lag der Stein wieder kalt und stumpf in seiner Dose. Svenja wusste nicht, was sie mit einem Ding anfangen sollte, das man nicht einmal wegwerfen konnte – also ließ sie den Deckel fest verschlossen und versuchte, im Alltag erst einmal wieder festen Boden unter die Füße zu bekommen. Die Elefanten blieben verschwunden, die Südafrika-Bilder tauchten nicht wieder auf. Doch drei Tage lang geschah nichts Neues.
 
 Erst am Samstagmorgen, als die Novembersonne schwach durch die dichten Wolken schien und Svenja sich nach dem Duschen die Hände eincremte, stockte sie.
 
@@ -26,7 +26,7 @@ Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser. Sein Ringfinger w
 
 Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. „Du, Schatz“, fragte sie vom Türrahmen aus. „Du hast doch vor ein paar Tagen selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
 
-Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, und er kniff kurz die Augen zusammen, als drückte etwas hinter seiner Stirn. Dann blinzelte er und lächelte wieder ganz entspannt.
+Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, und er verzog leicht das Gesicht, als zuckte ein scharfer Stich durch seinen Kopf. Dann blinzelte er und lächelte wieder ganz entspannt.
 
 „Wieso sollte ich sowas sagen? Wir haben nur über den Kurztrip nach Belgien gesprochen.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
 
@@ -38,11 +38,11 @@ Patrick legte das Messer ab. Seine Brauen zogen sich tief zusammen, während er 
 
 Patrick sah die pure Verzweiflung in ihrem Gesicht, starrte angestrengt ins Leere – und da traf es ihn. Ein scharfer Atemzug entrang sich seiner Kehle. Plötzlich zuckte er heftig zusammen, riss den Arm weg und presste beide Handballen fest gegen seine Schläfen.
 
-„Warte... kurz“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Verdammt... mein Kopf.“
+„Warte... kurz“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Alter... mein Kopf.“
 
 Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante des Tresens fest, der ganze Körper angespannt, der Atem flach und stoßweise. Als er kurz aufsah, flackerte pure Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
 
-Und dann sah Svenja es. Ein feines, hellrotes Rinnsal lief aus seiner Nase über seine Oberlippe.
+Im nächsten Moment lief ein feines, hellrotes Rinnsal aus seiner Nase über seine Oberlippe.
 
 Ein eiskalter Schreck durchfuhr sie. Jeder Gedanke an die Hochzeit war mit einem Schlag vergessen.
 
@@ -54,11 +54,11 @@ Behutsam tupfte sie das Blut weg, während May leise fiepend von der Couch spran
 
 „Schon gut, mein Schatz. Komm, wir gehen nach oben ins Dunkle.“
 
-Sie stützte ihn die Treppe hinauf, zog im Schlafzimmer die Vorhänge zu und legte ihm einen kühlen Waschlappen aus dem Bad auf die Stirn. May sprang mit einem weichen Satz ans Fußende und rollte sich dicht an seinen Beinen zusammen. Svenja blieb auf der Bettkante sitzen und hielt seine Hand, bis sein Atem endlich tief und gleichmäßig ging.
+Sie stützte ihn die Treppe hinauf, ließ im Schlafzimmer die Rollläden herunter und legte ihm einen kühlen Waschlappen aus dem Bad auf die Stirn. May sprang mit einem weichen Satz ans Fußende und rollte sich dicht an seinen Beinen zusammen. Svenja blieb auf der Bettkante sitzen und hielt seine Hand, bis sein Atem endlich tief und gleichmäßig ging.
 
 Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Sie durfte Patrick nicht mehr drängen – aber irgendjemand musste sich erinnern.
 
-Mit zitternden Fingern rief sie Janina an – ihre beste Freundin, ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
+Mit zitternden Fingern rief sie Janina an – ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
 
 „Hey“, meldete sich Janinas vertraute Stimme gut gelaunt. „Schön, dass du anrufst. Alles klar bei dir?“
 
@@ -72,4 +72,4 @@ Am anderen Ende der Leitung wurde es still. Ein kurzes, unsicheres Lachen folgte
 
 Wieder dieses irritierte Schweigen. Dann sagte Janina, ganz sanft und völlig ahnungslos:
 
-„Svenja... welche Hochzeit? Ihr habt doch nie geheiratet.“
+„Svenja... welche Hochzeit? Du hast doch noch nicht mal einen Antrag.“
