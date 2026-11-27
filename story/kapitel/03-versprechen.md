@@ -30,7 +30,7 @@ Kein einziger Treffer.
 
 Sie wischte zurück bis in den Mai zweitausendfünfundzwanzig, in dem sie geheiratet hatten. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein Foto von diesem Tag.
 
-Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee aus der French Press und warmem Rührei herüber. Patrick stand hinter dem Tresen und schnitt Brötchen auf, während May zusammengerollt neben seinen Füßen lag.
+Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee aus der French Press und warmem Rührei herüber. Patrick stand hinter dem Tresen und schnitt Brötchen auf, während May zusammengerollt auf der Couch lag.
 
 Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser.
 
@@ -40,9 +40,9 @@ Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. Sie lehnte sich an den T�
 
 „Du, Schatz“, fragte sie so ruhig, wie sie es schaffte. „Du hast doch vor ein paar Tagen selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
 
-Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, als würde tief in seinem Kopf ein winziger Schalter umgelegt. Dann blinzelte er und lächelte wieder ganz entspannt.
+Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, und er kniff für einen Wimpernschlag die Augen zusammen, als drückte kurz etwas hinter seiner Stirn. Dann blinzelte er und lächelte wieder ganz entspannt.
 
-„Hab ich das gesagt? Dann hab ich mich versprochen. Ich meinte unseren Kurztrip nach Belgien.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
+„Wieso sollte ich sowas sagen? Wir haben nur über den Kurztrip nach Belgien gesprochen.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
 
 Für einen Augenblick schien die Luft im Raum zu gefrieren. Alle Vorsicht fiel von ihr ab. Sie trat rasch an den Tresen.
 
@@ -56,11 +56,11 @@ Patrick schüttelte langsam den Kopf, ein Schatten von Unbehagen huschte über s
 
 „Und die Party danach“, drängte sie verzweifelt und griff über die Arbeitsplatte nach seinem Handgelenk. „Die fette Technoparty bis fünf Uhr morgens! Alle haben getanzt, es war die schönste Nacht unseres Lebens – denk nach, bitte.“
 
-Plötzlich zuckte Patrick zusammen. Seine Augen weiteten sich, dann kniff er sie vor Schmerz fest zu. Er zog den Arm weg und presste beide Handballen gegen seine Schläfen.
+Patrick sah die pure Verzweiflung in ihrem Gesicht – und versuchte es tatsächlich. Seine Stirn legte sich tief in Falten, sein Blick ging an ihr vorbei ins Leere, während er angestrengt nach etwas tastete, das in seinem Kopf einfach nicht da war. Ein scharfer Atemzug entrang sich seiner Kehle. Plötzlich zuckte er heftig zusammen, riss den Arm weg und presste beide Handballen fest gegen seine Schläfen.
 
-„Warte... bitte“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Hör auf... mein Kopf.“
+„Warte... kurz“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Verdammt... mein Kopf.“
 
-Er ließ die Hände sinken und stützte sich schwer auf dem Tresen ab, sein Atem ging stoßweise. Als er kurz aufsah, flackerte pure Verwirrung in seinen Augen, als fände er im eigenen Haus keinen Halt mehr.
+Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante des Tresens fest, der ganze Körper angespannt, der Atem flach und stoßweise. Als er kurz aufsah, flackerte pure Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
 
 Und dann sah Svenja es.
 
@@ -70,7 +70,7 @@ Ein eiskalter Schreck durchfuhr sie. Jeder Gedanke an die Hochzeit war mit einem
 
 „Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte um den Tresen herum. „Ich hör schon auf. Ganz ruhig, atme tief durch.“
 
-Behutsam tupfte sie das Blut weg, während May leise fiepend aufstand und ihre kalte Nase gegen Patricks Knie drückte. Er zitterte leicht und hielt die Augen gegen das helle Morgenlicht fest geschlossen.
+Behutsam tupfte sie das Blut weg, während May leise fiepend von der Couch sprang, herübertrabte und ihre kalte Nase gegen Patricks Knie drückte. Er zitterte leicht und hielt die Augen gegen das helle Morgenlicht fest geschlossen.
 
 „Mir ist auf einmal schwindelig“, murmelte er schwach. „Ich weiß gar nicht, was das eben war.“
 
