@@ -4,7 +4,7 @@ Svenja starrte ihn an, und für einen Augenblick schien die Luft im ganzen Raum 
 
 Ein Kloß schob sich in ihren Hals. Sie musste schlucken, bevor sie antworten konnte. „Zweieinhalb“, brachte sie schließlich heiser heraus. „Erst war unser Urlaub im Oktober weg. Dann unsere Hochzeit im Mai, die Verlobung, mein Ring, alle Fotos – sogar mein Nachname.“
 
-Doktor Brenner legte die Fingerspitzen aneinander. Nur für einen winzigen Augenblick zog ein dunkler Schatten über sein Gesicht, so rasch, dass Svenja nicht sicher war, ob sie ihn sich bloß eingebildet hatte. Dann sah er sie ruhig an, ohne Spott, ohne jenes mitleidige Lächeln, das sie so gefürchtet hatte.
+Doktor Brenner legte die Fingerspitzen aneinander. Sein rechtes Augenlid zuckte für den Bruchteil einer Sekunde. Svenja konnte nicht zuordnen, ob es Mitgefühl, Schmerz oder Gleichgültigkeit war. Dann sah er sie ruhig an, ohne Spott, ohne jenes mitleidige Lächeln, das sie so gefürchtet hatte.
 
 Auf einmal brach es aus ihr heraus. Knapp und mit rasendem Herzen erzählte sie vom Fund am Wegesrand, vom Stein, der aus dem Müll zurückkehrte, von Patricks Migräne und dem dunklen Rinnsal Blut aus seiner Nase. Und vom Hammer im Keller, der einfach abgeprallt war, als schlage man auf massiven Fels.
 
@@ -50,7 +50,7 @@ Drinnen hängte Svenja ihren Mantel über eine Stuhllehne, während Doktor Brenn
 
 Svenja strich sich das Haar aus dem Gesicht. „Nach den letzten Tagen bräuchte ich eigentlich eher einen doppelten Schnaps.“
 
-Für den Bruchteil einer Sekunde hielt Doktor Brenner inne. Doch als er sich umdrehte, lag keine Verlegenheit in seinem Gesicht, nur eine stille, endgültige Festigkeit. „Damit kann ich leider nicht dienen, Frau Noll.“
+Einen winzigen Moment lang hielt Doktor Brenner inne. Doch als er sich umdrehte, lag keine Verlegenheit in seinem Gesicht, nur eine stille, endgültige Festigkeit. „Damit kann ich leider nicht dienen, Frau Noll.“
 
 Svenja wurde warm im Gesicht. „Entschuldigung, das war bloß so dahergesagt. Tee klingt wunderbar.“
 
