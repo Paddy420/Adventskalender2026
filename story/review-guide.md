@@ -1,0 +1,54 @@
+# Kapitel-Review-Leitfaden (`mvp1` – Adventskalender)
+
+Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapitel/XX-*.md`).
+
+---
+
+## 1. Abgleich-Quellen (vor dem Review laden)
+- Das **direkt vorherige Kapitel** (für nahtlosen Anschluss, Ton und Setting-Abwechslung)
+- Die relevanten Stellen in `story/beat-sheet.md`, `story/characters.md` und `story/amulett-lore.md`
+- Bei Detailfragen zu Ton, Format oder TTS: `story/style-guide.md`
+
+---
+
+## 2. Review-Checkliste
+
+1. **Spannungsbogen & Dramaturgie**
+   - Packender Einstieg (Hook mitten in der Szene, kein trockenes *„Am Tag zuvor…“*).
+   - Spürbare emotionale Kurve / Stimmungswechsel innerhalb des Kapitels.
+   - Scharfer, nachhallender Cliffhanger in den letzten 1–3 Sätzen – nicht übererklären, sondern sauber abschneiden.
+
+2. **Szeneninterne Logik**
+   - Stimmige Raum-, Zeit-, Handlungs- und Bewegungslogik (z. B. keine unnötigen Ortswechsel oder vergessenen Gegenstände).
+   - Emotionale Gesten passen zur Intensität der Szene (z. B. Stirn-Nasenrücken-Geste nur bei echtem Kummer/Zusammenbruch).
+
+3. **Kapitelübergreifende Kontinuität**
+   - Nahtloser Anschluss an das Ende des vorherigen Kapitels.
+   - Konsistent mit allen vorherigen Kapiteln sowie `beat-sheet.md`, `characters.md` und `amulett-lore.md` (Wissensstände der Figuren, Patricks Vergessens-Verlauf, Namen/Anreden, Zustand und Verhalten des Steins).
+
+4. **Sprache & Text-to-Speech-Eignung**
+   - Eindeutige, gut vorlesbare Sätze mit natürlichem Rhythmus (8–18 Wörter, keine verschachtelten Nebensatz-Ketten).
+   - Klare Redezuordnung fürs Ohr (immer sofort erkennbar, wer spricht).
+   - Zeitformen sauber getrennt: **Erzähltext im Präteritum**, **Dialoge im natürlichen gesprochenen Perfekt/Präsens**.
+   - Frei von Ziffern, Abkürzungen (`Dr.`, `z. B.`, `ca.`), Klammern und Markdown-Formatierung im Fließtext; Gedankenstriche konsequent als ` – ` mit Leerzeichen.
+
+5. **Wortwiederholungen & Stil**
+   - Keine direkten Wort- oder Wortstamm-Wiederholungen in kurzem Abstand (z. B. *Daumen / Daumennagel*).
+   - Keine sperrigen/ungewöhnlichen Verbformen (z. B. *„glomm“*) und keine schiefen Bilder (z. B. *„lautlos liegen“*).
+
+6. **Figurenstimmen & Anrede-Verlauf**
+   - Da eine einzige TTS-Stimme liest, müssen die Figuren über Wortwahl, Satzbau und Rhythmus unterscheidbar sein.
+   - Anreden und Tonfall passen exakt zum aktuellen Story-Stand (z. B. Patricks schleichender Wechsel von *„Schatz“ / „mein Engel“* zu *„Svenja“*; striktes *„Sie“* bei Doktor Brenner; herzliches *„Du“* bei Vera).
+
+7. **Abwechslung, Pacing & Dosierung**
+   - Keine Setting- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel.
+   - Maximal 2–3 ausgespielte Szenen, keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„wenig später“*) und kein gehetztes Ende zugunsten der Wortzahl.
+   - *Show, don't tell* (körperliche, sinnliche Details statt abstrakter Gefühls-Erklärungen) und sparsame Dosierung wiederkehrender Motive/Gesten (z. B. Mays schiefes Ohr).
+
+---
+
+## 3. Review-Output
+Befunde kompakt und konkret (mit Textstelle) gliedern in:
+- **Blocker / Logik & Kontinuität** (muss korrigiert werden)
+- **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
+- **Sprache, TTS & Wortwiederholungen** (konkrete Formulierungsvorschläge)
