@@ -40,7 +40,7 @@ Patrick legte das Messer ab. Seine Brauen zogen sich tief zusammen, als suche er
 
 Sein Blick hing an ihrem Gesicht, wanderte dann angestrengt ins Leere – und da traf es ihn. Er zog scharf die Luft ein, zuckte heftig zusammen, riss den Arm weg und presste beide Handballen fest gegen seine Schläfen.
 
-„Warte... kurz“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Alter... mein Kopf.“
+„Warte mal...“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Alter... mein Kopf.“
 
 Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante des Tresens fest, der ganze Körper angespannt, der Atem flach und stoßweise. Als er kurz aufsah, flackerte blanke Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
 
@@ -48,23 +48,23 @@ Im nächsten Moment lief ein feines, hellrotes Rinnsal aus seiner Nase über sei
 
 Ein eiskalter Schreck durchfuhr sie. Jeder Gedanke an die Hochzeit war mit einem Schlag vergessen.
 
-„Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte um den Tresen herum. „Ich hör schon auf. Ganz ruhig, atme tief durch.“
+„Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte um den Tresen herum. „Ganz ruhig, atme tief durch.“
 
-Behutsam tupfte sie das Blut weg, während May leise fiepend von der Couch sprang, herübertrabte und ihre kalte Nase gegen Patricks Knie drückte. Er zitterte leicht und hielt die Augen gegen das Tageslicht fest geschlossen.
+Behutsam tupfte sie das Blut weg, während May leise fiepend von der Couch sprang, herübertrabte und ihre kalte Nase gegen Patricks Beine drückte. Er zitterte leicht und hielt die Augen gegen das Tageslicht fest geschlossen.
 
-„Mir ist auf einmal schwindelig“, murmelte er schwach. „Ich weiß gar nicht, was das eben war.“
+„Mir ist auf einmal schwindelig“, murmelte er schwach. „Keine Ahnung, was das eben war.“
 
 „Schon gut, mein Schatz. Komm, wir gehen nach oben ins Dunkle.“
 
 Sie stützte ihn die Treppe hinauf, ließ im Schlafzimmer die Rollläden herunter und legte ihm einen kühlen Waschlappen aus dem Bad auf die Stirn. May sprang mit einem weichen Satz ans Fußende und rollte sich dicht an seinen Beinen zusammen. Svenja blieb auf der Bettkante sitzen und hielt seine Hand, bis sein Atem endlich tief und gleichmäßig ging.
 
-Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Ihr Blick streifte die geschlossene Schublade. Dahinter lag es, stumm und reglos – und nahm ihr Stück für Stück ihr Leben weg.
+Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Ihr Blick streifte die geschlossene Schublade. Dahinter lag er, stumm und reglos – und nahm ihr Stück für Stück ihr Leben weg.
 
-Sie durfte Patrick nicht mehr drängen. Aber irgendjemand musste sich erinnern.
+Sie sollte Patrick gerade nicht weiter drängen. Aber irgendjemand musste sich doch erinnern.
 
-Mit zitternden Fingern rief sie Janina an – ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
+Mit zitternden Fingern rief sie Janina an – ihre Trauzeugin. Es fühlte sich nach einer halben Ewigkeit an, bis sie abhob.
 
-„Hey“, meldete sich Janinas vertraute Stimme gut gelaunt. „Schön, dass du anrufst. Alles klar bei dir?“
+„Hey“, meldete sich Janinas vertraute Stimme. „Wir sind gerade auf dem Sprung – ist es irgendetwas Wichtiges?“
 
 „Du musst mir einen riesigen Gefallen tun“, sagte Svenja halblaut, die Stimme dünn und brüchig. „Sag mir bitte, dass ich nicht verrückt werde. Du warst doch meine Trauzeugin – du hast noch Bilder von unserer Hochzeit auf deinem Handy, oder?“
 
