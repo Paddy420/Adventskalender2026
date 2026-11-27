@@ -32,7 +32,7 @@ Sonst hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlic
 
 Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Normalerweise machte Svenjas Herz bei diesem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den French-Press-Kaffee zum Mitnehmen in die Hand, küsste sie auf die Stirn und versprach, gegen sechs zurück zu sein.
 
-Als sie am Nachmittag gegen drei von der Schule heimkam, wirbelte May ihr sofort voller Tatendrang im Flur entgegen. Erst nach einer schnellen Gassi-Runde durch den kalten Novemberwind legte sich endlich Ruhe über das Haus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein Bild vom Mai.
+Als sie am Nachmittag gegen drei von der Schule heimkam, wirbelte May ihr sofort voller Tatendrang im Flur entgegen. Erst nach einer schnellen Gassi-Runde durch den kalten Novemberwind legte sich endlich Ruhe über das Haus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein Bild vom Mai. Selbst oben in ihrem eigenen Profil stand wieder ihr alter Name: Svenja Hinz.
 
 Niemand auf der Welt wusste es mehr. Niemand außer ihr.
 

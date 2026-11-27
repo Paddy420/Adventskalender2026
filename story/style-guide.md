@@ -84,9 +84,9 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
 
 - **Vier wiederkehrende sinnliche Anker** (über alle 24 Kapitel wiedererkennbar benennen):
   1. **Der Stein:** Im Alltag meist kühl, stumpf und unauffällig; immer wenn die Magie arbeitet (nach einer Rückkehr, beim Löschen von Erinnerungen oder unter Spannung), wird er warm, spürbar schwerer und glimmt bernsteinfarben auf. Über den Zyklus klärt er sich schrittweise und diese Phasen werden zunehmend wärmer, heller und häufiger – bis zum plötzlichen Absturz in Eiseskälte und Stille am Nullpunkt.
-  2. **May:** Ein Ohr angelegt, das andere steht *(sparsam dosieren, nicht in jedem Kapitel wiederholen – und bei starker Aufregung dürfen ausnahmsweise auch beide Ohren stehen)*; schiebt sich bei Zuneigung durch die Beine; kratzt sich kurz bei Stress; brummt/knurrt tief bei Magie (Stein) – *Reaktionen auf den Stein nicht mechanisch bei jedem Öffnen der Dose wiederholen, sondern gezielt dosieren, damit sie nicht berechenbar wirken*.
-  3. **Arthurs Abstinenz-Münze:** Abgegriffenes Metall, leises rhythmisches Klicken zwischen den Fingern unter Stress (etabliert in Türchen 9, Krimi-Payoff in Türchen 17).
-  4. **Veras Zimtstange:** Leises Klirren/Rühren am Rand der Keramiktasse und warmer Zimtduft (Türchen 10, 13, 20, 24).
+  2. **May:** Ein Ohr angelegt, das andere steht *(sparsam dosieren, nicht in jedem Kapitel wiederholen – und bei starker Aufregung dürfen ausnahmsweise auch beide Ohren stehen)*; schiebt sich bei Zuneigung durch die Beine *(nur bei Bezugspersonen, nicht bei Fremden)*; kratzt sich kurz bei Stress; brummt/knurrt tief bei Magie (Stein) – *Reaktionen auf den Stein nicht mechanisch bei jedem Öffnen der Dose wiederholen, sondern gezielt dosieren, damit sie nicht berechenbar wirken; ebenso **kein** automatisches Mäuse-Hüpfen als Gassi-Ausschmückung einbauen*.
+  3. **Svenjas feine Nase (Geruchs-Kontrast):** Svenja reagiert stark auf unangenehme Gerüche – warmer Zimtduft in Veras Werkstatt vs. der unverwechselbare, beißend-säuerliche Geruch von Veras Spezialbad (subtiler Krimi-Payoff vor Arthurs Tür in Türchen 14).
+  4. **Veras Zimtstange:** Leises Klirren/Rühren am Rand der Keramiktasse und warmer Zimtduft (Türchen 8, 11, 19, 24).
 - **Szenen-Pacing, Übergänge & Wort-Korridore (reiner Vorlesetext ohne Ansage):**
   - **Türchen 1–21:** ca. **850–1.150 Wörter** (~6–8 Min. Audio)
   - **Türchen 22–24:** ca. **1.200–1.500 Wörter** (~8–10 Min. Audio)
@@ -100,7 +100,7 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
 - **Qualitätscheck vor jedem neuen Türchen:**
   - Schluss des vorherigen Kapitels gegenlesen (nahtloser Anschluss, keine wiederholten Szenen-Muster).
   - **Raum- & Gesten-Logik prüfen:** Braucht die Figur diesen Ortswechsel wirklich (z. B. nicht fürs Handy nach unten laufen, wenn es auf dem Nachttisch liegt)? Passen emotionale Gesten zur Intensität der Szene (die **Stirn-Nasenrücken-Geste** strikt für echten Kummer/Zusammenbruch aufsparen, nicht bei leichter Irritation)?
-  - Einmal gedanklich laut vorlesen: Stolperstellen, Ziffern, Abkürzungen, Redezuordnung und natürliche Dialoge im Perfekt/Präsens prüfen – und konsequent auf **Wortdopplungen** (auch gleiche Wortstämme wie *Daumen/Daumennagel*), **sperrige/ungewöhnliche Verbformen** (*„glomm“*) sowie **schiefe Bilder** (*„lautlos liegen“*) achten.
+  - Einmal gedanklich laut vorlesen: Stolperstellen, Ziffern, Abkürzungen, Redezuordnung und natürliche Dialoge im Perfekt/Präsens prüfen – und konsequent auf **Wortdopplungen** (auch gleiche Wortstämme wie *Daumen/Daumennagel*), **übernutzte Schock-Verben** (insbesondere *„erstarren“* – körperliche Reaktionen gezielt variieren), **sperrige/ungewöhnliche Verbformen** (*„glomm“*) sowie **schiefe Bilder** (*„lautlos liegen“*) achten.
 
 ---
 

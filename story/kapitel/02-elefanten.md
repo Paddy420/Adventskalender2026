@@ -4,7 +4,7 @@ Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kr�
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 
-Svenja legte beide Hände um die warme Kaffeetasse. Gestern Nacht hatte sie den Stein vor Schreck einfach wieder in die Manteltasche fallen lassen, war hastig nach oben geschlichen und hatte sich die Decke über den Kopf gezogen. Merkwürdigerweise war sie trotzdem ziemlich schnell eingeschlafen, als May sich dicht an sie gekuschelt hatte – doch ihr Schlaf war sehr unruhig gewesen. Im nüchternen Tageslicht wirkte der ganze Schreck fast lächerlich. Natürlich hatte sie gestern im Halbdunkel bloß die Verpackungsfolie in die Tonne geworfen und den Stein aus Versehen behalten. So etwas passierte ihr ständig – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt nur das Licht der Straßenlaterne draußen gewesen.
+Svenja legte beide Hände um das warme Porzellan. Gestern Nacht hatte sie den Stein vor Schreck einfach wieder in die Manteltasche fallen lassen, war hastig nach oben geschlichen und hatte sich die Decke über den Kopf gezogen. Im nüchternen Tageslicht wirkte der ganze Spuk fast lächerlich. Sie war einfach todmüde gewesen. Wahrscheinlich hatte sie den Stein draußen an der Tonne im Dunkeln gar nicht richtig losgelassen oder aus purer Schusseligkeit wieder eingesteckt – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt bloß das Licht der Straßenlaterne draußen gewesen.
 
 Einen winzigen Augenblick lang stutzte sie. Die Laterne vor der Tür leuchtete doch eigentlich kalt und weiß, gar nicht warm.
 
@@ -18,13 +18,13 @@ Als Patricks Schritte oben verklangen und nur noch das leise Murmeln seines Term
 
 Statt wie sonst hinaus in die Felder zu laufen, bog Svenja heute in Richtung Dorfmitte ab. Sie wollte an dem großen, grünen Straßenmülleimer neben der Bushaltestelle vorbeikommen.
 
-Dort blieb sie stehen und zog den Stein aus der Manteltasche. Jetzt sah er völlig gewöhnlich aus – stumpf, milchig und eiskalt. Kein Schimmern, keine Wärme, nur ein Stück dreckiges Glas in angelaufenem Metall.
+Dort blieb sie stehen und zog den Stein aus der Manteltasche. Jetzt war er wieder völlig gewöhnlich – stumpf, milchig und eiskalt. Kein Schimmern, keine Wärme, nur ein Stück dreckiges Glas in angelaufenem Metall.
 
 Ohne zu zögern warf Svenja ihn tief durch den Einwurf.
 
 Ein hohles, klares Klonk hallte aus dem Inneren herauf, als der Stein zwischen zerknüllten Pappbechern auf dem Boden aufschlug.
 
-Svenja atmete auf. Zur Sicherheit drehte sie beide Manteltaschen komplett nach außen, schüttelte den Stoff aus und fuhr jede Naht entlang. Alles leer. Neben ihr saß May, den Kopf schief gelegt, und beobachtete sie wachsam und leicht angespannt.
+Svenja atmete auf. Zur Sicherheit drehte sie beide Manteltaschen komplett nach außen, schüttelte den Stoff aus und fuhr jede Naht entlang. Alles leer. Neben ihr saß May, den Kopf schief gelegt, und beobachtete sie mit wachem, misstrauischem Blick.
 
 „Erledigt“, murmelte sie. „Komm, May.“
 
@@ -42,13 +42,13 @@ Im selben Augenblick schnaubte May leise, schüttelte sich und tappte nun endlic
 
 Svenja stützte beide Hände auf den Tresen und starrte auf die geschlossene Schublade. Ihr Puls hämmerte noch immer.
 
-Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie endlich das Mitbringsel für ihren Arbeitskollegen Jan einpacken, den sie nur unregelmäßig sah. Es war ein winziger, handgefertigter Elefant aus einer alten Blechdose – ein Andenken aus Südafrika.
+Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie endlich das Mitbringsel für ihren Kollegen Jan einpacken, den sie nächste Woche mal wieder traf. Es war ein winziger, handgefertigter Elefant aus buntem Dosenblech – ein Andenken aus Südafrika.
 
 Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgestellt hatte. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur.
 
 Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant.
 
-Die Stelle war leer, als hätte dort nie etwas gestanden. Von oben hörte sie Patrick noch immer in einem Termin sprechen, also schluckte sie ihre Frage vorerst hinunter und wartete bis zum Feierabend.
+Die Stelle war leer, als hätte dort nie etwas gestanden. Ein leises, unangenehmes Ziehen breitete sich in ihrer Brust aus. Erst der Stein, und jetzt das? Von oben hörte sie Patrick sprechen – er hatte heute einen Termin nach dem anderen, und für so eine seltsame Frage wollte sie nicht einfach ins Arbeitszimmer platzen. Also wartete sie bis zum Feierabend.
 
 Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja umklammerte ihre Teetasse und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
 
@@ -56,30 +56,26 @@ Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergr
 
 Patrick blickte vom Handy auf und runzelte die Stirn. „Welcher Holzelefant?“
 
-„Na der aus dem Urlaub“, sagte Svenja und versuchte zu lächeln. „Aus Südafrika.“
+„Na der aus dem Urlaub“, sagte Svenja und versuchte zu schmunzeln. „Aus Südafrika.“
 
 Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seinem Gesicht aus. „Schatz, wovon redest du? Wir waren doch noch nie in Südafrika. Wenn du mir damit sagen willst, wo wir als Nächstes hinwollen, ist das aber ein ziemlich merkwürdiger Wink mit dem Zaunpfahl.“
 
-Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu verarschen, Schatz. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
+Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu verarschen. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
 
 Er schüttelte sanft den Kopf. „Unsere letzte Reise ins Ausland nach der Hochzeit war doch Belgien. Erinnerst du dich nicht? Das Airbnb mit Sauna und Whirlpool?“
 
 In seinen Augen lag kein Scherz. Kein Augenzwinkern, kein zurückgehaltenes Grinsen. Er meinte jedes einzelne Wort ernst.
 
-Ihr Hals wurde eng. Sie starrte ihn an, unfähig, etwas zu erwidern.
+Ihr Hals wurde eng. Wortlos stellte sie die Tasse klirrend auf dem Couchtisch ab und griff nach ihrem Handy.
 
-Patricks Lächeln verschwand, als er ihr blasses Gesicht sah. Sofort rutschte er näher zu ihr und legte den Arm fest um ihre Schultern.
+Normalerweise machten Patrick und sie kaum Bilder. Doch in jenem Urlaub hatten sie hunderte Fotos geschossen – Bilder, wie sie zusammen auf den Tafelberg geklettert waren, von den Elefantenherden im Addo Elephant Park, von ihrer Wanderung neben den riesigen Tieren und sogar das eine Foto, auf dem Svenja lachend einen Elefanten umarmte.
+
+Sie öffnete die Galerie und wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
+
+Neben ihr beugte Patrick sich vor, warf einen Blick auf das Display – kein einziges Urlaubsfoto – und sein Lächeln verschwand. Als er ihr blasses Gesicht sah, rutschte er sofort näher, legte den Arm fest um ihre Schultern und drückte ihr einen sanften Kuss auf die Stirn.
 
 „Hey, mein Engel, du bist ja ganz kalt“, murmelte er leise. „Du hast doch heute Morgen schon gesagt, dass du so wild geträumt hast. Vielleicht wirbelt dein Kopf das gerade einfach durcheinander.“
 
-Svenja lehnte die Stirn gegen seine Schulter und schloss die Augen. Seine Nähe war so warm und vertraut wie immer – und doch lief ihr ein eisiger Schauer über den Rücken.
-
-Spät in der Nacht atmete Patrick ruhig neben ihr, während May leise schnaufend zwischen seinen Beinen schlief. Svenja lag hellwach und starrte an die Decke. Sie hatte es nicht geträumt. Sie wusste genau, wie es gewesen war – und sie konnte es beweisen.
-
-Vorsichtig drehte sie sich zur Seite, griff nach ihrem Handy auf dem Nachttisch und öffnete die Fotogalerie. Normalerweise machten Patrick und sie kaum Bilder. Doch in Südafrika hatten sie hunderte Fotos geschossen. Wie sie zusammen auf den Tafelberg geklettert waren, die ganzen Elefantenherden im Addo Elephant Park, ihre Wanderung neben den riesigen Tieren – und sogar das Bild, auf dem Svenja lachend einen Elefanten umarmte.
-
-Sie wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
-
-Mit rasendem Herzen öffnete sie ihren Chat mit Patrick und suchte nach dem Google-Drive-Link, den er damals für alle Südafrika-Fotos erstellt hatte. Nichts. Sie öffnete Google Drive direkt und durchsuchte jeden einzelnen Ordner.
+Seine Nähe war so warm und vertraut wie immer, doch Svenjas Herz raste. Sie hatte es nicht geträumt. Mit zitterndem Daumen wechselte sie in ihren Chat mit Patrick und suchte nach dem Google-Drive-Link, den er damals für alle Urlaubsbilder erstellt hatte. Keine Spur. Sie öffnete Google Drive direkt, durchsuchte jeden einzelnen Ordner und tippte schließlich sogar auf den Papierkorb.
 
 Der Südafrika-Ordner war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.

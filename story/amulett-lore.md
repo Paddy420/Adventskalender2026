@@ -1,7 +1,7 @@
 # Artefakt-Bibel: Der Stein der Erinnerungen
 
 Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
-*(Eisberg-Prinzip: Alle Details dienen der 100-prozentigen Konsistenz beim Schreiben; im Hörbuch selbst fließen in Türchen 6, 9 und 20/21 jeweils nur 3–4 dichte, atmosphärische Sätze ein.)*
+*(Eisberg-Prinzip: Alle Details dienen der 100-prozentigen Konsistenz beim Schreiben; im Hörbuch selbst fließen in Türchen 6, 8/9 und 19/20 jeweils nur 3–4 dichte, atmosphärische Sätze ein.)*
 
 ---
 
@@ -9,7 +9,7 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 
 - **Der Stein:** Daumennagelgroß, im Ruhezustand milchig-trüb und eiskalt wie ein Stück abgeschliffenes, dreckiges Glas. Tief im Inneren verläuft ein feiner **Haarriss**. Auch während eines aktiven Zyklus liegt er im Alltag meist kühl, stumpf und unauffällig da (sodass Außenstehende wie Vera nichts Magisches bemerken); immer wenn die Magie arbeitet (nach einer Rückkehr, beim Löschen einer Erinnerung oder unter wachsender Spannung), wird er jedoch spürbar schwerer, warm und glimmt von innen bernsteinfarben auf. Über den Zyklus hinweg klärt sich das milchige Innere schrittweise, und diese aktiven Phasen werden zunehmend wärmer, heller und häufiger – bis er im Finale fast durchgehend heiß glüht und am Nullpunkt abrupt in Eiseskälte und Trübung zurückfällt.
 - **Die Messingfassung:** Uralte, dunkel angelaufene, außergewöhnlich harte Messing-Legierung mit einer **abgebrochenen Öse** oben (wirkt im Matsch wie wertloser Modeschmuck). An den Rändern sind unter hellem Licht **feine, alte Hebel-Kerben** zu erkennen (Spuren von Arthurs verzweifelten Versuchen vor zwölf Jahren).
-- **Die Punze (das Zunftzeichen):** Winzig auf der Rückseite der Messingfassung eingeschlagen – **zwei ineinander verschlungene Ringe mit einem kleinen Tropfen (oder Funken) dazwischen**. Ein Zeichen, das ursprünglich für bewahrte Liebe und Treue stand.
+- **Die Prägung (das Zunftzeichen):** Winzig auf der Rückseite der Messingfassung eingeschlagen – **zwei ineinander verschlungene Ringe mit einer winzigen Sanduhr dazwischen**. Ein Zeichen, das ursprünglich für bewahrte Liebe und festgehaltene Zeit stand. *(Im Hörbuchtext „Prägung“, „Stempel“ oder „Zeichen“ statt Fachwort „Punze“ verwenden.)*
 
 ---
 
@@ -43,8 +43,8 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 
 ## 5. Einsatz im Hörbuch (Wo was aufblitzt)
 
-- **Türchen 5 & 6:** Die winzige Punze (**zwei verschlungene Ringe mit einem Funken dazwischen**) und die alten Hebel-Kerben an der harten Messingfassung führen Svenja zu Doktor Brenner.
-- **Türchen 9:** In der alten Goldschmiede-Chronik findet Svenja die Zeichnung des *unbeschädigten* Steins und erfährt in wenigen, dichten Sätzen vom ursprünglichen Liebes-Talisman und dem tragischen Herstellungsfehler eines verzweifelten Goldschmieds (ohne das volle Ausmaß von Arthurs eigener Geschichte zu ahnen).
-- **Türchen 10 & 11:** Vera stutzt über das Muster der verschlungenen Ringe (vages Déjà-vu), erkennt die alten Hebel-Kerben und die seltene Messing-Legierung, die wie ein Schraubstock auf den Haarriss drückt.
-- **Türchen 20 & 21:** Über Arthurs Leder-Notizbuch erfährt Svenja von der kurzen, halb mythischen Chronik-Überlieferung, dem Schlüsselsatz und Arthurs tragischem Plan.
+- **Türchen 4 & 5:** Die winzige Prägung (**zwei verschlungene Ringe mit einer Sanduhr dazwischen**) und die alten Hebel-Kerben an der harten Messingfassung führen Svenja zu Doktor Brenner.
+- **Türchen 6:** In der alten Goldschmiede-Chronik findet Svenja die Zeichnung des *unbeschädigten* Steins und erfährt in wenigen, dichten Sätzen vom ursprünglichen Liebes-Talisman und dem tragischen Herstellungsfehler eines verzweifelten Goldschmieds (ohne das volle Ausmaß von Arthurs eigener Geschichte zu ahnen).
+- **Türchen 8 & 9:** Vera stutzt über das Muster der verschlungenen Ringe (vages Déjà-vu), erkennt die alten Hebel-Kerben und die seltene Messing-Legierung, die wie ein Schraubstock auf den Haarriss drückt.
+- **Türchen 19 & 20:** Über Arthurs Leder-Notizbuch erfährt Svenja von der kurzen, halb mythischen Chronik-Überlieferung, dem Schlüsselsatz und Arthurs tragischem Plan.
 - **Türchen 24:** Das Zerspringen des Steins bestätigt die alte Legende – ohne ein einziges Wort zu viel.
