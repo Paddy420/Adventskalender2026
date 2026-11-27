@@ -2,6 +2,7 @@
 
 ## Repo-Invarianten
 - **Story-Änderungen immer committen & pushen:** Jede Änderung unter `story/` muss – genau wie Code – über einen Git-Worktree mit selektivem Staging auf `main` gemergt und gepusht werden.
+- **Allgemeine Erkenntnisse aus Iterationen festhalten:** Ergeben sich aus User-Reviews, Kommentaren oder Diskussionen neue **kapitelübergreifende** Präferenzen, Stil-/Review-Regeln, Figuren-Details oder Story-/Lore-Entscheidungen, diese proaktiv in der passenden Datei unter `story/` (`style-guide.md`, `review-guide.md`, `beat-sheet.md`, `characters.md` oder `amulett-lore.md`) dokumentieren. **Strikt filtern:** Nur generelle, wiederverwendbare Prinzipien aufnehmen – keine zu spezifischen Einzelkorrekturen (z. B. „Wort A statt Wort B“).
 - `story/` ist in `.dockerignore` eingetragen und wird nicht ins Docker-Image gebaut.
 
 ## Leitfäden (bei Bedarf laden)
