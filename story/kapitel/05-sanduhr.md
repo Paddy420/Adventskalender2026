@@ -28,9 +28,9 @@ Hastig schloss Svenja die Seite, ließ die Metalldose tief in der Küchenschubla
 
 Svenja nickte, während ihr Blick kurz zur geschlossenen Schublade wanderte. Da drinnen lag das Ding, das ihre gesamte Ehe verschluckt hatte – und direkt neben ihr stand der Mann, der es nicht einmal ahnte. Sie wusste in diesem Moment, dass sie nicht einfach abwarten konnte.
 
-Am nächsten Nachmittag, auf dem Heimweg von der Schule, bog Svenja kurz in die Innenstadt ab. Der Novemberhimmel hing tief und grau über den Dächern, als sie die schwere Glastür eines alteingesessenen Juweliers aufdrückte.
+Am nächsten Nachmittag, auf dem Heimweg von der Schule, bog Svenja kurz in die Innenstadt ab. Die Luft war klirrend kalt geworden, der Himmel klar und blass, und bei jedem Ausatmen stiegen feine weiße Wölkchen vor ihrem Gesicht auf.
 
-Ein helles Klingeln begrüßte sie. Drinnen war es fast unangenehm warm, und unter grellen Strahlern funkelten die Vitrinen vor Silber, Weißgold und makellosen Steinen. Es roch nach Glasreiniger und dezentem Parfüm – eine völlig andere Welt als der nasse Schotterweg und ihr Keller.
+Als sie die schwere Glastür eines alteingesessenen Juweliers aufdrückte, begrüßte sie ein helles Klingeln. Drinnen war es fast unangenehm warm, und unter grellen Strahlern funkelten die Vitrinen vor Silber, Weißgold und makellosen Steinen. Es roch nach Glasreiniger und dezentem Parfüm.
 
 Hinter dem Tresen trat ein gepflegter Herr in dunklem Anzug hervor und lächelte höflich. „Guten Tag. Was kann ich für Sie tun?“
 
@@ -50,30 +50,26 @@ Svenja spürte, wie ihr die Enttäuschung schwer in den Magen sank. „Gibt es w
 
 „Danke trotzdem“, murmelte Svenja, schloss die Finger um das kühle Metall und verließ den Laden.
 
-Draußen hatte der Wind aufgefrischt und trieb feinen Nieselregen durch die Gassen. Kaum war die Ladentür hinter ihr ins Schloss gefallen, kroch in ihrer Manteltasche eine vertraute, unangenehme Wärme gegen ihre Handfläche. Als hätte das verfluchte Ding genau darauf gewartet, wieder mit ihr allein zu sein.
+Draußen schlug ihr die eisige Luft sofort wieder ins Gesicht, und auf den Autodächern zeichnete sich bereits ein erster weißer Schimmer von Frost ab. Kaum war die Ladentür hinter ihr ins Schloss gefallen, kroch in ihrer Manteltasche eine vertraute, unangenehme Wärme gegen ihre Handfläche. Als hätte das verfluchte Ding genau darauf gewartet, wieder mit ihr allein zu sein.
 
 Draußen war es längst stockdunkel, als Svenja mit dem Laptop auf dem Schoß im Wohnzimmer auf dem Sofa saß. Oben aus dem Arbeitszimmer, dessen Tür wie immer einen Spalt offen stand, drang nur gelegentlich das leise Klackern von Patricks Tastatur herüber. Neben ihr auf dem Wohnzimmertisch stand die verschlossene Metalldose.
 
-Diesmal suchte sie nicht nach normalen Juwelieren. Sie grub sich durch digitale Museumsarchive, alte Verzeichnisse von Handwerkszünften und spezialisierte Foren für historischen Schmuck. Ihr Tee wurde kalt, ihre Augen brannten vom grellen Bildschirm, und jede zweite Spur führte ins Leere. Mal passten die Ringe, aber die Sanduhr fehlte. Mal gehörte ein Stempel zu einer alten Taschenuhr oder stammte aus dem falschen Jahrhundert.
+Svenja hatte keine Lust, sich stundenlang durch endlose Suchergebnisse zu wühlen. Stattdessen lud sie das scharfe Foto der Prägung direkt in eine künstliche Intelligenz hoch und tippte den einzigen brauchbaren Hinweis des Juweliers dazu – alte Messingfassung, historischer Schmuck, zwei verschlungene Ringe mit einer Sanduhr dazwischen.
 
-Als Svenja nach ihrer Tasse greifen wollte, streifte ihr Handrücken die Metalldose.
+Während die Antwort Zeile für Zeile über den Bildschirm lief, wollte Svenja nach ihrer Tasse greifen – und streifte mit dem Handrücken die Metalldose.
 
 Sie zuckte unwillkürlich zurück.
 
 Das Blech fühlte sich seltsam warm an – fast so, als hätte die Dose auf einer laufenden Heizung gestanden. Mit klopfendem Herzen hob Svenja den Deckel nur einen schmalen Spalt weit an.
 
-Aus dem Inneren drang ein ruhiges, bernsteinfarbenes Glimmen – heller und stetiger noch als gestern. Vom anderen Ende des Sofas hob May sofort den Kopf, sah Svenja aus dunklen Augen an und gab ein leises, unruhiges Fiepen von sich.
+Aus dem Inneren drang ein ruhiges, bernsteinfarbenes Glimmen – heller und stetiger noch als gestern. Rasch klappte sie den Deckel wieder zu. Ihr Atem ging flacher. Die Zeit lief ihr davon.
 
-Svenja klappte den Deckel rasch wieder zu. Ihr Atem ging flacher. Die Zeit lief ihr davon.
+Dann richtete sich ihr Blick zurück auf den Bildschirm – und sie hielt mitten in der Bewegung inne.
 
-Mit klammen Fingern änderte sie ihre Suche ein letztes Mal und kombinierte antikes Messing, alte Handwerkszünfte, verschlungene Ringe und Sanduhr.
+Die künstliche Intelligenz bestätigte zwar, dass es keine gängige Meistermarke war. Doch sie hatte genau einen einzelnen Treffer gefunden – einen kurzen Online-Eintrag über ein extrem seltenes Zunftzeichen aus dem siebzehnten Jahrhundert, von dem kaum noch Stücke erhalten seien. Darunter verlinkt war die Seite eines Fachmanns, der genau zu dieser Prägung eine kurze Beschreibung veröffentlicht hatte – samt einer kleinen Schwarzweiß-Zeichnung.
 
-Erst erschienen wieder nur trockene Textseiten und Bücherlisten. Svenja klickte sich durch eine unscheinbare Sammlung alter Fachartikel eines regionalen Vereins für Handwerksgeschichte, scrollte weiter – und hielt mitten in der Bewegung inne.
+Svenja klickte auf den Link und beugte sich so nah an den Laptop, als wolle sie ihren Augen nicht trauen. Es war bis ins letzte Detail dasselbe Zeichen. Zwei ineinander verschlungene Ringe – und genau dazwischen eine winzige Sanduhr.
 
-Auf dem Bildschirm lud eine vergilbte, eingescannte Schwarzweiß-Zeichnung.
-
-Svenja beugte sich so nah an den Laptop, als wolle sie ihren Augen nicht trauen. Es war bis ins letzte Detail dasselbe Zeichen. Zwei ineinander verschlungene Ringe – und genau dazwischen eine winzige Sanduhr.
-
-Ihr Herz schlug bis zum Hals, während sie die wenigen Zeilen unter der Skizze überflog. Der kurze Eintrag sprach von einem extrem seltenen Zunftzeichen aus dem siebzehnten Jahrhundert, von dem kaum noch Stücke erhalten seien. Und ganz am Ende, als einzige Quellenangabe für die Begutachtung, stand ein Name – samt einer Adresse kaum dreißig Minuten entfernt.
+Ihr Herz schlug bis zum Hals, während sie bis ans Ende der Seite scrollte. Dort stand ein Name – samt einer Adresse kaum dreißig Minuten entfernt.
 
 Doktor Arthur Brenner. Antiquariat und Gutachten für historischen Schmuck.
