@@ -4,14 +4,20 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 
 ---
 
-## 1. Abgleich-Quellen (vor dem Review laden)
+## 1. Grundhaltung (ehrlich, kritisch, konstruktiv)
+- **Kein Wohlfühl-Review:** Nicht zu wohlwollend urteilen, nichts beschönigen und kein Auge zudrücken. Schwächen, flache Stellen, Logik-Lücken oder stilistische Holperer klar und direkt benennen – Anspruch ist, dass **jedes Kapitel wirklich sehr gut** wird.
+- **Konstruktiv statt pauschal negativ:** Nicht grundlos alles schlechtreden, sondern jedes echte Problem konkret an der Textstelle festmachen und direkt einen besseren Vorschlag liefern. Starke Stellen dürfen kurz bestätigt bleiben, ohne die Kritik abzuschwächen.
+
+---
+
+## 2. Abgleich-Quellen (vor dem Review laden)
 - Das **direkt vorherige Kapitel** (für nahtlosen Anschluss, Ton und Setting-Abwechslung)
 - Die relevanten Stellen in `story/beat-sheet.md`, `story/characters.md` und `story/amulett-lore.md`
 - Bei Detailfragen zu Ton, Format oder TTS: `story/style-guide.md`
 
 ---
 
-## 2. Review-Checkliste
+## 3. Review-Checkliste
 
 1. **Spannungsbogen & Dramaturgie**
    - Packender Einstieg (Hook mitten in der Szene, kein trockenes *„Am Tag zuvor…“*).
@@ -47,7 +53,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 
 ---
 
-## 3. Review-Output
+## 4. Review-Output
 Befunde kompakt und konkret (mit Textstelle) gliedern in:
 - **Blocker / Logik & Kontinuität** (muss korrigiert werden)
 - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
