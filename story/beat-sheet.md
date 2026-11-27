@@ -46,7 +46,7 @@
 - Abends spricht sie Patrick zuerst auf die verschwundenen Elefanten an. Er bügelt es liebevoll und selbstverständlich weg: *„Südafrika? Wir haben nach der Hochzeit doch nur unsere Flitterwochen in Belgien gemacht.“*
 - **Cliffhanger:** Nachts greift Svenja im Bett zu ihrem Handy, um es sich selbst zu beweisen – doch weder in der Fotogalerie noch über den **Google-Drive-Link**, den Patrick damals für alle Südafrika-Fotos *(Tafelberg, Addo Elephant Park, Elefantenumarmung)* erstellt hat, findet sie auch nur ein einziges Bild. Jedes einzelne Foto ist fort.
 
-#### Türchen 3 – „Wir sind gar nicht verheiratet“ *(Realisation, Patch 2 & Migräne-Grenze)*
+#### Türchen 3 – Nasenbluten *(Realisation, Patch 2 & Migräne-Grenze)*
 *Patrick-Status: Ehemann → Langzeit-Partner*
 - **Direkter Anschluss / Einstieg (Realisation):** Nach dem Foto-Schock öffnet Svenja in der dunklen Küche die Schublade und hebt den Deckel der Metalldose: Das milchige Grau des Steins hat sich spürbar gelichtet – bernsteinfarbene Lichtschlieren ziehen sich durch den Kern. Svenja begreift: Es war nicht ihr Kopf. Es ist der Stein.
 - Ein paar Tage später bemerkt Svenja morgens, dass ihr Ehering fehlt – Patricks Ringfinger ist nackt, und auf ihrem Handy sind sämtliche Hochzeitsfotos spurlos verschwunden.
