@@ -60,7 +60,7 @@ Sie stützte ihn die Treppe hinauf, ließ im Schlafzimmer die Rollläden herunte
 
 Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Sie durfte Patrick nicht mehr drängen – aber irgendjemand musste sich erinnern.
 
-Mit zitternden Fingern rief sie Janina an. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
+Mit zitternden Fingern rief sie Janina an – ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
 
 „Hey“, meldete sich Janinas vertraute Stimme gut gelaunt. „Schön, dass du anrufst. Alles klar bei dir?“
 
