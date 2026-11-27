@@ -26,7 +26,7 @@ In der Runde ging ein warmes, vergnügtes Schmunzeln herum.
 
 Patrick lachte leise, zog Svenja kurz an sich und drückte ihr einen Kuss auf die Wange. „Sie hat gestern Morgen beim Frühstück schon mal angetestet, wie ich reagiere“, sagte er gut gelaunt und grinste sie an. „Scheint, als würde hier jemand sehr deutliche Signale senden.“
 
-Svenja erstarrte innerlich. Nicht einmal an die Kopfschmerzen – nicht einmal an das Blut – schien er sich noch richtig zu erinnern.
+Svenja erstarrte innerlich. In seiner Erinnerung war ihre Verzweiflung von gestern Morgen einfach zu einem harmlosen Scherz geschrumpft.
 
 Sonst hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlich wussten Patrick und sie noch nicht einmal, ob sie überhaupt Kinder wollten. Doch heute fehlte ihr selbst dafür die Kraft. Sie sah in lauter vertraute, herzliche Gesichter – niemand spielte hier ein Spiel, niemand zwinkerte heimlich dem anderen zu – und biss sich stumm auf die Lippe. Sie wagte kein Wort mehr. Nicht, solange eine einzige falsche Frage jedem in dieser Runde wehtun konnte.
 
