@@ -14,9 +14,9 @@ Mit klammen Fingern drückte sie den Deckel wieder fest zu und schob die Schubla
 
 Es war kein wilder Traum gewesen. Es war nicht ihr Kopf. Es war der Stein.
 
-Am nächsten Morgen lag der Stein wieder kalt und stumpf in seiner Dose. Svenja wusste nicht, was sie mit einem Ding anfangen sollte, das man nicht einmal wegwerfen konnte – also ließ sie den Deckel zu und versuchte, im Alltag erst einmal Boden unter die Füße zu bekommen. Die Elefanten blieben verschwunden, die Südafrika-Bilder tauchten nicht auf. Doch drei Tage lang geschah nichts Neues.
+In dieser Nacht fand Svenja kaum Schlaf. Immer wieder starrte sie an die dunkle Decke, während ihre Gedanken rasten und sie sich fragte, was sie mit einem Ding anfangen sollte, das man nicht einmal wegwerfen konnte.
 
-Erst am Samstagmorgen, als die Novembersonne schwach durch die dichten Wolken schien und Svenja sich nach dem Duschen die Hände eincremte, stockte sie.
+Als am Samstagmorgen die Novembersonne schwach durch die dichten Wolken schien, stellte sie sich übernächtigt unter die Dusche, um endlich einen klaren Kopf zu kriegen. Danach cremte sie sich die Hände ein – und stockte.
 
 Wo sonst ihr Ehering saß, spürte sie nur nackte Haut. Sie blickte auf ihre Hände – auch der Verlobungsring war verschwunden.
 
@@ -26,7 +26,7 @@ Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frische
 
 Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser. Sein Ringfinger war genauso nackt wie ihrer.
 
-Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. „Du, Schatz“, sagte sie vom Türrahmen aus. „Du hast doch vor ein paar Tagen selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
+Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. „Du, Schatz“, sagte sie vom Türrahmen aus. „Du hast doch gestern Abend selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
 
 Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, und er verzog leicht das Gesicht, als würde ihm kurz ein scharfer Stich durch den Kopf fahren. Dann blinzelte er und lächelte wieder ganz entspannt.
 
@@ -58,7 +58,9 @@ Behutsam tupfte sie das Blut weg, während May leise fiepend von der Couch spran
 
 Sie stützte ihn die Treppe hinauf, ließ im Schlafzimmer die Rollläden herunter und legte ihm einen kühlen Waschlappen aus dem Bad auf die Stirn. May sprang mit einem weichen Satz ans Fußende und rollte sich dicht an seinen Beinen zusammen. Svenja blieb auf der Bettkante sitzen und hielt seine Hand, bis sein Atem endlich tief und gleichmäßig ging.
 
-Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Sie durfte Patrick nicht mehr drängen – aber irgendjemand musste sich erinnern.
+Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Ihr Blick streifte die geschlossene Schublade. Dahinter lag es, stumm und reglos – und nahm ihr Stück für Stück ihr Leben weg.
+
+Sie durfte Patrick nicht mehr drängen. Aber irgendjemand musste sich erinnern.
 
 Mit zitternden Fingern rief sie Janina an – ihre Trauzeugin. Das Freizeichen zog sich endlos hin, bis es endlich knackte.
 
