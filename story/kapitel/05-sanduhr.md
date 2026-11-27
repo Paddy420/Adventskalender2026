@@ -4,27 +4,27 @@ Svenja hielt den Atem an und kippte den Stein ein Stück weiter ins schwindende 
 
 Auf der Rückseite der dunklen Messingfassung saß tatsächlich ein winziger, sauber eingeschlagener Stempel. Mit bloßem Auge kaum zu greifen, fast wie ein zufälliger Kratzer – und doch unverkennbar. Zwei ineinander verschlungene Ringe, und mitten dazwischen eine feine Sanduhr.
 
-Svenja riss ein Blatt Küchenpapier von der Rolle, legte den Stein darauf und hielt ihr Handy dicht darüber. Die Kamera weigerte sich erst, das Metall richtig einzufangen. Zweimal drückte sie ab, zweimal entstand nur ein verschwommener Fleck. Erst als sie das Blitzlicht auf Dauerbetrieb stellte und den Winkel leicht drehte, klackte der Fokus ein.
+Svenja riss ein Blatt Küchenpapier von der Rolle, legte den Stein darauf und hielt ihr Handy dicht darüber. Die Kamera weigerte sich erst, das Metall richtig einzufangen. Zweimal drückte sie ab, zweimal entstand nur ein verschwommener Fleck. Erst als sie das Blitzlicht auf Dauerbetrieb schaltete und den Winkel leicht drehte, wurde das Bild endlich scharf.
 
 Auf dem Bildschirm zeichnete sich die Prägung glasklar gegen das angelaufene Messing ab. Daneben lagen die alten, tiefen Hebelkerben wie stumme Narben.
 
-Im Wohnzimmer gab May ein kurzes, missmutiges Schnaufen von sich und kratzte sich heftig hinter dem Ohr. Svenja blickte hinüber. Ihre Hündin saß weit entfernt auf dem Laminat und hielt den Blick unverwandt auf die Küche gerichtet, ein Ohr angelegt, das andere wachsam aufgestellt.
+Im Wohnzimmer gab May ein kurzes, missmutiges Schnaufen von sich und kratzte sich heftig hinter dem Ohr. Svenja blickte hinüber. Ihre Hündin saß weit entfernt auf dem Laminat und hielt den Blick unverwandt auf die Küche gerichtet – diesmal waren ungewöhnlicherweise beide Ohren wachsam aufgestellt.
 
 „Schon gut, meine Süße“, murmelte Svenja leise, ließ den Stein zurück in die Metalldose gleiten und drückte den Deckel fest zu. Sofort fiel die Spannung aus Mays Schultern. Sie legte den Kopf auf die Vorderpfoten und seufzte tief.
 
 Svenja zog das Foto auf dem Bildschirm größer und tippte die ersten Begriffe in die Suchzeile. Zwei verschlungene Ringe, Sanduhr, alter Schmuckstempel, Messing. Die Trefferliste quoll sofort über – billige Anhänger, moderne Trauringe, esoterische Ketten aus Online-Shops. Nichts davon sah auch nur entfernt so alt aus wie das Zeichen in ihrer Hand.
 
-Noch bevor sie weiterblättern konnte, hörte sie draußen das dumpfe Zufallen einer Autotür.
+Noch bevor sie weiterblättern konnte, hörte sie draußen vertraute Schritte vor der Haustür.
 
-Ein kurzer Schreck durchfuhr sie. Ein Blick zur Wanduhr – fast sechs. Patrick war schon zurück aus dem Büro.
+Ein kurzer Schreck durchfuhr sie. Ein Blick zur Wanduhr – fast sechs. Patrick war schon mit dem Zug aus dem Büro zurück.
 
 Hastig schloss Svenja die Seite, ließ die Metalldose tief in der Küchenschublade verschwinden und strich sich durchs Gesicht. Als die Haustür aufging, drängelte sich May sofort mit wedelnder Rute nach vorn.
 
-„Hallo, meine Prinzessin“, hörte Svenja Patricks warme Stimme aus dem Flur. Seine Jacke raschelte an den Haken, dann kam er in die Küche – noch im frisch gebügelten Hemd, ein paar Regentropfen im Haar, ein entspanntes Lächeln auf den Lippen. Er zog Svenja an sich und drückte ihr einen Kuss auf die Wange. „Na, mein Schatz? Haben dich die Kinder heute am Leben gelassen?“
+„Hallo, Mauseprinzessin“, hörte Svenja Patricks warme Stimme aus dem Flur. Seine Jacke raschelte an den Haken, dann kam er in die Küche – noch im frisch gebügelten Hemd, entspannt und gut gelaunt. Er zog Svenja an sich und drückte ihr einen Kuss auf die Wange. „Na, mein Schatz? Wie war dein Tag?“
 
-„Gerade so“, erwiderte Svenja und zwang sich zu einem Grinsen. „Und bei dir? Hat sich die Fahrt ins Büro gelohnt?“
+„Ganz okay“, erwiderte Svenja und zwang sich zu einem Lächeln. „Und bei dir? Hat sich die Fahrt ins Büro gelohnt?“
 
-„Wenn drei Stunden über eine einzige Tabelle für dich als Erfolg zählen – absolut.“ Er zwinkerte ihr zu und griff nach einem Glas aus dem Schrank. „Aber immerhin gab es umsonst Kekse. Hast du Hunger?“
+„Na ja, wir hatten Betriebsversammlung – und ansonsten habe ich den ganzen Tag in Meetings gehangen, die ich auch zu Hause am Telefon hätte erledigen können. Also geht so.“ Er zwinkerte ihr zu und griff nach einem Glas aus dem Schrank. „Hast du Hunger?“
 
 Svenja nickte, während ihr Blick kurz zur geschlossenen Schublade wanderte. Da drinnen lag das Ding, das ihre gesamte Ehe verschluckt hatte – und direkt neben ihr stand der Mann, der es nicht einmal ahnte. Sie wusste in diesem Moment, dass sie nicht einfach abwarten konnte.
 
