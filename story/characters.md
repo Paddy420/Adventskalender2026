@@ -67,7 +67,7 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
 
 ## 5. Vera Lindner (Verbündete & Twist)
 - **Alter & Erscheinung:** Mitte 50, warmherzig, bodenständig, leicht schrullig.
-- **Beruf & Lebensumfeld:** Goldschmiedin & Flohmarkt-Restauratorin mit einer chaotischen, gemütlichen Hinterhof-Werkstatt (*„Feinschmiede & Fundstücke – Restaurierung“*), voller Metallspäne, Fundstücke und warmem Teeduft.
+- **Beruf & Lebensumfeld:** Goldschmiedin & Flohmarkt-Restauratorin mit einer chaotischen, gemütlichen Hinterhof-Werkstatt im nahen **Frankenthal** (*„Feinschmiede & Fundstücke – Restaurierung“*), voller Metallspäne, Fundstücke und warmem Teeduft.
 - **Unverwechselbare Marotte:** Rührt ihren Tee immer gedankenverloren **mit einer Zimtstange statt mit einem Löffel** um *(zentrales akustisch-sinnliches Leitmotiv für den Twist in Türchen 19 und die Erlösung in Türchen 24)*.
 - **Persönlichkeit:** Pragmatisch, lösungsorientiert, hilfsbereit, fasziniert von altem Handwerk. Weiß nichts von Magie oder ihrer zwölf Jahre zurückliegenden Ehe mit Arthur.
 
@@ -89,7 +89,8 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
    - *(Belgien – Airbnb mit Sauna und Whirlpool – als Patricks Echtzeit-Patch-Anker nach der Hochzeit.)*
 3. **May geholt – Mai 2023 *(Türchen 7)*:**
    - May ist 3,5 Jahre alt und stammt aus dem **Saarland von Hobby-Schäfern** (Bekannte einer guten Freundin).
-   - Patrick re-framet das zu: *„May hast du doch schon mitgebracht, als wir zusammengekommen sind.“*
+   - **Persönliches Detail:** Svenja war wochenlang vorher völlig aus dem Häuschen, auf der Autofahrt zur Abholung dann aber plötzlich total cool – dafür war Patrick völlig aufgeregt (*„Oh Gott, Schatz, wir holen uns einen Hund!“*).
+   - Patrick re-framet das alterslogisch zu: *„Da war ich doch gar nicht dabei – du hast dir May damals allein geholt, weil ich mir wegen einem Hund noch nicht sicher war.“*
 4. **Heimat-Umzug (2021) & Corona-Zusammenziehen (2020) *(Hintergrund-Kontext)*:**
    - 2020 während Corona zusammengezogen; 2021 wieder näher in die Heimat gezogen (sehr wichtig für Svenja wegen der Krebserkrankung ihrer Mutter, gleichzeitig wieder näher an alten Freundschaften). *(Sensibler Hintergrund – nur vorsichtig/respektvoll oder gar nicht direkt anfassen.)*
 5. **Fusion Festival – 2019 *(Türchen 11 / späte Langzeit-Partner-Stufe)*:**
