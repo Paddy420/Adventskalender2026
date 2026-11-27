@@ -28,9 +28,9 @@ Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy neben dem Bett, öff
 
 Kein einziger Treffer.
 
-Sie wischte zurück bis in den Mai zweitausendfünfundzwanzig, als sie geheiratet hatten. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein Foto von diesem Tag.
+Sie wischte zurück bis in den Mai zweitausendfünfundzwanzig, in dem sie geheiratet hatten. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein Foto von diesem Tag.
 
-Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee aus der French Press und warmem Rührei herüber, während leise das Radio lief. Patrick stand hinter dem Tresen und schnitt Brötchen auf. Neben ihm saß May kerzengerade, die Ohren spitz nach vorn gerichtet, und fixierte die dampfende Pfanne auf dem Herd, als hinge ihr Leben davon ab. „Nein, meine Prinzessin“, lachte Patrick, „erst gibt es Frühstück für uns.“
+Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee aus der French Press und warmem Rührei herüber. Patrick stand hinter dem Tresen und schnitt Brötchen auf, während May zusammengerollt neben seinen Füßen lag.
 
 Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser.
 
@@ -42,13 +42,13 @@ Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. Sie lehnte sich an den T�
 
 Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, als würde tief in seinem Kopf ein winziger Schalter umgelegt. Dann blinzelte er und lächelte wieder ganz entspannt.
 
-„Hab ich das gesagt? Dann hab ich mich versprochen. Ich meinte unseren Kurztrip nach Belgien.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Erst der Wink mit dem Zaunpfahl für Südafrika und jetzt schon die Hochzeit? Schatz, wir sind doch gar nicht verheiratet – willst du mir heute etwa noch einen Antrag machen?“
+„Hab ich das gesagt? Dann hab ich mich versprochen. Ich meinte unseren Kurztrip nach Belgien.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
 
 Für einen Augenblick schien die Luft im Raum zu gefrieren. Alle Vorsicht fiel von ihr ab. Sie trat rasch an den Tresen.
 
 „Doch, sind wir!“, platzte es aus ihr heraus. „Wir haben geheiratet. Vor all unseren Freunden.“
 
-Patrick legte das Messer ab und runzelte besorgt die Stirn. „Mein Engel, was ist denn los mit dir? Das meinst du doch nicht wirklich ernst...“
+Patrick legte das Messer ab und runzelte besorgt die Stirn. „Schatz, ich mach mir langsam Sorgen um dich.“
 
 „Hör auf“, sagte sie, und ihre Stimme zitterte. „Du hast da vorn gestanden und dein Ehegelübde vorgelesen. Deine Stimme ist gekippt, du hast fast geweint, weil du so gerührt warst – erinnerst du dich denn gar nicht?“
 
@@ -78,7 +78,7 @@ Behutsam tupfte sie das Blut weg, während May leise fiepend aufstand und ihre k
 
 Sie stützte ihn die Treppe hinauf, zog im Schlafzimmer die Vorhänge zu, holte aus dem Bad einen kühlen Waschlappen und legte ihn auf seine Stirn. May sprang mit einem weichen Satz ans Fußende und rollte sich dicht an seinen Beinen zusammen. Svenja blieb auf der Bettkante sitzen und hielt seine Hand, bis sein Atem endlich tief und gleichmäßig ging.
 
-Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der Küche dudelte noch immer leise das Radio neben den unberührten Brötchen. Svenja schaltete es aus, und die Stille, die zurückblieb, fühlte sich schwer an.
+Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne, und die Stille im Haus fühlte sich schwer an.
 
 Durch das Fenster fiel blasse Morgensonne, doch Svenja fröstelte bis in die Knochen. Sie durfte Patrick nicht mehr drängen. Sie hatte gesehen, was es mit ihm anrichtete.
 
