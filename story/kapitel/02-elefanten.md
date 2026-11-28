@@ -1,6 +1,6 @@
 Türchen zwei. Elefanten.
 
-Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kräftige Duft von frischem Kaffee in der Küche ausbreitete. Durch die große Glastür fiel graues Novemberlicht auf die Fliesen. An einem normalen Arbeitstag hätte er ihr den Kaffee längst im Becher zum Mitnehmen in die Hand gedrückt, doch heute hatte Svenja frei. Er goss zwei dampfende Tassen ein und schob eine davon über den Küchentresen zu ihr hinüber.
+Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kräftige Duft von frischem Kaffee in der Küche ausbreitete. Durch die große Glastür fiel graues Novemberlicht auf die Fliesen. Wegen der verstopften Toiletten blieb die Schule heute geschlossen, und Svenja hatte frei. Er goss zwei dampfende Tassen ein und schob eine davon über den Küchentresen zu ihr hinüber.
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 

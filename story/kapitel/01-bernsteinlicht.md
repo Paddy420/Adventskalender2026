@@ -30,6 +30,10 @@ Er beugte sich vor und küsste sie, zärtlich und vertraut, mit diesem sanften L
 
 Die dampfenden Teller standen am Wohnzimmertisch, während draußen erneut feiner Nieselregen gegen die Scheibe prasselte. Wie fast jeden Abend saß Patrick auf der Couch und Svenja gegenüber auf dem Boden, die Beine bequem angewinkelt. Neben Patrick lag May, den Kopf auf den Pfoten, und wartete brav. Sie wusste längst, dass es nichts gab, bevor die beiden nicht fertig waren.
 
+„Ich fasse es immer noch nicht, dass die wirklich jede einzelne Toilette im Gebäude verstopft haben“, sagte Svenja kopfschüttelnd zwischen zwei Gabeln. „Als der Hausmeister mich gerufen hat, hab ich erst gedacht, der macht Witze.“
+
+Patrick grinste. „Sieh es positiv – wenn morgen der Rohrreiniger anrückt und die Schule zu bleibt, kannst du wenigstens mal ausschlafen.“
+
 Erst als die Teller leer waren und Patrick sich satt auf der Couch zurücklehnte, kam Bewegung in die Hündin. Sofort rückte May näher, legte ihren Kopf auf seine Brust und sah ihn mit diesem unwiderstehlichen Blick an. Als er nur grinste, schob sie sich dreist zwischen ihn und den Fernseher und stieß ihn fordernd mit der Pfote an.
 
 „Pünktlich auf die Sekunde“, sagte Svenja und schüttelte lachend den Kopf. „Sie tut wirklich jeden Abend so, als hätte sie seit drei Tagen nichts bekommen.“
