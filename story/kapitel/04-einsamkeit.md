@@ -32,7 +32,9 @@ Sonst hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlic
 
 Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Normalerweise machte Svenjas Herz bei dem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den French-Press-Kaffee zum Mitnehmen in die Hand und küsste sie auf die Stirn. „Bis heute Abend, mein Engel“, sagte er sanft. „Ich bin gegen sechs wieder da.“
 
-Als sie am Nachmittag nach der Schule und einer schnellen Gassirunde durch den kalten Novemberwind wieder im stillen Haus war, hielt sie es nicht mehr aus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein Bild vom Mai. Selbst in ihrem eigenen Profil stand wieder ihr alter Name: Svenja Hinz.
+Als sie am Nachmittag nach der Schule und einer schnellen Gassirunde durch den kalten Novemberwind wieder im stillen Haus war, hielt sie es nicht mehr aus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein einziges Bild vom Mai.
+
+Mit klammen Fingern tippte sie auf ihr eigenes Profil. Dort stand wieder ihr alter Name. Svenja Hinz.
 
 Niemand auf der Welt wusste es mehr. Niemand außer ihr.
 
@@ -42,15 +44,15 @@ Unter der milchigen Oberfläche zog sich tief im Inneren wieder dieses warme, ve
 
 „Es reicht“, flüsterte Svenja mit bebender Stimme. „Du nimmst mir das nicht weg.“
 
-Ohne weiter nachzudenken, griff sie nach dem warmen Stein und lief die Treppe hinunter in den Keller. Aus der Abstellkammer nahm sie den schweren Hammer, kniete sich auf den nackten Betonboden und legte das verfluchte Ding vor sich ab. Dann holte sie mit beiden Händen aus.
+Ohne weiter nachzudenken, griff sie nach dem warmen Stein und lief die Treppe hinunter in den Keller. Aus der Abstellkammer nahm sie den schweren Hammer und ein altes, dickes Holzbrett, um den Vinylboden nicht zu ruinieren. Sie kniete sich hin, legte das Brett vor sich ab und setzte das verfluchte Ding in die Mitte. Dann holte sie mit beiden Händen aus.
 
 Der Schlag krachte laut durch den Keller.
 
 Ein harter, metallischer Rückstoß schoss bis in ihre Handgelenke und ließ ihre Finger taub kribbeln. Der Hammer prallte scharf ab, als hätte sie auf massiven Fels geschlagen. Schwer atmend holte sie noch einmal aus, härter diesmal, mit aller Verzweiflung, die sich seit Tagen in ihrer Brust gestaut hatte.
 
-Wieder nur dieses helle, unnachgiebige Klirren.
+Wieder dieses helle, unnachgiebige Klirren – und direkt darunter ein trockenes Knacken.
 
-Sie ließ den Hammer neben sich sinken und starrte hinunter. Auf dem Stein war nicht ein Kratzer. Er lag einfach da – unversehrt und stumpf wie zuvor.
+Sie ließ den Hammer neben sich sinken und starrte hinunter. Unter der Wucht war das Brett glatt durchgebrochen. Doch auf dem Stein war nicht ein Kratzer. Er lag still zwischen den beiden Hälften – nicht einmal weggesprungen, unversehrt und stumpf wie zuvor.
 
 Mit zitternden Fingern hob Svenja ihn auf. Er war auf einmal wieder eiskalt. Sie ging zurück nach oben ans Küchenfenster und hielt ihn ins schwindende Tageslicht. Sie wollte sehen, ob der Hammer wenigstens eine winzige Spur hinterlassen hatte.
 
