@@ -5,7 +5,7 @@ const BULBS = Array.from({ length: 15 }, (_, i) => {
   // Gentle catenary curve across the top
   const normalized = (i - 7) / 7;
   const y = 24 - normalized * normalized * 16;
-  const colors = ['#fde68a', '#fbbf24', '#fed7aa', '#fef08a', '#f59e0b'];
+  const colors = ['#fde68a', '#f87171', '#fbbf24', '#34d399', '#fed7aa', '#fbbf24'];
   return {
     id: i,
     x,
