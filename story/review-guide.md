@@ -20,10 +20,11 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 
 ## 3. Review-Checkliste
 
-1. **Spannungsbogen & Dramaturgie**
+1. **Spannungsbogen, Inhalt & Dramaturgie**
    - Packender Einstieg (Hook mitten in der Szene, kein trockenes *„Am Tag zuvor…“*).
    - Spürbare emotionale Kurve / Stimmungswechsel innerhalb des Kapitels.
    - Scharfer, nachhallender Cliffhanger in den letzten 1–3 Sätzen – nicht übererklären, sondern sauber abschneiden.
+   - **Inhaltliches Mitdenken:** Wenn eine Szene, ein Konflikt, eine Alltags-Begründung oder der Cliffhanger flach wirkt oder Potenzial verschenkt, ausdrücklich konkrete inhaltliche/dramaturgische Alternativen vorschlagen (nicht nur gegen `beat-sheet.md` abhaken).
 
 2. **Szeneninterne Logik**
    - Stimmige Raum-, Zeit-, Handlungs- und Bewegungslogik (z. B. keine unnötigen Ortswechsel oder vergessenen Gegenstände).
