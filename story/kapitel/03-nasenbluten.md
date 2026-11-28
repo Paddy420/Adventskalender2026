@@ -14,13 +14,13 @@ Mit klammen Fingern drückte sie den Deckel wieder fest zu und schob die Schubla
 
 Es war kein wilder Traum gewesen. Es war nicht ihr Kopf. Es war der Stein.
 
-In dieser Nacht fand Svenja kaum Schlaf. Immer wieder starrte sie an die dunkle Decke, während ihre Gedanken rasten und sie sich fragte, was sie mit einem Ding anfangen sollte, das man nicht einmal wegwerfen konnte.
+Stundenlang lag Svenja in dieser Nacht wach neben Patricks ruhigem Atem und starrte an die dunkle Decke. Was sollte sie mit einem Ding anfangen, das man nicht einmal wegwerfen konnte?
 
-Als am Samstagmorgen die Novembersonne schwach durch die dichten Wolken schien, stellte sie sich übernächtigt unter die Dusche, um endlich einen klaren Kopf zu kriegen. Danach cremte sie sich die Hände ein – und stockte.
+Am Samstagmorgen drang die Novembersonne nur schwach durch dichte Wolken. Übernächtigt stellte Svenja sich unter die Dusche, um endlich richtig wach zu werden. Danach cremte sie sich die Hände ein und griff zur Ablage am Spiegel nach ihren Ringen. Die Ablage war leer.
 
-Wo sonst ihr Ehering saß, spürte sie nur nackte Haut. Sie blickte auf ihre Hände – auch der Verlobungsring war verschwunden.
+Stirnrunzelnd blickte sie auf ihre nackten Finger – weder Ehering noch Verlobungsring waren da.
 
-Reflexartig suchte sie die Ablage am Spiegel ab, lief hinüber ins Schlafzimmer zum Nachttisch – nichts. Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy und öffnete die Galerie. Hastig wischte sie zurück bis in den Mai zweitausendfünfundzwanzig, den Monat ihrer Hochzeit. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein einziges Foto von diesem Tag.
+Reflexartig lief sie hinüber ins Schlafzimmer zum Nachttisch. Nichts. Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy und öffnete die Galerie. Hastig wischte sie zurück bis in den Mai zweitausendfünfundzwanzig, den Monat ihrer Hochzeit. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein einziges Foto von diesem Tag. Sie legte das Handy auf den Nachttisch zurück und atmete einmal tief durch.
 
 Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem French-Press-Kaffee und warmem Rührei herüber. Patrick stand hinter dem Tresen und schnitt Brötchen auf, während May zusammengerollt auf der Couch lag.
 
@@ -28,29 +28,29 @@ Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser. Sein Ringfinger w
 
 Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. „Du, Schatz“, sagte sie vom Türrahmen aus. „Du hast doch gestern Abend selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
 
-Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer, und er verzog leicht das Gesicht, als würde ihm kurz ein scharfer Stich durch den Kopf fahren. Dann blinzelte er und lächelte wieder ganz entspannt.
+Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer. Er verzog leicht das Gesicht, als würde ihm ein scharfer Stich durch den Kopf fahren. Dann blinzelte er und lächelte wieder ganz entspannt.
 
 „Wieso sollte ich sowas sagen? Wir haben nur über den Kurztrip nach Belgien gesprochen.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
 
 Alle Vorsicht fiel von ihr ab. Svenja trat rasch an den Tresen. „Doch, sind wir! Du hast vor all unseren Freunden gestanden und dein Ehegelübde vorgelesen – deine Stimme ist gekippt, du hast fast geweint!“
 
-Patrick legte das Messer ab. Seine Brauen zogen sich tief zusammen, als suche er krampfhaft nach einer Erinnerung, die ihm entglitt, und er rieb sich mit den Fingern über die Schläfe. „Schatz, ich mach mir langsam Sorgen um dich... wovon redest du?“
+Patrick legte das Messer ab. Seine Brauen zogen sich tief zusammen, und er rieb sich kurz über die Stirn. „Schatz, ich mach mir langsam Sorgen um dich... wovon redest du?“
 
 „Und danach die fette Technoparty bis fünf Uhr morgens!“, drängte sie verzweifelt und fasste über die Arbeitsplatte nach seinem Handgelenk. „Alle haben getanzt, es war die schönste Nacht unseres Lebens – denk nach, bitte.“
 
 Sein Blick hing an ihrem Gesicht, wanderte dann angestrengt ins Leere – und da traf es ihn. Er zog scharf die Luft ein, zuckte heftig zusammen, riss den Arm weg und presste beide Handballen fest gegen seine Schläfen.
 
-„Warte mal...“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Alter... mein Kopf.“
+„Warte mal...“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Alter, mein Kopf.“
 
-Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante des Tresens fest, der ganze Körper angespannt, der Atem flach und stoßweise. Als er kurz aufsah, flackerte blanke Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
+Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante des Tresens fest. Sein ganzer Körper war angespannt, sein Atem ging flach und stoßweise. Als er kurz aufsah, flackerte blanke Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
 
 Im nächsten Moment lief ein feines, hellrotes Rinnsal aus seiner Nase über seine Oberlippe.
 
-Ein eiskalter Schreck durchfuhr sie. Jeder Gedanke an die Hochzeit war mit einem Schlag vergessen.
+Svenjas Herz setzte einen Schlag aus.
 
 „Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte um den Tresen herum. „Ganz ruhig, atme tief durch.“
 
-Behutsam tupfte sie das Blut weg, während May leise fiepend von der Couch sprang, herübertrabte und ihre kalte Nase gegen Patricks Beine drückte. Er zitterte leicht und hielt die Augen gegen das Tageslicht fest geschlossen.
+Behutsam tupfte sie das Blut weg. Leise fiepend sprang May von der Couch, trabte herüber und drückte ihre kalte Nase gegen Patricks Beine. Er zitterte leicht und hielt die Augen gegen das Tageslicht fest geschlossen.
 
 „Mir ist auf einmal schwindelig“, murmelte er schwach. „Keine Ahnung, was das eben war.“
 
@@ -60,9 +60,9 @@ Sie stützte ihn die Treppe hinauf, ließ im Schlafzimmer die Rollläden herunte
 
 Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Ihr Blick streifte die geschlossene Schublade. Dahinter lag er, stumm und reglos – und nahm ihr Stück für Stück ihr Leben weg.
 
-Sie sollte Patrick gerade nicht weiter drängen. Aber irgendjemand musste sich doch erinnern.
+Ihn durfte sie nicht weiter drängen – nicht nach dem eben. Aber irgendjemand musste sich doch erinnern.
 
-Mit zitternden Fingern rief sie Janina an – ihre Trauzeugin. Es fühlte sich nach einer halben Ewigkeit an, bis sie abhob.
+Ihre Hand bebte leicht, als sie ihre Trauzeugin Janina anrief. Es fühlte sich nach einer halben Ewigkeit an, bis sie abhob.
 
 „Hey“, meldete sich Janinas vertraute Stimme. „Wir sind gerade auf dem Sprung – ist es irgendetwas Wichtiges?“
 
@@ -72,7 +72,7 @@ Am anderen Ende der Leitung wurde es still. Ein kurzes, unsicheres Lachen folgte
 
 „Ähm... geht es dir gut? Du klingst total aufgelöst.“
 
-„Janina, bitte, schau einfach nach“, bat Svenja verzweifelt, während ihr die Augen brannten. „Die Trauung, das Kleid, die Party bis in den Morgen... irgendwas.“
+„Janina, bitte, schau einfach nach“, bat Svenja, während ihr die Augen brannten. „Die Trauung, das Kleid, die Party bis in den Morgen... irgendwas.“
 
 Wieder dieses irritierte Schweigen. Dann sagte Janina, ganz sanft und völlig ahnungslos:
 
