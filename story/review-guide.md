@@ -7,12 +7,12 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 ## 1. Grundhaltung (ehrlich, kritisch, konstruktiv)
 - **Kein Wohlfühl-Review:** Nicht zu wohlwollend urteilen, nichts beschönigen und kein Auge zudrücken. Schwächen, flache Stellen, Logik-Lücken oder stilistische Holperer klar und direkt benennen – Anspruch ist, dass **jedes Kapitel wirklich sehr gut** wird.
 - **Konstruktiv statt pauschal negativ:** Nicht grundlos alles schlechtreden, sondern jedes echte Problem konkret an der Textstelle festmachen und direkt einen besseren Vorschlag liefern. Starke Stellen dürfen kurz bestätigt bleiben, ohne die Kritik abzuschwächen.
-- **Balance bei Kürzungen & Atmosphäre:** Wort-Korridor und TTS-Regeln sind Richtwerte, kein Selbstzweck. Atmosphärische Details, Alltags-Wärme und Figuren-Momente nicht reflexhaft für die Wortzahl streichen – umgekehrt aber überschwänglich in die Länge gezogene Stellen, zähe *Tell*-Passagen, holprige Übergänge, überlange Sätze und spürbare Dopplungen konsequent ansprechen und straffen.
+- **Balance bei Kürzungen & Atmosphäre:** Wort-Korridor und TTS-Regeln sind Richtwerte, kein Selbstzweck. Atmosphärische Details, Alltags-Wärme sowie persönliche Beziehungs- und Figuren-Momente nicht reflexhaft für die Wortzahl streichen (Dosierungsregeln wie Mays Mäuse-Sprung richten sich gegen Wiederholungen in Folgekapiteln, nicht gegen bewusste Erst-Etablierungen) – umgekehrt aber überschwänglich in die Länge gezogene Stellen, zähe *Tell*-Passagen, holprige Übergänge, überlange Sätze und spürbare Dopplungen konsequent ansprechen und straffen.
 
 ---
 
 ## 2. Abgleich-Quellen (vor dem Review laden)
-- Das **direkt vorherige Kapitel** (für nahtlosen Anschluss, Ton und Setting-Abwechslung)
+- Das **direkt vorherige Kapitel** (für nahtlosen Anschluss, Ton und Setting-Abwechslung) – sowie das **direkt folgende Kapitel**, falls es bereits existiert (für saubere Vorwärts-Kontinuität)
 - Die relevanten Stellen in `story/beat-sheet.md`, `story/characters.md` und `story/amulett-lore.md`
 - Bei Detailfragen zu Ton, Format oder TTS: `story/style-guide.md`
 
@@ -60,4 +60,4 @@ Befunde kompakt, fokussiert und konkret (mit Textstelle und direktem Vorher/Nach
 - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
 - **Sprache, TTS & Wortwiederholungen** (konkrete Formulierungsvorschläge)
 
-Änderungen zunächst nur vorschlagen und erst nach Freigabe direkt ins Kapitel einarbeiten.
+Änderungen zunächst nur vorschlagen und erst nach Freigabe direkt ins Kapitel einarbeiten (falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren).
