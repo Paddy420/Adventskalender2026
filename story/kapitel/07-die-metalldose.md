@@ -32,7 +32,7 @@ Patrick stutzte, sah kurz zu ihr hinunter und setzte den Daumen an den Deckelran
 
 Svenjas Herz tat einen schmerzhaften Schlag gegen ihre Rippen. Wenn er den Deckel hob, würde er den Stein sehen – oder spüren, wie unnatürlich warm das Metall bereits war. Und sie durfte ihm nichts erklären. Das Bild seiner blutenden Nase blitzte vor ihr auf.
 
-„Lass das zu!“, rutschte es ihr etwas zu laut und bestimmt heraus.
+„Gib das her!“, rutschte es ihr etwas zu laut und bestimmt heraus.
 
 Mit zwei schnellen Schritten war sie bei ihm und griff nach der Teedose. Ihre Finger schlossen sich um das Blech, das tatsächlich schon schwach warm gegen ihre Handfläche pochte.
 
