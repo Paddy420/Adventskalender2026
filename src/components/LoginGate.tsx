@@ -24,7 +24,7 @@ export function LoginGate({ title, onAuthenticated }: LoginGateProps) {
       if (result.ok) {
         onAuthenticated();
       } else {
-        setError(result.error || 'Der Zugangscode stimmt leider nicht.');
+        setError(result.error || 'Das Zauberwort stimmt leider nicht.');
       }
     } catch {
       setError('Verbindung fehlgeschlagen. Bitte versuche es nochmal.');
@@ -44,13 +44,13 @@ export function LoginGate({ title, onAuthenticated }: LoginGateProps) {
           {title}
         </h1>
         <p className="mt-2.5 text-center text-sm leading-relaxed text-amber-100/70">
-          Gib dein persönliches Zauberwort ein, um deinen Adventskalender zu öffnen.
+          Gib dein persönliches Zauberwort ein, um die Geschichte zu öffnen.
         </p>
 
         <form onSubmit={handleSubmit} className="mt-7 space-y-4">
           <div>
             <label htmlFor="access-code" className="sr-only">
-              Zugangscode
+              Zauberwort
             </label>
             <div className="relative">
               <KeyRound className="pointer-events-none absolute top-1/2 left-4 h-4 w-4 -translate-y-1/2 text-amber-300/60" />
@@ -61,13 +61,13 @@ export function LoginGate({ title, onAuthenticated }: LoginGateProps) {
                 autoFocus
                 value={code}
                 onChange={(e) => setCode(e.target.value)}
-                placeholder="Persönlicher Zugangscode…"
+                placeholder="Zauberwort…"
                 className="w-full rounded-2xl border border-amber-200/20 bg-[#081123]/90 py-3.5 pr-11 pl-11 text-base text-amber-50 placeholder-amber-100/35 outline-none transition focus:border-amber-400/60 focus:ring-2 focus:ring-amber-400/25"
               />
               <button
                 type="button"
                 onClick={() => setShowCode((s) => !s)}
-                aria-label={showCode ? 'Code verbergen' : 'Code anzeigen'}
+                aria-label={showCode ? 'Zauberwort verbergen' : 'Zauberwort anzeigen'}
                 className="absolute top-1/2 right-3 -translate-y-1/2 rounded-lg p-1.5 text-amber-200/55 transition hover:text-amber-100"
               >
                 {showCode ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
@@ -95,13 +95,13 @@ export function LoginGate({ title, onAuthenticated }: LoginGateProps) {
                 Wird geöffnet…
               </>
             ) : (
-              'Kalender öffnen ✨'
+              'Zum Adventskalender'
             )}
           </button>
         </form>
 
         <p className="mt-5 text-center text-xs text-amber-100/45">
-          Du musst den Code nur einmal eingeben – dein Browser merkt ihn sich.
+          Einmal eingegeben, bleibt diese Tür für dich offen.
         </p>
       </div>
     </div>

@@ -22,8 +22,8 @@ export interface AudioFileInfo {
 }
 
 const DEFAULT_CONFIG: CalendarConfig = {
-  title: 'Unser Adventskalender',
-  subtitle: '24 Kapitel nur für dich – jeden Tag ein kleines Stück unserer Geschichte',
+  title: 'Svenja Noll und die verlorenen Jahre',
+  subtitle: 'Ein Hörbuch-Adventskalender nur für dich',
   year: 2026,
   timezone: 'Europe/Berlin',
   chapters: {},

@@ -5,7 +5,6 @@ import {
   Pause,
   RotateCcw,
   RotateCw,
-  Sparkles,
   SkipForward,
   Volume2,
   Loader2,
@@ -214,10 +213,9 @@ export function AudioPlayerModal({
 
         {/* Chapter Header */}
         <div className="relative text-center">
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/30 bg-amber-400/12 px-3 py-1 text-xs font-medium text-amber-200">
-            <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+          <p className="text-xs font-medium tracking-wide text-amber-200/80">
             Türchen {door.day} · {door.day}. Dezember
-          </div>
+          </p>
 
           <h2
             id="chapter-modal-title"
@@ -242,7 +240,7 @@ export function AudioPlayerModal({
                 Dieses Kapitel wird gerade noch eingesprochen… ✨
               </p>
               <p className="mt-1.5 text-xs text-amber-100/55">
-                Schau gleich noch einmal vorbei – die Audiodatei für Türchen {door.day} ist bald da.
+                Die nächste Spur für Türchen {door.day} ist bald bereit.
               </p>
             </div>
           ) : (

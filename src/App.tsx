@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Volume2, VolumeX, Sparkles, Loader2 } from 'lucide-react';
+import { Volume2, VolumeX, Loader2 } from 'lucide-react';
 import type { AuthStatusResponse, CalendarResponse, DoorData } from './types';
 import { fetchAuthStatus, fetchCalendar } from './utils/api';
 import { loadProgress, saveProgress, type ProgressState } from './utils/storage';
@@ -58,11 +58,11 @@ export function App() {
     try {
       const auth = await fetchAuthStatus();
       setAuthStatus(auth);
-      document.title = auth.title || 'Unser Adventskalender';
+      document.title = auth.title || 'Svenja Noll und die verlorenen Jahre';
       if (auth.authenticated) {
         const cal = await fetchCalendar();
         setCalendar(cal);
-        document.title = cal.title || 'Unser Adventskalender';
+        document.title = cal.title || 'Svenja Noll und die verlorenen Jahre';
       } else {
         setCalendar(null);
       }
@@ -110,7 +110,7 @@ export function App() {
         playLockedRattle();
       }
       const daysLabel = door.daysUntilUnlock === 1 ? 'noch 1 Tag' : `noch ${door.daysUntilUnlock} Tage`;
-      showToast(`Türchen ${door.day} öffnet sich am ${door.day}. Dezember – ${daysLabel} Geduld ✨`);
+      showToast(`Kapitel ${door.day} wartet noch hinter verschlossener Tür – am ${door.day}. Dezember geht es weiter (${daysLabel}).`);
     },
     [progress.soundEnabled, showToast],
   );
@@ -243,7 +243,7 @@ export function App() {
       {loading ? (
         <div className="relative z-10 flex min-h-[70dvh] flex-col items-center justify-center gap-3 text-amber-100/75">
           <Loader2 className="h-7 w-7 animate-spin text-amber-300" />
-          <p className="text-sm">Lichter werden angezündet…</p>
+          <p className="text-sm">Bernsteinlicht wird entfacht…</p>
         </div>
       ) : error ? (
         <div className="relative z-10 mx-auto mt-20 max-w-md px-4 text-center">
@@ -263,24 +263,18 @@ export function App() {
       ) : calendar ? (
         <main className="relative z-10 mx-auto max-w-5xl px-4 pt-2 sm:px-6">
           {/* Header */}
-          <header className="mb-7 text-center sm:mb-9">
-            <div className="mb-3 flex items-center justify-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-400/10 px-3 py-1 text-xs font-medium text-amber-200">
-                <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-                Advent {calendar.year}
-              </span>
-              <button
-                type="button"
-                onClick={handleToggleSound}
-                aria-label={progress.soundEnabled ? 'Öffnungs-Klang stummschalten' : 'Öffnungs-Klang einschalten'}
-                title={progress.soundEnabled ? 'Klang an' : 'Klang aus'}
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-amber-200/20 bg-[#0d1b34]/80 text-amber-200/80 transition hover:border-amber-300/45 hover:text-amber-100"
-              >
-                {progress.soundEnabled ? <Volume2 className="h-3.5 w-3.5" /> : <VolumeX className="h-3.5 w-3.5" />}
-              </button>
-            </div>
+          <header className="relative mb-7 pt-2 text-center sm:mb-9">
+            <button
+              type="button"
+              onClick={handleToggleSound}
+              aria-label={progress.soundEnabled ? 'Öffnungs-Klang stummschalten' : 'Öffnungs-Klang einschalten'}
+              title={progress.soundEnabled ? 'Klang an' : 'Klang aus'}
+              className="absolute top-1 right-0 inline-flex h-8 w-8 items-center justify-center rounded-full border border-amber-200/20 bg-[#0d1b34]/80 text-amber-200/80 transition hover:border-amber-300/45 hover:text-amber-100"
+            >
+              {progress.soundEnabled ? <Volume2 className="h-3.5 w-3.5" /> : <VolumeX className="h-3.5 w-3.5" />}
+            </button>
 
-            <h1 className="font-serif-display text-3xl font-bold tracking-tight text-amber-100 drop-shadow-[0_2px_18px_rgba(251,191,36,0.25)] sm:text-5xl">
+            <h1 className="font-serif-display px-10 text-3xl font-bold tracking-tight text-amber-100 drop-shadow-[0_2px_18px_rgba(251,191,36,0.25)] sm:px-0 sm:text-5xl">
               {calendar.title}
             </h1>
 
@@ -291,20 +285,17 @@ export function App() {
             )}
 
             {!calendar.isBeforeAdvent && (
-              <div className="mt-4 inline-flex flex-wrap items-center justify-center gap-2 text-xs text-amber-100/65">
+              <p className="mt-3 text-xs text-amber-100/60">
                 {calendar.todayDay ? (
-                  <span className="rounded-full border border-amber-300/20 bg-[#0d1b34]/75 px-3 py-1">
-                    Heute ist der <strong className="text-amber-200">{calendar.todayDay}. Dezember</strong>
-                  </span>
+                  <>
+                    <strong className="font-medium text-amber-200/90">{calendar.todayDay}. Dezember</strong>
+                    {' · '}
+                  </>
                 ) : (
-                  <span className="rounded-full border border-amber-300/20 bg-[#0d1b34]/75 px-3 py-1">
-                    Frohe Weihnachten ✨ Alle 24 Türchen sind geöffnet
-                  </span>
+                  <>Alle 24 Kapitel sind offen · </>
                 )}
-                <span className="rounded-full border border-amber-200/15 bg-[#0d1b34]/60 px-3 py-1">
-                  {unlockedOpenedCount} / {calendar.maxUnlockedDay} geöffnet
-                </span>
-              </div>
+                {unlockedOpenedCount} / {calendar.maxUnlockedDay} geöffnet
+              </p>
             )}
           </header>
 
@@ -335,7 +326,7 @@ export function App() {
           </section>
 
           <footer className="mt-10 text-center text-xs text-amber-100/40">
-            Mit Liebe gemacht für eine gemütliche Adventszeit ✨
+            Für Svenja – voller Erinnerungen, Abenteuer und ganz viel Liebe ✨
           </footer>
         </main>
       ) : null}

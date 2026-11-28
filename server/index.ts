@@ -63,7 +63,7 @@ export function createApp() {
 
     const code = typeof req.body?.code === 'string' ? req.body.code.trim() : '';
     if (!code || !timingSafeCompare(code.toLowerCase(), env.accessCode.toLowerCase())) {
-      res.status(401).json({ ok: false, error: 'Der Zugangscode stimmt leider nicht.' });
+      res.status(401).json({ ok: false, error: 'Das Zauberwort stimmt leider nicht.' });
       return;
     }
 

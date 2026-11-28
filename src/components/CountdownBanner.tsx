@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { Sparkles } from 'lucide-react';
 
 interface CountdownBannerProps {
   adventStartIso: string;
@@ -51,12 +50,8 @@ export function CountdownBanner({ adventStartIso, serverNowIso, onReachedZero }:
 
   return (
     <div className="mx-auto mb-7 max-w-xl rounded-3xl border border-amber-300/25 bg-gradient-to-b from-[#132341]/90 to-[#0c172c]/90 px-5 py-5 text-center shadow-[0_14px_45px_rgba(0,0,0,0.45)] backdrop-blur-md">
-      <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-400/10 px-3 py-1 text-xs font-medium tracking-wide text-amber-200">
-        <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-        Die Vorfreude steigt
-      </div>
-      <p className="mt-2.5 text-sm text-amber-100/80">
-        Bis sich das erste Türchen unserer Geschichte öffnet:
+      <p className="text-sm text-amber-100/80">
+        Bis sich das erste Kapitel für dich öffnet:
       </p>
       <div className="mt-4 grid grid-cols-4 gap-2.5 sm:gap-3.5">
         {units.map((u) => (
