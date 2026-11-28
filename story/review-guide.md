@@ -55,10 +55,14 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 
 ---
 
-## 4. Review-Output
-Befunde kompakt, fokussiert und konkret (mit Textstelle und direktem Vorher/Nachher-Vorschlag – chirurgisch statt Kahlschlag, damit das Kapitel nicht komplett neu kuratiert werden muss) gliedern in:
-- **Blocker / Logik & Kontinuität** (muss korrigiert werden)
-- **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
-- **Sprache, TTS & Wortwiederholungen** (konkrete Formulierungsvorschläge)
-
-Bei echten Längen oder zähen Stellen konkrete Kürzungs-/Streichvorschläge mit exaktem Satz und kurzer Begründung liefern (nur bei Bedarf, keine Pflicht). Änderungen zunächst nur vorschlagen und erst nach Freigabe direkt ins Kapitel einarbeiten (falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren).
+## 4. Review-Output & Ablauf (Überblick → Häppchen)
+1. **Kompakter Gesamtüberblick (zuerst):** Alle Befunde knapp und klar nach Priorität auflisten (ohne schon jede einzelne Textänderung auszubreiten):
+   - **Blocker / Logik & Kontinuität** (muss korrigiert werden)
+   - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
+   - **Sprache, TTS & Wortwiederholungen** (stilistische Glättungen)
+2. **Häppchenweise Abstimmung (1–3 Punkte pro Runde):** Die konkreten Änderungsvorschläge (mit Textstelle und direktem Vorher/Nachher – chirurgisch statt Kahlschlag, damit das Kapitel nicht komplett neu kuratiert werden muss; bei echten Längen auch konkrete Kürzungs-/Streichvorschläge mit exaktem Satz und kurzer Begründung, nur bei Bedarf) **nicht alle auf einmal**, sondern in gut diskutierbaren Paketen abfragen:
+   - **1 großer/komplexer Punkt** einzeln,
+   - **2 thematisch zusammengehörige** mittlere/größere Punkte gemeinsam, oder
+   - **bis zu 3 kleine Punkte** (z. B. Wortwiederholungen/TTS-Details) gebündelt.
+   - Nach dem Gesamtüberblick direkt das **erste Häppchen** zur Diskussion stellen und erst nach Rückmeldung zum nächsten weitergehen.
+3. **Umsetzung erst nach Freigabe:** Änderungen erst nach ausdrücklichem Go direkt ins Kapitel einarbeiten (falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren).
