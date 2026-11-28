@@ -60,4 +60,4 @@ Befunde kompakt, fokussiert und konkret (mit Textstelle und direktem Vorher/Nach
 - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
 - **Sprache, TTS & Wortwiederholungen** (konkrete Formulierungsvorschläge)
 
-Änderungen zunächst nur vorschlagen und erst nach Freigabe direkt ins Kapitel einarbeiten (falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren).
+Bei echten Längen oder zähen Stellen konkrete Kürzungs-/Streichvorschläge mit exaktem Satz und kurzer Begründung liefern (nur bei Bedarf, keine Pflicht). Änderungen zunächst nur vorschlagen und erst nach Freigabe direkt ins Kapitel einarbeiten (falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren).
