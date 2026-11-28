@@ -8,7 +8,7 @@ Doktor Brenner nahm seine Brille ab, beugte sich dicht über die vergilbte Seite
 
 Hoffnung schoss warm durch Svenjas Brust. „Wenn es nur ein Fehler ist, dann lässt sich das doch irgendwie rückgängig machen, oder?“
 
-Doktor Brenner hob den Blick, und das ruhige Bedauern in seinem Gesicht ließ das leichte Gefühl sofort wieder verfliegen. „Ich wünschte, ich könnte Ihnen das versprechen, Frau Noll. Aber ein jahrhundertealter Riss mitten durch den Kern lässt sich nicht einfach kitten. Und was Gewalt bewirkt, haben Sie im Keller selbst erlebt.“ Er schloss die Chronik behutsam. „Ich werde die übrigen Kisten in den nächsten Tagen weiter durchsehen. Vielleicht taucht noch ein Hinweis auf.“
+Doktor Brenner hob den Blick, und das ruhige Bedauern in seinem Gesicht ließ das leichte Gefühl sofort wieder verfliegen. „Ich wünschte, ich könnte Ihnen das versprechen, Frau Noll. Erst durch die anschließende Bindung wurde der Stein unzerstörbar – mitsamt seinem Riss. Ein jahrhundertealter Schaden mitten im Kern lässt sich nicht einfach kitten. Und was Gewalt bewirkt, haben Sie im Keller selbst erlebt.“ Er schloss die Chronik behutsam. „Ich werde die übrigen Kisten in den nächsten Tagen weiter durchsehen. Vielleicht taucht noch ein Hinweis auf.“
 
 Svenja nickte stumm. Erst draußen in der kalten Luft, auf dem kurzen Rückweg durch die stillen Gassen von Lambsheim, setzte sich in ihrem Kopf ein Gedanke fest, der sie die ganze Nacht nicht mehr schlafen ließ. Doktor Brenner hatte recht – den Stein selbst konnte niemand heilen.
 
@@ -24,11 +24,11 @@ Sie ging ein paar Schritte weiter – und blieb auf der Schwelle wie angewurzelt
 
 Patrick stand im blassen, kalten Sonnenlicht der großen Glastür am Küchentresen. Die oberste Schublade war halb aufgezogen. Und in seiner Hand drehte er die kleine, bauchige Teedose aus Metall.
 
-„Hey, Schatz“, sagte er entspannt, ohne den Blick von dem kleinen Gefäß zu nehmen, und schüttelte es leicht. Ein dumpfes, schweres Klacken hallte aus dem Inneren. „Ich hab gerade nach den Verschlussklammern gesucht. Was hast du denn da ganz hinten versteckt? Seit wann wiegt loser Tee so viel?“
+„Hey, Schatz“, sagte er entspannt, ohne den Blick von dem kleinen Gefäß zu nehmen, und schüttelte es leicht. Ein dumpfes, schweres Klacken hallte aus dem Inneren. „Ich hab gerade nach den Verschlussklammern gesucht. Was hast du denn da ganz hinten versteckt? Nach Tee klingt das jedenfalls nicht.“
 
 Neben dem Tresen hob May abrupt den Kopf. Ihre Rute sank, und ein tiefes, grollendes Knurren rollte aus ihrer Kehle – direkt auf Patricks Hand gerichtet.
 
-Patrick stutzte und sah kurz zu ihr hinunter. „Na, meine Prinzessin, was ist denn los?“, fragte er verwundert und setzte den Daumen an den Deckelrand. „Ist ja schon gut. Schauen wir mal rein.“
+Patrick stutzte und sah kurz zu ihr hinunter. „Na, meine Prinzessin, was hast du denn?“, fragte er verwundert, runzelte die Stirn und setzte den Daumen an den Deckelrand. „Was ist da bitte drin, dass du die Dose anknurrst?“
 
 Svenjas Herz tat einen schmerzhaften Schlag gegen ihre Rippen. Wenn er den Deckel hob, würde er den Stein sehen – oder spüren, wie unnatürlich warm das Metall bereits war. Und sie durfte ihm nichts erklären. Das Bild seiner blutenden Nase blitzte vor ihr auf.
 
