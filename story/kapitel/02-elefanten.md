@@ -4,7 +4,7 @@ Langsam drückte Patrick den Stempel der French Press hinunter, bis sich der kr�
 
 „Guten Morgen, mein Engel“, sagte er und gähnte. „Du warst gestern Abend ganz schön spät noch unten, oder? Ich hab dich gar nicht mehr reinkommen hören.“
 
-Svenja legte beide Hände um das warme Porzellan. Gestern Nacht hatte sie den Stein vor Schreck einfach wieder in die Manteltasche fallen lassen, war hastig nach oben geschlichen und hatte sich die Decke über den Kopf gezogen. Im nüchternen Tageslicht wirkte der ganze Spuk fast lächerlich. Sie war einfach todmüde gewesen. Wahrscheinlich hatte sie den Stein draußen an der Tonne im Dunkeln gar nicht richtig losgelassen oder aus purer Schusseligkeit wieder eingesteckt – erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt bloß das Licht der Straßenlaterne draußen gewesen.
+Svenja legte beide Hände um das warme Porzellan. Gestern Nacht hatte sie den Stein vor Schreck wieder in die Manteltasche fallen lassen und sich oben die Decke über den Kopf gezogen. Im nüchternen Tageslicht wirkte der ganze Spuk fast lächerlich. Wahrscheinlich hatte sie ihn an der Tonne gar nicht richtig losgelassen oder aus purer Schusseligkeit wieder eingesteckt. Erst letzte Woche hatte sie ihr Handy ins Schuhregal gelegt und ewig nicht mehr gefunden. Und der bernsteinfarbene Schimmer im Flur war bestimmt bloß die Straßenlaterne draußen gewesen.
 
 Einen winzigen Augenblick lang stutzte sie. Die Laterne vor der Tür leuchtete doch eigentlich kalt und weiß, gar nicht warm.
 
@@ -14,7 +14,7 @@ Sie blinzelte und schob den Gedanken hastig beiseite. „Alles gut“, sagte sie
 
 Patrick griff nach seiner Tasse und beugte sich für einen schnellen Kuss zu ihr hinunter. „Ich hab gleich meinen ersten Termin. Hab einen schönen Tag.“ Kaum machte er einen Schritt Richtung Treppe, schob sich May mit wedelnder Rute zwischen seine Knie und drückte ihm die feuchte Nase gegen die Hand. „Der Papa muss arbeiten, meine Schatzemaus“, lachte er und kraulte sie kurz. „Wir haben heute Morgen schon genug gekuschelt. Die Mama geht bestimmt gleich mit dir Gassi.“
 
-Als Patricks Schritte oben verklangen und nur noch das leise Murmeln seines Termins durch die offene Tür des Arbeitszimmers drang, stellte Svenja ihre Tasse ab und blickte hinüber zu ihrem Mantel am Haken. Wenn sie den Stein jetzt einfach wegwarf – ganz bewusst, bei vollem Tageslicht –, dann hätte sie endlich Gewissheit. Und diese kleine, lästige Stimme in ihrem Kopf würde Ruhe geben.
+Patricks Schritte verklangen oben, bis nur noch das leise Murmeln seines Termins durch die offene Tür des Arbeitszimmers drang. Svenja stellte ihre Tasse ab und blickte hinüber zu ihrem Mantel am Haken. Wenn sie den Stein jetzt einfach wegwarf – ganz bewusst, bei vollem Tageslicht –, dann hätte sie endlich Gewissheit. Und diese kleine, lästige Stimme in ihrem Kopf würde Ruhe geben.
 
 Statt wie sonst hinaus in die Felder zu laufen, bog Svenja heute in Richtung Dorfmitte ab. Sie wollte an dem großen, grünen Straßenmülleimer neben der Bushaltestelle vorbeikommen.
 
@@ -32,11 +32,11 @@ Wieder zu Hause schlüpfte Svenja aus ihren feuchten Stiefeln und wartete auf da
 
 Svenjas Magen zog sich zusammen.
 
-Langsam trat sie in die Küche. Direkt neben der French Press auf dem Küchentresen lag der Stein.
+Langsam trat sie in die Küche. Direkt neben der French Press auf dem Tresen lag der Stein.
 
-Sie schluckte schwer. Das war unmöglich. Sie hatte gehört, wie er in den Mülleimer gefallen war. Mit zitternden Fingern berührte sie den dunklen Rand – und zuckte zusammen. Der Stein war warm.
+Sie schluckte schwer. Das war unmöglich. Mit zitternden Fingern berührte sie den dunklen Rand – und zuckte zusammen. Der Stein war warm.
 
-Ohne ihn länger anzusehen, riss Svenja eine Küchenschublade auf, kramte eine leere Teedose aus Metall hervor und ließ den Stein hineinfallen. Dumpf klapperte er gegen den Boden. Sie verschloss den Deckel fest, schob die Dose ganz nach hinten und drückte die Schublade wieder zu.
+Ohne ihn länger anzusehen, riss Svenja eine Schublade auf, kramte eine leere Teedose aus Metall hervor und ließ den Stein hineinfallen. Dumpf klapperte er gegen den Boden. Sie verschloss den Deckel fest, schob die Dose ganz nach hinten und drückte die Schublade wieder zu.
 
 Im selben Augenblick schnaubte May leise, schüttelte sich und tappte nun endlich fröhlich die Treppe hinauf zu Patrick.
 
@@ -48,7 +48,7 @@ Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgeste
 
 Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant.
 
-Die Stelle war leer, als hätte dort nie etwas gestanden. Ein leises, unangenehmes Ziehen breitete sich in ihrer Brust aus. Erst der Stein, und jetzt das? Von oben hörte sie Patrick sprechen – er hatte heute einen Termin nach dem anderen, und für so eine seltsame Frage wollte sie nicht einfach ins Arbeitszimmer platzen. Also wartete sie bis zum Feierabend.
+Die Stelle war leer, als hätte dort nie etwas gestanden. Ein leises, unangenehmes Ziehen breitete sich in ihrer Brust aus. Erst der Stein, und jetzt das? Von oben hörte sie Patrick sprechen – er hatte heute einen Termin nach dem anderen, und für so eine seltsame Frage wollte sie nicht einfach ins Arbeitszimmer platzen.
 
 Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja umklammerte ihre Teetasse und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
 
@@ -60,7 +60,7 @@ Patrick blickte vom Handy auf und runzelte die Stirn. „Welcher Holzelefant?“
 
 Patrick blinzelte, dann breitete sich ein warmes, amüsiertes Lächeln auf seinem Gesicht aus. „Schatz, wovon redest du? Wir waren doch noch nie in Südafrika. Wenn du mir damit sagen willst, wo wir als Nächstes hinwollen, ist das aber ein ziemlich merkwürdiger Wink mit dem Zaunpfahl.“
 
-Svenja erstarrte. Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu verarschen. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
+Die Tasse in ihren Händen schien plötzlich doppelt so schwer. „Hör auf, mich zu verarschen. Wir sind da mit Elefanten spazieren gegangen. Ich hab sogar einen umarmt.“
 
 Er schüttelte sanft den Kopf. „Unsere letzte Reise ins Ausland nach der Hochzeit war doch Belgien. Erinnerst du dich nicht? Das Airbnb mit Sauna und Whirlpool?“
 
@@ -68,7 +68,7 @@ In seinen Augen lag kein Scherz. Kein Augenzwinkern, kein zurückgehaltenes Grin
 
 Ihr Hals wurde eng. Wortlos stellte sie die Tasse klirrend auf dem Couchtisch ab und griff nach ihrem Handy.
 
-Normalerweise machten Patrick und sie kaum Bilder. Doch in jenem Urlaub hatten sie hunderte Fotos geschossen – Bilder, wie sie zusammen auf den Tafelberg geklettert waren, von den Elefantenherden im Addo Elephant Park, von ihrer Wanderung neben den riesigen Tieren und sogar das eine Foto, auf dem Svenja lachend einen Elefanten umarmte.
+Normalerweise machten Patrick und sie kaum Bilder. Doch in diesem Urlaub hatten sie hunderte Fotos geschossen. Bilder vom Aufstieg auf den Tafelberg, von den Elefantenherden im Addo-Nationalpark, von ihrer Wanderung neben den riesigen Tieren – und sogar das eine Foto, auf dem Svenja lachend einen Elefanten umarmte.
 
 Sie öffnete die Galerie und wischte nach oben, immer schneller, durch Monate und Jahre. Nichts. Ihre Finger wurden klamm, als sie „Südafrika“ in die Suche tippte. Keine Treffer. „Addo“. Nichts. „Elefant“. Leer.
 
@@ -78,4 +78,4 @@ Neben ihr beugte Patrick sich vor, warf einen Blick auf das Display – kein ein
 
 Seine Nähe war so warm und vertraut wie immer, doch Svenjas Herz raste. Sie hatte es nicht geträumt. Mit zitterndem Daumen wechselte sie in ihren Chat mit Patrick und suchte nach dem Google-Drive-Link, den er damals für alle Urlaubsbilder erstellt hatte. Keine Spur. Sie öffnete Google Drive direkt, durchsuchte jeden einzelnen Ordner und tippte schließlich sogar auf den Papierkorb.
 
-Der Südafrika-Ordner war weg. Nicht gelöscht, nicht im Papierkorb – einfach verschwunden, als hätte es diese Reise nie gegeben.
+Der Südafrika-Ordner war weg. Nicht gelöscht, einfach verschwunden – als hätte es diese Reise nie gegeben.
