@@ -24,7 +24,7 @@ Svenja lehnte sich gegen den Türrahmen und zog eine Augenbraue hoch. „Hallo a
 
 Patrick grinste, noch bevor er sich aufrichtete. „Du hast ja recht“, sagte er, trat auf sie zu und zog sie – noch im klammen Mantel – fest an sich. „Hallo, mein Engel.“
 
-Er beugte sich vor und küsste sie, zärtlich und vertraut, mit diesem sanften Lächeln auf den Lippen, das sie nach zehn Jahren noch immer weich machte. Genau in diesem Augenblick lief ein kurzer, unerwartet warmer Impuls durch ihren ganzen Körper – aus dem Nichts, überall zugleich, so flüchtig wie ein einzelner Herzschlag. Svenja blinzelte, doch als sie sich lösten, war da nichts mehr. Wahrscheinlich war ihr im geheizten Flur einfach schlagartig die Kälte aus den Knochen gewichen.
+Er beugte sich vor und küsste sie, zärtlich und vertraut, mit diesem sanften Lächeln auf den Lippen, das sie nach zehn Jahren noch immer weich machte. Genau in diesem Augenblick lief ein kurzer, unerwartet warmer Impuls durch ihren ganzen Körper – aus dem Nichts, überall zugleich, so flüchtig wie ein einzelner Herzschlag. Svenja blinzelte, doch als sie sich lösten, war da nichts mehr. Wahrscheinlich war ihr drinnen einfach schlagartig die Kälte aus den Knochen gewichen.
 
 „Essen ist gleich fertig“, sagte Patrick und nahm ihr den Schal ab. „Machst du May kurz trocken? Sonst versaut sie uns wieder die ganze Couch.“
 
