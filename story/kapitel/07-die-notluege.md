@@ -1,4 +1,4 @@
-Türchen sieben. Die Metalldose.
+Türchen sieben. Die Notlüge.
 
 Svenja schob die aufgeschlagene Chronik langsam über den zerkratzten Holztisch, bis die Zeichnung genau vor Doktor Brenner lag. „Sehen Sie sich das an“, sagte sie leise. „Der Stein ist gar kein Fluch.“
 
@@ -40,7 +40,7 @@ Patrick zog die Hand im Reflex einen Fingerbreit zurück. Das lockere Lächeln v
 
 „Nichts“, sagte Svenja hastig, und schon beim Aussprechen merkte sie, wie dünn das klang. Sie zog die Dose aus seinem Griff und presste sie an ihren Mantel. „Also – ein altes, kaputtes Schmuckstück. Ich will es gleich in Frankenthal beim Goldschmied abgeben. Das... das soll eine Überraschung werden, okay?“
 
-Patrick sah erst zu dem Hund, dann wieder zu Svenja. Sein Blick blieb an ihren verkrampften Fingern hängen. „Eine Überraschung, die du ganz hinten in der Küchenschublade versteckst?“, fragte er leise. „Wegen der du kreidebleich wirst und mir eine Teedose aus der Hand reißt?“
+Patricks Blick blieb an ihren verkrampften Fingern hängen. „Eine Überraschung, die du ganz hinten in der Küchenschublade versteckst?“, fragte er leise. „Wegen der du kreidebleich wirst und mir eine Teedose aus der Hand reißt?“
 
 „Es ist kompliziert“, murmelte Svenja und spürte, wie ihr der Hals eng wurde. Sie ließ die Teedose rasch in ihre Manteltasche gleiten. „Bitte frag jetzt einfach nicht weiter, ja?“
 
