@@ -44,7 +44,7 @@ Unter der milchigen Oberfläche zog sich tief im Inneren wieder dieses warme, ve
 
 „Es reicht“, flüsterte Svenja mit bebender Stimme. „Du nimmst mir das nicht weg.“
 
-Ohne weiter nachzudenken, griff sie nach dem warmen Stein und lief die Treppe hinunter in den Keller. Aus der Abstellkammer nahm sie den schweren Hammer und ein altes, dickes Holzbrett, um den Vinylboden nicht zu ruinieren. Sie kniete sich hin, legte das Brett vor sich ab und setzte das verfluchte Ding in die Mitte. Dann holte sie mit beiden Händen aus.
+Ohne weiter nachzudenken, griff sie nach dem warmen Stein und lief die Treppe hinunter in den Keller. Aus der Abstellkammer nahm sie den schweren Hammer und ein altes Flammkuchenbrettchen, um den Vinylboden nicht zu ruinieren. Sie kniete sich hin, legte es vor sich ab und setzte das verfluchte Ding in die Mitte. Dann holte sie mit beiden Händen aus.
 
 Der Schlag krachte laut durch den Keller.
 
@@ -52,7 +52,7 @@ Ein harter, metallischer Rückstoß schoss bis in ihre Handgelenke und ließ ihr
 
 Wieder dieses helle, unnachgiebige Klirren – und direkt darunter ein trockenes Knacken.
 
-Sie ließ den Hammer neben sich sinken und starrte hinunter. Unter der Wucht war das Brett glatt durchgebrochen. Doch auf dem Stein war nicht ein Kratzer. Er lag still zwischen den beiden Hälften – nicht einmal weggesprungen, unversehrt und stumpf wie zuvor.
+Sie ließ den Hammer neben sich sinken und starrte hinunter. Unter der Wucht war das Brettchen glatt durchgebrochen. Doch auf dem Stein war nicht ein Kratzer. Er lag still zwischen den beiden Hälften – nicht einmal weggesprungen, unversehrt und stumpf wie zuvor.
 
 Mit zitternden Fingern hob Svenja ihn auf. Er war auf einmal wieder eiskalt. Sie ging zurück nach oben ans Küchenfenster und hielt ihn ins schwindende Tageslicht. Sie wollte sehen, ob der Hammer wenigstens eine winzige Spur hinterlassen hatte.
 
