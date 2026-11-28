@@ -13,14 +13,6 @@ import { PreviewBanner } from './components/PreviewBanner';
 import { AdventDoor } from './components/AdventDoor';
 import { AudioPlayerModal } from './components/AudioPlayerModal';
 
-// Classic shuffled order of 1..24 like a real Advent calendar
-const SHUFFLED_DAYS = [
-  14, 3, 21, 7, 19, 1,
-  11, 24, 6, 16, 2, 22,
-  9, 13, 5, 18, 23, 8,
-  12, 4, 20, 15, 10, 17,
-];
-
 export function App() {
   const [authStatus, setAuthStatus] = useState<AuthStatusResponse | null>(null);
   const [calendar, setCalendar] = useState<CalendarResponse | null>(null);
@@ -97,10 +89,9 @@ export function App() {
   }, [calendar]);
 
   const orderedDoors = useMemo(() => {
-    return SHUFFLED_DAYS.map((day) => doorsByDay.get(day)).filter(
-      (d): d is DoorData => Boolean(d),
-    );
-  }, [doorsByDay]);
+    if (!calendar) return [];
+    return [...calendar.doors].sort((a, b) => a.day - b.day);
+  }, [calendar]);
 
   const activeDoor = activeDoorDay ? doorsByDay.get(activeDoorDay) ?? null : null;
 
