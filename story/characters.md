@@ -15,7 +15,7 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
   - Chaotisch / typischer ADHS-Kopf: verlegt ständig ihre Sachen und legt Dinge überall ab, nur nicht dort, wo sie hingehören – z. B. ihr **Handy ins Schuhregal** *(perfekte, realistische Erklärung in Türchen 2/3, warum sie bei der ersten Rückkehr des Steins zunächst an ihre eigene Schusseligkeit glaubt!)*.
   - **Sehr geruchsempfindlich:** Reagiert stark auf unangenehme oder stechende Gerüche (bemerkt sie sofort und verzieht instinktiv das Gesicht – *perfekter, persönlicher Anker für das subtile Sabotage-Indiz vor Arthurs Tür in Türchen 14*).
 - **Hintergrund / Aktuelle Lebensphase:**
-  - Arbeitet an einer **Schule** und fährt jeden Arbeitstag rund **fünfzig Kilometer** zur Arbeit; ist beim Urlaub an die **Schulferien** gebunden und kann nur bedingt frei nehmen *(wichtig für Realismus: unter der Woche nicht einfach „vormittags frei“ oder spontan „Resturlaub“ behaupten – Zeitfenster ergeben sich realistisch nach Schulschluss am Nachmittag, am Wochenende oder bei späterer Eskalation über eine Krankmeldung)*.
+  - Arbeitet als **Schulsozialpädagogin** in **Gau-Odernheim** und fährt jeden Arbeitstag rund **fünfzig Kilometer** zur Arbeit; ist beim Urlaub an die **Schulferien** gebunden und kann nur bedingt frei nehmen *(wichtig für Realismus: keine Lehrerin, also keine Unterrichtsstunden/Hefte korrigieren, sondern Gespräche, Berichte, Termine; unter der Woche nicht einfach „vormittags frei“ oder spontan „Resturlaub“ behaupten – Zeitfenster ergeben sich realistisch nach Feierabend am Nachmittag, am Wochenende oder bei späterer Eskalation über eine Krankmeldung)*.
   - Hat vor kurzem aufgehört zu kiffen *(Kontext für ihre innere Stärke/Veränderungsphase – nur bei Bedarf ganz subtil oder gar nicht explizit erwähnen)*.
 - **Was sie braucht, wenn es ihr schlecht geht:**
   - Ausgiebige Fürsorge, einfach in den Arm genommen werden – und wenn sie ruhig liegt (müde, Kopfweh, Fieber, traurig – immer in einer sehr ruhigen Position), wenn Patrick ihr behutsam **mit dem Finger zwischen den Augen über Stirn und Nasenrücken streichelt**.
@@ -89,7 +89,7 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
    - *(Belgien – Airbnb mit Sauna und Whirlpool – als Patricks Echtzeit-Patch-Anker nach der Hochzeit.)*
 3. **May geholt – Mai 2023 *(Türchen 7)*:**
    - May ist 3,5 Jahre alt und stammt aus dem **Saarland von Hobby-Schäfern** (Bekannte einer guten Freundin).
-   - **Persönliches Detail:** Svenja war wochenlang vorher völlig aus dem Häuschen, auf der Autofahrt zur Abholung dann aber plötzlich total cool – dafür war Patrick völlig aufgeregt (*„Oh Gott, Schatz, wir holen uns einen Hund!“*).
+   - **Persönliches Detail:** Svenja ist wochenlang vorher vor Nervosität fast durchgedreht, auf der Autofahrt zur Abholung dann aber plötzlich total cool – dafür war Patrick völlig aufgeregt (*„Oh Gott, Schatz, wir holen uns einen Hund!“*).
    - Patrick re-framet das alterslogisch zu: *„Da war ich doch gar nicht dabei – du hast dir May damals allein geholt, weil ich mir wegen einem Hund noch nicht sicher war.“*
 4. **Heimat-Umzug (2021) & Corona-Zusammenziehen (2020) *(Hintergrund-Kontext)*:**
    - 2020 während Corona zusammengezogen; 2021 wieder näher in die Heimat gezogen (sehr wichtig für Svenja wegen der Krebserkrankung ihrer Mutter, gleichzeitig wieder näher an alten Freundschaften). *(Sensibler Hintergrund – nur vorsichtig/respektvoll oder gar nicht direkt anfassen.)*
