@@ -36,11 +36,11 @@ Da fuhr ein scharfer Windstoß durch den Hof. Hinter ihnen setzte sich die Tür 
 
 Beide drehten sich gleichzeitig um. Außen gab es keine Klinke, nur einen glatten Messingknauf.
 
-Einen Moment lang war es völlig still. Dann trabte May neugierig heran, schnüffelte konzentriert am Türspalt und sah die beiden mit schiefgelegtem Kopf an – ganz sicher, dass hinter diesem Geräusch gleich etwas besonders Spannendes passieren würde.
+Einen Moment lang war es völlig still. Dann trabte May neugierig heran, schnüffelte konzentriert am Türspalt und sah die beiden mit schiefgelegtem Kopf an – als wolle sie herausfinden, was an dieser Tür plötzlich so besonders war.
 
 „Bitte sagen Sie mir, dass Sie sich gerade nicht aus Ihrem eigenen Laden ausgesperrt haben“, entfuhr es Svenja, und zum ersten Mal seit Tagen huschte ein echtes, befreites Lächeln über ihr Gesicht.
 
-Doktor Brenner rieb sich verlegen den Nacken. „Die Feder klemmt seit Jahren“, murmelte er, bückte sich neben dem Türrahmen und kippte einen schweren, gusseisernen Blumentopf zur Seite. Darunter lag ein kleiner, dunkel angelaufener Schlüssel. „Zum Glück kenne ich meine eigenen Schwächen.“
+Doktor Brenner rieb sich verlegen den Nacken. „Passiert mir leider nicht zum ersten Mal“, murmelte er, bückte sich neben dem Türrahmen und kippte einen schweren, gusseisernen Blumentopf zur Seite. Darunter lag ein kleiner, dunkel angelaufener Schlüssel. „Zum Glück kenne ich meine eigenen Schwächen.“
 
 Wieder drinnen hängte Svenja ihren Mantel über eine Stuhllehne, während Doktor Brenner zwei verstaubte Kisten auf den langen Arbeitstisch hob. „Darf ich Ihnen etwas Warmes anbieten?“, fragte er und schaltete in der Ecke einen kleinen Wasserkocher an. „Einen Kräutertee? Oder ein Glas Wasser?“
 
