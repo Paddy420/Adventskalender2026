@@ -220,11 +220,6 @@ export function App() {
     }
   }, [activeDoorDay, doorsByDay]);
 
-  const unlockedOpenedCount = useMemo(() => {
-    if (!calendar) return 0;
-    return progress.openedDoors.filter((d) => d <= calendar.maxUnlockedDay).length;
-  }, [calendar, progress.openedDoors]);
-
   return (
     <div className="relative min-h-dvh pb-20">
       <WinterBackdrop />
@@ -287,14 +282,10 @@ export function App() {
             {!calendar.isBeforeAdvent && (
               <p className="mt-3 text-xs text-amber-100/60">
                 {calendar.todayDay ? (
-                  <>
-                    <strong className="font-medium text-amber-200/90">{calendar.todayDay}. Dezember</strong>
-                    {' · '}
-                  </>
+                  <strong className="font-medium text-amber-200/90">{calendar.todayDay}. Dezember</strong>
                 ) : (
-                  <>Alle 24 Kapitel sind offen · </>
+                  'Alle 24 Kapitel sind offen'
                 )}
-                {unlockedOpenedCount} / {calendar.maxUnlockedDay} geöffnet
               </p>
             )}
           </header>
