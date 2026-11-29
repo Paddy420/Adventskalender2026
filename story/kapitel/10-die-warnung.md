@@ -1,52 +1,46 @@
 Türchen zehn. Die Warnung.
 
-In der Küche summte nur leise der Kühlschrank, als Svenja die Treppe herunterkam. Vor der Scheibe glänzte dünner Reif auf den Terrassensteinen. Sie hatte kaum ein Auge zugetan. Noch immer brannte die leere Fotogalerie hinter ihren Lidern – diese grauenhafte Lücke, die über Nacht bis in den Herbst zweitausendzweiundzwanzig gerissen war.
+Svenja saß noch einen Moment auf der Bettkante und starrte auf das dunkle Display ihres Handys. Ein kurzer Wisch hätte gereicht. Sie hätte sofort gewusst, ob die Fotos aus Kroatien noch da waren – oder ob der Stein über Nacht schon weitergefressen hatte.
 
-Aus der Küche zog der vertraute Duft von frischem Kaffee zu ihr herüber. Für einen winzigen Moment lockerte sich der Knoten in ihrer Brust. Wenigstens etwas war noch normal.
+Sie ließ das Handy liegen und stand auf. Es brachte nichts, sich verrückt zu machen. Heute zählte nur das, was sie selbst in der Hand hatte.
 
-Patrick stand am Küchentresen, drückte langsam den Stempel der French Press hinunter und goss sich dunklen Kaffee in seine Tasse. Neben der Spüle stand Svenjas Thermobecher – sauber, trocken, der Deckel noch abgeschraubt.
+Unten in der Küche roch es warm nach frischem Kaffee, während hinter der großen Glastür die feuchte Terrasse unter dem grauen Morgenhimmel glänzte. Patrick lehnte am Tresen, drückte den Stempel der French Press hinunter und goss zuerst in Svenjas Thermobecher, dann in seine eigene Tasse.
 
-Svenja blieb mitten im Raum stehen. An jedem Arbeitstag, bevor sie ihre fünfzig Kilometer nach Gau-Odernheim fuhr, stand ihr Kaffee längst dampfend bereit. Seit Jahren.
+„Morgen“, sagte er und drehte sich mit einem ruhigen Lächeln zu ihr um. „Kaffee ist fertig, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
 
-Patrick drehte sich um und hob kurz die Tasse zum Gruß. „Guten Morgen, Svenja.“
+Im Vorbeigehen kraulte er May. Die Hündin streckte sich genüsslich lang, gähnte geräuschvoll mit eingerollter Zungenspitze und trottete dann munter hinter ihm her die Treppe hinauf.
 
-Kein Engel. Kein Schatz. Nur ein freundliches, fast beiläufiges Lächeln.
+Svenja schraubte den Deckel auf ihren dampfenden Becher. Noch hielt ihr Alltag. Noch war er da.
 
-„Ich hab nur für eine Tasse aufgegossen“, sagte er und blickte kurz auf seine Uhr. „Mein erstes Meeting startet in zehn Minuten, da wollte ich nicht so viel wegschütten. Ich bin dann oben.“
+Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Als eine Kollegin sie auf dem Flur besorgt ansprach, wie blass sie aussehe, gab Svenja nach, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
 
-Im Vorbeigehen tätschelte er May, die sich neben dem Tresen genüsslich lang streckte, mit eingerollter Zungenspitze geräuschvoll gähnte und dann munter hinter ihm her die Treppe hinauftrottete.
+Statt erst nach Hause zu fahren, bog sie in Lambsheim direkt zum Antiquariat ab.
 
-Svenja stand allein in der stillen Küche und griff nach dem kühlen Metall ihres leeren Bechers. Patrick hatte es nicht böse gemeint. Er war nicht einmal mehr verstimmt wegen gestern. Er hatte schlicht vergessen, dass er ihr morgens immer den Kaffee mitmachte.
+Die kleine Ladenglocke über der Tür bimmelte, als sie hastig eintrat. Der vertraute Geruch von altem Papier, Holz und Politur schlug ihr entgegen. Doktor Brenner stand hinter der hölzernen Theke, eine Lupe neben sich, und blickte überrascht über den Rand seiner Brille auf.
 
-Am Nachmittag lag eine klirrende, trockene Kälte über Lambsheim. Die lange Rückfahrt von der Arbeit hatte sich angefühlt wie eine Ewigkeit, und kaum war Svenja zu Hause angekommen, hatte sie May angeleint und Doktor Brenner angerufen. Sie wollte nicht noch einmal zwischen den staubigen Kisten seines Hinterzimmers sitzen. Sie brauchte Luft.
+„Frau Noll?“, fragte er. „Ich hatte gar nicht mit Ihnen gerechnet. Ist etwas geschehen?“
 
-Sie hatten sich beim Bäcker um die Ecke zwei Kaffee zum Mitnehmen geholt und liefen nun nebeneinander eine schmale Gasse hinunter Richtung Ortsrand, wo die kahlen Gärten in die weiten Felder übergingen. Doktor Brenner trug einen langen, dunklen Wollmantel und hielt seinen Pappbecher ein wenig unbeholfen mit beiden Händen, als sei er feines Porzellan gewohnt. Vor ihnen trabte May gut gelaunt über das bereifte Gras am Wegesrand und stupste kurz neugierig einen steinharten Maulwurfshügel an.
+Ohne den Mantel auszuziehen, trat Svenja bis an die Theke. „Der Stein – die Wirkung beschleunigt sich“, sagte sie ohne Umschweife. „Gestern Abend war die Lücke in meiner Fotogalerie schon bis September zweitausendzweiundzwanzig. Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst er ganze Jahre auf einmal. Heute Morgen hab ich mich nicht einmal getraut nachzusehen, was über Nacht schon wieder weg ist.“
 
-Weiße Atemwölkchen stiegen zwischen ihnen auf, als Svenja losredete. Ohne Umschweife erzählte sie von den verschwundenen Jahren in ihrer Galerie.
+Doktor Brenner legte seine Brille neben das offene Register auf der Theke. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Das Tempo zieht also tatsächlich an, je klarer der Kern wird.“
 
-„Bis September zweitausendzweiundzwanzig, Doktor Brenner“, sagte sie und wickelte die Leine fester um ihre Hand. „Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst der Stein ganze Jahre auf einmal. Und heute Morgen hat Patrick nicht einmal mehr daran gedacht, mir Kaffee zu machen.“
+„Deshalb kann ich nicht länger abwarten“, sagte Svenja fest. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
 
-Doktor Brenner verlangsamte seinen Schritt. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Das Tempo zieht also tatsächlich an, je klarer der Kern wird.“
+Doktor Brenners Hand verharrte auf der dunklen Holzplatte. „Sie waren bei einer Goldschmiedin?“, fragte er scharf. Die gewohnte Milde war mit einem Schlag aus seiner Stimme gewichen.
 
-„Deshalb kann ich nicht einfach abwarten“, sagte Svenja entschlossen. Ihre Schuhe knirschten auf dem harten Schotter. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
+„Sie hat keine Ahnung, was der Stein wirklich ist“, beruhigte Svenja ihn rasch. „Für sie ist es bloß ein altes Erbstück mit Riss. Aber sie braucht die exakte Zusammensetzung der Legierung – sonst muss sie tagelang Proben nehmen und testen. In Ihrer Goldschmiede-Chronik standen doch diese Tabellen direkt vor der Zeichnung. Gewichte und Mischungen. Wenn wir die jetzt heraussuchen, schaffe ich es vielleicht noch heute nach Frankenthal.“
 
-Doktor Brenner blieb stehen. So abrupt, dass Svenja zwei Schritte vorauslief und sich zu ihm umdrehen musste.
+Im Laden wurde es totenstill. Nur das gleichmäßige Ticken einer alten Standuhr in der Ecke zählte die Sekunden.
 
-„Sie waren bei einer Goldschmiedin?“, fragte er leise. Die gewohnte Milde war mit einem Schlag aus seiner Stimme gewichen.
+Doktor Brenner sah auf seine Hände hinunter. Als er den Blick hob, lag in seinen grauen Augen ein tiefer, unerschütterlicher Ernst.
 
-„Sie weiß nichts von dem Stein“, beruhigte Svenja ihn rasch. „Für sie ist es bloß ein altes Erbstück mit Riss. Aber sie braucht die genaue Zusammensetzung der Legierung – sonst muss sie tagelang Proben nehmen und testen. In Ihrer Goldschmiede-Chronik standen doch genau diese Tabellen direkt vor der Zeichnung. Gewichte und Mischungen. Wenn Sie das heute Abend heraussuchen und übersetzen, können wir die Sache endlich stoppen.“
-
-Stille legte sich über den Feldweg. In der Ferne schlug ein Hund an, und May hob kurz den Kopf, bevor sie friedlich zu Doktor Brenner zurücktrabte und sich ruhig neben seinen Mantel setzte.
-
-Doktor Brenner blickte auf den Pappbecher in seinen Händen hinunter. Als er wieder aufsah, lag in seinen grauen Augen ein tiefer, unerschütterlicher Ernst.
-
-„Nein, Frau Noll“, sagte er ruhig. „Diese Rezeptur kann ich Ihnen nicht geben.“
+„Nein, Frau Noll“, sagte er bestimmt. „Diese Rezeptur kann ich Ihnen nicht geben.“
 
 Svenja blinzelte verblüfft. „Wie bitte?“
 
-„Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er machte einen Schritt auf sie zu, die Stimme fest und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Das kann ich nicht auf mein Gewissen laden.“
+„Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er stützte beide Hände auf die Theke, die Stimme fest und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Das kann ich nicht auf mein Gewissen laden.“
 
-Die Kälte kroch Svenja unter den Schal, doch diesmal wich sie nicht zurück. Sonst gab sie schnell nach, suchte nach Ausgleich, wollte niemanden vor den Kopf stoßen. Aber in ihrem Kopf tickte eine Uhr, die ihr ganzes Leben auffraß.
+Svenjas Herz schlug bis in die Schläfen, doch diesmal wich sie nicht zurück. Sie hielt seinem Blick stand.
 
 „Wenn ich nichts tue, verliere ich ihn sowieso“, sagte sie leise, aber so fest, dass ihre Stimme nicht einmal zitterte. „Sie haben es doch selbst gehört. In ein paar Tagen weiß er vielleicht gar nicht mehr, wer ich bin.“
 
@@ -54,19 +48,19 @@ Die Kälte kroch Svenja unter den Schal, doch diesmal wich sie nicht zurück. So
 
 „Nein“, unterbrach Svenja ihn. „Ich bin Ihnen wirklich dankbar für alles, Doktor Brenner. Aber es ist mein Mann. Und wenn Sie mir die Mischung aus der Chronik nicht geben, rufe ich die Goldschmiedin eben gleich an und sage ihr, sie soll selbst Proben nehmen. Dann macht sie es ohne Ihre Daten. Es dauert nur länger – und genau diese Tage habe ich nicht.“
 
-Ein scharfer Windstoß fuhr über die Felder und ließ die trockenen Gräser rascheln. Doktor Brenner musterte sie lange. Hinter seiner beherrschten Miene arbeitete es – ein kaum merkliches Zucken lief um seinen Mund, als ringe er schwer mit sich selbst.
+In der Stille des Ladens war nur noch das Ticken der Standuhr zu hören. Doktor Brenner musterte sie lange. Hinter seiner beherrschten Miene arbeitete es – ein kaum merkliches Zucken lief um seinen Mund, als ringe er schwer mit sich selbst.
 
 Schließlich stieß er langsam die Luft aus, und seine Schultern sanken ein Stück herab. „Sie lassen sich nicht davon abbringen, nicht wahr?“
 
 „Nein“, erwiderte Svenja.
 
-Er nickte langsam, mit müder Entschlossenheit. „Gut. Ich sehe die Chronik heute Abend durch und rechne die alten Gewichte um. Aber unter einer Bedingung.“ Er sah ihr direkt in die Augen. „Wenn Sie dieses Risiko wirklich eingehen, lasse ich Sie damit nicht allein. Ich komme morgen früh mit zu dieser Werkstatt. Ich möchte zumindest sicherstellen, dass die Dame weiß, womit sie es handwerklich zu tun hat.“
+Er nickte mit müder Entschlossenheit. „Gut. Ich sehe die Chronik heute Abend durch und rechne die alten Gewichte um. Aber unter einer Bedingung.“ Er sah ihr direkt in die Augen. „Wenn Sie dieses Risiko wirklich eingehen, lasse ich Sie damit nicht allein. Ich komme morgen früh mit zu dieser Werkstatt. Ich möchte zumindest sicherstellen, dass die Dame weiß, womit sie es handwerklich zu tun hat.“
 
-Eine warme Welle der Erleichterung schwappte durch Svenja. Zum ersten Mal seit Tagen spürte sie wieder festen Boden unter den Füßen. „Morgen ist Samstag, da hab ich frei“, sagte sie und atmete tief durch. „Ich hole Sie um neun am Laden ab. Und... danke, Doktor Brenner.“
+Eine warme Welle der Erleichterung schwappte durch Svenja. Zum ersten Mal seit Tagen spürte sie wieder festen Boden unter den Füßen. „Morgen ist Samstag, da hab ich frei“, sagte sie und atmete tief durch. „Ich hole Sie um neun hier ab. Und... danke, Doktor Brenner.“
 
 Er neigte nur stumm den Kopf.
 
-Am Abend war es im Wohnzimmer endlich wieder behaglich und still. Draußen war es längst dunkel, und in den kahlen Ästen vor dem Fenster raschelte der Wind, während drinnen auf dem niedrigen Tisch zwei dampfende Tassen Kräutertee standen. May lag zusammengerollt auf der Couch und schnarchte leise vor sich hin.
+Am Abend war es im Wohnzimmer endlich wieder behaglich und still. Draußen war es längst dunkel, und der Wind raschelte in den kahlen Ästen vor dem Fenster. Drinnen standen zwei dampfende Tassen Kräutertee auf dem niedrigen Tisch. May lag zusammengerollt auf der Couch und schnarchte leise vor sich hin.
 
 Svenja saß mit angezogenen Beinen auf dem Boden, die warme Keramik zwischen den Handflächen, und erlaubte sich ein winziges Aufatmen. Die kühle Wand von gestern Abend schien verschwunden zu sein. Patrick blätterte entspannt auf der Couch durch sein Tablet, und für einen Augenblick fühlte sich die Ruhe zwischen ihnen beinahe an wie früher.
 
@@ -78,6 +72,4 @@ Patrick legte das Tablet beiseite, griff nach seiner Tasse und warf einen beilä
 
 Die Tasse in Svenjas Händen wurde mit einem Mal bleischwer.
 
-Seit Jahren lebte sie mit ihm in diesem Haus. Jeden Morgen öffnete ihr eigener Finger diese Tür.
-
-Und plötzlich wusste Patrick nicht mehr, dass sie überhaupt hier wohnte.
+Seit Jahren lebte sie mit ihm in diesem Haus. Jeden Morgen öffnete sie diese Tür, ohne auch nur darüber nachzudenken.

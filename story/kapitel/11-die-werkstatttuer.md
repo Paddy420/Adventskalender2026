@@ -36,7 +36,7 @@ Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zu
 
 Svenja fuhr an und lenkte den Wagen aus Lambsheim hinaus auf die Landstraße Richtung Frankenthal. Die Wischer strichen mit einem gleichmäßigen Quietschen die feinen Tropfen vom Glas.
 
-Nach dem harten Streit am Feldweg hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Messingverschluss seiner Tasche und zog ein gefaltetes Blatt kariertes Papier heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
+Nach dem harten Streit im Antiquariat hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Messingverschluss seiner Tasche und zog ein gefaltetes Blatt kariertes Papier heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
 
 „Ich habe bis spät in die Nacht an der Chronik gesessen“, erklärte er sachlich. „Die alten Zunftmaße sind tückisch, aber meine Umrechnung dürfte stimmen. Die Legierung enthält deutlich mehr Zinn als übliches Messing und einen winzigen Anteil Blei. Wenn Ihre Goldschmiedin diese Werte hat, spart ihr das tagelanges Rätselraten.“
 
