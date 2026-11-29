@@ -67,7 +67,7 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
 
 ## 5. Frida Lindner (Verbündete & Twist)
 - **Alter & Erscheinung:** Mitte 50, warmherzig, bodenständig, leicht schrullig.
-- **Beruf & Lebensumfeld:** Goldschmiedin & Flohmarkt-Restauratorin mit einer chaotischen, gemütlichen Hinterhof-Werkstatt im nahen **Frankenthal** (*„Feinschmiede & Fundstücke – Restaurierung“*), voller Metallspäne, Fundstücke und warmem Teeduft.
+- **Beruf & Lebensumfeld:** Goldschmiedin & Flohmarkt-Restauratorin mit einer chaotischen, gemütlichen Werkstatt in einer ruhigen Sackgasse im nahen **Frankenthal** (*„Feinschmiede & Fundstücke – Restaurierung“*), voller Metallspäne, Fundstücke und warmem Teeduft.
 - **Unverwechselbare Marotte:** Rührt ihren Tee immer gedankenverloren **mit einer Zimtstange statt mit einem Löffel** um *(zentrales akustisch-sinnliches Leitmotiv für den Twist in Türchen 19 und die Erlösung in Türchen 24)*.
 - **Persönlichkeit:** Pragmatisch, lösungsorientiert, hilfsbereit, fasziniert von altem Handwerk. Weiß nichts von Magie oder ihrer zwölf Jahre zurückliegenden Ehe mit Arthur.
 

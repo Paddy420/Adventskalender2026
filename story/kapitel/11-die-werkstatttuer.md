@@ -42,9 +42,9 @@ Doktor Brenner schwieg einen Augenblick und blickte hinaus auf die leeren Felder
 
 „Gerade die unscheinbaren Adressen bergen oft die fähigsten Hände“, erwiderte Doktor Brenner höflich und steckte das gefaltete Blatt sorgfältig wieder weg.
 
-Nahe einer ruhigen Sackgasse parkte Svenja den Wagen am Straßenrand. Gemeinsam gingen sie durch eine enge Durchfahrt zwischen zwei Wohnhäusern in einen kleinen, von Backsteinmauern gesäumten Hinterhof.
+Svenja parkte den Wagen am Straßenrand. Gemeinsam bogen sie in die ruhige Sackgasse ein, bis vor ihnen das kleine Ladenhaus lag.
 
-Ganz hinten leuchteten zwei Sprossenfenster warm gegen den Nebel. Neben der grünen Holztür hing das schlichte, verwitterte Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“.
+Hinter den beiden großen Sprossenfenstern brannte warmes Licht gegen den Nebel. Neben der grünen Holztür hing das schlichte, verwitterte Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“.
 
 Doktor Brenner blieb zwei Schritte vor dem Eingang stehen, warf einen kurzen Blick auf das Schild ohne Namen und schloss die Finger fester um den Griff seiner Ledertasche.
 
@@ -72,4 +72,4 @@ Doktor Brenner gab keinen Laut von sich.
 
 Kein Wort. Keine Erklärung.
 
-Mit einer ruckartigen, panischen Bewegung riss er sich herum, stieß die grüne Holztür auf – die Messingglocke schlug schrill und scheppernd an – und floh mitsamt seiner Tasche hinaus in den nebligen Hinterhof.
+Mit einer ruckartigen, panischen Bewegung riss er sich herum, stieß die grüne Holztür auf – die Messingglocke schlug schrill und scheppernd an – und floh mitsamt seiner Tasche hinaus in die neblige Gasse.

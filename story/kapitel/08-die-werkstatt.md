@@ -6,9 +6,9 @@ Sie hatte Mays Leine hastig wieder an den Haken gehängt, etwas von knappen Öff
 
 Sie atmete tief durch, griff nach der Metalldose in ihrer Manteltasche und stieg aus.
 
-Die Luft über Frankenthal war klar und beißend kalt. Über den Dächern lag schon dieses schneidende Abendblau, das Frost ankündigte. Svenja folgte der Hausnummer durch eine schmale Toreinfahrt in einen stillen, kopfsteingepflasterten Hinterhof.
+Die Luft über Frankenthal war klar und beißend kalt. Über den Dächern lag schon dieses schneidende Abendblau, das Frost ankündigte. Svenja folgte den Hausnummern bis ans Ende einer ruhigen Sackgasse.
 
-Ganz hinten schimmerte goldenes Licht aus zwei großen Sprossenfenstern. Neben der grünen Holztür hing ein schlichtes, verwittertes Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“. Kein Name, kein Schnickschnack.
+Dort schimmerte goldenes Licht aus zwei großen Sprossenfenstern. Neben der grünen Holztür hing ein schlichtes, verwittertes Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“. Kein Name, kein Schnickschnack.
 
 Svenja drückte die Klinke herunter. Eine Messingglocke über der Tür bimmelte hell, und augenblicklich schlug ihr eine Welle behaglicher Wärme entgegen.
 
@@ -22,7 +22,7 @@ Hinter dem Tresen drehte sich eine Frau Mitte fünfzig um. Sie trug eine dicke, 
 
 Svenja spürte sofort, wie ein Teil der Anspannung von ihr abfiel. „Sehr gern“, sagte sie und lächelte zum ersten Mal an diesem Tag ehrlich. „Ich bin Svenja.“
 
-„Und was bringt dich so kurz vor Feierabend noch in meinen Hinterhof, Svenja?“, fragte Frida. Sie wandte sich um, griff nach zwei Keramikbechern und schenkte aus einer großen Steingutkanne ein. „Hier, wärm dir erst mal die Finger. Ist ja bitterkalt draußen.“
+„Und was bringt dich so kurz vor Feierabend noch zu mir, Svenja?“, fragte Frida. Sie wandte sich um, griff nach zwei Keramikbechern und schenkte aus einer großen Steingutkanne ein. „Hier, wärm dir erst mal die Finger. Ist ja bitterkalt draußen.“
 
 Sie schob Svenja einen der dampfenden Becher über den Tresen. Für sich selbst zog sie aus einem kleinen Glas daneben ganz selbstverständlich eine lange Zimtstange. Gedankenverloren rührte sie damit ihren Tee um – ein leises, gemütliches Klirren begleitete jede Runde am Keramikrand. Svenja sah ihr einen Moment lang verblüfft zu. Frida legte die Stange auf ein kleines Tellerchen, griff nach ihrem Becher und trat um den Tresen. „Also – zeig mal her dein Schätzchen. Solange es keine ganze Standuhr ist, kriegen wir das heute noch angeschaut.“
 
