@@ -26,7 +26,7 @@ Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wi
 
 Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zusammengerollte Hundeleine, zwei zerknüllte Parkscheine und eine leere Wasserflasche vom Beifahrersitz in den Fußraum. „Entschuldigung“, sagte sie verlegen, als er die Tür öffnete. „Bei mir sieht es im Auto immer aus, als wäre ein Wirbelsturm durchgezogen.“
 
-Über Doktor Brenners hageres Gesicht huschte ein mildes, fast altmodisches Lächeln. „Keine Sorge, Frau Noll“, erwiderte er, setzte sich behutsam hinein und stellte sie auf seinen Schoß. „Sie sollten meine Arbeitsplatte sehen, wenn ich alte Nachlässe sortiere.“
+Über Doktor Brenners hageres Gesicht huschte ein mildes, fast altmodisches Lächeln. „Keine Sorge, Frau Noll“, erwiderte er, setzte sich behutsam hinein und stellte die Tasche auf seinen Schoß. „Sie sollten meine Arbeitsplatte sehen, wenn ich alte Nachlässe sortiere.“
 
 Svenja fuhr an und lenkte den Wagen aus Lambsheim hinaus auf die Landstraße Richtung Frankenthal. Die Wischer strichen mit einem gleichmäßigen Quietschen die feinen Tropfen vom Glas.
 
@@ -52,7 +52,7 @@ Doktor Brenner blieb zwei Schritte vor dem Eingang stehen und musterte die Fassa
 
 Sie drückte die Tür auf, und die kleine Messingglocke bimmelte hell.
 
-Sofort empfing sie die wohlige Wärme der Werkstatt, zusammen mit dem vertrauten Geruch von altem Holz, Bienenwachs, heißem Kräutertee und Zimt. Hinter dem vollgestopften Tresen stand Frida in ihrer grauen Strickjacke. Sie drehte gerade eine lange Zimtstange in ihrem Becher, bevor sie aufblickte und sich lächelnd zur Tür umdrehte.
+Sofort empfing sie die wohlige Wärme der Werkstatt, zusammen mit dem vertrauten Geruch von altem Holz, Bienenwachs, heißem Kräutertee und Zimt. Hinter dem Tresen stand Frida in ihrer grauen Strickjacke. Sie drehte gerade eine lange Zimtstange in ihrem Becher, bevor sie aufblickte und sich lächelnd zur Tür umdrehte.
 
 „Guten Morgen, Svenja!“, rief Frida herzlich und schob ihre runde Brille ein Stück höher auf die Nase. „Schön, dass es heute geklappt hat – und deinen Experten hast du auch gleich mitgebracht.“
 
@@ -64,7 +64,7 @@ Ein scharfes, tonloses Keuchen. Svenja wirbelte herum.
 
 Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Frida – nicht der Blick eines Mannes, der eine fremde Handwerkerin ansah, sondern das nackte Entsetzen von jemandem, der mitten am Tag einem Geist begegnet.
 
-Seine Hand um den Griff der Tasche zitterte so heftig, dass die Knöchel weiß hervortraten.
+Seine Hand um den Griff zitterte so heftig, dass die Knöchel weiß hervortraten.
 
 „Hallo?“, fragte Frida irritiert und stellte ihren Becher langsam auf den Tresen. In ihrem Blick lag nur ehrliche Sorge. „Ist alles in Ordnung mit Ihnen?“
 
