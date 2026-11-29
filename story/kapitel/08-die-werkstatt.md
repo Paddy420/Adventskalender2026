@@ -8,7 +8,7 @@ Sie atmete tief durch, griff nach der Metalldose in ihrer Manteltasche und stieg
 
 Die Luft über Frankenthal war klar und beißend kalt. Über den Dächern lag schon dieses schneidende Abendblau, das Frost ankündigte. Svenja folgte der Hausnummer durch eine schmale Toreinfahrt in einen stillen, kopfsteingepflasterten Hinterhof.
 
-Ganz hinten schimmerte goldenes Licht aus zwei großen Sprossenfenstern. Neben der grünen Holztür hing ein schlichtes, verwittertes Emailleschild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“. Kein Name, kein Schnickschnack.
+Ganz hinten schimmerte goldenes Licht aus zwei großen Sprossenfenstern. Neben der grünen Holztür hing ein schlichtes, verwittertes Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“. Kein Name, kein Schnickschnack.
 
 Svenja drückte die Klinke herunter. Eine Messingglocke über der Tür bimmelte hell, und augenblicklich schlug ihr eine Welle behaglicher Wärme entgegen.
 

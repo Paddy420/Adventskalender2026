@@ -20,13 +20,13 @@ Patrick nickte gelassen und nahm einen Schluck. „Alles klar. Dann dreh ich nac
 
 Svenja lächelte tapfer, kraulte May kurz hinter den Ohren und tastete in ihrer Manteltasche nach der bauchigen Metalldose. Durch das dünne Blech hindurch spürte sie sofort die unruhige Wärme des Steins. Sie griff nach der Klinke und trat hinaus in die feuchte Luft.
 
-Pünktlich um neun bog Svenja in die schmale Straße vor dem Antiquariat ein. Zwischen den alten Häusern hing der Nebel wie dichte Watte und dämpfte jedes Geräusch.
+Pünktlich um neun bog Svenja in die schmale Straße vor dem Antiquariat ein. Zwischen den alten Häusern hing der Nebel wie Watte und dämpfte jedes Geräusch.
 
 Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr gemessen zu.
 
 Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zusammengerollte Hundeleine, zwei zerknüllte Parkscheine und eine leere Wasserflasche vom Beifahrersitz in den Fußraum. „Entschuldigung“, sagte sie verlegen, als er die Tür öffnete. „Bei mir sieht es im Auto immer aus, als wäre ein Wirbelsturm durchgezogen.“
 
-Über Doktor Brenners hageres Gesicht huschte ein mildes, fast altmodisches Lächeln. „Keine Sorge, Frau Noll“, erwiderte er, setzte sich behutsam hinein und stellte die Tasche auf seinen Schoß. „Sie sollten meine Arbeitsplatte sehen, wenn ich alte Nachlässe sortiere.“
+Über Doktor Brenners hageres Gesicht huschte ein mildes, fast altmodisches Lächeln. „Keine Sorge, Frau Noll“, erwiderte er, setzte sich behutsam hinein und stellte sie auf seinen Schoß. „Sie sollten meine Arbeitsplatte sehen, wenn ich alte Nachlässe sortiere.“
 
 Svenja fuhr an und lenkte den Wagen aus Lambsheim hinaus auf die Landstraße Richtung Frankenthal. Die Wischer strichen mit einem gleichmäßigen Quietschen die feinen Tropfen vom Glas.
 
@@ -40,21 +40,19 @@ Doktor Brenner schwieg einen Augenblick und blickte hinaus auf die leeren Felder
 
 „Sie werden sehen“, sagte sie hoffnungsvoll, als die ersten Häuser von Frankenthal aus dem Dunst tauchten. „Die Werkstatt ist winzig und ziemlich vollgestopft, aber die Frau versteht ihr Fach. Ich hab ihr gestern Abend noch kurz geschrieben, sie wartet schon auf uns.“
 
-„Gerade die unscheinbaren Adressen bergen oft die fähigsten Hände“, erwiderte Doktor Brenner höflich und steckte das gefaltete Blatt sorgfältig zurück in seine Tasche.
+„Gerade die unscheinbaren Adressen bergen oft die fähigsten Hände“, erwiderte Doktor Brenner höflich und steckte das gefaltete Blatt sorgfältig wieder weg.
 
-Wenige Minuten später parkte Svenja am Straßenrand. Gemeinsam gingen sie durch die schmale Toreinfahrt in den stillen, kopfsteingepflasterten Hinterhof.
+Nahe einer ruhigen Sackgasse parkte Svenja den Wagen am Straßenrand. Gemeinsam gingen sie durch die schmale Toreinfahrt in den stillen, kopfsteingepflasterten Hinterhof.
 
-Im trüben Grau des Hofs schimmerten ganz hinten die beiden großen Sprossenfenster wie goldene Laternen. Neben der grünen Holztür prangte das verwitterte Emailleschild. Feinschmiede und Fundstücke, Restaurierung.
+Hinten im grauen Hof leuchteten die Sprossenfenster warm gegen den Nebel. Neben der grünen Holztür hing das schlichte, verwitterte Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“.
 
-Doktor Brenner blieb zwei Schritte vor dem Eingang stehen und musterte die Fassade mit einem kritischen, leicht skeptischen Blick. Seine Finger schlossen sich fester um den Griff seiner Ledertasche. „Sehr... bodenständig“, murmelte er trocken.
+Doktor Brenner blieb zwei Schritte vor dem Eingang stehen und musterte die Fassade mit einem skeptischen Blick. Seine Finger schlossen sich fester um den Griff seiner Ledertasche. „Sehr... bodenständig“, murmelte er trocken.
 
 „Lassen Sie sich nicht täuschen“, sagte Svenja schmunzelnd und legte die Hand auf die Klinke. „Drinnen ist es wie eine Schatzkammer.“
 
-Sie drückte die Tür auf. Die Messingglocke über ihren Köpfen bimmelte hell.
+Sie drückte die Tür auf, und die kleine Messingglocke bimmelte hell.
 
-Augenblicklich schlug ihnen eine Welle wohliger Wärme entgegen. Der vertraute Geruch von altem Holz, Bienenwachs und heißem Tee füllte den Raum – und über allem lag dieser unverwechselbare, würzige Duft nach Zimt.
-
-Auf der breiten Werkbank in der Mitte leuchtete die große Arbeitslampe über glänzenden Metallspänen. Hinter dem Tresen stand Frida in ihrer dicken, grauen Strickjacke mit hochgekrempelten Ärmeln. Sie hielt einen dampfenden Keramikbecher in der Hand und rührte gedankenverloren mit einer langen Zimtstange darin. Das leise, gemütliche Klirren am Keramikrand klang gerade erst aus, als sie sich lächelnd zur Tür umdrehte.
+Sofort empfing sie die wohlige Wärme der Werkstatt, zusammen mit dem vertrauten Geruch von altem Holz, Bienenwachs, heißem Kräutertee und Zimt. Hinter dem vollgestopften Tresen stand Frida in ihrer grauen Strickjacke. Sie drehte gerade eine lange Zimtstange in ihrem Becher, bevor sie aufblickte und sich lächelnd zur Tür umdrehte.
 
 „Guten Morgen, Svenja!“, rief Frida herzlich und schob ihre runde Brille ein Stück höher auf die Nase. „Schön, dass es heute geklappt hat – und deinen Experten hast du auch gleich mitgebracht.“
 
@@ -68,7 +66,7 @@ Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war 
 
 Seine Hand um den Griff der Tasche zitterte so heftig, dass die Knöchel weiß hervortraten.
 
-„Hallo?“, fragte Frida irritiert und stellte ihren Becher langsam auf den Tresen. In ihrem Gesicht lag kein Funken Erkennen, nur ehrliche Sorge. „Ist alles in Ordnung mit Ihnen?“
+„Hallo?“, fragte Frida irritiert und stellte ihren Becher langsam auf den Tresen. In ihrem Blick lag nur ehrliche Sorge. „Ist alles in Ordnung mit Ihnen?“
 
 Doktor Brenner gab keinen Laut von sich.
 
