@@ -57,15 +57,15 @@ Diese Datei sammelt Persönlichkeitsmerkmale, Alltags-Marotten, Stimmen und klei
 ## 4. Dr. Arthur Brenner (Antagonist)
 - **Alter & Erscheinung:** Ende 50, hager, grauer Bart, tiefe Falten – physisch gezeichnet von zehn Jahren Absturz, aber kultiviert, ruhig und seriös.
 - **Beruf & Lebensumfeld:** Antiquar & Gutachter für historischen Schmuck; wohnt direkt über seinem Antiquariat. Kein Magier, sondern ein verzweifelter Historiker.
-- **Backstory:** Verlor vor zwölf Jahren seine Ehefrau Vera durch denselben fehlerhaften Stein; stürzte danach zehn Jahre lang in den Alkoholismus ab, ist seit 1–2 Jahren trocken.
+- **Backstory:** Verlor vor zwölf Jahren seine Ehefrau Frida durch denselben fehlerhaften Stein; stürzte danach zehn Jahre lang in den Alkoholismus ab, ist seit 1–2 Jahren trocken.
 - **Marotten & Requisiten:**
   - Lehnt Alkohol ruhig und selbstverständlich ab.
-  - An der ausgeblichenen Wand seines Hinterzimmers erinnert nur ein **dunklerer, leerer Rechteck-Abdruck mit einem einzelnen Nagel** an das gelöschte gemeinsame Foto mit Vera *(kehrt in Türchen 24 genau dort wieder zurück)*.
+  - An der ausgeblichenen Wand seines Hinterzimmers erinnert nur ein **dunklerer, leerer Rechteck-Abdruck mit einem einzelnen Nagel** an das gelöschte gemeinsame Foto mit Frida *(kehrt in Türchen 24 genau dort wieder zurück)*.
   - Bewahrt den Ersatzschlüssel für die alte Hinterhoftür in einem unscheinbaren Versteck draußen auf.
 
 ---
 
-## 5. Vera Lindner (Verbündete & Twist)
+## 5. Frida Lindner (Verbündete & Twist)
 - **Alter & Erscheinung:** Mitte 50, warmherzig, bodenständig, leicht schrullig.
 - **Beruf & Lebensumfeld:** Goldschmiedin & Flohmarkt-Restauratorin mit einer chaotischen, gemütlichen Hinterhof-Werkstatt im nahen **Frankenthal** (*„Feinschmiede & Fundstücke – Restaurierung“*), voller Metallspäne, Fundstücke und warmem Teeduft.
 - **Unverwechselbare Marotte:** Rührt ihren Tee immer gedankenverloren **mit einer Zimtstange statt mit einem Löffel** um *(zentrales akustisch-sinnliches Leitmotiv für den Twist in Türchen 19 und die Erlösung in Türchen 24)*.

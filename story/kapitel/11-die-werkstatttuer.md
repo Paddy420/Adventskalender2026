@@ -60,9 +60,9 @@ Sie drückte die Tür auf. Die Messingglocke über ihren Köpfen bimmelte hell.
 
 Augenblicklich schlug ihnen eine Welle wohliger Wärme entgegen. Der vertraute Geruch von altem Holz, Bienenwachs und heißem Tee füllte den Raum – und über allem lag dieser unverwechselbare, würzige Duft nach Zimt.
 
-Auf der breiten Werkbank in der Mitte leuchtete die große Arbeitslampe über glänzenden Metallspänen. Hinter dem Tresen stand Vera in ihrer dicken, grauen Strickjacke mit hochgekrempelten Ärmeln. Sie hielt einen dampfenden Keramikbecher in der Hand und rührte gedankenverloren mit einer langen Zimtstange darin. Das leise, gemütliche Klirren am Keramikrand klang gerade erst aus, als sie sich lächelnd zur Tür umdrehte.
+Auf der breiten Werkbank in der Mitte leuchtete die große Arbeitslampe über glänzenden Metallspänen. Hinter dem Tresen stand Frida in ihrer dicken, grauen Strickjacke mit hochgekrempelten Ärmeln. Sie hielt einen dampfenden Keramikbecher in der Hand und rührte gedankenverloren mit einer langen Zimtstange darin. Das leise, gemütliche Klirren am Keramikrand klang gerade erst aus, als sie sich lächelnd zur Tür umdrehte.
 
-„Guten Morgen, Svenja!“, rief Vera herzlich und schob ihre runde Brille ein Stück höher auf die Nase. „Schön, dass es heute geklappt hat – und deinen Experten hast du auch gleich mitgebracht.“
+„Guten Morgen, Svenja!“, rief Frida herzlich und schob ihre runde Brille ein Stück höher auf die Nase. „Schön, dass es heute geklappt hat – und deinen Experten hast du auch gleich mitgebracht.“
 
 Svenja wollte gerade zur Seite treten und Doktor Brenner vorstellen.
 
@@ -70,11 +70,11 @@ Doch neben ihr riss ein Atemzug ab.
 
 Ein scharfes, tonloses Keuchen. Svenja wirbelte herum.
 
-Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem hageren Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Vera – nicht der Blick eines Mannes, der eine fremde Handwerkerin ansah, sondern das nackte Entsetzen von jemandem, der mitten am Tag einem Geist begegnet.
+Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem hageren Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Frida – nicht der Blick eines Mannes, der eine fremde Handwerkerin ansah, sondern das nackte Entsetzen von jemandem, der mitten am Tag einem Geist begegnet.
 
 Seine Hand um den Griff der Tasche zitterte so heftig, dass die Knöchel weiß hervortraten.
 
-„Hallo?“, fragte Vera irritiert und stellte ihren Becher langsam auf den Tresen. In ihrem Gesicht lag kein Funken Erkennen, nur ehrliche Sorge. „Ist alles in Ordnung mit Ihnen?“
+„Hallo?“, fragte Frida irritiert und stellte ihren Becher langsam auf den Tresen. In ihrem Gesicht lag kein Funken Erkennen, nur ehrliche Sorge. „Ist alles in Ordnung mit Ihnen?“
 
 Doktor Brenner gab keinen Laut von sich.
 

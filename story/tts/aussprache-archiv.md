@@ -33,7 +33,7 @@ Begriffe, die bereits mit `Charon` (`languageCode: "de-DE"`) probegehört wurden
 | `Patrick` | `00-stresstest` | Klingt sauber |
 | `Nadja` | `00-stresstest` | Klingt sauber |
 | `Doktor Arthur Brenner` | `00-stresstest` | Klingt sauber |
-| `Vera Lindner` | `00-stresstest` | Klingt sauber |
+| `Frida Lindner` | `00-stresstest` | Klingt sauber |
 | `Frankenthal` | `00-stresstest` | Klingt sauber |
 | `Gender-Pay-Gap` | `00-stresstest` | Klingt sauber |
 | `Google-Drive-Link` | `00-stresstest` | Klingt sauber |

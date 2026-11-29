@@ -23,7 +23,7 @@
       "label": "Dialogwechsel, Siezen & Satzzeichen",
       "style": "conversational dialogue, polite formality meeting sudden urgency",
       "pauseAfterMs": 1400,
-      "text": "„Frau Noll“, sagte Doktor Arthur Brenner ruhig – und legte das Messingstück auf den Tisch. „In Frankenthal wartet Vera Lindner bereits.“\n\n„Gib das her!“, flüsterte Svenja hastig. „Willst du mich verarschen... das Ding glüht ja schon wieder!“"
+      "text": "„Frau Noll“, sagte Doktor Arthur Brenner ruhig – und legte das Messingstück auf den Tisch. „In Frankenthal wartet Frida Lindner bereits.“\n\n„Gib das her!“, flüsterte Svenja hastig. „Willst du mich verarschen... das Ding glüht ja schon wieder!“"
     },
     {
       "id": "03-fluestern-und-pause",

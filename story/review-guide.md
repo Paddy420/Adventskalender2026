@@ -46,7 +46,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 
 6. **Figurenstimmen & Anrede-Verlauf**
    - Da eine einzige TTS-Stimme liest, müssen die Figuren über Wortwahl, Satzbau und Rhythmus unterscheidbar sein.
-   - Anreden und Tonfall passen exakt zum aktuellen Story-Stand (z. B. Patricks schleichender Wechsel von *„Schatz“ / „mein Engel“* zu *„Svenja“*; striktes *„Sie“* bei Doktor Brenner; herzliches *„Du“* bei Vera).
+   - Anreden und Tonfall passen exakt zum aktuellen Story-Stand (z. B. Patricks schleichender Wechsel von *„Schatz“ / „mein Engel“* zu *„Svenja“*; striktes *„Sie“* bei Doktor Brenner; herzliches *„Du“* bei Frida).
 
 7. **Abwechslung, Pacing & Dosierung**
    - Keine Setting-, Wetter- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel – und keine wiederholten „November-…“-Komposita (*Novembersonne, Novemberlicht, Novemberwind*) oder Standard-Lichtfloskeln (*blasses/tiefes Sonnenlicht*).

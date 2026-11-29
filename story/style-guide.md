@@ -6,7 +6,7 @@ Verbindlicher Leitfaden für Ton, Sprache, Dramaturgie und Gemini-TTS-Optimierun
 
 ## 1. Erzählperspektive & „Potter-Stil“
 
-- **Perspektive & Zeitform:** 3. Person personal, eng bei **Svenja**, im **Präteritum** (*„Svenja bückte sich…“*). Einzige Ausnahme: der kurze, märchenhafte Epilog-Schnitt zu Arthur und Vera in Türchen 24, der sanft über den Erzähler zurück zu Svenja, Patrick und May geführt wird.
+- **Perspektive & Zeitform:** 3. Person personal, eng bei **Svenja**, im **Präteritum** (*„Svenja bückte sich…“*). Einzige Ausnahme: der kurze, märchenhafte Epilog-Schnitt zu Arthur und Frida in Türchen 24, der sanft über den Erzähler zurück zu Svenja, Patrick und May geführt wird.
 - **Dialog-Zeitform (wichtig!):** Präteritum gilt **ausschließlich für den Erzähltext**. Alle Dialoge stehen im natürlichen, gesprochenen Deutsch (Perfekt und Präsens – also *„Ich hab ihn gestern gesehen“* statt *„Ich sah ihn gestern“*), damit keine Figur hölzern klingt.
 - **Grundton:** Warmherzig, bodenständig, geheimnisvoll und abenteuerlich (Harry-Potter- / Waringham-Vibe ohne eigene Zauberwelt).
   - Magie wirkt im bodenständigen Spätherbst- und Winter-Alltag umso stärker, wenn sie auf echte, kleine Beobachtungen trifft (nasses Laub, dampfender Kaffee, Mays schiefes Ohr, klirrendes Porzellan).
@@ -19,7 +19,7 @@ Verbindlicher Leitfaden für Ton, Sprache, Dramaturgie und Gemini-TTS-Optimierun
   - **Unzerstörbares Band (Körpergedächtnis statt Erinnerung):** Patricks Kopf vergisst Svenja, aber sein Instinkt vergisst nicht – er macht ihren Kaffee automatisch richtig, greift im Reflex nach ihrer Hand oder spürt am Nullpunkt eine unerklärliche, magnetische Vertrautheit.
   - **Yearning & Mikro-Spannung:** Je fremder Patrick wird, desto stärker die körperliche Nähe und schmerzhafte Sehnsucht (Slow-Burn) aufladen – ein zu langer Blick im Flur, ein Zögern vor einer Berührung, ein vertrauter Reflex, den er selbst nicht versteht.
   - **Schlagabtausch (Banter):** Liebevolle, schlagfertige Neckereien zwischen Svenja und Patrick am Anfang ausspielen – und später im Vergessen kurz, fast versehentlich wieder aufblitzen lassen.
-  - **Tragischer Spiegel beim Antagonisten:** Arthur Brenners Verlust von Vera als verletzten, moralisch grauen Spiegel zu Svenjas Kampf spürbar machen, nicht nur als kühle Krimi-Mechanik.
+  - **Tragischer Spiegel beim Antagonisten:** Arthur Brenners Verlust von Frida als verletzten, moralisch grauen Spiegel zu Svenjas Kampf spürbar machen, nicht nur als kühle Krimi-Mechanik.
 
 ---
 
@@ -30,8 +30,8 @@ Da eine einzige TTS-Stimme liest, müssen die Figuren über **Wortwahl, Satzbau 
 - **Svenja:** Lebendig, warm, herzlich, pragmatisch, manchmal leicht sprunghaft-alltagsnah. Spricht echtes, ungeschminktes Alltagsdeutsch (*„verarschen“* statt braves *„veräppeln“*).
 - **Patrick:** Ruhig, liebevoll, unaufgeregt, gern mal leicht neckend. Solange ihre Beziehung noch intakt ist, nennen sich beide konsequent **„Schatz“ / „mein Engel“** statt beim Vornamen – damit der spätere Wechsel zum höflichen *„Svenja“* wirklich wehtut.
   - *Veränderung über die Story:* Je mehr er vergisst, desto kürzer, höflicher und vorsichtiger werden seine Sätze – bis hin zur fremden, aber dennoch sanften Höflichkeit am Nullpunkt.
-- **Doktor Arthur Brenner:** Kultiviert, bedacht, leicht altmodisch-gewählt, präzise und ruhige Sätze. **Strikt per „Sie“** (*„Frau Noll“*) – das schafft seriöse Distanz und verstärkt den Kontrast zu Vera.
-- **Vera Lindner:** Warmherzig, bodenständig, direkt, leicht schrullig, redet oft nebenbei beim Werkeln. **Schnelles, herzliches „Du“** mit Svenja.
+- **Doktor Arthur Brenner:** Kultiviert, bedacht, leicht altmodisch-gewählt, präzise und ruhige Sätze. **Strikt per „Sie“** (*„Frau Noll“*) – das schafft seriöse Distanz und verstärkt den Kontrast zu Frida.
+- **Frida Lindner:** Warmherzig, bodenständig, direkt, leicht schrullig, redet oft nebenbei beim Werkeln. **Schnelles, herzliches „Du“** mit Svenja.
 
 ---
 
@@ -85,8 +85,8 @@ Jedes Kapitel wird direkt als **vorlesefertiger Fließtext** verfasst:
 - **Vier wiederkehrende sinnliche Anker** (über alle 24 Kapitel wiedererkennbar benennen):
   1. **Der Stein:** Im Alltag meist kühl, stumpf und unauffällig; immer wenn die Magie arbeitet (nach einer Rückkehr, beim Löschen von Erinnerungen oder unter Spannung), wird er warm, spürbar schwerer und glimmt bernsteinfarben auf. Über den Zyklus klärt er sich schrittweise und diese Phasen werden zunehmend wärmer, heller und häufiger – bis zum plötzlichen Absturz in Eiseskälte und Stille am Nullpunkt.
   2. **May:** Ein Ohr angelegt, das andere steht *(sparsam dosieren, nicht in jedem Kapitel wiederholen – und bei starker Aufregung dürfen ausnahmsweise auch beide Ohren stehen)*; schiebt sich bei Zuneigung durch die Beine *(nur bei Bezugspersonen, nicht bei Fremden)*; kratzt sich kurz bei Stress; brummt/knurrt tief bei Magie (Stein) – *Reaktionen auf den Stein nicht mechanisch bei jedem Öffnen der Dose wiederholen, sondern gezielt dosieren, damit sie nicht berechenbar wirken; ebenso **kein** automatisches Mäuse-Hüpfen als Gassi-Ausschmückung einbauen*.
-  3. **Svenjas feine Nase (Geruchs-Kontrast):** Svenja reagiert stark auf unangenehme Gerüche – warmer Zimtduft in Veras Werkstatt vs. der unverwechselbare, beißend-säuerliche Geruch von Veras Spezialbad (subtiler Krimi-Payoff vor Arthurs Tür in Türchen 14).
-  4. **Veras Zimtstange:** Leises Klirren/Rühren am Rand der Keramiktasse und warmer Zimtduft (Türchen 8, 11, 19, 24).
+  3. **Svenjas feine Nase (Geruchs-Kontrast):** Svenja reagiert stark auf unangenehme Gerüche – warmer Zimtduft in Fridas Werkstatt vs. der unverwechselbare, beißend-säuerliche Geruch von Fridas Spezialbad (subtiler Krimi-Payoff vor Arthurs Tür in Türchen 14).
+  4. **Fridas Zimtstange:** Leises Klirren/Rühren am Rand der Keramiktasse und warmer Zimtduft (Türchen 8, 11, 19, 24).
 - **Szenen-Pacing, Übergänge & Wort-Korridore (reiner Vorlesetext ohne Ansage):**
   - **Türchen 1–21:** ca. **850–1.150 Wörter** (~6–8 Min. Audio)
   - **Türchen 22–24:** ca. **1.200–1.500 Wörter** (~8–10 Min. Audio)

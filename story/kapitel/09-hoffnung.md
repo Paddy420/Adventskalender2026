@@ -1,6 +1,6 @@
 Türchen neun. Hoffnung.
 
-Nur für zwei Herzschläge hielt das bernsteinfarbene Glühen an. Dann verblasste es wieder, bis der Stein so stumpf und trüb zwischen den Lederbacken lag wie zuvor – gerade rechtzeitig, bevor Vera den Blick hob.
+Nur für zwei Herzschläge hielt das bernsteinfarbene Glühen an. Dann verblasste es wieder, bis der Stein so stumpf und trüb zwischen den Lederbacken lag wie zuvor – gerade rechtzeitig, bevor Frida den Blick hob.
 
 Sie stand einen Schritt von der Werkbank entfernt, besah sich stirnrunzelnd ihre Fingerkuppen und starrte dann auf die abgebrochene Stahlspitze neben einer Dose mit Uhrfedern.
 
@@ -8,13 +8,13 @@ Sie stand einen Schritt von der Werkbank entfernt, besah sich stirnrunzelnd ihre
 
 Svenjas Puls klopfte bis in den Hals. „Heißt das, wir kriegen die Fassung gar nicht auf?“
 
-Vera fischte den Splitter mit einer Pinzette vom Tisch und ließ ihn klirrend in eine ausgebeulte Blechschale fallen, zwischen krumme Nägel, einen einzelnen Messingknopf und zerbrochene Bohrer. „Mit Hebeln jedenfalls nicht. Und bevor du fragst...“ Sie nickte hinüber zu einem Schleifgerät am Rand der Werkbank. „Meinen Diamantschleifer lasse ich da sicher nicht ran.“
+Frida fischte den Splitter mit einer Pinzette vom Tisch und ließ ihn klirrend in eine ausgebeulte Blechschale fallen, zwischen krumme Nägel, einen einzelnen Messingknopf und zerbrochene Bohrer. „Mit Hebeln jedenfalls nicht. Und bevor du fragst...“ Sie nickte hinüber zu einem Schleifgerät am Rand der Werkbank. „Meinen Diamantschleifer lasse ich da sicher nicht ran.“
 
 „Aber damit käme man doch durch das Messing, oder?“, hakte Svenja hastig nach.
 
-Vera schüttelte energisch den Kopf. „Auf keinen Fall. Erstens ruiniere ich kein vierhundert Jahre altes Stück mit so einer seltenen Prägung. Und zweitens steht dein Stein schon unter gewaltigem Druck. Ein Moment Vibration oder Hitze, und der Riss springt mitten durch. Dann hast du nur noch Krümel.“
+Frida schüttelte energisch den Kopf. „Auf keinen Fall. Erstens ruiniere ich kein vierhundert Jahre altes Stück mit so einer seltenen Prägung. Und zweitens steht dein Stein schon unter gewaltigem Druck. Ein Moment Vibration oder Hitze, und der Riss springt mitten durch. Dann hast du nur noch Krümel.“
 
-Svenjas Magen sackte ab. Doch schon hob Vera beschwichtigend die Hand.
+Svenjas Magen sackte ab. Doch schon hob Frida beschwichtigend die Hand.
 
 „Jetzt mach mal kein so langes Gesicht“, sagte sie warm und griff nach ihrem Keramikbecher. „Gewalt ist was für Leute ohne Köpfchen. Bei so einer sturen alten Legierung nehmen wir lieber mein Spezialbad.“
 
@@ -22,7 +22,7 @@ Svenjas Magen sackte ab. Doch schon hob Vera beschwichtigend die Hand.
 
 Svenja atmete hörbar aus. „Wann kannst du damit anfangen?“
 
-Vera runzelte die Stirn. „Da gibt es nur einen Haken. Jede alte Zunft hatte ihr eigenes Rezept – mal mehr Kupfer, mal ein Schuss Zinn oder Blei. Wenn mein Bad nicht exakt stimmt, tut sich gar nichts oder es greift den Stein an. Ohne die genaue Mischung muss ich erst winzige Proben nehmen und herumexperimentieren – das kann ein paar Tage dauern.“
+Frida runzelte die Stirn. „Da gibt es nur einen Haken. Jede alte Zunft hatte ihr eigenes Rezept – mal mehr Kupfer, mal ein Schuss Zinn oder Blei. Wenn mein Bad nicht exakt stimmt, tut sich gar nichts oder es greift den Stein an. Ohne die genaue Mischung muss ich erst winzige Proben nehmen und herumexperimentieren – das kann ein paar Tage dauern.“
 
 Ein paar Tage. Svenja wurde kalt. So viel Zeit hatte sie nicht.
 
@@ -30,9 +30,9 @@ Auf einmal hatte sie wieder die vergilbten Seiten aus dem Hinterzimmer des Antiq
 
 „Moment mal“, platzte es aus ihr heraus, und sie beugte sich über die Werkbank. „Ich kenne einen Gutachter bei uns im Ort. Der hat das alte Zunftbuch mit genau diesen Aufzeichnungen – da standen tatsächlich Gewichte und Legierungen drin! Wenn er das für mich nachschlägt und übersetzt, hast du die genaue Formel.“
 
-Veras Gesicht hellte sich auf. „Das wär ja wie ein Sechser im Lotto. Bring mir die Werte, dann rühre ich das Bad in Rekordzeit an.“
+Fridas Gesicht hellte sich auf. „Das wär ja wie ein Sechser im Lotto. Bring mir die Werte, dann rühre ich das Bad in Rekordzeit an.“
 
-Behutsam löste Vera die Schraube der Spannvorrichtung. Noch bevor Vera den Anhänger erneut anfassen konnte, nahm Svenja ihn rasch mit dem Samttuch auf. Sie ließ ihn zurück in die Teedose gleiten. Selbst durch den dünnen Stoff hindurch fühlte er sich schwer und unangenehm warm an.
+Behutsam löste Frida die Schraube der Spannvorrichtung. Noch bevor Frida den Anhänger erneut anfassen konnte, nahm Svenja ihn rasch mit dem Samttuch auf. Sie ließ ihn zurück in die Teedose gleiten. Selbst durch den dünnen Stoff hindurch fühlte er sich schwer und unangenehm warm an.
 
 „Ich besorge die Zusammensetzung und komme morgen wieder“, sagte Svenja und trat mit klopfendem Herzen hinaus in die klirrende Abendluft.
 
@@ -62,7 +62,7 @@ Sie wartete, bis er im Wohnzimmer verschwunden war, und ging dann langsam die Tr
 
 Im Schlafzimmer schloss sie die Tür leise hinter sich, setzte sich auf die Bettkante und hob den Deckel der Teedose ab. Sofort schlug ihr eine trockene Wärme entgegen.
 
-Als hätte Veras abgebrochenes Eisen den Stein gereizt, glühte er heller und wärmer als je zuvor. Das bernsteinfarbene Licht pulsierte unruhig tief im Haarriss, beinahe so, als würde etwas darin atmen. Und das milchige Grau, das ihn am ersten Tag noch völlig undurchsichtig gemacht hatte, war zurückgewichen. Fast bis zur Hälfte hatte sich das Innere bereits geklärt.
+Als hätte Fridas abgebrochenes Eisen den Stein gereizt, glühte er heller und wärmer als je zuvor. Das bernsteinfarbene Licht pulsierte unruhig tief im Haarriss, beinahe so, als würde etwas darin atmen. Und das milchige Grau, das ihn am ersten Tag noch völlig undurchsichtig gemacht hatte, war zurückgewichen. Fast bis zur Hälfte hatte sich das Innere bereits geklärt.
 
 Doktor Brenners ruhige Stimme aus dem Hinterzimmer fiel ihr wieder ein. Je klarer er wird, desto tiefer greift seine Wirkung.
 

@@ -7,7 +7,7 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 
 ## 1. Aussehen & Haptik
 
-- **Der Stein:** Daumennagelgroß, im Ruhezustand milchig-trüb und eiskalt wie ein Stück abgeschliffenes, dreckiges Glas. Tief im Inneren verläuft ein feiner **Haarriss**. Auch während eines aktiven Zyklus liegt er im Alltag meist kühl, stumpf und unauffällig da (sodass Außenstehende wie Vera nichts Magisches bemerken); immer wenn die Magie arbeitet (nach einer Rückkehr, beim Löschen einer Erinnerung oder unter wachsender Spannung), wird er jedoch spürbar schwerer, warm und glimmt von innen bernsteinfarben auf. Über den Zyklus hinweg klärt sich das milchige Innere schrittweise, und diese aktiven Phasen werden zunehmend wärmer, heller und häufiger – bis er im Finale fast durchgehend heiß glüht und am Nullpunkt abrupt in Eiseskälte und Trübung zurückfällt.
+- **Der Stein:** Daumennagelgroß, im Ruhezustand milchig-trüb und eiskalt wie ein Stück abgeschliffenes, dreckiges Glas. Tief im Inneren verläuft ein feiner **Haarriss**. Auch während eines aktiven Zyklus liegt er im Alltag meist kühl, stumpf und unauffällig da (sodass Außenstehende wie Frida nichts Magisches bemerken); immer wenn die Magie arbeitet (nach einer Rückkehr, beim Löschen einer Erinnerung oder unter wachsender Spannung), wird er jedoch spürbar schwerer, warm und glimmt von innen bernsteinfarben auf. Über den Zyklus hinweg klärt sich das milchige Innere schrittweise, und diese aktiven Phasen werden zunehmend wärmer, heller und häufiger – bis er im Finale fast durchgehend heiß glüht und am Nullpunkt abrupt in Eiseskälte und Trübung zurückfällt.
 - **Die Messingfassung:** Uralte, dunkel angelaufene, außergewöhnlich harte Messing-Legierung mit einer **abgebrochenen Öse** oben (wirkt im Matsch wie wertloser Modeschmuck). An den Rändern sind unter hellem Licht **feine, alte Hebel-Kerben** zu erkennen (Spuren von Arthurs verzweifelten Versuchen vor zwölf Jahren).
 - **Die Prägung (das Zunftzeichen):** Winzig auf der Rückseite der Messingfassung eingeschlagen – **zwei ineinander verschlungene Ringe mit einer winzigen Sanduhr dazwischen**. Ein Zeichen, das ursprünglich für bewahrte Liebe und festgehaltene Zeit stand. *(Im Hörbuchtext „Prägung“, „Stempel“ oder „Zeichen“ statt Fachwort „Punze“ verwenden.)*
 
@@ -28,15 +28,15 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 - **Schlüsselsatz:** *„Nur aus dem Nichts kann die alte Erinnerung entspringen.“*
 - **Herkunft (halb mythische Zunft-Überlieferung):** In einer alten, vergilbten Archiv-Abschrift *(getrennt von der späteren Nachlass-Chronik aus Türchen 6 – ein gefaltetes Blatt, das Arthur bewusst vorenthält und in seinem Leder-Notizbuch aufbewahrt)* ist ein einziger, legendärer Fall überliefert, bei dem ein gesprungener Erinnerungsstein vor Jahrhunderten tatsächlich gebrochen wurde – und im selben Augenblick in Splitter zerbarst. Niemand weiß mehr, wer das Paar war oder was genau geschah; überdauert hat allein dieser eine rätselhafte Satz.
 - **Warum das für die Story perfekt greift:**
-  - **Arthur** spürte diese Überlieferung nach dem Verlust von Vera in jahrelanger Recherche auf. Weil niemand mehr wusste, *wie* „aus dem Nichts“ gemeint war, klammerte er sich an seine tragische Fehlinterpretation eines Tauschs (ein neuer Nullpunkt-Zyklus werde Patricks Erinnerungen an die Stelle von Veras Erinnerungen setzen und ihre Jahre freigeben).
+  - **Arthur** spürte diese Überlieferung nach dem Verlust von Frida in jahrelanger Recherche auf. Weil niemand mehr wusste, *wie* „aus dem Nichts“ gemeint war, klammerte er sich an seine tragische Fehlinterpretation eines Tauschs (ein neuer Nullpunkt-Zyklus werde Patricks Erinnerungen an die Stelle von Fridas Erinnerungen setzen und ihre Jahre freigeben).
   - **Im Finale (Türchen 24)** braucht es keine umständliche Erklärung: Wenn Patrick Svenja am Nullpunkt freiwillig neu wählt und küsst, zerspringt der Stein – und Svenja begreift durch diesen einen Satz sofort alles.
 
 ---
 
 ## 4. Weg in die Gegenwart (Arthurs Zyklus vor zwölf Jahren)
 
-- Vor zwölf Jahren erwarb der Antiquar und Schmuckgutachter **Doktor Arthur Brenner** das unscheinbare Stück ahnungslos aus einem alten Nachlass – fasziniert von der extrem seltenen Zunft-Punze mit den verschlungenen Ringen. Er wollte es seiner Ehefrau **Vera** als besonderes historisches Schmuckstück schenken.
-- Mit dem ersten Kuss aktivierte sich der Stein. Vera vergaß ihre gesamte Ehe rückwärts; Arthur stürzte nach dem Nullpunkt in Verzweiflung und zehn Jahre Alkoholismus ab.
+- Vor zwölf Jahren erwarb der Antiquar und Schmuckgutachter **Doktor Arthur Brenner** das unscheinbare Stück ahnungslos aus einem alten Nachlass – fasziniert von der extrem seltenen Zunft-Punze mit den verschlungenen Ringen. Er wollte es seiner Ehefrau **Frida** als besonderes historisches Schmuckstück schenken.
+- Mit dem ersten Kuss aktivierte sich der Stein. Frida vergaß ihre gesamte Ehe rückwärts; Arthur stürzte nach dem Nullpunkt in Verzweiflung und zehn Jahre Alkoholismus ab.
 - Seine verzweifelten Versuche, die harte Messingfassung aufzuhebeln, hinterließen die **alten Kerben** – doch der Stein selbst blieb unzerstörbar. Nach dem Nullpunkt erlosch die Bindung, und der tote, kalte Stein lag zwölf Jahre lang unberührt bei ihm herum, bis Arthur trocken wurde, seine verzweifelte Tausch-Theorie entwickelte und ihn gezielt samt Köder auf Svenjas Gassi-Route auslegte.
 
 ---
@@ -45,6 +45,6 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 
 - **Türchen 4 & 5:** Die winzige Prägung (**zwei verschlungene Ringe mit einer Sanduhr dazwischen**) und die alten Hebel-Kerben an der harten Messingfassung führen Svenja zu Doktor Brenner.
 - **Türchen 6:** In der alten Goldschmiede-Chronik findet Svenja die Zeichnung des *unbeschädigten* Steins und erfährt in wenigen, dichten Sätzen vom ursprünglichen Liebes-Talisman und dem tragischen Herstellungsfehler eines verzweifelten Goldschmieds (ohne das volle Ausmaß von Arthurs eigener Geschichte zu ahnen).
-- **Türchen 8 & 9:** Vera bewundert das Muster der verschlungenen Ringe, erkennt die alten Hebel-Kerben und die extrem harte, seltene Messing-Legierung, an der ihr Werkzeug abbricht.
+- **Türchen 8 & 9:** Frida bewundert das Muster der verschlungenen Ringe, erkennt die alten Hebel-Kerben und die extrem harte, seltene Messing-Legierung, an der ihr Werkzeug abbricht.
 - **Türchen 19 & 20:** Über Arthurs Leder-Notizbuch erfährt Svenja von der kurzen, halb mythischen Chronik-Überlieferung, dem Schlüsselsatz und Arthurs tragischem Plan.
 - **Türchen 24:** Das Zerspringen des Steins bestätigt die alte Legende – ohne ein einziges Wort zu viel.
