@@ -1,10 +1,10 @@
 Türchen neun. Die Notbremse.
 
-Für zwei Herzschläge flackerte das bernsteinfarbene Leuchten noch auf, als hätte der Stahl etwas Lebendiges geweckt. Dann fiel es in sich zusammen – gerade rechtzeitig, bevor Vera wieder hinsah.
+Nur für zwei Herzschläge hielt das bernsteinfarbene Glühen an. Dann verblasste es wieder, bis der Stein so stumpf und trüb zwischen den Lederbacken lag wie zuvor – gerade rechtzeitig, bevor Vera den Blick wieder hob.
 
-Sie stand einen Schritt von der Werkbank entfernt, pustete kopfschüttelnd über ihre geröteten Fingerkuppen und starrte auf die abgebrochene Stahlspitze neben einer Dose mit Uhrfedern.
+Sie stand einen Schritt von der Werkbank entfernt, pustete ungläubig über ihre geröteten Fingerkuppen und starrte auf die abgebrochene Stahlspitze neben einer Dose mit Uhrfedern.
 
-„Na, das hab ich auch noch nicht erlebt“, brummte sie und schüttelte die Hand aus. „Die Klinge ist abgerissen wie ein Streichholz. Und diese Hitze beim Abrutschen... die Spannung auf diesem Metall muss ja enorm sein.“
+„Na, das hab ich auch noch nicht erlebt“, brummte sie und rieb sich die Handfläche an der Schürze. „Die Klinge ist abgerissen wie ein Streichholz. Und die Arbeitslampe da oben muss die ganze Fassung aufgeheizt haben – hab ich gar nicht gemerkt, so tief wie ich drüberhing.“
 
 Svenjas Puls klopfte bis in den Hals. „Heißt das, wir kriegen die Fassung gar nicht auf?“
 
@@ -18,19 +18,17 @@ Svenjas Magen sackte ab. Doch schon hob Vera beschwichtigend die Hand.
 
 „Jetzt mach mal kein so langes Gesicht“, sagte sie warm und griff nach ihrem Keramikbecher. „Gewalt ist was für Leute ohne Geduld. Bei so einer sturen alten Legierung nehmen wir lieber ein Spezialbad.“
 
-„Ein Spezialbad?“, fragte Svenja, und sofort regte sich wieder ein vorsichtiger Funke in ihr.
+„Ein Spezialbad?“, fragte Svenja hoffnungsvoll.
 
 „Eine gezielte chemische Lösung, die das Messing langsam und gleichmäßig anlöst, ganz ohne Kraft auf den Stein. Kein Druck, kein Ruck. Die Fassung gibt einfach nach, und wir heben ihn sauber heraus.“
 
 Svenja atmete hörbar aus. „Das klingt perfekt. Wann kannst du damit anfangen?“
 
-Vera runzelte die Stirn. „Da gibt es nur einen Haken. Messing aus dem siebzehnten Jahrhundert ist nicht einfach Messing. Jede alte Zunft hatte ihr eigenes Rezept – mal mehr Kupfer, mal ein Schuss Zinn oder Blei. Wenn meine Mischung nicht genau passt, tut sich gar nichts – oder sie greift am Ende noch den Stein an. Ohne die genaue Zusammensetzung muss ich erst winzige Proben nehmen und mich tagelang herantasten.“
+Vera runzelte die Stirn. „Da gibt es nur einen Haken. Messing aus dem siebzehnten Jahrhundert ist nicht einfach Messing. Jede alte Zunft hatte ihr eigenes Rezept – mal mehr Kupfer, mal ein Schuss Zinn oder Blei. Wenn meine Mischung nicht genau passt, tut sich gar nichts – oder sie greift am Ende noch den Stein an. Ohne die genaue Zusammensetzung muss ich erst winzige Proben nehmen und herumexperimentieren – das kann ein paar Tage dauern.“
 
-Tagelang. Svenja wurde plötzlich kalt. Tage hatte sie nicht.
+Ein paar Tage. Svenja wurde plötzlich kalt. So viel Zeit hatte sie nicht.
 
-Und genau in diesem Augenblick machte es in ihrem Kopf klick.
-
-Die vergilbten Seiten der Goldschmiede-Chronik im Hinterzimmer des Antiquariats tauchten vor ihr auf. Eng beschriebene Spalten in brauner Tinte, direkt vor der Zeichnung des unversehrten Steins. Gewichte und Legierungen.
+Auf einmal hatte sie wieder die vergilbten Seiten der Goldschmiede-Chronik vor Augen. Eng beschriebene Spalten in brauner Tinte, direkt vor der Zeichnung des unversehrten Steins. Gewichte und Legierungen.
 
 „Moment mal“, platzte es aus ihr heraus, und sie beugte sich über die Werkbank. „Ich kenne einen Gutachter bei uns im Ort. Der hat genau die Chronik dieser Zunft – da standen tatsächlich Gewichte und Legierungen drin! Wenn er das für mich nachschlägt und übersetzt, hast du die genaue Formel.“
 
