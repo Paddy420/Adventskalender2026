@@ -16,7 +16,7 @@ Es roch nach altem Holz, Bienenwachs, heißem Tee – und nach Zimt. Svenja atme
 
 Überall lagen Schätze. Auf den Regalen stapelten sich alte Kerzenleuchter, Holzkästchen mit Messingbeschlägen, zerlegte Armbanduhren und kleine Gläser voller bunter Steine, Feilen und Schräubchen. Auf der breiten Werkbank in der Mitte glänzten Metallspäne im Licht einer großen Arbeitslampe.
 
-Hinter dem Tresen drehte sich eine Frau Mitte fünfzig um. Sie trug eine dicke, graue Strickjacke mit hochgekrempelten Ärmeln, eine runde Brille auf der Nasenspitze und eine dunkle Schürze voller Staubspuren.
+Hinter dem Tresen drehte sich eine Frau Mitte fünfzig um. Sie trug eine dicke, bunte Strickjacke mit hochgekrempelten Ärmeln, eine runde Brille auf der Nasenspitze und eine dunkle Schürze voller Staubspuren.
 
 „Na, komm rein, bevor die ganze Wärme abhaut“, begrüßte sie Svenja mit einer herzlichen, bodenständigen Stimme. „Ich bin Frida. Wir bleiben beim Du, oder? Hier zwischen den Feilen wird mir das Siezen sowieso zu förmlich.“
 

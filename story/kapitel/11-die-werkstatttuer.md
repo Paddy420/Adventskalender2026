@@ -10,11 +10,11 @@ Patricks Frage war kein bloßer Versprecher gewesen – das gesamte Jahr zweitau
 
 Svenja sperrte das Handy, schob es in die Hosentasche und ging leise die Treppe hinunter.
 
-Im Flur roch es nach frisch aufgebrühtem Kaffee. Patrick kam im dunkelblauen Pullover aus der Küche, eine dampfende Tasse in der Hand. May trottete hinter ihm her, schob sich vergnügt zwischen Svenjas Beine hindurch und schnüffelte ausgiebig an ihren Schnürsenkeln, als habe sich dort ein besonderes Geheimnis versteckt.
+Im Flur roch es nach frisch aufgebrühtem Kaffee. Patrick kam im dunkelblauen Pullover aus der Küche, eine dampfende Tasse in der Hand. May trottete hinter ihm her, schob sich vergnügt zwischen Svenjas Beine hindurch und drückte ihr die kalte Nase gegen die Wade.
 
 „Guten Morgen“, sagte Patrick freundlich, die Stimme noch leicht verschlafen. „Du bist aber früh auf den Beinen am Samstag.“
 
-„Ich hab noch einen wichtigen Termin in Frankenthal“, antwortete sie und nahm ihren Mantel vom Haken. „Ich bin vor dem Mittag wieder da.“
+„Ich muss noch mal kurz zur Goldschmiedin nach Frankenthal wegen dem alten Schmuckstück“, antwortete sie, schlüpfte in ihre Stiefel und nahm den Mantel vom Haken. „Ich bin vor dem Mittag wieder da.“
 
 Patrick nickte gelassen und nahm einen Schluck. „Alles klar. Dann dreh ich nachher eine große Runde mit May. Fahr vorsichtig bei der Suppe draußen.“
 
@@ -46,13 +46,13 @@ Svenja parkte den Wagen am Straßenrand. Gemeinsam bogen sie in die ruhige Sackg
 
 Hinter den beiden großen Sprossenfenstern brannte warmes Licht gegen den Nebel. Neben der grünen Holztür hing das schlichte, verwitterte Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“.
 
-Doktor Brenner blieb zwei Schritte vor dem Eingang stehen, warf einen kurzen Blick auf das Schild ohne Namen und schloss die Finger fester um den Griff seiner Ledertasche.
+Doktor Brenner blieb zwei Schritte vor dem Eingang stehen, warf einen kurzen Blick auf das schlichte Schild und schloss die Finger fester um den Griff seiner Ledertasche.
 
 „Lassen Sie sich nicht täuschen“, sagte Svenja schmunzelnd und legte die Hand auf die Klinke. „Drinnen ist es wie eine Schatzkammer.“
 
 Sie drückte die Tür auf, und die kleine Messingglocke bimmelte hell.
 
-Sofort empfing sie die wohlige Wärme der Werkstatt, zusammen mit dem vertrauten Geruch von altem Holz, Bienenwachs, heißem Kräutertee und Zimt. Hinter dem Tresen stand Frida in ihrer grauen Strickjacke. Sie drehte gerade eine lange Zimtstange in ihrem Becher, bevor sie aufblickte und sich lächelnd zur Tür umdrehte.
+Sofort empfing sie die wohlige Wärme der Werkstatt, zusammen mit dem vertrauten Geruch von altem Holz, Bienenwachs, heißem Kräutertee und Zimt. Hinter dem Tresen stand Frida in ihrer bunten Strickjacke. Sie rührte gerade mit einer langen Zimtstange in ihrem Becher, dass es leise gegen das Porzellan klirrte, bevor sie aufblickte und lächelnd zum Eingang sah.
 
 „Guten Morgen, Svenja!“, rief Frida herzlich und schob ihre runde Brille ein Stück höher auf die Nase. „Schön, dass es heute geklappt hat – und deinen Experten hast du auch gleich mitgebracht.“
 
@@ -62,9 +62,9 @@ Doch neben ihr riss ein Atemzug ab.
 
 Ein scharfes, tonloses Keuchen. Svenja wirbelte herum.
 
-Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Frida – starr vor nacktem Entsetzen, als begegnete er mitten am Tag einem Geist.
+Doktor Brenner stand reglos auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Frida – fassungslos, als sähe er mitten am Tag einen Geist.
 
-Seine Hand um den Griff zitterte so heftig, dass die Knöchel weiß hervortraten.
+Seine Hand um den Griff der Tasche zitterte so heftig, dass die Knöchel weiß hervortraten.
 
 „Hallo?“, fragte Frida irritiert und stellte ihren Becher langsam auf den Tresen. In ihrem Blick lag nur ehrliche Sorge. „Ist alles in Ordnung mit Ihnen?“
 
@@ -72,4 +72,4 @@ Doktor Brenner gab keinen Laut von sich.
 
 Kein Wort. Keine Erklärung.
 
-Mit einer ruckartigen, panischen Bewegung riss er sich herum, stieß die grüne Holztür auf – die Messingglocke schlug schrill und scheppernd an – und floh mitsamt seiner Tasche hinaus in die neblige Gasse.
+Mit einer ruckartigen Bewegung fuhr er herum und stieß die grüne Holztür auf. Die Messingglocke schlug schrill und scheppernd an. Im nächsten Moment floh er mitsamt seiner Tasche hinaus in die neblige Gasse.
