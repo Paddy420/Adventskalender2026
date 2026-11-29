@@ -2,7 +2,7 @@ Türchen elf. Die Werkstatttür.
 
 Dichter, milchiger Nebel lag vor dem Badezimmerfenster und schluckte die Dächer der Nachbarhäuser. Svenja stand am Waschbecken, tupfte sich das kühle Wasser von den Wangen und starrte in den Spiegel.
 
-In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. Willst du nicht langsam mal richtig bei mir einziehen? Sie hatte irgendwie gelacht, irgendetwas von den nächsten Tagen gemurmelt und sich dann viel zu früh ins Bett geflüchtet. Geschlafen hatte sie kaum.
+In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. „Willst du nicht langsam mal richtig bei mir einziehen?“ Sie hatte irgendwie gelacht, irgendetwas von den nächsten Tagen gemurmelt und sich dann viel zu früh ins Bett geflüchtet. Geschlafen hatte sie kaum.
 
 Sie griff nach ihrem Handy auf der Ablage, öffnete die Fotogalerie und prüfte mit einem schnellen Wisch, was noch übrig war.
 
@@ -22,7 +22,7 @@ Svenja lächelte tapfer, kraulte May kurz hinter den Ohren und tastete in ihrer 
 
 Pünktlich um neun bog Svenja in die schmale Straße vor dem Antiquariat ein. Zwischen den alten Häusern hing der Nebel wie Watte und dämpfte jedes Geräusch.
 
-Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr ruhig zu.
+Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr gemessen zu.
 
 Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zusammengerollte Hundeleine, zwei zerknüllte Parkscheine und eine leere Wasserflasche vom Beifahrersitz in den Fußraum. „Entschuldigung“, sagte sie verlegen, als er die Tür öffnete.
 
@@ -32,13 +32,13 @@ Svenja fuhr an und lenkte den Wagen aus Lambsheim hinaus auf die Landstraße Ric
 
 Nach dem harten Streit im Antiquariat hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Messingverschluss seiner Tasche und zog ein gefaltetes Blatt heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
 
-„Ich habe gestern Abend die alten Angaben zur Legierung aus der Chronik herausgeschrieben“, erklärte er ruhig. „Aber bevor Ihre Goldschmiedin irgendetwas ansetzt, möchte ich zuerst selbst mit ihr sprechen.“
+„Ich habe gestern Abend die alten Angaben zur Legierung aus der Chronik herausgeschrieben“, erklärte er gelassen. „Aber bevor Ihre Goldschmiedin irgendetwas ansetzt, möchte ich zuerst selbst mit ihr sprechen.“
 
 Dankbarkeit stieg warm in Svenja auf. „Danke, Doktor Brenner. Wirklich. Heute Morgen war in meiner Galerie sogar zweitausendzwanzig weg. Wenn wir es heute noch anstoßen können, schaffen wir es vielleicht, das alles aufzuhalten.“
 
 Doktor Brenner schwieg einen Augenblick und blickte hinaus auf die leeren Felder, die am Seitenfenster vorbeizogen. „Das hoffe ich für Sie, Frau Noll“, sagte er leise. Seine Stimme klang so sicher und ruhig, dass Svenjas Hände am Lenkrad sich zum ersten Mal an diesem Morgen ein wenig lockerten.
 
-„Sie werden sehen“, sagte sie hoffnungsvoll, als die ersten Häuser von Frankenthal aus dem Dunst auftauchten. „Die Werkstatt ist winzig und ziemlich vollgestopft, aber die Frau versteht ihr Fach. Ich hab ihr gestern Abend noch kurz geschrieben, sie wartet schon auf uns.“
+„Sie werden sehen“, sagte sie hoffnungsvoll, als die ersten Häuser von Frankenthal aus dem Dunst auftauchten. „Die Werkstatt ist winzig und ziemlich vollgestopft, aber die Frau versteht ihr Fach. Ich hab ihr gestern noch kurz geschrieben, sie wartet schon auf uns.“
 
 „Gerade die unscheinbaren Adressen bergen oft die fähigsten Hände“, erwiderte Doktor Brenner höflich und steckte das gefaltete Blatt sorgfältig wieder weg.
 
