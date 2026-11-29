@@ -66,10 +66,8 @@ Svenja saß mit angezogenen Beinen auf dem Boden, die warme Keramik zwischen den
 
 Morgen früh um neun, dachte Svenja. Endlich ziehen alle an einem Strang.
 
-Patrick legte das Tablet beiseite, griff nach seiner Tasse und warf einen beiläufigen Blick hinüber in den Flur.
+Patrick legte das Tablet beiseite, griff nach seiner Tasse und sah sie mit einem warmen, fast ein bisschen verlegenen Lächeln an.
 
-„Sag mal“, fragte er mit einem offenen, völlig arglosen Lächeln. „Sollen wir an der Haustür eigentlich langsam mal deinen Fingerabdruck einscannen?“
+„Sag mal“, fragte er leichthin. „Ich hab hier so viel Platz, und du bist sowieso fast jeden Abend da – willst du nicht langsam mal richtig bei mir einziehen?“
 
-Svenja stellte die Tasse so hastig ab, dass der Tee über den Rand schwappte.
-
-Sie hatten ihre Finger am selben Tag eingespeichert, gleich nach dem Einzug. Seit Jahren kam sie durch diese Tür nach Hause – ohne auch nur eine Sekunde darüber nachzudenken.
+Svenja stellte die Tasse so hastig ab, dass der heiße Tee über den Rand schwappte.

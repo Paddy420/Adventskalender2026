@@ -2,7 +2,7 @@ Türchen elf. Die Werkstatttür.
 
 Dichter, milchiger Nebel lag vor dem Badezimmerfenster und schluckte die Dächer der Nachbarhäuser. Svenja stand am Waschbecken, tupfte sich das kühle Wasser von den Wangen und starrte in den Spiegel.
 
-In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. Sollen wir an der Haustür eigentlich langsam mal deinen Fingerabdruck einscannen? Sie hatte irgendwie gelacht, irgendetwas von den nächsten Tagen gemurmelt und sich dann viel zu früh ins Bett geflüchtet. Geschlafen hatte sie kaum.
+In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. Willst du nicht langsam mal richtig bei mir einziehen? Sie hatte irgendwie gelacht, irgendetwas von den nächsten Tagen gemurmelt und sich dann viel zu früh ins Bett geflüchtet. Geschlafen hatte sie kaum.
 
 Mit klammen Fingern griff sie nach ihrem Handy auf der Ablage, öffnete die Fotogalerie und wischte langsam nach unten.
 
