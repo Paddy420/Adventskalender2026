@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Volume2, VolumeX, Loader2 } from 'lucide-react';
+import { Volume2, VolumeX, Loader2, Play, Pause } from 'lucide-react';
 import type { AuthStatusResponse, CalendarResponse, DoorData } from './types';
-import { fetchAuthStatus, fetchCalendar } from './utils/api';
+import { fetchAuthStatus, fetchCalendar, getIntroAudioUrl } from './utils/api';
 import { loadProgress, saveProgress, type ProgressState } from './utils/storage';
 import { playDoorCreak, playLockedRattle } from './utils/chime';
 import { Snowfall } from './components/Snowfall';
@@ -23,6 +23,9 @@ export function App() {
   const [openingDoorDay, setOpeningDoorDay] = useState<number | null>(null);
   const [activeDoorDay, setActiveDoorDay] = useState<number | null>(null);
   const [toast, setToast] = useState<string | null>(null);
+  const [introPlaying, setIntroPlaying] = useState(false);
+  const [introProgress, setIntroProgress] = useState(0);
+  const introAudioRef = useRef<HTMLAudioElement | null>(null);
   const toastTimerRef = useRef<number | null>(null);
   const openTimerRef = useRef<number | null>(null);
 
@@ -109,6 +112,9 @@ export function App() {
   const handleOpenDoor = useCallback(
     (door: DoorData) => {
       if (!door.unlocked) return;
+      if (introAudioRef.current && !introAudioRef.current.paused) {
+        introAudioRef.current.pause();
+      }
       if (progress.soundEnabled) {
         playDoorCreak();
       }
@@ -171,6 +177,18 @@ export function App() {
   const handleToggleSound = useCallback(() => {
     updateProgress((prev) => ({ ...prev, soundEnabled: !prev.soundEnabled }));
   }, [updateProgress]);
+
+  const handleToggleIntro = useCallback(() => {
+    const audio = introAudioRef.current;
+    if (!audio) return;
+    if (audio.paused) {
+      void audio.play().catch(() => {
+        setIntroPlaying(false);
+      });
+    } else {
+      audio.pause();
+    }
+  }, []);
 
   const handlePreviewDateChange = useCallback(
     (newDate: string | null) => {
@@ -268,6 +286,53 @@ export function App() {
               <p className="mx-auto mt-2.5 max-w-xl text-sm leading-relaxed text-amber-100/75 sm:text-base">
                 {calendar.subtitle}
               </p>
+            )}
+
+            {calendar.hasIntroAudio && (
+              <div className="mt-3 flex flex-col items-center">
+                <audio
+                  ref={introAudioRef}
+                  src={getIntroAudioUrl()}
+                  preload="metadata"
+                  onPlay={() => setIntroPlaying(true)}
+                  onPause={() => setIntroPlaying(false)}
+                  onEnded={() => {
+                    setIntroPlaying(false);
+                    setIntroProgress(0);
+                  }}
+                  onTimeUpdate={(e) => {
+                    const { currentTime, duration } = e.currentTarget;
+                    if (duration > 0) {
+                      setIntroProgress(Math.min(100, (currentTime / duration) * 100));
+                    }
+                  }}
+                />
+                <button
+                  type="button"
+                  onClick={handleToggleIntro}
+                  className="inline-flex cursor-pointer items-center gap-1.5 text-xs font-medium text-amber-200/85 transition hover:text-amber-100"
+                >
+                  {introPlaying ? (
+                    <>
+                      <Pause className="h-3.5 w-3.5 fill-current text-amber-300" />
+                      <span>Hörbuch-Intro pausieren</span>
+                    </>
+                  ) : (
+                    <>
+                      <Play className="h-3.5 w-3.5 fill-current text-amber-300" />
+                      <span>Hörbuch-Intro anhören</span>
+                    </>
+                  )}
+                </button>
+                {(introPlaying || introProgress > 0) && (
+                  <div className="mt-1.5 h-0.5 w-36 overflow-hidden rounded-full bg-amber-100/15">
+                    <div
+                      className="h-full rounded-full bg-amber-300 transition-[width] duration-150"
+                      style={{ width: `${introProgress}%` }}
+                    />
+                  </div>
+                )}
+              </div>
             )}
 
             {!calendar.isBeforeAdvent && (

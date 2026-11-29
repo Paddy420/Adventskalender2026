@@ -1,0 +1,18 @@
+{
+  "day": 1,
+  "slug": "00-intro",
+  "outputFile": "content/audio/intro.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "scenes": [
+    {
+      "id": "00-intro",
+      "label": "Hörbuch-Intro",
+      "style": "warm, inviting audiobook opening credit, gentle smile in the voice",
+      "pauseAfterMs": 400,
+      "text": "Svenja Noll und die verlorenen Jahre – eine Geschichte nur für dich. Geschrieben von Patrick Noll und Gemini 4, gelesen von der Stimme Charon."
+    }
+  ]
+}

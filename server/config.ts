@@ -60,13 +60,10 @@ export function loadCalendarConfig(): CalendarConfig {
   }
 }
 
-export function resolveAudioFile(day: number, audioDir = AUDIO_DIR): AudioFileInfo | null {
-  if (!Number.isInteger(day) || day < 1 || day > 24) {
+function resolveAudioFromCandidates(candidates: string[], audioDir = AUDIO_DIR): AudioFileInfo | null {
+  if (!fs.existsSync(audioDir)) {
     return null;
   }
-
-  const padded = String(day).padStart(2, '0');
-  const candidates = [padded, String(day), `day-${padded}`, `day-${day}`, `tuerchen-${padded}`, `tuerchen-${day}`];
 
   for (const baseName of candidates) {
     for (const { ext, mime } of AUDIO_EXTENSIONS) {
@@ -78,6 +75,20 @@ export function resolveAudioFile(day: number, audioDir = AUDIO_DIR): AudioFileIn
   }
 
   return null;
+}
+
+export function resolveAudioFile(day: number, audioDir = AUDIO_DIR): AudioFileInfo | null {
+  if (!Number.isInteger(day) || day < 1 || day > 24) {
+    return null;
+  }
+
+  const padded = String(day).padStart(2, '0');
+  const candidates = [padded, String(day), `day-${padded}`, `day-${day}`, `tuerchen-${padded}`, `tuerchen-${day}`];
+  return resolveAudioFromCandidates(candidates, audioDir);
+}
+
+export function resolveIntroAudioFile(audioDir = AUDIO_DIR): AudioFileInfo | null {
+  return resolveAudioFromCandidates(['intro', '00-intro', '00'], audioDir);
 }
 
 const FALLBACK_COOKIE_SECRET = crypto.randomBytes(32).toString('hex');

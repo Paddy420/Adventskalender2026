@@ -2,7 +2,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import express from 'express';
 import cookieParser from 'cookie-parser';
-import { getEnvConfig, loadCalendarConfig, resolveAudioFile } from './config.js';
+import {
+  getEnvConfig,
+  loadCalendarConfig,
+  resolveAudioFile,
+  resolveIntroAudioFile,
+  type AudioFileInfo,
+} from './config.js';
 import { computeGateStatus, getDaysUntilUnlock } from './dateGate.js';
 import {
   clearSessionCookie,
@@ -142,8 +148,66 @@ export function createApp() {
       maxUnlockedDay: gate.maxUnlockedDay,
       previewMode: gate.previewMode,
       simulatedDate: gate.simulatedDate,
+      hasIntroAudio: Boolean(resolveIntroAudioFile()),
       doors,
     });
+  });
+
+  function streamAudioFile(req: express.Request, res: express.Response, audio: AudioFileInfo) {
+    const stat = fs.statSync(audio.filePath);
+    const fileSize = stat.size;
+    const range = req.headers.range;
+
+    res.setHeader('Content-Type', audio.mimeType);
+    res.setHeader('Accept-Ranges', 'bytes');
+
+    if (range) {
+      const match = /^bytes=(\d*)-(\d*)$/.exec(range);
+      if (!match) {
+        res.status(416).setHeader('Content-Range', `bytes */${fileSize}`).end();
+        return;
+      }
+
+      const start = match[1] ? Number(match[1]) : 0;
+      const end = match[2] ? Math.min(Number(match[2]), fileSize - 1) : fileSize - 1;
+
+      if (Number.isNaN(start) || Number.isNaN(end) || start > end || start >= fileSize) {
+        res.status(416).setHeader('Content-Range', `bytes */${fileSize}`).end();
+        return;
+      }
+
+      res.status(206);
+      res.setHeader('Content-Range', `bytes ${start}-${end}/${fileSize}`);
+      res.setHeader('Content-Length', String(end - start + 1));
+      fs.createReadStream(audio.filePath, { start, end }).pipe(res);
+    } else {
+      res.status(200);
+      res.setHeader('Content-Length', String(fileSize));
+      fs.createReadStream(audio.filePath).pipe(res);
+    }
+  }
+
+  app.get('/api/audio/intro', (req, res) => {
+    const env = getEnvConfig();
+    const { authenticated } = isRequestAuthenticated(
+      req,
+      env.accessCode,
+      env.cookieSecret,
+      env.previewSecret,
+    );
+
+    if (!authenticated) {
+      res.status(401).json({ error: 'Nicht angemeldet' });
+      return;
+    }
+
+    const audio = resolveIntroAudioFile();
+    if (!audio) {
+      res.status(404).json({ error: 'Intro-Audio wurde noch nicht hochgeladen.' });
+      return;
+    }
+
+    streamAudioFile(req, res, audio);
   });
 
   app.get('/api/audio/:day', (req, res) => {
@@ -189,37 +253,7 @@ export function createApp() {
       return;
     }
 
-    const stat = fs.statSync(audio.filePath);
-    const fileSize = stat.size;
-    const range = req.headers.range;
-
-    res.setHeader('Content-Type', audio.mimeType);
-    res.setHeader('Accept-Ranges', 'bytes');
-
-    if (range) {
-      const match = /^bytes=(\d*)-(\d*)$/.exec(range);
-      if (!match) {
-        res.status(416).setHeader('Content-Range', `bytes */${fileSize}`).end();
-        return;
-      }
-
-      const start = match[1] ? Number(match[1]) : 0;
-      const end = match[2] ? Math.min(Number(match[2]), fileSize - 1) : fileSize - 1;
-
-      if (Number.isNaN(start) || Number.isNaN(end) || start > end || start >= fileSize) {
-        res.status(416).setHeader('Content-Range', `bytes */${fileSize}`).end();
-        return;
-      }
-
-      res.status(206);
-      res.setHeader('Content-Range', `bytes ${start}-${end}/${fileSize}`);
-      res.setHeader('Content-Length', String(end - start + 1));
-      fs.createReadStream(audio.filePath, { start, end }).pipe(res);
-    } else {
-      res.status(200);
-      res.setHeader('Content-Length', String(fileSize));
-      fs.createReadStream(audio.filePath).pipe(res);
-    }
+    streamAudioFile(req, res, audio);
   });
 
   // Serve built client assets in production

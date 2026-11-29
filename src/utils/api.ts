@@ -58,3 +58,7 @@ export async function fetchCalendar(): Promise<CalendarResponse> {
 export function getAudioStreamUrl(day: number): string {
   return buildApiUrl(`/api/audio/${day}`);
 }
+
+export function getIntroAudioUrl(): string {
+  return buildApiUrl('/api/audio/intro');
+}

@@ -21,6 +21,7 @@ export interface CalendarResponse {
   maxUnlockedDay: number;
   previewMode: boolean;
   simulatedDate: string | null;
+  hasIntroAudio?: boolean;
   doors: DoorData[];
 }
 
