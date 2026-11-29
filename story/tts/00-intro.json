@@ -6,6 +6,9 @@
   "voice": "Charon",
   "languageCode": "de-DE",
   "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Patrick": "Pattrik"
+  },
   "scenes": [
     {
       "id": "00-intro",
