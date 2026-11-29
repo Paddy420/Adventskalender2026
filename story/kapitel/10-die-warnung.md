@@ -60,14 +60,14 @@ Eine warme Welle der Erleichterung strömte durch Svenja. Zum ersten Mal seit Ta
 
 Er neigte nur stumm den Kopf.
 
-Am Abend war es im Wohnzimmer endlich wieder behaglich und still. Draußen war es längst dunkel, und der Wind raschelte in den kahlen Ästen vor dem Fenster. Drinnen standen zwei dampfende Tassen Kräutertee auf dem niedrigen Tisch. May lag zusammengerollt auf der Couch und schnarchte leise vor sich hin.
+Am Abend war es im Wohnzimmer endlich wieder behaglich. Draußen raschelte der Wind durch die kahlen Äste, drinnen flimmerte der Fernseher, und May schnarchte leise am Fußende der Couch.
 
-Svenja saß mit angezogenen Beinen auf dem Boden, die warme Keramik zwischen den Handflächen, und erlaubte sich ein winziges Aufatmen. Die kühle Wand zwischen ihnen schien fürs Erste verschwunden zu sein. Patrick blätterte entspannt auf der Couch durch sein Tablet, und für einen Augenblick fühlte sich die Ruhe zwischen ihnen beinahe an wie früher.
+Svenja saß dicht neben Patrick unter der Decke. Auf dem Bildschirm lief die Serie Ghosts – sie hatten die Folgen schon vor Monaten zusammen gesehen, aber weil er das längst vergessen hatte, nutzte Svenja die Gelegenheit und schaute sie einfach noch einmal mit ihm. Als Patrick bei einer Pointe trocken auflachte, als höre er sie zum ersten Mal, stahl sich ein kleines, wehmütiges Lächeln auf ihre Lippen. Die kühle Wand zwischen ihnen schien fürs Erste verschwunden zu sein.
 
 Morgen früh um neun, dachte Svenja. Endlich ziehen alle an einem Strang.
 
-Patrick legte das Tablet beiseite, griff nach seiner Tasse und sah sie mit einem warmen, fast ein bisschen verlegenen Lächeln an.
+Im nächsten Moment griff Patrick nach der Fernbedienung, drückte auf Pause und drehte sich mit einem warmen, fast ein bisschen verlegenen Lächeln zu ihr um.
 
 „Sag mal“, fragte er leichthin. „Ich hab hier so viel Platz, und du bist sowieso fast jeden Abend da – willst du nicht langsam mal richtig bei mir einziehen?“
 
-Svenja stellte die Tasse so hastig ab, dass der heiße Tee über den Rand schwappte.
+Auf dem Bildschirm stand das Bild still. In Svenjas Brust blieb für einen Herzschlag alles stehen.
