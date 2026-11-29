@@ -82,16 +82,19 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
    - **Besonderheit:** Sie haben dort extrem viele Fotos gemacht *(obwohl sie normalerweise kaum Fotos machen)* und Patrick hat extra einen **Google-Drive-Link** für alle Südafrika-Fotos erstellt → das plötzliche Verschwinden der Fotos und des Links trifft umso härter.
    - **Souvenirs:** Ein **kleiner Elefant aus einer Blechdose** als Mitbringsel für ihren Arbeitskollegen **Jan** (den sie nur unregelmäßig sieht; stand im Wohnzimmer auf dem Regal) + ein **großer schwarzer Holzelefant** für sie selbst im Wohnzimmer (**neben dem TV-Lowboard**) – beide spurlos verschwunden!
 2. **Die Hochzeit *(Türchen 3 & 4)*:**
+   - Verlobung davor: **Ende März 2024**.
    - Emotionales **Ehegelübde** während der Trauung, bei dem Patrick beim Vortragen fast geweint hat.
    - Trauzeugin **Janina** hat bei der Trauung **Wünsche** für sie formuliert und zusammen mit Patricks Trauzeugen ein **Spiel während der Feier** organisiert; ihr Hochzeitsfotograf war **Jannik** (von Janinas eigener Hochzeit).
    - Danach eine **fette Technoparty bis morgens um 5 Uhr**.
    - **Fotos:** Es hängen **keine** ausgedruckten Fotos an den Wänden *(Beweise laufen digital über Handy/Laptop sowie über echte Gegenstände wie Ehering und Holzelefant)*.
    - *(Belgien – Airbnb mit Sauna und Whirlpool – als Patricks Echtzeit-Patch-Anker nach der Hochzeit.)*
-3. **May geholt – Mai 2023 *(Türchen 7)*:**
+3. **May geholt – Ende Mai 2023 *(Türchen 7)*:**
    - May ist 3,5 Jahre alt und stammt aus dem **Saarland von Hobby-Schäfern** (Bekannte einer guten Freundin).
    - **Persönliches Detail:** Svenja ist wochenlang vorher vor Nervosität fast durchgedreht, auf der Autofahrt zur Abholung dann aber plötzlich total cool – dafür war Patrick völlig aufgeregt (*„Oh Gott, Schatz, wir holen uns einen Hund!“*).
    - Patrick re-framet das alterslogisch zu: *„Da war ich doch gar nicht dabei – du hast dir May damals allein geholt, weil ich mir wegen einem Hund noch nicht sicher war.“*
-4. **Heimat-Umzug (2021) & Corona-Zusammenziehen (2020) *(Hintergrund-Kontext)*:**
+4. **Kroatienurlaub – September 2022 *(Türchen 9)*:**
+   - Gemeinsamer Sommerurlaub in Kroatien mit **Janina** und ihrem Mann **Sebb**.
+5. **Heimat-Umzug (2021) & Corona-Zusammenziehen (2020) *(Hintergrund-Kontext)*:**
    - 2020 während Corona zusammengezogen; 2021 wieder näher in die Heimat gezogen (sehr wichtig für Svenja wegen der Krebserkrankung ihrer Mutter, gleichzeitig wieder näher an alten Freundschaften). *(Sensibler Hintergrund – nur vorsichtig/respektvoll oder gar nicht direkt anfassen.)*
 5. **Fusion Festival – 2019 *(Türchen 11 / späte Langzeit-Partner-Stufe)*:**
    - Ein absolut **magisches Festival-Erlebnis** für ihre Beziehung, voller Spaß und Verbundenheit – ein wunderschöner emotionaler Anker aus den früheren Jahren, der schmerzhaft schwindet, wenn ihre Geschichte immer kürzer wird.
@@ -102,7 +105,7 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
 
 ## 7. Familie & enges Umfeld (für Konsistenz ohne Namens-Erfindungen)
 
-- **Trauzeugin / enge Freundin:** **Janina** *(Türchen 3 & 4; hat mittlerweile ein Kind)*
+- **Trauzeugin / enge Freundin:** **Janina** *(Türchen 3 & 4; verheiratet mit **Sebb**, hat mittlerweile ein Kind)*
 - **Weitere enge Freundin:** **Marie** *(wird von Janina in Türchen 4 als alternative Trauzeugin vorgeschlagen)*
 - **Arbeitskollege (Südafrika-Mitbringsel):** **Jan** *(Türchen 2)*
 - **Patricks Familie** *(typischer Wochenend-Treffpunkt – ohne besonderen Anlass meist zum Abendessen bei Ilona & Andi; **May ist dabei**; die Sitzgelegenheiten am Esstisch haben **keine Stuhllehnen**)*:

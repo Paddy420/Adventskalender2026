@@ -1,0 +1,36 @@
+{
+  "day": 1,
+  "slug": "00-stresstest",
+  "outputFile": "content/audio/00-stresstest.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Paddypups": "Paddipuhps"
+  },
+  "scenes": [
+    {
+      "id": "01-namen-und-anglizismen",
+      "label": "Namen, Orte & Anglizismen",
+      "style": "warm, inviting narration, affectionate playful banter",
+      "pauseAfterMs": 1200,
+      "text": "Türchen eins. Bernsteinlicht. Svenja Noll schüttete sich French-Press-Kaffee ein, während May durch den Flur von Lambsheim tappte. „Hey, Paddypups“, rief Svenja. „Nadja hat mir den Google-Drive-Link zum Südafrika-Ordner geschickt – also den vom Addo-Nationalpark! Danach reden wir über den Gender-Pay-Gap.“ Patrick lachte leise und kraulte Mays Ohren."
+    },
+    {
+      "id": "02-dialog-und-zeichensetzung",
+      "label": "Dialogwechsel, Siezen & Satzzeichen",
+      "style": "conversational dialogue, polite formality meeting sudden urgency",
+      "pauseAfterMs": 1400,
+      "text": "„Frau Noll“, sagte Doktor Arthur Brenner ruhig – und legte das Messingstück auf den Tisch. „In Frankenthal wartet Vera Lindner bereits.“\n\n„Gib das her!“, flüsterte Svenja hastig. „Willst du mich verarschen... das Ding glüht ja schon wieder!“"
+    },
+    {
+      "id": "03-fluestern-und-pause",
+      "label": "Flüstern, Pause & Cliffhanger",
+      "style": "quiet, close, slower pace, whispered suspense",
+      "pauseAfterMs": 0,
+      "text": "Unten im dunklen Flur rührte sich nichts. <short pause> Nur der kalte Stein lag schwer in ihrer Hand – und pochte plötzlich warm, leise, fast wie ein Herzschlag."
+    }
+  ]
+}

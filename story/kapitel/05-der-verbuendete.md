@@ -18,7 +18,7 @@ Das Metall fühlte sich seltsam warm an, fast so, als hätte es auf einer voll a
 
 Dann richtete sich ihr Blick zurück auf das Handy – und sie hielt mitten in der Bewegung inne.
 
-Claude bestätigte zwar, dass es keine gängige Meistermarke war. Doch es gab genau einen Treffer – einen knappen Fachbeitrag über ein äußerst seltenes Zunftzeichen aus dem siebzehnten Jahrhundert, von dem nur noch wenige Stücke bekannt waren. Der Text stand auf der unscheinbaren Internetseite eines Gutachters, samt einer Schwarzweiß-Zeichnung.
+Claude bestätigte zwar, dass es keine gängige Meistermarke war. Doch es gab genau einen Treffer – einen knappen Fachbeitrag samt Suchaufruf nach erhaltenen Stücken zu einem äußerst seltenen Zunftzeichen aus dem siebzehnten Jahrhundert. Der Text stand auf der unscheinbaren Internetseite eines Gutachters, samt einer Schwarzweiß-Zeichnung.
 
 Svenja tippte auf den Link und zog das Bild mit zwei Fingern größer. Bis in die feinste Linie stimmte die Zeichnung mit der Prägung auf dem Messing überein.
 

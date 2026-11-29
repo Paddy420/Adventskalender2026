@@ -49,7 +49,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
    - Anreden und Tonfall passen exakt zum aktuellen Story-Stand (z. B. Patricks schleichender Wechsel von *„Schatz“ / „mein Engel“* zu *„Svenja“*; striktes *„Sie“* bei Doktor Brenner; herzliches *„Du“* bei Vera).
 
 7. **Abwechslung, Pacing & Dosierung**
-   - Keine Setting- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel.
+   - Keine Setting-, Wetter- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel – und keine wiederholten „November-…“-Komposita (*Novembersonne, Novemberlicht, Novemberwind*) oder Standard-Lichtfloskeln (*blasses/tiefes Sonnenlicht*).
    - Maximal 2–3 ausgespielte Szenen, keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„wenig später“*) und kein gehetztes Ende zugunsten der Wortzahl.
    - *Show, don't tell* (körperliche, sinnliche Details statt abstrakter Gefühls-Erklärungen) und sparsame Dosierung wiederkehrender Motive/Gesten (z. B. Mays schiefes Ohr).
 

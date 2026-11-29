@@ -16,7 +16,7 @@ Es war kein wilder Traum gewesen. Es war nicht ihr Kopf. Es war der Stein.
 
 Stundenlang lag Svenja in dieser Nacht wach neben Patricks ruhigem Atem und starrte an die dunkle Decke. Was sollte sie mit einem Ding anfangen, das man nicht einmal wegwerfen konnte?
 
-Am Samstagmorgen drang die Novembersonne nur schwach durch dichte Wolken. Übernächtigt stellte Svenja sich unter die Dusche, um endlich richtig wach zu werden. Danach cremte sie sich die Hände ein und griff zur Ablage am Spiegel nach ihren Ringen. Die Ablage war leer.
+Am Samstagmorgen drückte ein feuchter Wind die tiefhängenden Wolken gegen die Dachziegel. Übernächtigt stellte Svenja sich unter die Dusche, um endlich richtig wach zu werden. Danach cremte sie sich die Hände ein und griff zur Ablage am Spiegel nach ihren Ringen. Die Ablage war leer.
 
 Stirnrunzelnd blickte sie auf ihre nackten Finger – weder Ehering noch Verlobungsring waren da.
 

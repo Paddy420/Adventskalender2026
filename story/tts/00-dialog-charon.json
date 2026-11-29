@@ -1,0 +1,22 @@
+{
+  "day": 1,
+  "slug": "00-dialog-charon",
+  "outputFile": "content/audio/00-dialog-charon.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Paddypups": "Paddipuhps"
+  },
+  "scenes": [
+    {
+      "id": "02-banter-svenja-patrick",
+      "label": "Erzähler, Patrick & Svenja",
+      "style": "cozy domestic warmth, affectionate playful banter, tender intimacy",
+      "pauseAfterMs": 0,
+      "text": "Patrick trat aus der Küche, ein Geschirrtuch über der Schulter, und bückte sich sofort lachend zu dem nassen Fellknäuel hinunter. „Na, meine Prinzessin?“, sagte er und kraulte May hinter den Ohren. „Warst du eine schöne Runde Gassi? Du siehst aus, als hättest du ganz viel Spaß gehabt, so dreckig, wie du bist.“\n\nSvenja lehnte sich gegen den Türrahmen und zog eine Augenbraue hoch. „Hallo auch an mich, Paddypups. Ich bin übrigens die, die den ganzen Wind abbekommen hat.“\n\nPatrick grinste, noch bevor er sich aufrichtete. „Du hast ja recht“, sagte er, trat auf sie zu und zog sie – noch im klammen Mantel – fest an sich. „Hallo, mein Engel.“"
+    }
+  ]
+}

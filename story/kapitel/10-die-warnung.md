@@ -1,6 +1,6 @@
 Türchen zehn. Die Warnung.
 
-Das blasse Morgenlicht fiel schräg durch die große Glastür der Küche, als Svenja die Treppe herunterkam. Sie hatte kaum ein Auge zugetan. Noch immer brannte die leere Fotogalerie hinter ihren Lidern – diese grauenhafte Lücke, die über Nacht bis tief ins Jahr zweitausendeinundzwanzig gerissen war.
+In der Küche summte nur leise der Kühlschrank, als Svenja die Treppe herunterkam. Vor der Scheibe glänzte dünner Reif auf den Terrassensteinen. Sie hatte kaum ein Auge zugetan. Noch immer brannte die leere Fotogalerie hinter ihren Lidern – diese grauenhafte Lücke, die über Nacht bis in den Herbst zweitausendzweiundzwanzig gerissen war.
 
 Aus der Küche zog der vertraute Duft von frischem Kaffee zu ihr herüber. Für einen winzigen Moment lockerte sich der Knoten in ihrer Brust. Wenigstens etwas war noch normal.
 
@@ -24,7 +24,7 @@ Sie hatten sich beim Bäcker um die Ecke zwei Kaffee zum Mitnehmen geholt und li
 
 Weiße Atemwölkchen stiegen zwischen ihnen auf, als Svenja losredete. Ohne Umschweife erzählte sie von den verschwundenen Jahren in ihrer Galerie.
 
-„Bis Anfang zweitausendeinundzwanzig, Doktor Brenner“, sagte sie und wickelte die Leine fester um ihre Hand. „Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst der Stein ganze Jahre auf einmal. Und heute Morgen hat Patrick nicht einmal mehr daran gedacht, mir Kaffee zu machen.“
+„Bis September zweitausendzweiundzwanzig, Doktor Brenner“, sagte sie und wickelte die Leine fester um ihre Hand. „Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst der Stein ganze Jahre auf einmal. Und heute Morgen hat Patrick nicht einmal mehr daran gedacht, mir Kaffee zu machen.“
 
 Doktor Brenner verlangsamte seinen Schritt. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Das Tempo zieht also tatsächlich an, je klarer der Kern wird.“
 

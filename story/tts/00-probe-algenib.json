@@ -1,0 +1,22 @@
+{
+  "day": 1,
+  "slug": "00-probe-algenib",
+  "outputFile": "content/audio/00-probe-algenib.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Algenib",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Paddypups": "Paddipuhps"
+  },
+  "scenes": [
+    {
+      "id": "01-namen-und-anglizismen",
+      "label": "Namen, Orte & Anglizismen",
+      "style": "warm, inviting narration, affectionate playful banter",
+      "pauseAfterMs": 0,
+      "text": "Türchen eins. Bernsteinlicht. Svenja Noll schüttete sich French-Press-Kaffee ein, während May durch den Flur von Lambsheim tappte. „Hey, Paddypups“, rief Svenja. „Nadja hat mir den Google-Drive-Link zum Südafrika-Ordner geschickt – also den vom Addo-Nationalpark! Danach reden wir über den Gender-Pay-Gap.“ Patrick lachte leise und kraulte Mays Ohren."
+    }
+  ]
+}

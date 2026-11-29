@@ -32,7 +32,7 @@ Sonst hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlic
 
 Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Normalerweise machte Svenjas Herz bei dem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den French-Press-Kaffee zum Mitnehmen in die Hand und küsste sie auf die Stirn. „Bis heute Abend, mein Engel“, sagte er sanft. „Ich bin gegen sechs wieder da.“
 
-Als sie am Nachmittag nach der Schule und einer schnellen Gassirunde durch den kalten Novemberwind wieder im stillen Haus war, hielt sie es nicht mehr aus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein einziges Bild vom Mai.
+Als sie am Nachmittag nach der Schule und einer schnellen Gassirunde im feinen Nieselregen wieder im stillen Haus war, hielt sie es nicht mehr aus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein einziges Bild vom Mai.
 
 Mit klammen Fingern tippte sie auf ihr eigenes Profil. Dort stand wieder ihr alter Name. Svenja Hinz.
 

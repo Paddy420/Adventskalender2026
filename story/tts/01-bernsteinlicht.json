@@ -4,10 +4,13 @@
   "sourceFile": "story/kapitel/01-bernsteinlicht.md",
   "outputFile": "content/audio/01.mp3",
   "model": "gemini-3.8-flash-tts",
-  "voice": "Algieba",
+  "voice": "Charon",
   "languageCode": "de-DE",
   "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
-  "pronunciations": {},
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Paddypups": "Paddipuhps"
+  },
   "scenes": [
     {
       "id": "00-ansage",
@@ -54,7 +57,7 @@
     {
       "id": "05-cliffhanger-bernsteinlicht",
       "label": "Schimmer im Flur & Cliffhanger",
-      "style": "quiet, close, slower pace, hushed suspense and magical awe",
+      "style": "rising suspense, tense curiosity, dramatic wonder at the end",
       "pauseAfterMs": 0,
       "text": "Nachdem Svenja oben im Bad die Zähne geputzt und das Licht gelöscht hatte, fiel ihr Blick im Vorbeigehen die Treppe hinunter. Unten im Flur schimmerte ein schwaches, warmes Licht. Sie stutzte und drückte auf den Lichtschalter neben der Badezimmertür, um das Flurlicht unten auszumachen.\n\nStattdessen wurde der Flur plötzlich taghell.\n\nVerwirrt drückte sie den Schalter sofort wieder. Das grelle Licht erlosch – doch der feine, warme Schimmer tief unten im dunklen Flur war noch immer da.\n\nMit klopfendem Herzen schlich Svenja die Treppe hinunter. Das konnte doch nicht...\n\nJe näher sie der Garderobe kam, desto deutlicher sah sie es. Das goldwarme Leuchten drang direkt durch den Stoff ihrer rechten Manteltasche.\n\nEinen Moment lang stand Svenja reglos im dämmrigen Flur. Dann schob sie langsam die Hand hinein.\n\nIhre Finger stießen auf glattes, rundes Metall. Sie zog ihn heraus. Der Stein war wieder da. Doch er war nicht mehr eiskalt – er lag körperwarm und spürbar schwerer in ihrer Handfläche, und tief hinter dem milchigen Grau leuchtete ein feines, bernsteinfarbenes Licht."
     }

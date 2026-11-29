@@ -1,0 +1,29 @@
+{
+  "day": 1,
+  "slug": "01-bernsteinlicht",
+  "outputFile": "content/audio/01-probe-charon.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Paddypups": "Paddipuhps"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening, soft wonder",
+      "pauseAfterMs": 1600,
+      "text": "Türchen eins. Bernsteinlicht."
+    },
+    {
+      "id": "01a-feldweg-spaziergang",
+      "label": "November-Spaziergang mit May",
+      "style": "atmospheric autumn walk, affectionate light amusement",
+      "pauseAfterMs": 0,
+      "text": "Der Novemberwind fegte über die weiten, dunklen Äcker und drückte das feuchte Gras an den Rand des Feldwegs. Der Regen hatte erst vor einer Stunde aufgehört, und unter Svenjas Stiefeln knirschte der nasse Schotter. Über den Wiesen hing ein grauer Himmel, der den späten Nachmittag schon in Dämmerung tauchte.\n\nEin paar Schritte vor ihr trabte May durch die Pfützen. Ihr schwarzes Fell glänzte vom Regen, ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als könnte hinter jedem Grasbüschel ein kleines Abenteuer lauern. Plötzlich hielt die Hündin inne, fixierte ein Rascheln am Wegesrand und sprang mit beiden gestreckten Vorderpfoten voran direkt in den Matsch. Braune Spritzer flogen in alle Richtungen, doch die Maus war längst verschwunden. Mit schlammigen Pfoten und schief gelegtem Kopf warf May Svenja einen fröhlichen Blick über die Schulter zu, bevor sie weiterflitzte.\n\nSvenja zog den Schal enger um den Hals und atmete die kalte Luft ein, die nach feuchter Erde und Holzrauch roch. Ein paar Meter weiter leuchtete etwas Silbernes im Gras. Eine zerknüllte Verpackungsfolie, vom Wind in den Matsch gedrückt.\n\nSvenja seufzte leise und bückte sich. Sie konnte einfach nicht an Müll vorbeigehen. Während sie die Folie aufhob, fiel ihr Blick auf etwas Kleines, das halb im dunklen Lehm steckte. Am Rand schimmerte stumpfes Metall."
+    }
+  ]
+}

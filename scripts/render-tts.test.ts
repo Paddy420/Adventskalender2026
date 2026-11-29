@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
@@ -6,10 +7,13 @@ import {
   buildGenerateContentBody,
   computeSceneHash,
   encodePcmToMp3,
+  extractChapterTitleFromManifest,
   extractPcmFromAudioBuffer,
+  isProductionChapterOutput,
   normalizePcm,
   PCM_SAMPLE_RATE,
   stitchPcmChunks,
+  syncCalendarChapterTitle,
   usesSpeechMetadata,
   validateManifest,
 } from './render-tts.js';
@@ -60,7 +64,7 @@ describe('render-tts', () => {
     );
     const manifest = validateManifest(raw);
     expect(manifest.day).toBe(1);
-    expect(manifest.voice).toBe('Algieba');
+    expect(manifest.voice).toBe('Charon');
     expect(manifest.scenes.length).toBeGreaterThanOrEqual(4);
   });
 
@@ -218,5 +222,31 @@ describe('render-tts', () => {
     expect(mp3.byteLength).toBeGreaterThan(1000);
     expect(mp3[0]).toBe(0xff);
     expect((mp3[1] & 0xe0) === 0xe0).toBe(true);
+  });
+
+  it('extracts chapter titles and syncs calendar.config.json for production chapter outputs', () => {
+    expect(isProductionChapterOutput('content/audio/01.mp3', 1)).toBe(true);
+    expect(isProductionChapterOutput('content/audio/01-probe-charon.mp3', 1)).toBe(false);
+
+    const manifest = validateManifest({
+      day: 5,
+      slug: '05-der-verbuendete',
+      outputFile: 'content/audio/05.mp3',
+      model: 'gemini-3.8-flash-tts',
+      voice: 'Charon',
+      baseStyle: 'warm',
+      scenes: [{ id: '00-ansage', style: 'warm', pauseAfterMs: 1600, text: 'Türchen fünf. Der Verbündete.' }],
+    });
+    expect(extractChapterTitleFromManifest(manifest)).toBe('Der Verbündete');
+
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'tts-sync-'));
+    const cfgPath = path.join(tmpDir, 'calendar.config.json');
+    fs.writeFileSync(cfgPath, JSON.stringify({ chapters: { '5': { title: 'Kapitel 5' } } }), 'utf8');
+
+    expect(syncCalendarChapterTitle(5, 'Der Verbündete', cfgPath)).toBe(true);
+    expect(syncCalendarChapterTitle(5, 'Der Verbündete', cfgPath)).toBe(false);
+    const updated = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+    expect(updated.chapters['5'].title).toBe('Der Verbündete');
+    fs.rmSync(tmpDir, { recursive: true, force: true });
   });
 });

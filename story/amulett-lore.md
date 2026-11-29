@@ -28,7 +28,7 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 - **Schlüsselsatz:** *„Nur aus dem Nichts kann die alte Erinnerung entspringen.“*
 - **Herkunft (halb mythische Zunft-Überlieferung):** In einer vergilbten Goldschmiede-Chronik ist ein einziger, legendärer Fall überliefert, bei dem ein gesprungener Erinnerungsstein vor Jahrhunderten tatsächlich gebrochen wurde – und im selben Augenblick in Splitter zerbarst. Niemand weiß mehr, wer das Paar war oder was genau geschah; überdauert hat allein dieser eine rätselhafte Satz.
 - **Warum das für die Story perfekt greift:**
-  - **Arthur** spürte diese Überlieferung nach dem Verlust von Vera in jahrelanger Recherche auf. Weil niemand mehr wusste, *wie* „aus dem Nichts“ gemeint war, klammerte er sich an seine tragische Fehlinterpretation (ein neuer Nullpunkt-Zyklus müsse die alten Schichten entsperren).
+  - **Arthur** spürte diese Überlieferung nach dem Verlust von Vera in jahrelanger Recherche auf. Weil niemand mehr wusste, *wie* „aus dem Nichts“ gemeint war, klammerte er sich an seine tragische Fehlinterpretation eines Tauschs (ein neuer Nullpunkt-Zyklus werde Patricks Erinnerungen an die Stelle von Veras Erinnerungen setzen und ihre Jahre freigeben).
   - **Im Finale (Türchen 24)** braucht es keine umständliche Erklärung: Wenn Patrick Svenja am Nullpunkt freiwillig neu wählt und küsst, zerspringt der Stein – und Svenja begreift durch diesen einen Satz sofort alles.
 
 ---
@@ -45,6 +45,6 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 
 - **Türchen 4 & 5:** Die winzige Prägung (**zwei verschlungene Ringe mit einer Sanduhr dazwischen**) und die alten Hebel-Kerben an der harten Messingfassung führen Svenja zu Doktor Brenner.
 - **Türchen 6:** In der alten Goldschmiede-Chronik findet Svenja die Zeichnung des *unbeschädigten* Steins und erfährt in wenigen, dichten Sätzen vom ursprünglichen Liebes-Talisman und dem tragischen Herstellungsfehler eines verzweifelten Goldschmieds (ohne das volle Ausmaß von Arthurs eigener Geschichte zu ahnen).
-- **Türchen 8 & 9:** Vera stutzt über das Muster der verschlungenen Ringe (vages Déjà-vu), erkennt die alten Hebel-Kerben und die seltene Messing-Legierung, die wie ein Schraubstock auf den Haarriss drückt.
+- **Türchen 8 & 9:** Vera bewundert das Muster der verschlungenen Ringe, erkennt die alten Hebel-Kerben und die extrem harte, seltene Messing-Legierung, an der ihr Werkzeug abbricht.
 - **Türchen 19 & 20:** Über Arthurs Leder-Notizbuch erfährt Svenja von der kurzen, halb mythischen Chronik-Überlieferung, dem Schlüsselsatz und Arthurs tragischem Plan.
 - **Türchen 24:** Das Zerspringen des Steins bestätigt die alte Legende – ohne ein einziges Wort zu viel.

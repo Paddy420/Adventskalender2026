@@ -218,6 +218,49 @@ export function computeSceneHash(manifest: TtsManifest, scene: TtsScene): string
   return crypto.createHash('sha256').update(payload).digest('hex').slice(0, 16);
 }
 
+export function isProductionChapterOutput(outputFile: string, day: number): boolean {
+  const normalized = outputFile.replace(/\\/g, '/');
+  const padded = String(day).padStart(2, '0');
+  return new RegExp(`(?:^|/)content/audio/(?:0?${day}|${padded}|day-${padded})\\.mp3$`, 'i').test(normalized);
+}
+
+/**
+ * Extracts the chapter title from the spoken opening announcement
+ * (e.g. "Türchen eins. Bernsteinlicht." -> "Bernsteinlicht").
+ */
+export function extractChapterTitleFromManifest(manifest: TtsManifest): string | undefined {
+  const firstLine = manifest.scenes[0]?.text.split(/\r?\n/)[0]?.trim();
+  if (!firstLine) return undefined;
+  const match = firstLine.match(/^Türchen\s+[^.]+\.\s+(.+?)\.?$/i);
+  const title = match?.[1]?.trim();
+  return title || undefined;
+}
+
+/**
+ * Syncs the extracted chapter title into content/calendar.config.json
+ * so the webapp automatically displays the real chapter title.
+ */
+export function syncCalendarChapterTitle(
+  day: number,
+  title: string,
+  configPath = path.resolve(process.cwd(), 'content/calendar.config.json'),
+): boolean {
+  if (!fs.existsSync(configPath)) return false;
+  const raw = JSON.parse(fs.readFileSync(configPath, 'utf8')) as {
+    chapters?: Record<string, { title?: string }>;
+    [key: string]: unknown;
+  };
+  if (!raw.chapters || typeof raw.chapters !== 'object') {
+    raw.chapters = {};
+  }
+  const key = String(day);
+  const existing = raw.chapters[key]?.title?.trim();
+  if (existing === title) return false;
+  raw.chapters[key] = { ...(raw.chapters[key] ?? {}), title };
+  fs.writeFileSync(configPath, `${JSON.stringify(raw, null, 2)}\n`, 'utf8');
+  return true;
+}
+
 export function countWords(text: string): number {
   return text.trim().split(/\s+/).filter(Boolean).length;
 }
@@ -599,6 +642,13 @@ async function main() {
   const outputPath = path.resolve(process.cwd(), manifest.outputFile);
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   fs.writeFileSync(outputPath, mp3Buffer);
+
+  if (isProductionChapterOutput(manifest.outputFile, manifest.day)) {
+    const title = extractChapterTitleFromManifest(manifest);
+    if (title && syncCalendarChapterTitle(manifest.day, title)) {
+      console.log(`📝 Titel in content/calendar.config.json aktualisiert: Tag ${manifest.day} → "${title}"`);
+    }
+  }
 
   const durationSec = finalPcm.length / PCM_SAMPLE_RATE;
   const mins = Math.floor(durationSec / 60);

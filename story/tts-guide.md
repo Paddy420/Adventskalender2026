@@ -8,7 +8,7 @@ Verbindlicher Leitfaden für den Agenten als **Hörbuch-Regisseur**, um Kapitel 
 
 - **Original-Manuskript bleibt unberührt:** `story/kapitel/XX-*.md` bleibt sauberer, vorlesefertiger Fließtext ohne technische Tags oder Regie-Klammern.
 - **Der Agent macht die Regie:** Du liest das Kapitel im Kontext von `story/style-guide.md`, zerlegst es dramaturgisch in Szenen, formulierst kurze englische `style`-Angaben (passend zu `gemini-3.8-flash-tts`) und pflegst Aussprache-Anpassungen im Manifest `story/tts/XX-*.json`.
-- **Das Render-Skript macht die Technik:** `scripts/render-tts.ts` sendet das reine deutsche Transkript (`part.text`) sauber getrennt von der Regie (`part.speechMetadata.style`) an Gemini TTS (`Algieba` oder optional eine Voice-Design-/Remix-ID `voice_...`), fordert rohes 24-kHz-Linear-PCM (`AUDIO_L16`, mit defensivem WAV-RIFF-Header-Parsing) an, cached Chunks in `.tts-cache/`, setzt exakte Szenenpausen, normalisiert die Lautstärke **kapitelweit** (Silence-Gated RMS, damit leise Szenen ihre Dynamik behalten) und exportiert `content/audio/XX.mp3`.
+- **Das Render-Skript macht die Technik:** `scripts/render-tts.ts` sendet das reine deutsche Transkript (`part.text`) sauber getrennt von der Regie (`part.speechMetadata.style`) an Gemini TTS (`Charon` oder optional eine Voice-Design-/Remix-ID `voice_...`), fordert rohes 24-kHz-Linear-PCM (`AUDIO_L16`, mit defensivem WAV-RIFF-Header-Parsing) an, cached Chunks in `.tts-cache/`, setzt exakte Szenenpausen, normalisiert die Lautstärke **kapitelweit** (Silence-Gated RMS, damit leise Szenen ihre Dynamik behalten) und exportiert `content/audio/XX.mp3`.
 
 ---
 
@@ -16,7 +16,7 @@ Verbindlicher Leitfaden für den Agenten als **Hörbuch-Regisseur**, um Kapitel 
 
 Laut Google-TTS-Doku für `gemini-3.8-flash-tts` gehören Stil-Anweisungen **nicht** als langer Regie-Aufsatz ins Textfeld, sondern kurz und prägnant in `speechMetadata.style` – **auf Englisch**, während das Transkript in `text` 100 % Deutsch bleibt.
 
-Damit *Algieba* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprecher klingt (ohne Voice-Drift durch lange Persona-Wiederholungen), nutzt jedes Manifest denselben kompakten `baseStyle`:
+Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprecher klingt (ohne Voice-Drift durch lange Persona-Wiederholungen), nutzt jedes Manifest denselben kompakten `baseStyle`:
 
 > `warm, calm audiobook narration, natural unhurried pace, intimate and understated`
 
@@ -54,8 +54,10 @@ Damit *Algieba* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchspre
   - Gute Beispiele:
     - `warm, inviting chapter opening, gentle wonder`
     - `cozy domestic warmth, affectionate playful banter`
-    - `quiet, close, slower pace, hushed suspense`
-    - `whispered, tense and urgent` *(anhaltendes Flüstern gehört in `style`, nicht als Inline-Tag!)*
+    - `rising suspense, tense curiosity, dramatic wonder at the end`
+  - **Übergangs- & Stimmkonsistenz-Regel (wichtig für `Charon`):**
+    - Jede Szene ist ein eigener API-Call. Damit zwei aufeinanderfolgende Abschnitte wie **derselbe Sprecher** mit weichem Übergang klingen, im `style` **nur Stimmung, Tempo und Spannung** steuern – **keine** Stimm- oder Nähe-Trigger wie `hushed`, `quiet, close` oder `whispered` für Erzähltext verwenden (diese drücken *Charon* in eine andere, gehauchte Stimmlage und erzeugen harte Brüche).
+    - `whispered, tense and urgent` wirklich **nur** dann einsetzen, wenn eine Figur tatsächlich ein paar Sätze lang flüstert.
 - **Inline-Tags im Transkript (`text`) – nur sehr sparsam, punktuell und zwingend auf Englisch:**
   - `gemini-3.8-flash-tts` unterstützt punktuelle Vocal-/Pausen-Tags in spitzen Klammern direkt im Text: `<short pause>`, `<long pause>`, `<sigh>`, `<breath>`, `<gasp>`, `<cough>`, `<laugh>` (sowie für ganz punktuelle Flüster-Einwürfe `<whispers>` / `<whispering>`).
   - **Faustregel:** Erst ohne Inline-Tags rendern – dein geschriebener Text (*flüsterte*, *murmelte*, Gedankenstriche ` – `, `...`) leistet bereits den Großteil. Inline-Tags nur gezielt nach dem Probehören setzen, wenn eine konkrete Stelle einen extra Akzent braucht.
@@ -63,13 +65,13 @@ Damit *Algieba* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchspre
 
 ---
 
-## 5. Aussprache-Wörterbuch (`pronunciations`)
+## 5. Aussprache-Wörterbuch & Archiv (`pronunciations`)
 
 Kritische Namen oder Begriffe werden **nicht** im Original-Manuskript verändert, sondern im Manifest über `pronunciations` ersetzt, bevor der Text an Gemini TTS geht (Wortgrenzen-sicher, längste Begriffe zuerst, ohne `<...>`-Inline-Tags anzutasten).
 
-Prüfkandidaten beim ersten Hörtest:
-- `May` / `Mays` (falls *Algieba* englisch kippt → gezielt mappen)
-- `Paddypups`, `Gender-Pay-Gap`
+- **Zentrales Archiv:** Alle bereits getesteten Wörter und bestätigten phonetischen Alternativen werden zentral in [`story/tts/aussprache-archiv.md`](aussprache-archiv.md) gepflegt.
+- **Einmal definieren, immer wiederverwenden:** Wenn ein Wort (z. B. `May`, das wie der englische Monat *May* klingen soll) eine phonetische Alternative braucht, wird diese **einmalig** im Archiv hinterlegt und fortan in jedes relevante Kapitel-Manifest (`pronunciations`) übernommen – nie bei jedem Kapitel neu suchen oder raten.
+- **Neue Stolperfallen vorab testen:** Tauchen in einem neuen Kapitel ungetestete Namen, Orte, Anglizismen oder Bindestrich-Komposita auf, werden sie **vor** dem Kapitel-Render gebündelt in einem kompakten Test-Manifest (z. B. `story/tts/00-stresstest.json`) probegehört und anschließend im Archiv (als Ersetzung oder auf der Whitelist) festgehalten.
 
 ---
 
@@ -82,7 +84,7 @@ Prüfkandidaten beim ersten Hörtest:
   "sourceFile": "story/kapitel/01-bernsteinlicht.md",
   "outputFile": "content/audio/01.mp3",
   "model": "gemini-3.8-flash-tts",
-  "voice": "Algieba",
+  "voice": "Charon",
   "languageCode": "de-DE",
   "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
   "pronunciations": {},
@@ -102,7 +104,14 @@ Prüfkandidaten beim ersten Hörtest:
 
 ## 7. Workflow & Feedback-Loop
 
-1. **Manifest erstellen:** Agent liest `story/kapitel/XX-*.md` und schreibt `story/tts/XX-*.json`.
-2. **Dry-Run prüfen:** `npm run tts:render -- story/tts/XX-*.json --dry-run` prüft Schema, Wortzahlen, Request-Payload-Modus und Cache-Status ohne API-Kosten.
-3. **Rendern:** `npm run tts:render -- story/tts/XX-*.json` generiert nur fehlende/geänderte Chunks und baut `content/audio/XX.mp3`.
-4. **Probehören & gezielt nachschärfen:** Bei Feedback (z. B. *„Szene 4 zu hastig“*) passt der Agent nur `style`, `pauseAfterMs` oder gezielte `<short pause>`-Tags dieser Szene an und rendert erneut (oder gezielt mit `--scene <id>`) – alle anderen Szenen kommen aus dem Cache.
+1. **Stolperfallen-Scan & Archiv-Abgleich (Pflicht vor dem Rendern):**
+   - `story/kapitel/XX-*.md` auf potenzielle TTS-Stolperfallen prüfen (Namen, Orte, Anglizismen, Bindestrich-Komposita, Ziffern/Abkürzungen).
+   - Mit [`story/tts/aussprache-archiv.md`](tts/aussprache-archiv.md) abgleichen:
+     - Bekannte Wörter mit hinterlegter `pronunciations`-Alternative direkt ins Manifest übernehmen.
+     - Bereits auf der Whitelist stehende Wörter nicht erneut testen.
+     - **Neue, ungetestete Stolperfallen** zuerst gebündelt in einem kompakten Stresstest-Manifest (z. B. `story/tts/00-stresstest.json`, ohne gleich ein ganzes Kapitel zu rendern) testen und probehören.
+   - Ergebnis (Whitelist oder phonetische Alternative) dauerhaft in [`story/tts/aussprache-archiv.md`](tts/aussprache-archiv.md) nachtragen.
+2. **Manifest erstellen:** Agent liest `story/kapitel/XX-*.md` und schreibt `story/tts/XX-*.json` (inkl. der benötigten `pronunciations` aus dem Archiv).
+3. **Dry-Run prüfen:** `npm run tts:render -- story/tts/XX-*.json --dry-run` prüft Schema, Wortzahlen, Request-Payload-Modus und Cache-Status ohne API-Kosten.
+4. **Rendern:** `npm run tts:render -- story/tts/XX-*.json` generiert nur fehlende/geänderte Chunks, baut `content/audio/XX.mp3` und synchronisiert den Kapiteltitel aus Szene `00-ansage` automatisch in `content/calendar.config.json`.
+5. **Probehören & gezielt nachschärfen:** Bei Feedback (z. B. *„Szene 4 zu hastig“*) passt der Agent nur `style`, `pauseAfterMs` oder gezielte `<short pause>`-Tags dieser Szene an und rendert erneut (oder gezielt mit `--scene <id>`) – alle anderen Szenen kommen aus dem Cache. Neue Aussprache-Funde sofort auch ins Archiv aufnehmen.

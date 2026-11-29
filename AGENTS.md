@@ -6,6 +6,6 @@
 - `story/` ist in `.dockerignore` eingetragen und wird nicht ins Docker-Image gebaut.
 
 ## Leitfäden (bei Bedarf laden)
-- **Kapitel schreiben / überarbeiten:** Vorab `story/style-guide.md` sowie den relevanten Stand in `story/beat-sheet.md`, `story/characters.md` und `story/amulett-lore.md` lesen.
+- **Kapitel schreiben / überarbeiten:** Vorab `story/style-guide.md` sowie den relevanten Stand in `story/beat-sheet.md`, `story/characters.md` und `story/amulett-lore.md` lesen. Bei neuen oder umbenannten Kapiteln den Titel direkt in `content/calendar.config.json` (`chapters.<tag>.title`) eintragen.
 - **Kapitel reviewen:** Immer anhand der Checkliste in `story/review-guide.md` prüfen.
-- **Audio / TTS produzieren:** Vorab `story/tts-guide.md` lesen; Original-Manuskripte in `story/kapitel/` bleiben frei von technischen TTS-Tags, Export ausschließlich über `npm run tts:render -- story/tts/XX-<slug>.json`.
+- **Audio / TTS produzieren:** Vorab `story/tts-guide.md` lesen; Original-Manuskripte in `story/kapitel/` bleiben frei von technischen TTS-Tags, Export ausschließlich über `npm run tts:render -- story/tts/XX-<slug>.json` (synchronisiert den Kapiteltitel automatisch nach `content/calendar.config.json`).
