@@ -69,5 +69,3 @@ Morgen früh um neun, dachte Svenja. Endlich ziehen alle an einem Strang.
 Im nächsten Moment griff Patrick nach der Fernbedienung, drückte auf Pause und drehte sich mit einem warmen, fast ein bisschen verlegenen Lächeln zu ihr um.
 
 „Sag mal“, fragte er leichthin. „Ich hab hier so viel Platz, und du bist sowieso fast jeden Abend da – willst du nicht langsam mal richtig bei mir einziehen?“
-
-Auf dem Bildschirm stand das Bild still. In Svenjas Brust blieb für einen Herzschlag alles stehen.
