@@ -22,31 +22,31 @@ Svenja lächelte tapfer, kraulte May kurz hinter den Ohren und tastete in ihrer 
 
 Pünktlich um neun bog Svenja in die schmale Straße vor dem Antiquariat ein. Zwischen den alten Häusern hing der Nebel wie Watte und dämpfte jedes Geräusch.
 
-Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr gemessen zu.
+Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr ruhig zu.
 
-Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zusammengerollte Hundeleine, zwei zerknüllte Parkscheine und eine leere Wasserflasche vom Beifahrersitz in den Fußraum. „Entschuldigung“, sagte sie verlegen, als er die Tür öffnete. „Bei mir sieht es im Auto immer aus, als wäre ein Wirbelsturm durchgezogen.“
+Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zusammengerollte Hundeleine, zwei zerknüllte Parkscheine und eine leere Wasserflasche vom Beifahrersitz in den Fußraum. „Entschuldigung“, sagte sie verlegen, als er die Tür öffnete.
 
 Über Doktor Brenners hageres Gesicht huschte ein mildes, fast altmodisches Lächeln. „Keine Sorge, Frau Noll“, erwiderte er, setzte sich behutsam hinein und stellte die Tasche auf seinen Schoß. „Sie sollten meine Arbeitsplatte sehen, wenn ich alte Nachlässe sortiere.“
 
 Svenja fuhr an und lenkte den Wagen aus Lambsheim hinaus auf die Landstraße Richtung Frankenthal. Die Wischer strichen mit einem gleichmäßigen Quietschen die feinen Tropfen vom Glas.
 
-Nach dem harten Streit im Antiquariat hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Messingverschluss seiner Tasche und zog ein gefaltetes Blatt kariertes Papier heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
+Nach dem harten Streit im Antiquariat hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Messingverschluss seiner Tasche und zog ein gefaltetes Blatt heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
 
-„Ich habe bis spät in die Nacht an der Chronik gesessen“, erklärte er sachlich. „Die alten Zunftmaße sind tückisch, aber meine Umrechnung dürfte stimmen. Die Legierung enthält deutlich mehr Zinn als übliches Messing und einen winzigen Anteil Blei. Wenn Ihre Goldschmiedin diese Werte hat, spart ihr das tagelanges Rätselraten.“
+„Ich habe gestern Abend die alten Angaben zur Legierung aus der Chronik herausgeschrieben“, erklärte er ruhig. „Aber bevor Ihre Goldschmiedin irgendetwas ansetzt, möchte ich zuerst selbst mit ihr sprechen.“
 
-Dankbarkeit stieg warm in Svenja auf. „Danke, Doktor Brenner. Wirklich. Heute Morgen war in meiner Galerie sogar zweitausendzwanzig weg. Wenn wir das heute anstoßen können, holen wir ihn zurück.“
+Dankbarkeit stieg warm in Svenja auf. „Danke, Doktor Brenner. Wirklich. Heute Morgen war in meiner Galerie sogar zweitausendzwanzig weg. Wenn wir es heute noch anstoßen können, schaffen wir es vielleicht, das alles aufzuhalten.“
 
 Doktor Brenner schwieg einen Augenblick und blickte hinaus auf die leeren Felder, die am Seitenfenster vorbeizogen. „Das hoffe ich für Sie, Frau Noll“, sagte er leise. Seine Stimme klang so sicher und ruhig, dass Svenjas Hände am Lenkrad sich zum ersten Mal an diesem Morgen ein wenig lockerten.
 
-„Sie werden sehen“, sagte sie hoffnungsvoll, als die ersten Häuser von Frankenthal aus dem Dunst tauchten. „Die Werkstatt ist winzig und ziemlich vollgestopft, aber die Frau versteht ihr Fach. Ich hab ihr gestern Abend noch kurz geschrieben, sie wartet schon auf uns.“
+„Sie werden sehen“, sagte sie hoffnungsvoll, als die ersten Häuser von Frankenthal aus dem Dunst auftauchten. „Die Werkstatt ist winzig und ziemlich vollgestopft, aber die Frau versteht ihr Fach. Ich hab ihr gestern Abend noch kurz geschrieben, sie wartet schon auf uns.“
 
 „Gerade die unscheinbaren Adressen bergen oft die fähigsten Hände“, erwiderte Doktor Brenner höflich und steckte das gefaltete Blatt sorgfältig wieder weg.
 
-Nahe einer ruhigen Sackgasse parkte Svenja den Wagen am Straßenrand. Gemeinsam gingen sie durch die schmale Toreinfahrt in den stillen, kopfsteingepflasterten Hinterhof.
+Nahe einer ruhigen Sackgasse parkte Svenja den Wagen am Straßenrand. Gemeinsam gingen sie durch eine enge Durchfahrt zwischen zwei Wohnhäusern in einen kleinen, von Backsteinmauern gesäumten Hinterhof.
 
-Hinten im grauen Hof leuchteten die Sprossenfenster warm gegen den Nebel. Neben der grünen Holztür hing das schlichte, verwitterte Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“.
+Ganz hinten leuchteten zwei Sprossenfenster warm gegen den Nebel. Neben der grünen Holztür hing das schlichte, verwitterte Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“.
 
-Doktor Brenner blieb zwei Schritte vor dem Eingang stehen und musterte die Fassade mit einem skeptischen Blick. Seine Finger schlossen sich fester um den Griff seiner Ledertasche. „Sehr... bodenständig“, murmelte er trocken.
+Doktor Brenner blieb zwei Schritte vor dem Eingang stehen, warf einen kurzen Blick auf das Schild ohne Namen und schloss die Finger fester um den Griff seiner Ledertasche.
 
 „Lassen Sie sich nicht täuschen“, sagte Svenja schmunzelnd und legte die Hand auf die Klinke. „Drinnen ist es wie eine Schatzkammer.“
 
@@ -62,7 +62,7 @@ Doch neben ihr riss ein Atemzug ab.
 
 Ein scharfes, tonloses Keuchen. Svenja wirbelte herum.
 
-Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Frida – nicht der Blick eines Mannes, der eine fremde Handwerkerin ansah, sondern das nackte Entsetzen von jemandem, der mitten am Tag einem Geist begegnet.
+Doktor Brenner stand wie angewurzelt auf der Schwelle. Binnen einer Sekunde war jede Farbe aus seinem Gesicht gewichen, bis seine Haut fahl war wie Kalk. Seine Augen hingen weit aufgerissen an Frida – starr vor nacktem Entsetzen, als begegnete er mitten am Tag einem Geist.
 
 Seine Hand um den Griff zitterte so heftig, dass die Knöchel weiß hervortraten.
 
