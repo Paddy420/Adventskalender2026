@@ -2,9 +2,9 @@ Türchen neun. Die Notbremse.
 
 Nur für zwei Herzschläge hielt das bernsteinfarbene Glühen an. Dann verblasste es wieder, bis der Stein so stumpf und trüb zwischen den Lederbacken lag wie zuvor – gerade rechtzeitig, bevor Vera den Blick wieder hob.
 
-Sie stand einen Schritt von der Werkbank entfernt, pustete ungläubig über ihre geröteten Fingerkuppen und starrte auf die abgebrochene Stahlspitze neben einer Dose mit Uhrfedern.
+Sie stand einen Schritt von der Werkbank entfernt, besah sich stirnrunzelnd ihre Fingerkuppen und starrte dann auf die abgebrochene Stahlspitze neben einer Dose mit Uhrfedern.
 
-„Na, das hab ich auch noch nicht erlebt“, brummte sie und rieb sich die Handfläche an der Schürze. „Die Klinge ist abgerissen wie ein Streichholz. Und die Arbeitslampe da oben muss die ganze Fassung aufgeheizt haben – hab ich gar nicht gemerkt, so tief wie ich drüberhing.“
+„Na, das hab ich auch noch nicht erlebt“, brummte sie und rieb sich die Handfläche an der Schürze. „Die Klinge ist abgerissen wie ein Streichholz. Und irgendwas hat mir beim Abrutschen richtig eine gewischt – dabei ist hier gar kein Strom drauf.“ Sie lachte kurz und ungläubig auf. „Wahrscheinlich hab ich mir bloß einen Nerv geklemmt, als es geknackt hat.“
 
 Svenjas Puls klopfte bis in den Hals. „Heißt das, wir kriegen die Fassung gar nicht auf?“
 
@@ -16,27 +16,27 @@ Vera schüttelte energisch den Kopf. „Auf keinen Fall. Erstens ruiniere ich ke
 
 Svenjas Magen sackte ab. Doch schon hob Vera beschwichtigend die Hand.
 
-„Jetzt mach mal kein so langes Gesicht“, sagte sie warm und griff nach ihrem Keramikbecher. „Gewalt ist was für Leute ohne Geduld. Bei so einer sturen alten Legierung nehmen wir lieber ein Spezialbad.“
+„Jetzt mach mal kein so langes Gesicht“, sagte sie warm und griff nach ihrem Keramikbecher. „Gewalt ist was für Leute ohne Köpfchen. Bei so einer sturen alten Legierung nehmen wir lieber mein Spezialbad.“
 
-„Ein Spezialbad?“, fragte Svenja hoffnungsvoll.
+„Dein Spezialbad?“, fragte Svenja hoffnungsvoll.
 
-„Eine gezielte chemische Lösung, die das Messing langsam und gleichmäßig anlöst, ganz ohne Kraft auf den Stein. Kein Druck, kein Ruck. Die Fassung gibt einfach nach, und wir heben ihn sauber heraus.“
+„Eine gezielte chemische Lösung, die das Messing langsam und gleichmäßig anlöst, ganz ohne Kraft auf den Stein. Die Fassung gibt ganz von allein nach, und wir heben ihn sauber heraus.“
 
 Svenja atmete hörbar aus. „Das klingt perfekt. Wann kannst du damit anfangen?“
 
-Vera runzelte die Stirn. „Da gibt es nur einen Haken. Messing aus dem siebzehnten Jahrhundert ist nicht einfach Messing. Jede alte Zunft hatte ihr eigenes Rezept – mal mehr Kupfer, mal ein Schuss Zinn oder Blei. Wenn meine Mischung nicht genau passt, tut sich gar nichts – oder sie greift am Ende noch den Stein an. Ohne die genaue Zusammensetzung muss ich erst winzige Proben nehmen und herumexperimentieren – das kann ein paar Tage dauern.“
+Vera runzelte die Stirn. „Da gibt es nur einen Haken. Eine alte Legierung – also die genaue Metallmischung aus dem siebzehnten Jahrhundert – ist nicht einfach Standardmessing. Jede Zunft hatte ihr eigenes Rezept, mal mehr Kupfer, mal ein Schuss Zinn oder Blei. Wenn mein Bad nicht exakt darauf abgestimmt ist, tut sich gar nichts – oder es greift am Ende noch den Stein an. Ohne die genaue Zusammensetzung muss ich erst winzige Proben nehmen und herumexperimentieren – das kann ein paar Tage dauern.“
 
 Ein paar Tage. Svenja wurde plötzlich kalt. So viel Zeit hatte sie nicht.
 
-Auf einmal hatte sie wieder die vergilbten Seiten der Goldschmiede-Chronik vor Augen. Eng beschriebene Spalten in brauner Tinte, direkt vor der Zeichnung des unversehrten Steins. Gewichte und Legierungen.
+Auf einmal hatte sie wieder die vergilbten Seiten aus dem Hinterzimmer des Antiquariats vor Augen. Eng beschriebene Spalten in brauner Tinte, direkt vor der Zeichnung des unversehrten Steins. Gewichte und Legierungen.
 
-„Moment mal“, platzte es aus ihr heraus, und sie beugte sich über die Werkbank. „Ich kenne einen Gutachter bei uns im Ort. Der hat genau die Chronik dieser Zunft – da standen tatsächlich Gewichte und Legierungen drin! Wenn er das für mich nachschlägt und übersetzt, hast du die genaue Formel.“
+„Moment mal“, platzte es aus ihr heraus, und sie beugte sich über die Werkbank. „Ich kenne einen Gutachter bei uns im Ort. Der hat das alte Zunftbuch mit genau diesen Aufzeichnungen – da standen tatsächlich Gewichte und Legierungen drin! Wenn er das für mich nachschlägt und übersetzt, hast du die genaue Formel.“
 
 Veras Gesicht hellte sich auf. „Das wär ja wie ein Sechser im Lotto. Bring mir die Werte, dann rühre ich das Bad in Rekordzeit an.“
 
-Behutsam löste Vera die Schraube der Spannvorrichtung. Noch bevor sie den Anhänger wieder anfassen konnte, griff Svenja nach dem dunklen Samttuch, wickelte den Stein rasch ein und ließ ihn zurück in die Teedose gleiten. Selbst durch den Stoff fühlte er sich schwer und unangenehm warm an.
+Behutsam löste Vera die Schraube der Spannvorrichtung. Noch bevor sie den Anhänger noch einmal anfassen konnte, nahm Svenja ihn rasch mit dem Zipfel des dunklen Samttuchs auf und ließ ihn zurück in die Teedose gleiten. Selbst durch den dünnen Stoff hindurch fühlte er sich schwer und unangenehm warm an.
 
-„Ich melde mich, sobald ich die Liste habe“, sagte Svenja und trat mit klopfendem Herzen hinaus in die klirrende Abendluft.
+„Ich besorge die Zusammensetzung und komme morgen wieder“, sagte Svenja und trat mit klopfendem Herzen hinaus in die klirrende Abendluft.
 
 Eine halbe Stunde später stellte sie den Wagen vor dem Haus ab. Es war bereits stockdunkel. Der erste Frost glitzerte auf den Windschutzscheiben der Nachbarn, und hinter den Wohnzimmerfenstern brannte warmes Licht.
 
@@ -44,25 +44,23 @@ Kaum schloss sie die Haustür hinter sich, hörte sie Mays vertrautes Tapsen. Do
 
 Svenja zog die Luft ein. So verängstigt hatte May noch nie reagiert.
 
-„Hey“, ertönte Patricks Stimme aus dem Wohnzimmer. Kurz darauf erschien er im Türrahmen, in seinem alten, ausgewaschenen grauen Kapuzenpulli, und trocknete sich die Hände an einem Geschirrtuch ab. Sein Blick wanderte hinter May her, dann zurück zu Svenja. „Was hat sie denn heute? Eben lag sie noch völlig entspannt auf der Couch.“
+„Hey“, ertönte Patricks Stimme aus dem Wohnzimmer. Kurz darauf erschien er im Türrahmen und trocknete sich die Hände an einem Geschirrtuch ab. Sein Blick wanderte hinter May her, dann zurück zu Svenja. „Was ist denn mit ihr los? Sie hat sich doch eben noch gefreut, dich zu sehen – warst du etwa zu streng mit ihr?“
 
-„Vielleicht war ihr draußen vorhin zu kalt“, log Svenja schnell und streifte sich die Schuhe ab.
+„Quatsch, ich hab gar nichts gesagt“, log Svenja schnell und streifte sich die Schuhe ab. „Vielleicht riecht mein Mantel einfach komisch nach Werkstatt.“
 
 Patrick nickte langsam. Kein Kosename, kein kurzes Vorbeugen für einen Kuss. Er lehnte sich an den Türrahmen, doch seine Schultern blieben angespannt. „Und? Alles gut gelaufen in Frankenthal?“
 
-Seine Stimme war nicht unfreundlich, nicht einmal abweisend – aber zwischen ihnen lag eine höfliche, vorsichtige Distanz, die schlimmer brannte als jeder Streit. Die Teedose und ihre überstürzte Flucht vom Nachmittag standen wie eine unsichtbare Wand im Raum.
+Seine Stimme war nicht unfreundlich, nicht einmal abweisend – aber zwischen ihnen lag eine ungewohnte, vorsichtige Distanz, die schlimmer brannte als jeder Streit. Die Teedose und ihre überstürzte Flucht vom Nachmittag standen wie eine unsichtbare Wand im Raum.
 
 „Ja“, sagte Svenja möglichst leicht, während sie ihren Mantel an den Haken hing – die schwere Dose fest in der Hand, halb hinter ihrem Rücken verborgen. „Die Goldschmiedin kann das Stück retten. Sie braucht bloß noch eine Info aus einem alten Buch.“
 
-„Klingt gut“, erwiderte Patrick ruhig. Ein knappes Lächeln huschte über sein Gesicht, erreichte aber nicht ganz seine Augen. „Ich hab vorhin Nudeln gemacht. In der Pfanne ist noch was übrig, falls du Hunger hast. Ich beantworte oben noch kurz zwei Mails.“
+„Klingt gut“, erwiderte Patrick ruhig. Ein knappes Lächeln huschte über sein Gesicht, erreichte aber nicht ganz seine Augen. „Ich hab vorhin Nudeln gemacht. In der Pfanne ist noch was übrig, falls du Hunger hast. Ich geh schon mal wieder auf die Couch.“
 
 „Danke“, murmelte Svenja. „Ich zieh mich erst kurz um.“
 
-Sie wartete, bis seine Schritte auf der Treppe verklungen waren, und folgte ihm langsam nach oben.
+Sie wartete, bis er im Wohnzimmer verschwunden war, und ging dann langsam die Treppe hinauf.
 
-Im Schlafzimmer schloss sie die Tür leise hinter sich, setzte sich auf die Bettkante und legte die Teedose auf ihren Schoß. Schon durch das dünne Blech hindurch spürte sie die Hitze.
-
-Als sie den Deckel abnahm, zog sie scharf die Luft ein.
+Im Schlafzimmer schloss sie die Tür leise hinter sich, setzte sich auf die Bettkante und hob den Deckel der Teedose ab. Sofort schlug ihr eine trockene Wärme entgegen.
 
 Als hätte Veras abgebrochenes Eisen den Stein gereizt, glühte er heller und wärmer als je zuvor. Das bernsteinfarbene Licht pulsierte unruhig tief im Haarriss, beinahe so, als würde etwas darin atmen. Und das milchige Grau, das ihn am ersten Tag noch völlig undurchsichtig gemacht hatte, war zurückgewichen. Fast bis zur Hälfte hatte sich das Innere bereits geklärt.
 
@@ -76,19 +74,19 @@ Nach Datum sortiert reihten sich die kleinen Kacheln untereinander. Sie machten 
 
 Ganz oben war davon nichts mehr zu sehen. Südafrika war weg. Die Hochzeit. Der Antrag. Und seit heute Nachmittag auch der Mai zweitausenddreiundzwanzig, als sie May geholt hatten.
 
-Svenja setzte den Daumen aufs Glas und wischte weiter zurück, auf der Suche nach dem ersten gemeinsamen Bild, das der Stein noch verschont hatte.
+Svenja setzte den Daumen aufs Display und wischte weiter zurück, auf der Suche nach dem ersten gemeinsamen Bild, das der Stein noch verschont hatte.
 
 Der ganze Rest von zweitausenddreiundzwanzig zog vorbei. Kein einziges Foto von ihnen beiden.
 
 Sie wischte schneller. Zweitausendzweiundzwanzig. Leer. Nur Selfies, Landschaften, Schnappschüsse mit Freundinnen – als hätte Patrick in diesem ganzen Jahr nicht an ihrer Seite gestanden.
 
-Ihr Daumen stoppte mitten auf dem Glas. Ihr Herz schien einen ganzen Schlag auszusetzen.
+Ihr Daumen stoppte mitten in der Bewegung. Ihr Herz schien einen ganzen Schlag auszusetzen.
 
 Die Lücke klaffte bis tief ins Jahr zweitausendeinundzwanzig hinein. Erst ganz am Anfang – noch mit Raureif auf den Wiesen und Patrick im dicken Winterparka, den Arm lachend um ihre Schultern gelegt – tauchte endlich wieder ein gemeinsames Foto auf.
 
 Svenja starrte auf das winzige Datum am oberen Bildschirmrand, und die Luft in der Lunge wurde ihr eisig kalt.
 
-Sie rechnete nach. Für die ersten zwei Jahre hatte der Stein fast eine Woche gebraucht. Und jetzt hatte er in wenigen Tagen – vielleicht allein seit heute Nachmittag – über zwei weitere verschluckt.
+Sie rechnete nach. Für die ersten zwei Jahre hatte der Stein fast eine Woche gebraucht. Und jetzt hatte er in nur wenigen Tagen über zwei weitere verschluckt.
 
 Der Zyklus lief nicht gleichmäßig ab.
 
