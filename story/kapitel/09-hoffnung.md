@@ -1,4 +1,4 @@
-Türchen neun. Die Notbremse.
+Türchen neun. Hoffnung.
 
 Nur für zwei Herzschläge hielt das bernsteinfarbene Glühen an. Dann verblasste es wieder, bis der Stein so stumpf und trüb zwischen den Lederbacken lag wie zuvor – gerade rechtzeitig, bevor Vera den Blick hob.
 
