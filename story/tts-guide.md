@@ -1,4 +1,4 @@
-# TTS-Regie-Leitfaden (`mvp1` – Adventskalender)
+# TTS-Regie-Leitfaden (`Adventskalender2026`)
 
 Verbindlicher Leitfaden für den Agenten als **Hörbuch-Regisseur**, um Kapitel aus `story/kapitel/XX-*.md` in produktionsreife Regie-Manifeste (`story/tts/XX-*.json`) zu überführen und über `npm run tts:render` als `content/audio/XX.mp3` zu rendern.
 

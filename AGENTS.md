@@ -1,4 +1,4 @@
-# Repository Rules (`mvp1` – Adventskalender)
+# Repository Rules (`Adventskalender2026`)
 
 ## Repo-Invarianten
 - **Story-Änderungen immer committen & pushen:** Jede Änderung unter `story/` muss – genau wie Code – über einen Git-Worktree mit selektivem Staging auf `main` gemergt und gepusht werden.

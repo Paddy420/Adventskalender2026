@@ -1,4 +1,4 @@
-# Kapitel-Review-Leitfaden (`mvp1` – Adventskalender)
+# Kapitel-Review-Leitfaden (`Adventskalender2026`)
 
 Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapitel/XX-*.md`).
 
