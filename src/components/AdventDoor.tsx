@@ -34,19 +34,25 @@ const SPARKLES = [
   { tx: '4px', ty: '52px', size: 9 },
 ];
 
-// Harmonious storybook Christmas palette across the 24 doors
+// Harmonious storybook Christmas palette (3 distinct colors: night blue, pine green, bordeaux)
 const LOCKED_PALETTES = [
   'from-[#152642] via-[#0f1d35] to-[#0a1324] border-sky-200/18 hover:border-amber-200/35', // Winter night blue
   'from-[#132c2a] via-[#0e2120] to-[#091616] border-emerald-200/18 hover:border-amber-200/35', // Pine forest green
   'from-[#2d1621] via-[#201019] to-[#140a10] border-rose-200/18 hover:border-amber-200/35', // Warm mulled-wine bordeaux
-  'from-[#1e1d3b] via-[#15162d] to-[#0d0e1e] border-indigo-200/18 hover:border-amber-200/35', // Deep starlight indigo
 ];
 
 const UNLOCKED_PALETTES = [
   'from-[#1f2e4a] via-[#17233a] to-[#10182a]',
   'from-[#1a3732] via-[#122825] to-[#0b1a18]',
   'from-[#3b1c28] via-[#2b141e] to-[#1c0d14]',
-  'from-[#282447] via-[#1d1b36] to-[#131226]',
+];
+
+// Arranged so adjacent doors never share the same color in 3-col or 6-col grids
+const DOOR_COLOR_PATTERN = [
+  0, 1, 2, 1, 2, 0,
+  2, 0, 1, 0, 1, 2,
+  0, 1, 2, 1, 2, 0,
+  2, 0, 1, 0, 1, 2,
 ];
 
 function DoorMotif({ day, unlocked }: { day: number; unlocked: boolean }) {
@@ -55,7 +61,7 @@ function DoorMotif({ day, unlocked }: { day: number; unlocked: boolean }) {
   }`;
 
   if (day === 24) {
-    return <Star className={`${cls} text-amber-300/25`} strokeWidth={1.3} />;
+    return <Star className={unlocked ? `${cls} text-amber-300/25` : cls} strokeWidth={1.3} />;
   }
   switch (day % 6) {
     case 0:
@@ -84,8 +90,8 @@ export function AdventDoor({
   const [wiggling, setWiggling] = useState(false);
   const [showSparkles, setShowSparkles] = useState(false);
 
-  const isSpecial24 = door.day === 24;
-  const paletteIdx = (door.day * 3) % LOCKED_PALETTES.length;
+  const isSpecial24 = door.day === 24 && door.unlocked;
+  const paletteIdx = DOOR_COLOR_PATTERN[(door.day - 1) % DOOR_COLOR_PATTERN.length];
 
   const handleClick = () => {
     if (!door.unlocked) {
