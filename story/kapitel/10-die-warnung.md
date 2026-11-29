@@ -12,7 +12,7 @@ Im Vorbeigehen kraulte er May. Die Hündin streckte sich genüsslich lang, gähn
 
 Svenja schraubte den Deckel auf ihren dampfenden Becher. Noch hielt ihr Alltag. Noch war er da.
 
-Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Als eine Kollegin sie auf dem Flur besorgt ansprach, wie blass sie aussehe, gab Svenja nach, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
+Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Als eine Kollegin sie auf dem Flur besorgt auf ihre Blässe ansprach und ihr riet, sich auszuruhen, griff Svenja dankbar nach der Ausrede, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
 
 Statt erst nach Hause zu fahren, bog sie in Lambsheim direkt zum Antiquariat ab.
 
@@ -20,15 +20,15 @@ Die kleine Ladenglocke über der Tür bimmelte, als sie hastig eintrat. Der vert
 
 „Frau Noll?“, fragte er. „Ich hatte gar nicht mit Ihnen gerechnet. Ist etwas geschehen?“
 
-Ohne den Mantel auszuziehen, trat Svenja bis an die Theke. „Der Stein – die Wirkung beschleunigt sich“, sagte sie ohne Umschweife. „Gestern Abend war die Lücke in meiner Fotogalerie schon bis September zweitausendzweiundzwanzig. Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst er ganze Jahre auf einmal. Heute Morgen hab ich mich nicht einmal getraut nachzusehen, was über Nacht schon wieder weg ist.“
+Ohne den Mantel auszuziehen, trat Svenja dichter heran. „Der Stein – die Wirkung beschleunigt sich“, sagte sie ohne Umschweife. „Gestern Abend war die Lücke in meiner Fotogalerie schon bis September zweitausendzweiundzwanzig. Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst er ganze Jahre auf einmal. Heute Morgen hab ich mich nicht einmal getraut nachzusehen, was über Nacht schon wieder weg ist.“
 
-Doktor Brenner legte seine Brille neben das offene Register auf der Theke. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Das Tempo zieht also tatsächlich an, je klarer der Kern wird.“
+Doktor Brenner nahm seine Brille ab und legte sie neben das offene Register. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Das Tempo zieht also tatsächlich an, je klarer der Kern wird.“
 
-„Deshalb kann ich nicht länger abwarten“, sagte Svenja fest. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
+„Deshalb kann ich nicht länger abwarten“, sagte Svenja entschlossen. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
 
 Doktor Brenners Hand verharrte auf der dunklen Holzplatte. „Sie waren bei einer Goldschmiedin?“, fragte er scharf. Die gewohnte Milde war mit einem Schlag aus seiner Stimme gewichen.
 
-„Sie hat keine Ahnung, was der Stein wirklich ist“, beruhigte Svenja ihn rasch. „Für sie ist es bloß ein altes Erbstück mit Riss. Aber sie braucht die exakte Zusammensetzung der Legierung – sonst muss sie tagelang Proben nehmen und testen. In Ihrer Goldschmiede-Chronik standen doch diese Tabellen direkt vor der Zeichnung. Gewichte und Mischungen. Wenn wir die jetzt heraussuchen, schaffe ich es vielleicht noch heute nach Frankenthal.“
+„Sie hat keine Ahnung, was der Stein wirklich ist“, beruhigte Svenja ihn rasch. „Für sie ist es bloß ein altes Erbstück mit Riss. Aber sie braucht die exakte Zusammensetzung der Legierung – sonst muss sie tagelang Proben nehmen und testen. In Ihrer Goldschmiede-Chronik standen doch diese Tabellen direkt vor der Zeichnung. Gewichte und Mischungen. Wenn wir die jetzt heraussuchen, kann ich ihr die Werte heute noch durchgeben – dann rührt sie das Bad direkt an.“
 
 Im Laden wurde es totenstill. Nur das gleichmäßige Ticken einer alten Standuhr in der Ecke zählte die Sekunden.
 
@@ -38,7 +38,7 @@ Doktor Brenner sah auf seine Hände hinunter. Als er den Blick hob, lag in seine
 
 Svenja blinzelte verblüfft. „Wie bitte?“
 
-„Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er stützte beide Hände auf die Theke, die Stimme fest und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Das kann ich nicht auf mein Gewissen laden.“
+„Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er stützte beide Hände auf die Holzplatte, seine Worte ruhig und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Das kann ich nicht auf mein Gewissen laden.“
 
 Svenjas Herz schlug bis in die Schläfen, doch diesmal wich sie nicht zurück. Sie hielt seinem Blick stand.
 
@@ -48,7 +48,7 @@ Svenjas Herz schlug bis in die Schläfen, doch diesmal wich sie nicht zurück. S
 
 „Nein“, unterbrach Svenja ihn. „Ich bin Ihnen wirklich dankbar für alles, Doktor Brenner. Aber es ist mein Mann. Und wenn Sie mir die Mischung aus der Chronik nicht geben, rufe ich die Goldschmiedin eben gleich an und sage ihr, sie soll selbst Proben nehmen. Dann macht sie es ohne Ihre Daten. Es dauert nur länger – und genau diese Tage habe ich nicht.“
 
-In der Stille des Ladens war nur noch das Ticken der Standuhr zu hören. Doktor Brenner musterte sie lange. Hinter seiner beherrschten Miene arbeitete es – ein kaum merkliches Zucken lief um seinen Mund, als ringe er schwer mit sich selbst.
+Sekundenlang hing die Stille zwischen den vollen Regalen. Doktor Brenner musterte sie lange. Hinter seiner beherrschten Miene arbeitete es – ein kaum merkliches Zucken lief um seinen Mund, als ringe er schwer mit sich selbst.
 
 Schließlich stieß er langsam die Luft aus, und seine Schultern sanken ein Stück herab. „Sie lassen sich nicht davon abbringen, nicht wahr?“
 
@@ -56,7 +56,7 @@ Schließlich stieß er langsam die Luft aus, und seine Schultern sanken ein Stü
 
 Er nickte mit müder Entschlossenheit. „Gut. Ich sehe die Chronik heute Abend durch und rechne die alten Gewichte um. Aber unter einer Bedingung.“ Er sah ihr direkt in die Augen. „Wenn Sie dieses Risiko wirklich eingehen, lasse ich Sie damit nicht allein. Ich komme morgen früh mit zu dieser Werkstatt. Ich möchte zumindest sicherstellen, dass die Dame weiß, womit sie es handwerklich zu tun hat.“
 
-Eine warme Welle der Erleichterung schwappte durch Svenja. Zum ersten Mal seit Tagen spürte sie wieder festen Boden unter den Füßen. „Morgen ist Samstag, da hab ich frei“, sagte sie und atmete tief durch. „Ich hole Sie um neun hier ab. Und... danke, Doktor Brenner.“
+Eine warme Welle der Erleichterung strömte durch Svenja. Zum ersten Mal seit Tagen spürte sie wieder festen Boden unter den Füßen. „Morgen ist Samstag, da hab ich frei“, sagte sie und atmete tief durch. „Ich hole Sie um neun hier ab. Und... danke, Doktor Brenner.“
 
 Er neigte nur stumm den Kopf.
 
@@ -72,4 +72,4 @@ Patrick legte das Tablet beiseite, griff nach seiner Tasse und warf einen beilä
 
 Die Tasse in Svenjas Händen wurde mit einem Mal bleischwer.
 
-Seit Jahren lebte sie mit ihm in diesem Haus. Jeden Morgen öffnete sie diese Tür, ohne auch nur darüber nachzudenken.
+Sie hatten ihre Finger am selben Tag eingespeichert, gleich nach dem Einzug. Seit Jahren kam sie durch diese Tür nach Hause – ohne auch nur eine Sekunde darüber nachzudenken.
