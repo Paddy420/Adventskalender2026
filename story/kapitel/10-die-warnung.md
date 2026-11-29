@@ -6,13 +6,13 @@ Sie ließ das Handy liegen und stand auf. Es brachte nichts, sich verrückt zu m
 
 Unten in der Küche roch es warm nach frischem Kaffee, während hinter der großen Glastür die feuchte Terrasse unter dem grauen Morgenhimmel glänzte. Patrick lehnte am Tresen, drückte den Stempel der French Press hinunter und goss zuerst in Svenjas Thermobecher, dann in seine eigene Tasse.
 
-„Morgen“, sagte er und drehte sich mit einem ruhigen Lächeln zu ihr um. „Kaffee ist fertig, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
+„Morgen“, sagte er knapp und drehte sich mit einem höflichen, etwas zu kontrollierten Lächeln zu ihr um. „Kaffee ist fertig, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
 
-Im Vorbeigehen kraulte er May. Die Hündin streckte sich genüsslich lang, gähnte geräuschvoll mit eingerollter Zungenspitze und trottete dann munter hinter ihm her die Treppe hinauf.
+Kein Kuss auf die Stirn, keine flüchtige Berührung an der Schulter. Im Vorbeigehen kraulte er May, die sich genüsslich lang streckte, geräuschvoll mit eingerollter Zungenspitze gähnte und dann munter hinter ihm her die Treppe hinauf trottete.
 
-Svenja schraubte den Deckel auf ihren dampfenden Becher. Noch hielt ihr Alltag. Noch war er da.
+Svenja schraubte den Deckel auf ihren dampfenden Becher. Der Kaffee war da, die Routine funktionierte noch – doch das stille Misstrauen von gestern Abend hing noch immer wie ein feiner Schleier in der Küche.
 
-Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Als eine Kollegin sie auf dem Flur besorgt auf ihre Blässe ansprach und ihr riet, sich auszuruhen, griff Svenja dankbar nach der Ausrede, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
+Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Zweimal hatte sie in der Pause versucht, Doktor Brenner anzurufen, doch jedes Mal war nur der Anrufbeantworter rangegangen. Als eine Kollegin sie auf dem Flur besorgt auf ihre Blässe ansprach und ihr riet, sich auszuruhen, griff Svenja dankbar nach der Ausrede, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
 
 Statt erst nach Hause zu fahren, bog sie in Lambsheim direkt zum Antiquariat ab.
 
@@ -34,11 +34,11 @@ Im Laden wurde es totenstill. Nur das gleichmäßige Ticken einer alten Standuhr
 
 Doktor Brenner sah auf seine Hände hinunter. Als er den Blick hob, lag in seinen grauen Augen ein tiefer, unerschütterlicher Ernst.
 
-„Nein, Frau Noll“, sagte er bestimmt. „Diese Rezeptur kann ich Ihnen nicht geben.“
+„Nein, Frau Noll“, sagte er bestimmt. „Das kann ich nicht zulassen.“
 
 Svenja blinzelte verblüfft. „Wie bitte?“
 
-„Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er stützte beide Hände auf die Holzplatte, seine Worte ruhig und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Das kann ich nicht auf mein Gewissen laden.“
+„Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er stützte beide Hände auf die Holzplatte, seine Worte ruhig und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Dafür gebe ich meine Unterlagen nicht her.“
 
 Svenjas Herz schlug bis in die Schläfen, doch diesmal wich sie nicht zurück. Sie hielt seinem Blick stand.
 
@@ -62,7 +62,7 @@ Er neigte nur stumm den Kopf.
 
 Am Abend war es im Wohnzimmer endlich wieder behaglich und still. Draußen war es längst dunkel, und der Wind raschelte in den kahlen Ästen vor dem Fenster. Drinnen standen zwei dampfende Tassen Kräutertee auf dem niedrigen Tisch. May lag zusammengerollt auf der Couch und schnarchte leise vor sich hin.
 
-Svenja saß mit angezogenen Beinen auf dem Boden, die warme Keramik zwischen den Handflächen, und erlaubte sich ein winziges Aufatmen. Die kühle Wand von gestern Abend schien verschwunden zu sein. Patrick blätterte entspannt auf der Couch durch sein Tablet, und für einen Augenblick fühlte sich die Ruhe zwischen ihnen beinahe an wie früher.
+Svenja saß mit angezogenen Beinen auf dem Boden, die warme Keramik zwischen den Handflächen, und erlaubte sich ein winziges Aufatmen. Die kühle Wand zwischen ihnen schien auf einmal verschwunden zu sein. Patrick blätterte entspannt auf der Couch durch sein Tablet, und für einen Augenblick fühlte sich die Ruhe zwischen ihnen beinahe an wie früher.
 
 Morgen früh um neun, dachte Svenja. Endlich ziehen alle an einem Strang.
 
