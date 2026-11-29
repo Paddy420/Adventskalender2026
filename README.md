@@ -26,7 +26,7 @@ In `content/calendar.config.json` kannst du Titel, Untertitel/Begrüßung, Jahr,
 Rufe die App mit deinem `PREVIEW_SECRET` auf:
 
 ```text
-https://mvp1.noll-patrick.de/?preview=DEIN_PREVIEW_SECRET&date=2026-12-12
+https://adventskalender.noll-patrick.de/?preview=DEIN_PREVIEW_SECRET&date=2026-12-12
 ```
 
 Im Vorschau-Modus erscheint oben eine dezente Leiste, mit der du per Klick zwischen verschiedenen Testdaten (z. B. `28.11.`, `01.12.`, `12.12.`, `24.12.`) wechseln kannst.
