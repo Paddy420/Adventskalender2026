@@ -26,7 +26,7 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 ## 3. Der Schlüsselsatz & die alte Überlieferung
 
 - **Schlüsselsatz:** *„Nur aus dem Nichts kann die alte Erinnerung entspringen.“*
-- **Herkunft (halb mythische Zunft-Überlieferung):** In einer vergilbten Goldschmiede-Chronik ist ein einziger, legendärer Fall überliefert, bei dem ein gesprungener Erinnerungsstein vor Jahrhunderten tatsächlich gebrochen wurde – und im selben Augenblick in Splitter zerbarst. Niemand weiß mehr, wer das Paar war oder was genau geschah; überdauert hat allein dieser eine rätselhafte Satz.
+- **Herkunft (halb mythische Zunft-Überlieferung):** In einer alten, vergilbten Archiv-Abschrift *(getrennt von der späteren Nachlass-Chronik aus Türchen 6 – ein gefaltetes Blatt, das Arthur bewusst vorenthält und in seinem Leder-Notizbuch aufbewahrt)* ist ein einziger, legendärer Fall überliefert, bei dem ein gesprungener Erinnerungsstein vor Jahrhunderten tatsächlich gebrochen wurde – und im selben Augenblick in Splitter zerbarst. Niemand weiß mehr, wer das Paar war oder was genau geschah; überdauert hat allein dieser eine rätselhafte Satz.
 - **Warum das für die Story perfekt greift:**
   - **Arthur** spürte diese Überlieferung nach dem Verlust von Vera in jahrelanger Recherche auf. Weil niemand mehr wusste, *wie* „aus dem Nichts“ gemeint war, klammerte er sich an seine tragische Fehlinterpretation eines Tauschs (ein neuer Nullpunkt-Zyklus werde Patricks Erinnerungen an die Stelle von Veras Erinnerungen setzen und ihre Jahre freigeben).
   - **Im Finale (Türchen 24)** braucht es keine umständliche Erklärung: Wenn Patrick Svenja am Nullpunkt freiwillig neu wählt und küsst, zerspringt der Stein – und Svenja begreift durch diesen einen Satz sofort alles.
@@ -37,7 +37,7 @@ Verbindliche Hintergrundgeschichte und Regel-Referenz für das Amulett.
 
 - Vor zwölf Jahren erwarb der Antiquar und Schmuckgutachter **Doktor Arthur Brenner** das unscheinbare Stück ahnungslos aus einem alten Nachlass – fasziniert von der extrem seltenen Zunft-Punze mit den verschlungenen Ringen. Er wollte es seiner Ehefrau **Vera** als besonderes historisches Schmuckstück schenken.
 - Mit dem ersten Kuss aktivierte sich der Stein. Vera vergaß ihre gesamte Ehe rückwärts; Arthur stürzte nach dem Nullpunkt in Verzweiflung und zehn Jahre Alkoholismus ab.
-- Seine verzweifelten Versuche, die harte Messingfassung aufzuhebeln, hinterließen die **alten Kerben** – doch der Stein selbst blieb unzerstörbar und kehrte zwölf Jahre lang immer wieder zu ihm zurück, bis er ihn schließlich auf Svenjas Gassi-Route auslegte.
+- Seine verzweifelten Versuche, die harte Messingfassung aufzuhebeln, hinterließen die **alten Kerben** – doch der Stein selbst blieb unzerstörbar. Nach dem Nullpunkt erlosch die Bindung, und der tote, kalte Stein lag zwölf Jahre lang unberührt bei ihm herum, bis Arthur trocken wurde, seine verzweifelte Tausch-Theorie entwickelte und ihn gezielt samt Köder auf Svenjas Gassi-Route auslegte.
 
 ---
 
