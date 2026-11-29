@@ -55,6 +55,7 @@ export function AudioPlayerModal({
 }: AudioPlayerModalProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const restoredForDayRef = useRef<number | null>(null);
+  const initialPositionRef = useRef(initialPosition);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoading, setIsLoading] = useState(door.hasAudio);
   const [audioError, setAudioError] = useState<string | null>(null);
@@ -72,15 +73,17 @@ export function AudioPlayerModal({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [onClose]);
 
-  // Reset state when switching chapter
+  // Reset state when switching chapter (do NOT depend on initialPosition, which updates while playing)
   useEffect(() => {
     restoredForDayRef.current = null;
+    initialPositionRef.current = initialPosition;
     setIsPlaying(false);
     setAudioError(null);
     setIsLoading(door.hasAudio);
     setCurrentTime(initialPosition);
     setDuration(0);
-  }, [door.day, door.hasAudio, initialPosition]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [door.day, door.hasAudio]);
 
   // Keep playbackRate synced
   useEffect(() => {
@@ -251,15 +254,24 @@ export function AudioPlayerModal({
                 preload="metadata"
                 onLoadedMetadata={(e) => {
                   const audio = e.currentTarget;
-                  setDuration(audio.duration || 0);
+                  if (Number.isFinite(audio.duration) && audio.duration > 0) {
+                    setDuration(audio.duration);
+                  }
                   setIsLoading(false);
                   audio.playbackRate = playbackRate;
                   if (restoredForDayRef.current !== door.day) {
                     restoredForDayRef.current = door.day;
-                    if (initialPosition > 2 && initialPosition < (audio.duration || 0) - 3) {
-                      audio.currentTime = initialPosition;
-                      setCurrentTime(initialPosition);
+                    const startPos = initialPositionRef.current;
+                    if (startPos > 2 && startPos < (audio.duration || 0) - 3) {
+                      audio.currentTime = startPos;
+                      setCurrentTime(startPos);
                     }
+                  }
+                }}
+                onDurationChange={(e) => {
+                  const d = e.currentTarget.duration;
+                  if (Number.isFinite(d) && d > 0) {
+                    setDuration(d);
                   }
                 }}
                 onCanPlay={() => setIsLoading(false)}
@@ -285,6 +297,12 @@ export function AudioPlayerModal({
                   const t = e.currentTarget.currentTime;
                   const d = e.currentTarget.duration;
                   setCurrentTime(t);
+                  if (Number.isFinite(d) && d > 0 && d !== duration) {
+                    setDuration(d);
+                  }
+                  if (isLoading && !e.currentTarget.paused) {
+                    setIsLoading(false);
+                  }
                   if (Math.floor(t) % 3 === 0) {
                     onSavePosition(door.day, t);
                   }
