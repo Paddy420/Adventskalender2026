@@ -64,7 +64,7 @@ Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Sie hat ein
 
 Doktor Brenner sah kurz zur Tasche, dann wieder in ihr Gesicht. Einen Moment lang schloss er die Augen, als wolle er einen inneren Widerstand niederringen. Schließlich öffnete er den Messingverschluss und reichte ihr das eng beschriebene Blatt. „Hier“, sagte er leise. „Aber bitte – lassen Sie mich wissen, wann es so weit ist. Ich möchte zumindest erfahren, ob es klappt, Frau Noll.“
 
-Svenja nickte dankbar, fotografierte die saubere Handschrift sofort für Frida ab und schob ihm das Blatt behutsam wieder über den Tisch. Bevor sie aufstand, legte sie ihm kurz die Hand auf den Unterarm. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
+Svenja nickte dankbar, fotografierte die saubere Handschrift sofort für Frida ab und schob ihm das Blatt wieder über den Tisch. Bevor sie aufstand, legte sie ihm kurz die Hand auf den Unterarm. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
 
 Am Sonntagabend vibrierte Svenjas Handy auf dem Wohnzimmertisch, genau als sie eine Decke über die Sofalehne legte.
 
@@ -74,7 +74,7 @@ Svenjas Herz machte einen wilden Sprung, als sie die kurzen Zeilen las. Mit den 
 
 Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war. Rasch tippte sie Doktor Brenner eine dankbare Nachricht, dass der Termin am Dienstag früh stand.
 
-Ohne zu zögern tippte sie eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.
+Ohne zu zögern schrieb sie eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.
 
 Aus der Küche zog ein warmer, würziger Duft herüber. Angebratenes Fleisch, Sahne, ein feiner Hauch von Sherry – ihr Lieblingsgericht. Ein weiches Lächeln huschte über Svenjas Lippen. Vielleicht war heute Abend endlich wieder ein bisschen Normalität möglich.
 
