@@ -66,13 +66,13 @@ Doktor Brenner nickte. Einen Moment lang schloss er die Lider, als wolle er dies
 
 Svenja legte ihm kurz und behutsam die Hand auf den Unterarm, bevor sie aufstand. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
 
-Am Sonntagabend vibrierte Svenjas Handy auf der Fensterbank, genau als sie im Wohnzimmer die Vorhänge zuzog.
+Am Sonntagabend vibrierte Svenjas Handy auf dem Wohnzimmertisch, genau als sie eine Decke über die Sofalehne legte.
 
 Eine Nachricht von Frida.
 
 Svenjas Herz machte einen wilden Sprung, als sie die kurzen Zeilen las. Die ersten Tests hatten erstaunlich gut angeschlagen. Frida wollte gleich am Montagmorgen die richtige Mischung ansetzen – Dienstag früh stand der Termin.
 
-Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder leicht an. Noch zwei Tage, dann wäre der Spuk vorbei.
+Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war.
 
 Ohne zu zögern tippte sie eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.
 
@@ -85,8 +85,6 @@ Patrick stand am Herd und rührte gut gelaunt in der großen Pfanne. Als er sie 
 Doch irgendetwas in seinem Gesicht ließ Svenja mitten in der Bewegung innehalten. Die vertraute Ruhe von zehn gemeinsamen Jahren war fort. Stattdessen lag in seinen Augen ein offenes, fast schüchternes Strahlen.
 
 Svenjas Blick glitt unwillkürlich hinunter in die dampfende Pfanne. Zwischen dem zarten Fleisch in der hellen Rahmsoße schwammen zahllose braune Scheiben.
-
-Pilze. Sie hasste Pilze, seit sie ein Kind war.
 
 Patrick bemerkte ihr Stocken nicht. Er schaltete die Herdplatte herunter und schenkte ihr ein charmantes, leicht verlegenes Lächeln.
 
