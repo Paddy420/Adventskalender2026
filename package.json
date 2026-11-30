@@ -12,8 +12,7 @@
     "start": "node dist/server/index.js",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.scripts.json --noEmit",
     "test": "vitest run",
-    "tts:render": "tsx scripts/render-tts.ts",
-    "tts:render:azure": "tsx scripts/render-azure-tts.ts"
+    "tts:render": "tsx scripts/render-tts.ts"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",

@@ -43,7 +43,7 @@ Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprec
 | Dialog-Split (Schnitt direkt vor wörtlicher Rede / Sprecherwechsel) | `150–350` ms |
 | Weiterführung innerhalb derselben Szene (Split ohne Dialog-Einsatz) | `500–900` ms |
 | Leichter Zeitsprung am selben Ort | `1100–1400` ms |
-| Harter Szenen-, Orts- oder Stimmungswechsel | `1600–2000` ms |
+| Harter Szenen-, Orts- oder Stimmungswechsel | `2200–2600` ms |
 | Letzte Szene (Kapitelende) | `0` ms (Skript hängt automatisch 500 ms Ausklang an) |
 
 ---
