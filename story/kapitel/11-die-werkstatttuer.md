@@ -6,7 +6,7 @@ In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. „Willst du 
 
 Sie griff nach ihrem Handy auf der Ablage, öffnete die Fotogalerie und prüfte mit einem schnellen Wisch, was noch übrig war.
 
-Patricks Frage war kein bloßer Versprecher gewesen – das gesamte Jahr zweitausendzwanzig war fort. Das jüngste gemeinsame Foto stammte vom Sommer zweitausendneunzehn: das Fusion Festival, eng aneinander gedrückt vor einer Bühne, staubig und verschwitzt im Licht der Dämmerung. Ein paar Jahre noch, dann wäre nichts mehr übrig.
+Patricks Frage war kein bloßer Versprecher gewesen – das gesamte Jahr zweitausendzwanzig war fort. Das jüngste gemeinsame Foto stammte vom Sommer zweitausendneunzehn: das Fusion Festival, eng aneinander gedrückt vor einer Bühne, staubig und verschwitzt im Licht der schon wieder aufgehenden Sonne. Ein paar Jahre noch, dann wäre nichts mehr übrig.
 
 Svenja sperrte das Handy, schob es in die Hosentasche und ging leise die Treppe hinunter.
 
@@ -22,7 +22,7 @@ Svenja lächelte tapfer, kraulte May kurz hinter den Ohren und tastete in ihrer 
 
 Pünktlich um neun bog Svenja in die schmale Straße vor dem Antiquariat ein. Zwischen den alten Häusern hing der Nebel wie Watte und dämpfte jedes Geräusch.
 
-Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr gemessen zu.
+Doktor Brenner wartete bereits auf dem Bürgersteig vor seinem Laden. Er trug wieder seinen langen Wollmantel, den Schal ordentlich um den Hals geschlungen, und hielt eine abgegriffene braune Ledertasche in der Hand. Als er ihren Wagen erkannte, nickte er ihr grüßend zu.
 
 Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zusammengerollte Hundeleine, zwei zerknüllte Parkscheine und eine leere Wasserflasche vom Beifahrersitz in den Fußraum. „Entschuldigung“, sagte sie verlegen, als er die Tür öffnete.
 
@@ -34,7 +34,7 @@ Nach dem harten Streit im Antiquariat hatte Svenja befürchtet, er würde auf de
 
 „Ich habe gestern Abend die alten Angaben zur Legierung aus der Chronik herausgeschrieben“, erklärte er gelassen. „Aber bevor Ihre Goldschmiedin irgendetwas ansetzt, möchte ich zuerst selbst mit ihr sprechen.“
 
-Dankbarkeit stieg warm in Svenja auf. „Danke, Doktor Brenner. Wirklich. Heute Morgen war in meiner Galerie sogar zweitausendzwanzig weg. Wenn wir es heute noch anstoßen können, schaffen wir es vielleicht, das alles aufzuhalten.“
+Dankbarkeit stieg warm in Svenja auf. „Danke, Doktor Brenner. Wirklich. Heute Morgen war in meiner Galerie sogar zweitausendzwanzig weg. Wenn wir es heute noch anstoßen können, schaffen wir es vielleicht, das alles noch rechtzeitig aufzuhalten.“
 
 Doktor Brenner schwieg einen Augenblick und blickte hinaus auf die leeren Felder, die am Seitenfenster vorbeizogen. „Das hoffe ich für Sie, Frau Noll“, sagte er leise. Seine Stimme klang so sicher und ruhig, dass Svenjas Hände am Lenkrad sich zum ersten Mal an diesem Morgen ein wenig lockerten.
 
