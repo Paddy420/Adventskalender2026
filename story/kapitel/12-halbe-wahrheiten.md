@@ -8,9 +8,9 @@ Svenja ballte in der kalten Luft die Fäuste, drehte sich um und kehrte in die W
 
 Frida stand noch immer hinter dem Tresen, die runde Brille auf der Nasenspitze, den Becher unberührt neben sich. „Was war denn bitte mit dem los?“, fragte sie verblüfft und schaute an Svenja vorbei zum Eingang. „Hab ich irgendwas Falsches gesagt?“
 
-„Nein, du doch nicht“, murmelte Svenja, während heiße Wut in ihr aufstieg. Er hatte gestern schon geblockt – und heute nicht einmal eine Minute hier drinnen ausgehalten, bevor er mitsamt der Rezeptur Reißaus nahm. „Er hat wohl Angst um seine alten Schätze. Tut mir leid, Frida. Jetzt stehen wir wieder ohne die Angaben aus der Chronik da.“
+„Nein, du doch nicht“, murmelte Svenja, während heiße Wut in ihr aufstieg. Er hatte gestern schon geblockt – und heute nicht einmal eine Minute hier drinnen ausgehalten, bevor er mitsamt der Rezeptur Reißaus nahm. „Er hat wohl Angst um seine alten Schätze. Tut mir leid, Frida. Ich weiß nur noch grob, dass er im Auto kurz irgendwas von einer alten Mischung mit ungewöhnlich viel Zinn erwähnt hat – die genauen Anteile standen alle auf seinem Zettel.“
 
-Frida musterte sie kurz über den Brillenrand und winkte trocken ab. „Ach, mach dir keinen Kopf. Wäre nicht das erste Mal, dass ich mich ohne alte Zettel durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Zwei, drei Tage Herumprobieren – wenn alles glatt läuft, steht das Spezialbad bis Dienstag früh.“
+Frida musterte sie kurz über den Brillenrand und winkte trocken ab. „Ach, mach dir keinen Kopf. Immerhin ein Anhaltspunkt – und wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Zwei, drei Tage Herumprobieren – wenn alles glatt läuft, steht das Spezialbad bis Dienstag früh.“
 
 In Svenja flackerte sofort wieder Hoffnung auf. „Wirklich?“
 
@@ -18,17 +18,17 @@ In Svenja flackerte sofort wieder Hoffnung auf. „Wirklich?“
 
 Svenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die bauchige Metalldose. Wenn sie den Stein hier ließ, lag er heute Abend ohnehin wieder auf ihrem Küchentresen.
 
-„Das geht nicht“, rutschte es ihr zu schnell heraus. Als Frida stutzte, zwang Svenja sich zu einem schiefen Lächeln. „Klingt bestimmt verrückt, aber ich will das Erbstück einfach nicht aus der Hand geben. Reicht dir nicht eine kleine Probe?“
+„Das geht nicht“, rutschte es ihr zu schnell heraus. Als Frida stutzte, zwang Svenja sich zu einem schiefen Lächeln. „Klingt bestimmt völlig albern, aber der Stein ist seit Jahren so was wie mein Glücksbringer – ohne den bei mir werde ich ganz nervös. Reicht dir nicht eine kleine Probe?“
 
-Frida hob eine Augenbraue, dann schmunzelte sie bloß. „Na gut, Geheimniskrämerin. Zeig mal her.“
+Frida hob eine Augenbraue, dann schmunzelte sie bloß. „Na gut, wenn dein Herz so dran hängt. Zeig mal her.“
 
 Svenja legte den Anhänger auf das dunkle Samttuch. Im Licht der Arbeitslampe wirkte der Stein wieder völlig unauffällig, stumpf und trüb wie altes Glas. Frida spannte das Stück vorsichtig ein, setzte eine feine Diamantfeile an der abgebrochenen Öse an und rieb behutsam ein paar winzige Metallspäne auf ein gefaltetes Pergamentpapier. Zwei Minuten später reichte sie Svenja den Anhänger zurück.
 
 „So“, sagte Frida zufrieden. „Ich melde mich, sobald ich weiß, womit wir es zu tun haben.“
 
-Svenja bedankte sich und ließ die Dose wieder in der Tasche verschwinden. Doch je länger sie auf dem Rückweg im Auto saß, desto heißer kochte der Ärger in ihr hoch.
+Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto heißer kochte der Ärger in ihr hoch – eben noch hatte Doktor Brenner so ruhig und hilfsbereit getan, und dann war er an der Werkstatttür einfach davongerannt.
 
-Am späten Nachmittag hatte sich der Nebel verzogen. Klirrende Kälte lag über Lambsheim, und unter den ersten Laternen glitzerten die trockenen Pflastersteine. Svenja marschierte schnellen Schrittes Richtung Antiquariat, May an der Leine neben sich. Die Hündin schnüffelte gut gelaunt an einer zerdrückten Kastanie am Zaun – völlig unbeeindruckt von dem Sturm in Svenjas Kopf.
+Am späten Nachmittag hielt Svenja es zu Hause nicht mehr aus. Der Nebel hatte sich verzogen, klirrende Kälte lag über Lambsheim, und unter den ersten Laternen glitzerten die trockenen Pflastersteine. Sie hatte sich kurzerhand May für die Gassirunde geschnappt und marschierte nun schnellen Schrittes Richtung Antiquariat. Die Hündin schnüffelte gut gelaunt an einer zerdrückten Kastanie am Zaun – völlig unbeeindruckt von dem Sturm in Svenjas Kopf.
 
 Das Schild an der Ladentür stand bereits auf Geschlossen, doch hinten im Raum brannte noch schwaches Licht. Entschlossen klopfte Svenja dreimal fest gegen die Scheibe.
 
