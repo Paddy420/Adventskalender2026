@@ -20,7 +20,7 @@ Am Samstagmorgen drückte ein feuchter Wind die tiefhängenden Wolken gegen die 
 
 Stirnrunzelnd blickte sie auf ihre nackten Finger – weder Ehering noch Verlobungsring waren da.
 
-Reflexartig lief sie hinüber ins Schlafzimmer zum Nachttisch. Nichts. Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy und öffnete die Galerie. Hastig wischte sie zurück bis in den Mai zweitausendfünfundzwanzig, den Monat ihrer Hochzeit. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein einziges Foto von diesem Tag. Sie legte das Handy auf den Nachttisch zurück und atmete einmal tief durch.
+Reflexartig lief sie hinüber ins Schlafzimmer zum Nachttisch. Nichts. Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy und öffnete die Galerie. Hastig wischte sie zurück bis in den Mai zweitausendfünfundzwanzig, den Monat ihrer Hochzeit. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein einziges Foto von diesem Tag. Ihr Brustkorb zog sich zusammen, als fehlte ihr plötzlich die Luft. Sie ließ das Telefon auf das Holz sinken und stützte sich einen Moment lang an der Bettkante ab, bis das Zittern in ihren Händen nachließ.
 
 Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem French-Press-Kaffee und warmem Rührei herüber. Patrick stand hinter dem Tresen und schnitt Brötchen auf, während May zusammengerollt auf der Couch lag.
 
@@ -48,9 +48,9 @@ Im nächsten Moment lief ein feines, hellrotes Rinnsal aus seiner Nase über sei
 
 Svenjas Herz setzte einen Schlag aus.
 
-„Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte um den Tresen herum. „Ganz ruhig, atme tief durch.“
+„Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte zu ihm hinüber. „Ganz ruhig, atme tief durch.“
 
-Behutsam tupfte sie das Blut weg. Leise fiepend sprang May von der Couch, trabte herüber und drückte ihre kalte Nase gegen Patricks Beine. Er zitterte leicht und hielt die Augen gegen das Tageslicht fest geschlossen.
+Behutsam tupfte sie das Blut weg. Leise fiepend sprang May von der Couch, trabte herüber und drückte ihre kalte Nase gegen Patricks Beine. Er zitterte leicht und hielt die Augen gegen das grelle Tageslicht zusammengekniffen.
 
 „Mir ist auf einmal schwindelig“, murmelte er schwach. „Keine Ahnung, was das eben war.“
 
@@ -58,13 +58,13 @@ Behutsam tupfte sie das Blut weg. Leise fiepend sprang May von der Couch, trabte
 
 Sie stützte ihn die Treppe hinauf, ließ im Schlafzimmer die Rollläden herunter und legte ihm einen kühlen Waschlappen aus dem Bad auf die Stirn. May sprang mit einem weichen Satz ans Fußende und rollte sich dicht an seinen Beinen zusammen. Svenja blieb auf der Bettkante sitzen und hielt seine Hand, bis sein Atem endlich tief und gleichmäßig ging.
 
-Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Ihr Blick streifte die geschlossene Schublade. Dahinter lag er, stumm und reglos – und nahm ihr Stück für Stück ihr Leben weg.
+Erst als Patrick schlief, nahm sie ihr Handy vom Nachttisch und schlich hinunter. In der stillen Küche standen noch immer die unberührten Brötchen neben der erkalteten Pfanne. Ihr Blick streifte die geschlossene Schublade. Dahinter lag er, kalt und unscheinbar – und nahm ihr Stück für Stück ihr Leben weg.
 
 Ihn durfte sie nicht weiter drängen – nicht nach dem eben. Aber irgendjemand musste sich doch erinnern.
 
 Ihre Hand bebte leicht, als sie ihre Trauzeugin Janina anrief. Es fühlte sich nach einer halben Ewigkeit an, bis sie abhob.
 
-„Hey“, meldete sich Janinas vertraute Stimme. „Wir sind gerade auf dem Sprung – ist es irgendetwas Wichtiges?“
+„Hey“, meldete sich Janinas vertraute Stimme. „Wir sind gerade auf dem Sprung – ist etwas passiert?“
 
 „Du musst mir einen riesigen Gefallen tun“, sagte Svenja halblaut, die Stimme dünn und brüchig. „Sag mir bitte, dass ich nicht verrückt werde. Du warst doch meine Trauzeugin – du hast noch Bilder von unserer Hochzeit auf deinem Handy, oder?“
 
