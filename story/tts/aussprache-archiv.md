@@ -15,13 +15,13 @@ Begriffe, die im Original-Manuskript (`story/kapitel/XX-*.md`) unverändert blei
 | `Paddypups` | Deutsches „a“ (*Paddi*, nicht *Päddy*) + langes „u“ (*puhps*) | `"Paddipuhps"` | `bestätigt` | Im 1. Stresstest wie *Päddy* mit zu kurzem *u*; mit `"Paddipuhps"` sauber |
 | `Patrick` / `Patricks` | Deutsches kurzes „a“ (*Pa-trik*, nicht engl. *Pätrick*) | `"Patrik"` / `"Patriks"` | `neu (k02)` | In Kapitel 2 (`01b`) englisch als *Pätrick* gekippt; von Whitelist nach `pronunciations` verschoben |
 | `Jan` / `Jans` | Deutsches kurzes „a“ (*Jann*, nicht langes *Jahn*) | `"Jann"` / `"Janns"` | `neu (k02)` | In Kapitel 2 teilweise mit langem „a“ (*Jahn*) gesprochen; Doppel-`n` erzwingt kurzes „a“ |
+| `May` / `Mays` | Englisches „May“ (`/meɪ/`, nicht deutsches *„Mai“*) | `"Mäi"` / `"Mäis"` | `neu (k02)` | In Kapitel 2 teilweise als deutsches *„Mai“* gekippt; `"Mäi"` in `k02` eingesetzt |
 
 ---
 
 ## 2. Prüfkandidaten (noch ungetestet im Stresstest)
 
-- `May` / `Mays`: Stand bisher auf der Whitelist, kippt in längeren Takes aber teilweise zu deutschem *„Mai“* statt englischem *„May“* (`/meɪ/`). Vor Kapitel 3 zwingend im Stresstest (`00-stresstest.json`) phonetische Alternative testen (z. B. `"Mäi"` / `"Mäis"` vs. `"Mäy"` / `"Mäys"` vs. `"Meey"`) und anschließend in Abschnitt 1 + 4 fest übernehmen.
-- `Jan` (`"Jann"` / `"Janns"`): Im selben Stresstest vor Kapitel 3 kurz gegenhören, ob Doppel-`n` das kurze „a“ sauber trifft.
+- `May` (`"Mäi"` / `"Mäis"`) und `Jan` (`"Jann"` / `"Janns"`): Im `k02`-Render bereits produktiv eingesetzt; bei Bedarf im Stresstest (`00-stresstest.json`) noch gegen alternative Schreibweisen (`"Mäy"`, `"Meey"`) gegenhören.
 
 ---
 
@@ -55,6 +55,8 @@ Sobald Einträge in Abschnitt 1 bestätigt sind, hier als fertiger JSON-Block pf
   "Patrick": "Patrik",
   "Patricks": "Patriks",
   "Jan": "Jann",
-  "Jans": "Janns"
+  "Jans": "Janns",
+  "May": "Mäi",
+  "Mays": "Mäis"
 }
 ```
