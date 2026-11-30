@@ -1,59 +1,73 @@
 Türchen dreizehn. Schmetterlinge im Schnee.
 
-Dicke, träge Schneeflocken segelten aus dem grauen Himmel und legten sich wie feiner Puderzucker auf die gefrorenen Äcker.
+Leise, schwere Flocken segelten aus dem weißgrauen Himmel und legten sich wie feiner Staub auf die gefrorenen Äcker.
 
-Svenja zog ihren Wollschal höher bis ans Kinn und stapfte neben Patrick über den schmalen Feldweg. Es war Montagmorgen, kaum halb acht. Normalerweise saß er um diese Zeit längst oben an seinem Schreibtisch, die Kaffeetasse neben der Tastatur. Doch heute hatte er sich einfach die Winterjacke geschnappt und war mit ihr und May vor die Tür gegangen.
+Der erste Schnee im Dezember schluckte jedes Geräusch. Nur das helle Knirschen unter ihren Stiefeln begleitete sie über den schmalen Feldweg. Svenja schob die Hände tiefer in ihre Manteltaschen und warf einen verstohlenen Blick zur Seite. Es war Montagmorgen, gerade erst halb acht. Normalerweise saß Patrick um diese Uhrzeit längst oben im Arbeitszimmer, den ersten Kaffee neben der Tastatur, schon mitten in seinen Mails. Heute hatte er einfach seine Winterjacke vom Haken genommen und gefragt, ob er noch mit ihr und May vor die Tür gehen dürfe, bevor er anfing.
 
-Vor ihnen stob May durch das dünne Weiß am Wegesrand. Eine besonders große Flocke landete direkt auf ihrer schwarzen Nase. Die Hündin hielt inne, schielte kurz nach unten und nieste so empört, dass Svenja unwillkürlich auflachen musste. Ein Ohr lag nach hinten geklappt, das andere stand steil in die Winterluft.
+Vor ihnen stob May ausgelassen durch das dünne Weiß am Wegesrand. Eine besonders große Flocke landete direkt auf ihrer feuchten schwarzen Nase. Die Hündin hielt abrupt inne, schielte nach unten und nieste so empört, dass Svenja auflachen musste. Ein Ohr lag nach hinten geklappt, das andere stand steil in die kalte Luft.
 
-„Na komm, Schneehase“, rief Patrick und bückte sich nach einem kurzen Ast.
+Patrick lachte mit ihr, bückte sich und hob einen kurzen, bereiften Ast auf. Kaum hatte er ihn geworfen, schoss May los, schnappte sich das Holz im vollen Lauf und trottete stolz zu ihm zurück. Zielstrebig drückte sie ihm den feuchten Stock gegen das Schienbein und sah ihn aus dunklen Augen auffordernd an.
 
-Kaum hatte er den Stock geworfen, schoss May los, fing ihn im Sprung ab und trottete stolz zu Patrick zurück. Sie drückte ihm das feuchte Holz gegen das Schienbein und sah ihn mit schief gelegtem Kopf an.
+Patrick ging in die Hocke und kraulte ihr ausgiebig den Nacken. „Dein Hund mag mich ja schneller als erwartet“, sagte er grinsend und sah zu Svenja hoch. „Die weiß genau, wie sie Leute um den Finger wickelt.“
 
-Patrick lachte und kraulte ihr ausgiebig den Nacken. „Dein Hund hat mich ja schneller verzaubert als erwartet“, sagte er und warf Svenja einen warmen Blick zu. „Sie weiß genau, wie sie jemanden um die Pfote wickelt.“
+Bei diesen beiden Worten zog sich in Svenjas Brust etwas schmerzhaft zusammen. Sie schluckte das stechende Gefühl hinunter und lächelte zurück. „Bei dir gibt sie sich aber auch besonders Mühe.“
 
-Bei diesen beiden Worten zog sich Svenjas Magen kurz zusammen. Doch sie schluckte das bittere Gefühl hinunter und lächelte zurück. „Bei dir gibt sie sich aber auch besonders Mühe.“
+Als sie langsam Richtung Ortsschild umkehrten, blieben weiße Flocken in Patricks dunklem Haar hängen. Er fiel neben ihr in einen ruhigen Schritt und warf ihr von der Seite einen leicht verlegenen Blick zu.
 
-Sie gingen langsam Richtung Ortsschild zurück, die Hände tief in den Manteltaschen vergraben. Die kalte Luft roch klar und frisch nach Frost. Kurz vor den ersten Häusern blieb Patrick stehen. Er betrachtete ihre gerötete Nasenspitze, ein kleines, fast schüchternes Lächeln um die Mundwinkel.
+„Übrigens hab ich gestern Abend genau gesehen, wie akkurat du jeden einzelnen Pilz an den Tellerrand geschoben hast“, gab er mit einem schiefen Grinsen zu. „Eine sehr diplomatische Rettungsaktion.“
 
-„Schon verrückt, dass wir uns nach all den Jahren wieder über den Weg gelaufen sind“, sagte er leise. „Und jetzt steh ich hier montags im Schnee und will gar nicht an den Schreibtisch.“
+Svenja schmunzelte, und selbst in der klaren Frostluft stieg ihr eine angenehme Wärme in die Wangen. „Ich wollte dem Koch nicht den Abend verderben. Die Soße war ja trotzdem richtig gut.“
 
-Svenja stutzte für einen Herzschlag. So einfach hatte sein Kopf die fehlenden zehn Jahre geflickt. Kein gemeinsames Leben, kein langes Kennen – nur ein frisches Wiedersehen nach langer Zeit.
+„Gemerkte Regel Nummer eins“, murmelte Patrick und sein Lächeln wurde breiter. „Keine Pilze. Niemals.“
 
-„Ja“, sagte sie ruhig und spürte, wie ihr Hals eng wurde. „Ziemlich verrückt.“
+Kurz vor den ersten Häusern von Lambsheim wurde er langsamer. Er blieb am Rand des Feldwegs stehen und musterte ihre gerötete Nasenspitze einen Herzschlag länger als nötig – mit diesem offenen, fast schüchternen Strahlen, das Svenja so lange nicht mehr in seinem Gesicht gesehen hatte.
 
-Zu Hause drückte er die French Press hinunter und goss zwei dampfende Tassen ein. Kurz darauf musste er doch nach oben ins Arbeitszimmer, nicht ohne ihr von der Treppe aus noch einmal zuzuzwinkern.
+„Schon verrückt, dass wir uns nach all den Jahren wieder über den Weg gelaufen sind“, sagte er leise. „Und jetzt steh ich montags vor acht im Schnee und hab überhaupt keine Lust auf meinen Schreibtisch.“
 
-Als der Abend dunkel vor den Fenstern lag, knisterte im Wohnzimmer eine einzelne Kerze auf dem Tisch.
+Svenja hielt für einen Moment den Atem an. So mühelos hatte sein Kopf die fehlenden zehn Jahre geflickt – kein gemeinsames Leben, keine Ehe, nur ein unverhofftes Wiedersehen nach langer Zeit.
 
-Patrick saß neben ihr auf der Couch, eine weiche Wolldecke über den Knien, und musterte sie mit einer Mischung aus Nervosität und stiller Begeisterung, als wäre es erst ihr drittes oder viertes Treffen. Svenja hatte sich ein Kissen in den Rücken geschoben, die Füße unter sich gezogen.
+„Ja“, antwortete sie sanft, und ihr Hals wurde eng. „Ziemlich verrückt.“
 
-„Ich hab mich heute Abend übrigens nicht an den Herd getraut“, gab Patrick mit einem schiefen Grinsen zu und reichte ihr eine Tasse Tee. „Nicht, dass ich schon wieder danebenliege wie gestern mit den Pilzen.“
+Zurück in der Küche drückte Patrick die French Press hinunter und goss zwei dampfende Tassen ein. Ohne zu fragen, schüttete er genau den Schuss Milch in ihren Kaffee, den sie immer mochte – als erinnerten sich seine Hände an Dinge, die sein Kopf längst verloren hatte. Kurz darauf musste er nach oben an den Schreibtisch, nicht ohne ihr von der Treppe aus noch einmal zuzuzwinkern.
 
-Svenja prustete leise los. „Das war sehr mutig von dir, aber mit Käsebroten bist du definitiv auf der sicheren Seite.“
+Draußen vor den dünnen Vorhängen schimmerten die Straßenlaternen am Abend nur noch als matte Lichthöfe im feinen Schneetreiben.
 
-Eine gute Stunde lang redeten sie über alles und nichts und neckten sich wegen alter Musikgeschmäcker. Sie lachten so unbeschwert, dass Svenja beinahe vergaß, was draußen im Flur in ihrer Manteltasche lag. Sie merkte genau, wie Patrick jedes ihrer Worte aufsog. Seine Schulter berührte ihre, warm und fest, und jedes Mal, wenn er lachte, blitzte in seinen Augen diese unbändige Freude auf, einfach in ihrer Nähe zu sein.
+Im Wohnzimmer brannte eine einzelne Kerze auf dem niedrigen Tisch. Svenja hatte die Beine unter eine weiche Decke gezogen, während Patrick neben ihr auf der Couch saß – etwas näher als am Abend zuvor, aufmerksam, charmant und mit jener leisen Nervosität, als sei es erst ihr drittes oder viertes Treffen.
 
-Plötzlich erhob sich May von ihrem Platz auf dem Teppich. Ohne zu zögern trottete sie herüber zur Couch, schob sich zielstrebig von hinten zwischen Patricks Beine und legte ihr schweres Kinn auf seinen Oberschenkel. Von unten blinzelte sie ihn erwartungsvoll an.
+„Heute kein Risiko am Herd“, verkündete er und stellte feierlich einen Teller mit dampfenden, überbackenen Käsebroten zwischen sie. „Garantiert pilzfrei.“
 
-Patrick hielt mitten in der Bewegung inne, die Teetasse noch in der Hand. Dann brach ein ungläubiges Lachen aus ihm heraus. „Macht sie das bei jedem?“
+„Beeindruckende Lernkurve“, erwiderte Svenja und griff nach einer Scheibe. „Wenn du so weitermachst, darfst du nächste Woche wieder an die Pfanne.“
 
-Svenjas Brust wurde weit und schwer zugleich. May hatte ihn nicht vergessen. Während die ganze Welt ihre gemeinsamen Jahre ausradierte, wusste ihre Hündin noch ganz genau, zu wem sie gehörte.
+„Nächste Woche schon?“, fragte Patrick und zog amüsiert eine Augenbraue hoch. „Dann muss ich mir ja langsam wirklich Mühe geben.“
 
-„Nein“, sagte Svenja weich und strich mit den Fingern über Mays glänzendes Fell. „Nur bei denen, die sie wirklich ins Herz geschlossen hat.“
+Seine Schulter streifte ihre, warm und vertraut. Wenn Svenja lachte, sah er sie an, als könne er sein Glück kaum fassen, und sog jedes Wort auf. Für einen flüchtigen Abend rückte die kleine Metalldose in der Küchenschublade ganz weit weg.
 
-Später, als die Kerze heruntergebrannt war und sie gemeinsam nach oben gingen, blieb Patrick im schwachen Flurlicht vor der Schlafzimmertür stehen. Er sah sie einen Augenblick lang still an, als ringe er mit sich. Dann trat er einen halben Schritt näher, legte seine warme Hand sacht an ihre Wange und drückte ihr einen behutsamen Kuss auf die Stirn.
+Plötzlich stand May von ihrem Platz auf dem Teppich auf. Sie tapste herüber zur Couch und schob sich ohne das geringste Zögern zwischen Patricks Knie, bis sie ganz durch seine Beine hindurchgerutscht war und ihr schweres Kinn auf seinem Oberschenkel ablegte. Mit einem tiefen, zufriedenen Seufzer blinzelte sie zu ihm hinauf.
 
-Svenja schloss die Augen. Genau so hatte er sie damals geküsst, ganz am Anfang, noch bevor sie überhaupt gewusst hatten, wohin das mit ihnen führen würde. Keine einzige Erinnerung an ihre Ehe war in seinem Kopf geblieben, und doch traf seine Zärtlichkeit sie mitten ins Mark. In diesem stillen Augenblick spürte sie wieder mit jeder Faser, warum sie diesen Mann seit zehn Jahren liebte – und dass sie alles dafür geben würde, ihn nicht zu verlieren.
+Patrick hielt mitten in der Bewegung inne, die Teetasse halb erhoben. Dann brach ein ungläubiges, vergnügtes Lachen aus ihm heraus. „Macht sie das bei jedem?“
 
-Am nächsten Morgen war der Himmel über Frankenthal blass und klar.
+Eine warme Welle schlug in Svenjas Brust hoch und schnürte ihr gleichzeitig die Kehle zu. May hatte ihn nicht vergessen. Während die ganze Welt ihre zehn gemeinsamen Jahre ausradierte, wusste ihre Hündin noch ganz genau, wer zu ihnen gehörte.
 
-Die kalte Luft biss in ihre Wangen, als Svenja aus dem Auto stieg. Der dünne Schnee von gestern säumte noch die Rinnsteine, festgetreten und grau an den Rändern. Tief in ihrer Manteltasche umfassten ihre Finger die runde Metalldose. Der Stein darin war spürbar schwerer geworden, fast fiebrig warm durch das dünne Blech hindurch.
+„Nein“, sagte Svenja leise und strich mit den Fingern über Mays glänzenden Kopf. „Nur bei Menschen, die sie wirklich liebt.“
 
-Doch heute zählte das nicht mehr. Heute war Dienstag. Heute stand das Bad bereit, und in einer Stunde wäre dieser ganze Spuk vorbei.
+Patrick sah zu May hinunter, dann langsam wieder zu Svenja. Das unbeschwerte Grinsen wich einem stillen, warmen Ausdruck, der ihr den Atem nahm.
 
-Mit klopfendem Herzen und schnellen Schritten bog Svenja in die schmale Sackgasse ein, in der Fridas Werkstatt lag.
+Später, als die Kerze heruntergebrannt war und sie gemeinsam nach oben gingen, blieb Patrick im gedämpften Flurlicht vor der Schlafzimmertür stehen. Einen Moment lang sah er sie schweigend an, ein kurzes Zögern im Blick, als frage er sich, ob er ihr schon so nahe kommen dürfe.
 
-Doch schon nach wenigen Metern stockte sie.
+Dann trat er einen halben Schritt vor, legte seine warme Hand behutsam an ihre Wange und drückte ihr einen langsamen, zärtlichen Kuss auf die Stirn.
 
-Die schwere Holztür am Ende der Gasse stand einen breiten Spalt weit offen. Und aus dem Inneren drang kein fröhliches Klappern von Teetassen – sondern das scharfe, hässliche Scharren von Glasscherben auf Steinboden.
+Svenja schloss die Augen. Ein schmerzhaft schönes Ziehen lief durch ihre Brust. Ganz am Anfang, noch bevor sie überhaupt richtig zusammen gewesen waren, hatte sie einmal zu ihm gesagt, er solle aufhören, sie ständig auf die Stirn zu küssen – sonst würde sie sich noch in ihn verlieben. Und direkt nach diesem Satz hatte er sie genau dorthin noch einmal geküsst.
+
+Keine einzige Erinnerung an ihre Ehe war in seinem Kopf geblieben. Und doch fand seine Zärtlichkeit sie im Dunkeln noch immer. In diesem stillen Flur wusste Svenja mit jeder Faser, warum sie diesen Mann seit zehn Jahren liebte – und dass sie bis zum Letzten um ihn kämpfen würde.
+
+Am nächsten Morgen lag klare Frostluft über Frankenthal.
+
+Die Kälte biss in Svenjas Wangen, als sie aus dem Auto stieg. Ihr Atem zog als weiße Wolke vor ihrem Gesicht davon, und der dünne Schnee von gestern knirschte grau und festgetreten am Bordstein. Tief in ihrer Manteltasche umschlossen ihre Finger die runde Metalldose. Selbst durch das kühle Blech hindurch spürte sie, wie schwer der Stein darin geworden war – und wie fiebrig warm er gegen ihre Handfläche pochte.
+
+Doch heute zählte das nicht mehr. Heute war Dienstag. Fridas Spezialbad stand bereit, und in einer Stunde wäre dieser ganze Spuk endlich vorbei.
+
+Mit klopfendem Herzen und schnellen Schritten bog Svenja in die schmale Sackgasse ein, in der die kleine Werkstatt lag.
+
+Auf halbem Weg über das Pflaster blieb sie stehen.
+
+Die schwere Holztür am Ende der Gasse stand weit offen in die eisige Luft. Und aus dem Inneren drang kein fröhliches Klappern von Teetassen – sondern das scharfe, hässliche Scharren von Glasscherben auf Steinboden.
