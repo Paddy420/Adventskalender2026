@@ -10,11 +10,11 @@ Frida stand noch immer hinter dem Tresen, die runde Brille auf der Nasenspitze, 
 
 „Nein, du doch nicht“, murmelte Svenja, und die Wut schoss ihr heiß ins Gesicht. „Er hat wohl Angst um sein kostbares Sammlerstück. Tut mir leid, Frida – seine Notizen mit der Legierung hat er gleich mitgenommen.“
 
-Frida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst abschütteln, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Zwei, drei Tage Herumprobieren – wenn alles glatt läuft, steht das Spezialbad bis Dienstag früh.“
+Frida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst abschütteln, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Mit Herumprobieren dauert das allerdings ein paar Tage – vor Mittwoch oder Donnerstag steht das Spezialbad wohl nicht.“
 
-In Svenja flackerte sofort wieder Hoffnung auf. „Wirklich?“
+Svenjas Magen zog sich zusammen. Mittwoch oder Donnerstag – bis dahin war von ihnen vielleicht gar nichts mehr übrig. „Geht es nicht schneller?“
 
-„Klar“, sagte Frida pragmatisch und klopfte auf die Werkbank. „Lass mir das gute Stück einfach übers Wochenende da, dann lege ich nachher gleich los.“
+„Ohne die alten Werte leider kaum“, sagte Frida bedauernd und klopfte auf die Werkbank. „Aber lass mir das gute Stück einfach übers Wochenende da, dann lege ich nachher gleich los.“
 
 Svenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die bauchige Metalldose. Wenn sie den Stein hier ließ, lag er heute Abend ohnehin wieder auf ihrem Küchentresen.
 
@@ -60,19 +60,19 @@ Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Ihr Hals wurde eng. Ku
 
 Doktor Brenner hob schwach die Hand. „Sie konnten es nicht wissen. Es war falsch von mir, Sie dort ohne Vorwarnung stehen zu lassen.“ Er sah zu ihr auf, und in seiner Stimme klang ehrliche Sorge mit. „Hat Ihre Goldschmiedin Sie denn überhaupt noch weiterbringen können?“
 
-Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Ja“, sagte sie sanft, erleichtert, ihm wenigstens eine gute Nachricht zu geben. „Sie hat eine winzige Metallprobe genommen und macht die Analyse selbst. Zwei, drei Tage braucht sie wohl – sie meinte, das Spezialbad steht wahrscheinlich bis Dienstag früh.“
+Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Sie hat eine winzige Metallprobe genommen“, sagte sie behutsam. „Aber ohne die alten Angaben dauert die Analyse mindestens bis Mittwoch oder Donnerstag.“ Sie warf einen scheuen Blick auf die geschlossene Ledertasche auf dem Tisch. „Doktor Brenner – bis dahin könnte es schon zu spät sein. Würden Sie mir Ihre Notizen vielleicht doch mitgeben?“
 
-Doktor Brenner nickte. Einen Moment lang schloss er die Augen, als wolle er diesen Gedanken ordnen. „Bis Dienstag früh“, wiederholte er leise. „Dann hoffe ich von Herzen, dass es klappt, Frau Noll.“
+Doktor Brenner sah kurz zur Tasche, dann wieder in ihr Gesicht. Einen Moment lang schloss er die Augen, als wolle er einen inneren Widerstand niederringen. Schließlich öffnete er den Messingverschluss und reichte ihr das eng beschriebene Blatt. „Hier“, sagte er leise. „Aber bitte – lassen Sie mich wissen, wann es so weit ist. Ich möchte zumindest erfahren, ob es klappt, Frau Noll.“
 
-Svenja legte ihm kurz und behutsam die Hand auf den Unterarm, bevor sie aufstand. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
+Svenja nickte dankbar, fotografierte die saubere Handschrift sofort für Frida ab und schob ihm das Blatt behutsam wieder über den Tisch. Bevor sie aufstand, legte sie ihm kurz die Hand auf den Unterarm. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
 
 Am Sonntagabend vibrierte Svenjas Handy auf dem Wohnzimmertisch, genau als sie eine Decke über die Sofalehne legte.
 
 Eine Nachricht von Frida.
 
-Svenjas Herz machte einen wilden Sprung, als sie die kurzen Zeilen las. Die ersten Tests hatten erstaunlich gut angeschlagen. Frida wollte gleich am Montagmorgen die richtige Mischung ansetzen – Dienstag früh stand der Termin.
+Svenjas Herz machte einen wilden Sprung, als sie die kurzen Zeilen las. Mit den Angaben vom Zettel – vor allem dem ungewöhnlich hohen Zinngehalt – hatte Frida sich tagelanges Rätselraten gespart. Sie musste am Montagmorgen nur noch spezielle Salze für die Mischung besorgen, die sie sonntags nicht bekam, das Bad ansetzen – und am Dienstag früh stand der Termin.
 
-Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war.
+Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war. Rasch tippte sie Doktor Brenner eine dankbare Nachricht, dass der Termin am Dienstag früh stand.
 
 Ohne zu zögern tippte sie eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.
 
