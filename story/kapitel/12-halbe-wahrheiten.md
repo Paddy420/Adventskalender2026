@@ -26,25 +26,25 @@ Svenja legte den Anhänger auf das dunkle Samttuch. Im Licht der Arbeitslampe wi
 
 „So“, sagte Frida zufrieden. „Ich melde mich, sobald ich weiß, womit wir es zu tun haben.“
 
-Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto heißer kochte der Ärger in ihr hoch – eben noch hatte Doktor Brenner so ruhig und hilfsbereit getan, und dann war er an der Werkstatttür einfach davongerannt.
+Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto heißer kochte der Ärger in ihr hoch – eben noch hatte Doktor Brenner so ruhig und hilfsbereit gewirkt, und dann war er an der Werkstatttür einfach davongerannt.
 
-Am späten Nachmittag hielt Svenja es zu Hause nicht mehr aus. Der Nebel hatte sich verzogen, klirrende Kälte lag über Lambsheim, und unter den ersten Laternen glitzerten die trockenen Pflastersteine. Sie hatte sich kurzerhand May für die Gassirunde geschnappt und marschierte nun schnellen Schrittes Richtung Antiquariat. Die Hündin schnüffelte gut gelaunt an einer zerdrückten Kastanie am Zaun – völlig unbeeindruckt von dem Sturm in Svenjas Kopf.
+Als sie zurück in Lambsheim war, bog sie nicht Richtung nach Hause ab. Sie lenkte den Wagen direkt in die schmale Straße vor dem Antiquariat.
 
-Das Schild an der Ladentür stand bereits auf Geschlossen, doch hinten im Raum brannte noch schwaches Licht. Entschlossen klopfte Svenja dreimal fest gegen die Scheibe.
+Das Schild an der Ladentür stand auf Geschlossen, obwohl Samstagvormittag war. Doch durch das Schaufenster sah Svenja hinten im Raum schwaches Licht brennen. Sie stieg aus, ging zum Eingang und klopfte dreimal fest gegen die Scheibe.
 
-Erst nach einer ganzen Weile bewegte sich im Halbdunkel eine Gestalt. Als Doktor Brenner öffnete, wirkte er, als sei er an diesem einen Tag um Jahre gealtert. Seine Schultern hingen schlaff, sein Gesicht war grau vor Erschöpfung. Wortlos trat er zur Seite und ließ sie und May herein.
+Erst nach einer ganzen Weile bewegte sich im Halbdunkel eine Gestalt. Als Doktor Brenner öffnete, wirkte er, als sei er innerhalb einer halben Stunde um Jahre gealtert. Seine Schultern hingen schlaff, sein Gesicht war grau vor Erschöpfung. Wortlos trat er zur Seite und ließ sie herein.
 
-Kaum hatte Svenja die Leine gelöst, trottete May ruhig an den Regalen vorbei ins Hinterzimmer. Svenja folgte ihr und blieb vor dem langen Holztisch stehen. Auf der Platte lag noch immer die abgegriffene braune Ledertasche, ungeöffnet.
+Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Über einer Stuhllehne hing noch sein feuchter Wollmantel, und auf dem langen Holztisch lag die abgegriffene braune Ledertasche, ungeöffnet.
 
 „Warum sind Sie einfach weggelaufen?“, platzte es aus Svenja heraus. Ihre Stimme zitterte vor Zorn. „Wegen Ihrem Sammlerstück? Weil Sie Angst haben, dass meine Goldschmiedin dem kostbaren Anhänger einen Kratzer verpasst? Sie haben heute Morgen noch gehört, dass schon zweitausendzwanzig weg ist, Doktor Brenner!“
 
-Er antwortete nicht. Schleppend ging er um den Tisch herum, ließ sich auf seinen Stuhl sinken und stützte die Ellbogen auf das zerkratzte Holz. Neben seinen Füßen rollte sich May mit einem tiefen Seufzer zusammen und legte den Kopf auf die Pfoten.
+Er antwortete nicht. Schleppend ging er um den Tisch herum, ließ sich auf seinen Stuhl sinken und stützte die Ellbogen auf das zerkratzte Holz.
 
 Erst jetzt sah Svenja, wohin er starrte. Nicht zu ihr, nicht zur Tasche – sondern an ihr vorbei auf die verblichene Tapete hinter dem halb leeren Regal. Auf das dunklere Rechteck und den einzelnen, leicht verbogenen Nagel darüber.
 
 Ein merkwürdiger Druck legte sich auf Svenjas Brust.
 
-Schließlich hob Doktor Brenner den Kopf. In seinen Augen stand keine Ausrede und keine Kälte, sondern eine stille, bodenlose Müdigkeit.
+Schließlich hob Doktor Brenner den Kopf. In seinen Augen stand keine Ausrede und keine Kälte, sondern eine stille, bodenlose Trauer.
 
 „Sie müssen mir glauben, Frau Noll“, sagte er rau. „Das heute Morgen hatte nicht das Geringste mit dem Anhänger zu tun.“
 
@@ -52,19 +52,19 @@ Er schluckte und strich sich mit einer zittrigen Hand über das Gesicht. „Ich 
 
 Im engen Hinterzimmer war es auf einmal so still, dass Svenja das leise Ticken der Standuhr aus dem Verkaufsraum hörte.
 
-„Man glaubt irgendwann, man hätte es überstanden“, sprach er gedämpft weiter, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es wegzutrinken. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und dann reicht mitten im Alltag ein einziger Moment. Ein flüchtiger Ausdruck. Ein Lachen. Eine Bewegung aus dem Augenwinkel – und es zieht mir völlig unerwartet den Boden unter den Füßen weg, als wäre es gestern gewesen.“
+„Man glaubt irgendwann, man hätte es überstanden“, sprach er gedämpft weiter, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es wegzutrinken. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck, eine Bewegung aus dem Augenwinkel – sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat, als wäre es gestern gewesen.“
 
-Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Ihr Hals wurde eng. Auf einmal ergab alles einen Sinn: die tiefen Furchen in seinem Gesicht, das knappe Ablehnen damals beim Scherz über den Schnaps – und der leere Nagel an der Wand.
+Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Ihr Hals wurde eng. Kurz fiel ihr wieder ein, wie still und entschieden er damals ihren Scherz über den doppelten Schnaps abgewiesen hatte.
 
 „Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das habe ich nicht gewusst. Ich hab Sie so angefahren – das war völlig daneben.“
 
 Doktor Brenner hob schwach die Hand. „Sie konnten es nicht wissen. Es war falsch von mir, Sie dort einfach stehen zu lassen.“ Er sah zu ihr auf, und in seiner Stimme klang ehrliche Sorge mit. „Hat Ihre Goldschmiedin Sie denn überhaupt noch weiterbringen können?“
 
-Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Ja“, sagte sie sanft, erleichtert, ihm wenigstens eine gute Nachricht zu geben. „Sie hat direkt vor meinen Augen eine winzige Metallprobe genommen und macht die Analyse selbst. Zwei, drei Tage braucht sie wohl – sie meinte, das Spezialbad steht wahrscheinlich bis Dienstag früh.“
+Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Ja“, sagte sie sanft, erleichtert, ihm wenigstens eine gute Nachricht zu geben. „Sie hat eine winzige Metallprobe genommen und macht die Analyse selbst. Zwei, drei Tage braucht sie wohl – sie meinte, das Spezialbad steht wahrscheinlich bis Dienstag früh.“
 
 Doktor Brenner nickte. Einen Moment lang schloss er die Lider, als wolle er diesen Gedanken ordnen. „Bis Dienstag früh“, wiederholte er leise. „Dann hoffe ich von Herzen, dass es klappt, Frau Noll.“
 
-Zu seinen Füßen schlief May so friedlich, als läge sie auf dem Teppich zu Hause. Und Svenja spürte, dass sie diesem gebrochenen Mann nun mehr vertraute als je zuvor.
+Svenja legte ihm kurz und behutsam die Hand auf den Unterarm, bevor sie aufstand. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig – nur das feste Gefühl, dass sie diesem gebrochenen Mann nun mehr vertraute als je zuvor.
 
 Am Sonntagabend vibrierte Svenjas Handy auf der Fensterbank im Wohnzimmer, genau als sie die Vorhänge gegen die frühe Dunkelheit zuzog.
 
