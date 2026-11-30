@@ -24,7 +24,7 @@ Ohne den Mantel auszuziehen, trat Svenja dichter heran. „Der Stein – die Wir
 
 Doktor Brenner nahm seine Brille ab und legte sie neben das offene Register. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Er wird nicht einfach schneller, Frau Noll“, sagte er ernst. „In den alten Quellen heißt es, der Stein arbeitet in unberechenbaren Schüben. Wahrscheinlich hängt es damit zusammen, wie dicht schöne Erinnerungen an einem Abschnitt liegen – aber etwas Unbekanntes scheint da ebenfalls mitzuspielen. Manches zieht sich über Tage hin, andere Jahre reißt er plötzlich auf einmal weg.“
 
-„Deshalb kann ich nicht länger abwarten“, sagte Svenja entschlossen. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
+„Genau weil es so unberechenbar ist, kann ich nicht länger abwarten“, sagte Svenja entschlossen. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
 
 Doktor Brenners Hand verharrte auf der dunklen Holzplatte. „Sie waren bei einer Goldschmiedin?“, fragte er scharf. Die gewohnte Milde war mit einem Schlag aus seiner Stimme gewichen.
 
