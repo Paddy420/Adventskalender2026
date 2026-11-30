@@ -7,7 +7,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 ## 1. Grundhaltung (ehrlich, kritisch, konstruktiv)
 - **Kein Wohlfühl-Review:** Nicht zu wohlwollend urteilen, nichts beschönigen und kein Auge zudrücken. Schwächen, flache Stellen, Logik-Lücken oder stilistische Holperer klar und direkt benennen – Anspruch ist, dass **jedes Kapitel wirklich sehr gut** wird.
 - **Konstruktiv statt pauschal negativ:** Nicht grundlos alles schlechtreden, sondern jedes echte Problem konkret an der Textstelle festmachen und direkt einen besseren Vorschlag liefern. Starke Stellen dürfen kurz bestätigt bleiben, ohne die Kritik abzuschwächen.
-- **Balance bei Kürzungen & Atmosphäre:** Wort-Korridor und TTS-Regeln sind Richtwerte, kein Selbstzweck. Atmosphärische Details, Alltags-Wärme sowie persönliche Beziehungs- und Figuren-Momente nicht reflexhaft für die Wortzahl streichen (Dosierungsregeln wie Mays Mäuse-Sprung richten sich gegen Wiederholungen in Folgekapiteln, nicht gegen bewusste Erst-Etablierungen) – umgekehrt aber überschwänglich in die Länge gezogene Stellen, zähe *Tell*-Passagen, holprige Übergänge, überlange Sätze und spürbare Dopplungen konsequent ansprechen und straffen.
+- **Balance bei Kürzungen, Ausschmückung & Atmosphäre:** Wort-Korridor und TTS-Regeln sind Richtwerte, kein Selbstzweck. Atmosphärische Details, Alltags-Wärme sowie persönliche Beziehungs- und Figuren-Momente nicht reflexhaft für die Wortzahl streichen (Dosierungsregeln wie Mays Mäuse-Sprung richten sich gegen Wiederholungen in Folgekapiteln, nicht gegen bewusste Erst-Etablierungen). **Ausschmücken und Vertiefen ist ausdrücklich willkommen – auch über das Wort-Limit hinaus –, wenn es einen erheblichen Mehrwert für Spannung, Story, Pacing, Atmosphäre oder Figurentiefe bringt.** Umgekehrt aber überschwänglich in die Länge gezogene Stellen, zähe *Tell*-Passagen, holprige Übergänge, überlange Sätze und spürbare Dopplungen konsequent ansprechen und straffen.
 
 ---
 
@@ -24,7 +24,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
    - Packender Einstieg (Hook mitten in der Szene, kein trockenes *„Am Tag zuvor…“*).
    - Spürbare emotionale Kurve / Stimmungswechsel innerhalb des Kapitels.
    - Scharfer, nachhallender Cliffhanger in den letzten 1–3 Sätzen – nicht übererklären, sondern sauber abschneiden.
-   - **Inhaltliches Mitdenken:** Wenn eine Szene, ein Konflikt, eine Alltags-Begründung oder der Cliffhanger flach wirkt oder Potenzial verschenkt, ausdrücklich konkrete inhaltliche/dramaturgische Alternativen vorschlagen (nicht nur gegen `beat-sheet.md` abhaken).
+   - **Inhaltliches Mitdenken:** Wenn eine Szene, ein Konflikt, eine Alltags-Begründung oder der Cliffhanger flach wirkt oder Potenzial verschenkt, ausdrücklich konkrete inhaltliche/dramaturgische Alternativen vorschlagen (nicht nur gegen `beat-sheet.md` abhaken) – und bei Bedarf auch gezielt zum Ausbauen/Vertiefen raten, selbst wenn dadurch das Wort-Limit überschritten wird.
 
 2. **Szeneninterne Logik**
    - Stimmige Raum-, Zeit-, Handlungs- und Bewegungslogik (z. B. keine unnötigen Ortswechsel oder vergessenen Gegenstände).
