@@ -49,15 +49,14 @@ Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprec
 
 ## 4. Szenen-Stil (`style`) & Inline-Tags (doc-konform für `gemini-3.8-flash-tts`)
 
-- **`style` pro Szene (kurz, 1 Zeile auf Englisch, ca. 4–12 Wörter):**
-  - Beschreibt die **einheitliche Grundstimmung und das Tempo** dieses Chunks – ohne lange Bullet-Listen oder Handlungs-Timelines (die laut Doku zu Voice-Drift führen).
-  - Gute Beispiele:
-    - `warm, inviting chapter opening, gentle wonder`
-    - `cozy domestic warmth, affectionate playful banter`
-    - `rising suspense, tense curiosity, dramatic wonder at the end`
-  - **Übergangs- & Stimmkonsistenz-Regel (wichtig für `Charon`):**
-    - Jede Szene ist ein eigener API-Call. Damit zwei aufeinanderfolgende Abschnitte wie **derselbe Sprecher** mit weichem Übergang klingen, im `style` **nur Stimmung, Tempo und Spannung** steuern – **keine** Stimm- oder Nähe-Trigger wie `hushed`, `quiet, close` oder `whispered` für Erzähltext verwenden (diese drücken *Charon* in eine andere, gehauchte Stimmlage und erzeugen harte Brüche).
-    - `whispered, tense and urgent` wirklich **nur** dann einsetzen, wenn eine Figur tatsächlich ein paar Sätze lang flüstert.
+- **Standard-`style` statt Einzelregie pro Szene (wichtig gegen Stimm-Brüche):**
+  - Da jede Szene ein eigener API-Call ohne Audio-Historie ist, führen ständig wechselnde `style`-Anweisungen zu hörbaren Timbre- und Mikrofon-Nähe-Sprüngen zwischen zwei Szenen.
+  - **Standard für alle regulären Erzähl- und Dialogszenen:** Einheitlich `natural, expressive storytelling` verwenden – der `baseStyle` liefert bereits die warme Hörbuch-Grundfarbe, und der deutsche Text (*flüsterte*, *grinste*, `...`, Gedankenstriche) steuert die Betonung von selbst.
+  - **Abweichungen nur bei echten dramaturgischen Ausnahmen (kurz, ca. 4–8 Wörter auf Englisch):**
+    - **Kapitel-Ansage (`00-ansage`):** `warm, inviting chapter opening`
+    - **Cliffhanger / echte Spannungsspitze:** `slightly slower, rising suspense`
+    - **Echtes, mehrsätziges Flüstern einer Figur:** `whispered, tense and urgent`
+  - **Stimmkonsistenz-Regel für `Charon`:** In normalen Szenen und Übergängen keine zusätzlichen Nähe- oder Lautstärke-Trigger wie `hushed`, `quiet, close`, `soft` oder `whispered` auf den `baseStyle` schichten (diese drücken *Charon* in eine andere, gehauchte Stimmlage und erzeugen harte Brüche).
 - **Inline-Tags im Transkript (`text`) – nur sehr sparsam, punktuell und zwingend auf Englisch:**
   - `gemini-3.8-flash-tts` unterstützt punktuelle Vocal-/Pausen-Tags in spitzen Klammern direkt im Text: `<short pause>`, `<long pause>`, `<sigh>`, `<breath>`, `<gasp>`, `<cough>`, `<laugh>` (sowie für ganz punktuelle Flüster-Einwürfe `<whispers>` / `<whispering>`).
   - **Faustregel:** Erst ohne Inline-Tags rendern – dein geschriebener Text (*flüsterte*, *murmelte*, Gedankenstriche ` – `, `...`) leistet bereits den Großteil. Inline-Tags nur gezielt nach dem Probehören setzen, wenn eine konkrete Stelle einen extra Akzent braucht.
