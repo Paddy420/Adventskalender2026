@@ -14,12 +14,14 @@ Begriffe, die im Original-Manuskript (`story/kapitel/XX-*.md`) unverändert blei
 | `Lambsheim` | Deutsches kurzes „a“ (*Lamms-heim*, nicht engl. *Lamb*) | `"Lammsheim"` | `bestätigt` | Im 1. Stresstest englisch wie *Lamb*; mit `"Lammsheim"` sauber |
 | `Paddypups` | Deutsches „a“ (*Paddi*, nicht *Päddy*) + langes „u“ (*puhps*) | `"Paddipuhps"` | `bestätigt` | Im 1. Stresstest wie *Päddy* mit zu kurzem *u*; mit `"Paddipuhps"` sauber |
 | `Patrick` / `Patricks` | Deutsches kurzes „a“ (*Pa-trik*, nicht engl. *Pätrick*) | `"Patrik"` / `"Patriks"` | `neu (k02)` | In Kapitel 2 (`01b`) englisch als *Pätrick* gekippt; von Whitelist nach `pronunciations` verschoben |
+| `Jan` / `Jans` | Deutsches kurzes „a“ (*Jann*, nicht langes *Jahn*) | `"Jann"` / `"Janns"` | `neu (k02)` | In Kapitel 2 teilweise mit langem „a“ (*Jahn*) gesprochen; Doppel-`n` erzwingt kurzes „a“ |
 
 ---
 
 ## 2. Prüfkandidaten (noch ungetestet im Stresstest)
 
-*(Aktuell keine offenen Prüfkandidaten aus Kapitel `01`–`08`.)*
+- `May` / `Mays`: Stand bisher auf der Whitelist, kippt in längeren Takes aber teilweise zu deutschem *„Mai“* statt englischem *„May“* (`/meɪ/`). Vor Kapitel 3 zwingend im Stresstest (`00-stresstest.json`) phonetische Alternative testen (z. B. `"Mäi"` / `"Mäis"` vs. `"Mäy"` / `"Mäys"` vs. `"Meey"`) und anschließend in Abschnitt 1 + 4 fest übernehmen.
+- `Jan` (`"Jann"` / `"Janns"`): Im selben Stresstest vor Kapitel 3 kurz gegenhören, ob Doppel-`n` das kurze „a“ sauber trifft.
 
 ---
 
@@ -29,7 +31,6 @@ Begriffe, die bereits mit `Charon` (`languageCode: "de-DE"`) probegehört wurden
 
 | Wort im Manuskript | Getestet in | Notiz |
 | --- | --- | --- |
-| `May` / `Mays` | `00-stresstest` | Klingt sauber |
 | `Svenja Noll` | `00-stresstest` | Klingt sauber |
 | `Nadja` | `00-stresstest` | Klingt sauber |
 | `Doktor Arthur Brenner` | `00-stresstest` | Klingt sauber |
@@ -52,6 +53,8 @@ Sobald Einträge in Abschnitt 1 bestätigt sind, hier als fertiger JSON-Block pf
   "Lambsheim": "Lammsheim",
   "Paddypups": "Paddipuhps",
   "Patrick": "Patrik",
-  "Patricks": "Patriks"
+  "Patricks": "Patriks",
+  "Jan": "Jann",
+  "Jans": "Janns"
 }
 ```
