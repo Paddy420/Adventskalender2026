@@ -1,4 +1,4 @@
-Türchen zwölf. Halbe Wahrheiten.
+Türchen zwölf. Verlust.
 
 Die kleine Messingglocke über der Tür schwang noch nach, als Svenja hinter Doktor Brenner her auf das nasse Pflaster stolperte.
 
