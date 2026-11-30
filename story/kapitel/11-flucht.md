@@ -1,4 +1,4 @@
-Türchen elf. Die Werkstatttür.
+Türchen elf. Flucht.
 
 Dichter, milchiger Nebel lag vor dem Badezimmerfenster und schluckte die Dächer der Nachbarhäuser. Svenja stand am Waschbecken, tupfte sich das kühle Wasser von den Wangen und starrte in den Spiegel.
 
@@ -6,7 +6,7 @@ In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. „Willst du 
 
 Sie griff nach ihrem Handy auf der Ablage, öffnete die Fotogalerie und prüfte mit einem schnellen Wisch, was noch übrig war.
 
-Patricks Frage war kein bloßer Versprecher gewesen – das gesamte Jahr zweitausendzwanzig war fort. Das jüngste gemeinsame Foto stammte vom Sommer zweitausendneunzehn: das Fusion Festival, eng aneinander gedrückt vor einer Bühne, staubig und verschwitzt im Licht der schon wieder aufgehenden Sonne. Ein paar Jahre noch, dann wäre nichts mehr übrig.
+Patricks Frage war kein bloßer Versprecher gewesen – das gesamte Jahr zweitausendzwanzig war fort. Das jüngste gemeinsame Foto stammte vom Sommer zweitausendneunzehn: das Fusion Festival, eng aneinander gedrückt vor einer Bühne, staubig und verschwitzt im Schein der schon wieder aufgehenden Sonne. Ein paar Jahre noch, dann wäre nichts mehr übrig.
 
 Svenja sperrte das Handy, schob es in die Hosentasche und ging leise die Treppe hinunter.
 
