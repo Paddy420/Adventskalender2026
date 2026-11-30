@@ -29,8 +29,15 @@
       "id": "03-fluestern-und-pause",
       "label": "Flüstern, Pause & Cliffhanger",
       "style": "quiet, close, slower pace, whispered suspense",
-      "pauseAfterMs": 0,
+      "pauseAfterMs": 1400,
       "text": "Unten im dunklen Flur rührte sich nichts. <short pause> Nur der kalte Stein lag schwer in ihrer Hand – und pochte plötzlich warm, leise, fast wie ein Herzschlag."
+    },
+    {
+      "id": "04-k03-kandidaten",
+      "label": "Prüfkandidaten Kapitel 3 (May, Jan, Janina)",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 0,
+      "text": "Variante eins: Mäi lag auf der Couch, und Mäis Napf stand daneben. Variante zwei: Mäy lag auf der Couch, und Mäys Napf stand daneben. Variante drei: Meey lag auf der Couch, und Meeys Napf stand daneben. Jann schaute kurz auf Janns Uhr. Danach rief Svenja ihre Trauzeugin Janina an. „Hey“, meldete sich Janinas vertraute Stimme."
     }
   ]
 }
