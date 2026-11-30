@@ -32,7 +32,7 @@ Als sie zurück in Lambsheim war, bog sie nicht Richtung nach Hause ab. Sie lenk
 
 Das Schild an der Ladentür stand auf Geschlossen, obwohl Samstagvormittag war. Doch durch das Schaufenster sah Svenja hinten im Raum schwaches Licht brennen. Sie stieg aus, ging zum Eingang und klopfte dreimal fest gegen die Scheibe.
 
-Erst nach einer ganzen Weile bewegte sich im Halbdunkel eine Gestalt. Als Doktor Brenner öffnete, wirkte er, als sei er innerhalb einer halben Stunde um Jahre gealtert. Seine Schultern hingen schlaff, sein Gesicht war grau vor Erschöpfung. Wortlos trat er zur Seite und ließ sie herein.
+Erst nach einer ganzen Weile bewegte sich im Halbdunkel eine Gestalt. Als Doktor Brenner öffnete, wirkte er, als sei er innerhalb weniger Stunden um Jahre gealtert. Seine Schultern hingen schlaff, sein Gesicht war grau vor Erschöpfung. Wortlos trat er zur Seite und ließ sie herein.
 
 Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Über einer Stuhllehne hing noch sein feuchter Wollmantel, und auf dem langen Holztisch lag die abgegriffene braune Ledertasche, ungeöffnet.
 
@@ -50,9 +50,9 @@ Schließlich hob Doktor Brenner den Kopf. In seinen Augen stand keine Ausrede un
 
 Er schluckte und strich sich mit einer zittrigen Hand über das Gesicht. „Ich habe vor zwölf Jahren meine Frau verloren.“
 
-Im engen Hinterzimmer war es auf einmal so still, dass Svenja das leise Ticken der Standuhr aus dem Verkaufsraum hörte.
+Im engen Hinterzimmer war es auf einmal so still, dass Svenja draußen nur das leise Rauschen eines einzelnen Autos auf der nassen Straße hörte.
 
-„Man glaubt irgendwann, man hätte es überstanden“, sprach er gedämpft weiter, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es wegzutrinken. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck, eine Bewegung aus dem Augenwinkel – sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat, als wäre es gestern gewesen.“
+„Man glaubt irgendwann, man hätte es überstanden“, sprach er gedämpft weiter, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es mit Alkohol zu vergessen. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck – sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat, als wäre es gestern gewesen.“
 
 Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Ihr Hals wurde eng. Kurz fiel ihr wieder ein, wie still und entschieden er damals ihren Scherz über den doppelten Schnaps abgewiesen hatte.
 
@@ -64,9 +64,9 @@ Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Ja“, sagt
 
 Doktor Brenner nickte. Einen Moment lang schloss er die Lider, als wolle er diesen Gedanken ordnen. „Bis Dienstag früh“, wiederholte er leise. „Dann hoffe ich von Herzen, dass es klappt, Frau Noll.“
 
-Svenja legte ihm kurz und behutsam die Hand auf den Unterarm, bevor sie aufstand. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig – nur das feste Gefühl, dass sie diesem gebrochenen Mann nun mehr vertraute als je zuvor.
+Svenja legte ihm kurz und behutsam die Hand auf den Unterarm, bevor sie aufstand. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
 
-Am Sonntagabend vibrierte Svenjas Handy auf der Fensterbank im Wohnzimmer, genau als sie die Vorhänge gegen die frühe Dunkelheit zuzog.
+Am Sonntagabend vibrierte Svenjas Handy auf der Fensterbank, genau als sie im Wohnzimmer die Vorhänge zuzog.
 
 Eine Nachricht von Frida.
 
