@@ -8,9 +8,9 @@ Svenja ballte in der kalten Luft die Fäuste, drehte sich um und kehrte in die W
 
 Frida stand noch immer hinter dem Tresen, die runde Brille auf der Nasenspitze, den Becher unberührt neben sich. „Was war denn bitte mit dem los?“, fragte sie verblüfft und schaute an Svenja vorbei zum Eingang. „Hab ich irgendwas Falsches gesagt?“
 
-„Nein, du doch nicht“, murmelte Svenja, während heiße Wut in ihr aufstieg. Er hatte gestern schon geblockt – und heute nicht einmal eine Minute hier drinnen ausgehalten, bevor er mitsamt der Rezeptur Reißaus nahm. „Er hat wohl Angst um seine alten Schätze. Tut mir leid, Frida. Ich weiß nur noch grob, dass er im Auto kurz irgendwas von einer alten Mischung mit ungewöhnlich viel Zinn erwähnt hat – die genauen Anteile standen alle auf seinem Zettel.“
+„Nein, du doch nicht“, murmelte Svenja, und die Wut schoss ihr heiß ins Gesicht. „Er hat wohl Angst um sein kostbares Sammlerstück. Tut mir leid, Frida – seine Notizen mit der Legierung hat er gleich mitgenommen.“
 
-Frida musterte sie kurz über den Brillenrand und winkte trocken ab. „Ach, mach dir keinen Kopf. Immerhin ein Anhaltspunkt – und wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Zwei, drei Tage Herumprobieren – wenn alles glatt läuft, steht das Spezialbad bis Dienstag früh.“
+Frida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst abschütteln, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Zwei, drei Tage Herumprobieren – wenn alles glatt läuft, steht das Spezialbad bis Dienstag früh.“
 
 In Svenja flackerte sofort wieder Hoffnung auf. „Wirklich?“
 
@@ -26,9 +26,9 @@ Svenja legte den Anhänger auf das dunkle Samttuch. Im Licht der Arbeitslampe wi
 
 „So“, sagte Frida zufrieden. „Ich melde mich, sobald ich weiß, womit wir es zu tun haben.“
 
-Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto heißer kochte der Ärger in ihr hoch – eben noch hatte Doktor Brenner so ruhig und hilfsbereit gewirkt, und dann war er an der Werkstatttür einfach davongerannt.
+Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto fassungsloser wurde sie – eben noch hatte Doktor Brenner so ruhig und hilfsbereit gewirkt, und dann war er an der Werkstatttür einfach davongerannt.
 
-Als sie zurück in Lambsheim war, bog sie nicht Richtung nach Hause ab. Sie lenkte den Wagen direkt in die schmale Straße vor dem Antiquariat.
+Als sie zurück in Lambsheim war, bog sie nicht nach Hause ab. Sie lenkte den Wagen direkt in die schmale Straße vor dem Antiquariat.
 
 Das Schild an der Ladentür stand auf Geschlossen, obwohl Samstagvormittag war. Doch durch das Schaufenster sah Svenja hinten im Raum schwaches Licht brennen. Sie stieg aus, ging zum Eingang und klopfte dreimal fest gegen die Scheibe.
 
@@ -58,11 +58,11 @@ Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Ihr Hals wurde eng. Ku
 
 „Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das habe ich nicht gewusst. Ich hab Sie so angefahren – das war völlig daneben.“
 
-Doktor Brenner hob schwach die Hand. „Sie konnten es nicht wissen. Es war falsch von mir, Sie dort einfach stehen zu lassen.“ Er sah zu ihr auf, und in seiner Stimme klang ehrliche Sorge mit. „Hat Ihre Goldschmiedin Sie denn überhaupt noch weiterbringen können?“
+Doktor Brenner hob schwach die Hand. „Sie konnten es nicht wissen. Es war falsch von mir, Sie dort ohne Vorwarnung stehen zu lassen.“ Er sah zu ihr auf, und in seiner Stimme klang ehrliche Sorge mit. „Hat Ihre Goldschmiedin Sie denn überhaupt noch weiterbringen können?“
 
 Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Ja“, sagte sie sanft, erleichtert, ihm wenigstens eine gute Nachricht zu geben. „Sie hat eine winzige Metallprobe genommen und macht die Analyse selbst. Zwei, drei Tage braucht sie wohl – sie meinte, das Spezialbad steht wahrscheinlich bis Dienstag früh.“
 
-Doktor Brenner nickte. Einen Moment lang schloss er die Lider, als wolle er diesen Gedanken ordnen. „Bis Dienstag früh“, wiederholte er leise. „Dann hoffe ich von Herzen, dass es klappt, Frau Noll.“
+Doktor Brenner nickte. Einen Moment lang schloss er die Augen, als wolle er diesen Gedanken ordnen. „Bis Dienstag früh“, wiederholte er leise. „Dann hoffe ich von Herzen, dass es klappt, Frau Noll.“
 
 Svenja legte ihm kurz und behutsam die Hand auf den Unterarm, bevor sie aufstand. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
 
@@ -78,11 +78,11 @@ Ohne zu zögern tippte sie eine knappe Mail an die Schulleitung in Gau-Odernheim
 
 Aus der Küche zog ein warmer, würziger Duft herüber. Angebratenes Fleisch, Sahne, ein feiner Hauch von Sherry – ihr Lieblingsgericht. Ein weiches Lächeln huschte über Svenjas Lippen. Vielleicht war heute Abend endlich wieder ein bisschen Normalität möglich.
 
-Sie legte das Handy weg und ging hinüber in die helle Küche.
+Sie legte das Handy weg und ging hinüber in die Küche.
 
 Patrick stand am Herd und rührte gut gelaunt in der großen Pfanne. Als er sie hörte, drehte er sich um.
 
-Doch irgendetwas in seinem Gesicht ließ Svenja mitten in der Bewegung innehalten. Die vertraute Ruhe von zehn gemeinsamen Jahren war fort. Stattdessen lag in seinen Augen ein offenes, fast schüchternes Strahlen.
+Doch als er sie ansah, blieb Svenja mitten auf der Schwelle stehen. In seinem Blick lag keine ruhige Selbstverständlichkeit mehr – sondern ein offenes, fast schüchternes Strahlen.
 
 Svenjas Blick glitt unwillkürlich hinunter in die dampfende Pfanne. Zwischen dem zarten Fleisch in der hellen Rahmsoße schwammen zahllose braune Scheiben.
 
