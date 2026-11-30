@@ -1,7 +1,7 @@
 # TTS-Aussprache-Archiv (`Charon` / `gemini-3.8-flash-tts`)
 
 Zentrales Nachschlagewerk für alle potenziellen TTS-Stolperfallen über alle 24 Türchen hinweg.
-**Grundregel:** Jede neue Stolperfalle wird **einmalig** im Stresstest (`story/tts/00-stresstest.json`) geprüft und hier dauerhaft dokumentiert – damit einmal gefundene phonetische Alternativen in allen weiteren Kapiteln direkt wiederverwendet werden und bekannte Wörter nicht doppelt getestet werden müssen.
+**Grundregel:** Jede neue Stolperfalle wird **einmalig** im Stresstest (`story/tts/00-stresstest.json`) geprüft und hier dauerhaft dokumentiert – damit einmal gefundene phonetische Alternativen in allen weiteren Kapiteln direkt wiederverwendet werden und bekannte Wörter nicht doppelt getestet werden müssen. **Wichtig:** Wörter/Namen mit identischer Schreibweise im Deutschen und Englischen (z. B. `Patrick`) nicht nur auf die Whitelist setzen, sondern immer über `pronunciations` absichern, da sonst einzelne Takes ins Englische kippen können.
 
 ---
 
@@ -13,6 +13,7 @@ Begriffe, die im Original-Manuskript (`story/kapitel/XX-*.md`) unverändert blei
 | --- | --- | --- | --- | --- |
 | `Lambsheim` | Deutsches kurzes „a“ (*Lamms-heim*, nicht engl. *Lamb*) | `"Lammsheim"` | `bestätigt` | Im 1. Stresstest englisch wie *Lamb*; mit `"Lammsheim"` sauber |
 | `Paddypups` | Deutsches „a“ (*Paddi*, nicht *Päddy*) + langes „u“ (*puhps*) | `"Paddipuhps"` | `bestätigt` | Im 1. Stresstest wie *Päddy* mit zu kurzem *u*; mit `"Paddipuhps"` sauber |
+| `Patrick` / `Patricks` | Deutsches kurzes „a“ (*Pa-trik*, nicht engl. *Pätrick*) | `"Patrik"` / `"Patriks"` | `neu (k02)` | In Kapitel 2 (`01b`) englisch als *Pätrick* gekippt; von Whitelist nach `pronunciations` verschoben |
 
 ---
 
@@ -30,7 +31,6 @@ Begriffe, die bereits mit `Charon` (`languageCode: "de-DE"`) probegehört wurden
 | --- | --- | --- |
 | `May` / `Mays` | `00-stresstest` | Klingt sauber |
 | `Svenja Noll` | `00-stresstest` | Klingt sauber |
-| `Patrick` | `00-stresstest` | Klingt sauber |
 | `Nadja` | `00-stresstest` | Klingt sauber |
 | `Doktor Arthur Brenner` | `00-stresstest` | Klingt sauber |
 | `Frida Lindner` | `00-stresstest` | Klingt sauber |
@@ -50,6 +50,8 @@ Sobald Einträge in Abschnitt 1 bestätigt sind, hier als fertiger JSON-Block pf
 ```json
 "pronunciations": {
   "Lambsheim": "Lammsheim",
-  "Paddypups": "Paddipuhps"
+  "Paddypups": "Paddipuhps",
+  "Patrick": "Patrik",
+  "Patricks": "Patriks"
 }
 ```

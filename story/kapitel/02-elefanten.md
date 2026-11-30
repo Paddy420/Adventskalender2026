@@ -46,11 +46,11 @@ Um ihren Kopf mit etwas Normalem zu beschäftigen, wollte sie endlich das Mitbri
 
 Sie ging ins Wohnzimmer zum Regal, auf dem sie die Figur nach dem Urlaub abgestellt hatte. Nichts. Stirnrunzelnd schob sie ein paar Bücher beiseite und sah sogar dahinter nach. Keine Spur.
 
-Gerade als sie sich umdrehte, fiel ihr Blick neben das Lowboard unter dem Fernseher. Dort fehlte ebenfalls der große schwarze Holzelefant.
+Gerade als sie sich umdrehte, fiel ihr Blick neben den Fernsehschrank. Dort fehlte ebenfalls der große schwarze Holzelefant.
 
 Die Stelle war leer, als hätte dort nie etwas gestanden. Ein leises, unangenehmes Ziehen breitete sich in ihrer Brust aus. Erst der Stein, und jetzt das? Von oben hörte sie Patrick sprechen – er hatte heute einen Termin nach dem anderen, und für so eine seltsame Frage wollte sie nicht einfach ins Arbeitszimmer platzen.
 
-Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja umklammerte ihre Teetasse und sah noch einmal hinüber zu der leeren Stelle neben dem Lowboard.
+Am Abend saßen sie zusammen auf der Couch, der Fernseher lief leise im Hintergrund, und May lag quer über Patricks Beinen. Svenja umklammerte ihre Teetasse und sah noch einmal hinüber zu der leeren Stelle neben dem Fernsehschrank.
 
 „Sag mal, Schatz“, begann sie und bemühte sich um einen lockeren Ton. „Hast du unseren großen schwarzen Holzelefanten irgendwo anders hingestellt? Ich find auch den kleinen aus Blech für Jan nicht mehr.“
 
