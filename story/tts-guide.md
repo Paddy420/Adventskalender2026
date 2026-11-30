@@ -30,8 +30,9 @@ Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprec
 
 1. **Szene 0 (`00-ansage`):** Immer separat nur die erste Zeile (`Türchen eins. Bernsteinlicht.`) mit `pauseAfterMs: 1600`.
 2. **Inhaltsszenen (`150–350 Wörter` pro Chunk, Ziel ~1:45 Min. / ~250–340 Wörter):**
-   - **Nicht zu kleinteilig splitten:** Jeder manuelle Chunk-Schnitt birgt das Risiko eines hörbaren Stimm-Wechsels – daher zusammenhängende Szenen möglichst am Stück lassen und erst **ab ~350 Wörtern** (~1:45–2:00 Min., kurz bevor der interne Modell-Drift einsetzt) an einem natürlichen Absatzwechsel teilen (`pauseAfterMs: 600–800`, gleicher Standard-`style`).
-   - Trenne ansonsten nur an **echten Stimmungs-, Orts- oder Zeitwechseln** – nie mitten im Dialog.
+   - **Nicht zu kleinteilig splitten:** Jeder manuelle Chunk-Schnitt birgt das Risiko eines hörbaren Stimm-Wechsels – daher zusammenhängende Szenen möglichst am Stück lassen und erst **ab ~350 Wörtern** (~1:45–2:00 Min., kurz bevor der interne Modell-Drift einsetzt) teilen (`steady, natural storytelling`).
+   - **Bevorzugt am Dialog-Einsatz splitten (Stimm-Kaschierung):** Wenn eine lange Szene geteilt werden muss, den Schnitt **bevorzugt direkt vor einer wörtlichen Rede bzw. einem Sprecherwechsel** setzen (statt zwischen zwei reinen Erzähler-Absätzen). Da der Sprecher für eine Figur ohnehin seine Stimme leicht verstellt, kaschiert der Dialog-Einsatz einen minimalen Timbre-Wechsel zwischen zwei API-Calls sehr effektiv. **Wichtig:** Dafür nur eine **sehr kurze Pause (`150–350 ms`)** setzen, damit der Gesprächsfluss natürlich bleibt (nie mitten im Satz schneiden).
+   - Trenne ansonsten nur an **echten Stimmungs-, Orts- oder Zeitwechseln**.
    - **Cliffhanger-Regel:** Die letzten 1–3 Absätze als eigener kurzer Chunk, damit Tempo und Spannung gezielt gedrosselt werden können (`pauseAfterMs: 0` am Kapitelende).
 
 ### Pausen-Richtwerte (`pauseAfterMs`)
@@ -39,7 +40,8 @@ Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprec
 | Übergang | Empfohlene Pause |
 | --- | --- |
 | Nach der Kapitel-Ansage | `1500–1800` ms |
-| Weiterführung innerhalb derselben Szene (Split wegen Länge/Stimmungswechsel) | `500–900` ms |
+| Dialog-Split (Schnitt direkt vor wörtlicher Rede / Sprecherwechsel) | `150–350` ms |
+| Weiterführung innerhalb derselben Szene (Split ohne Dialog-Einsatz) | `500–900` ms |
 | Leichter Zeitsprung am selben Ort | `1100–1400` ms |
 | Harter Szenen-, Orts- oder Stimmungswechsel | `1600–2000` ms |
 | Letzte Szene (Kapitelende) | `0` ms (Skript hängt automatisch 500 ms Ausklang an) |
