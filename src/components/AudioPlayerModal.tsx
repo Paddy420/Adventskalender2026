@@ -9,6 +9,7 @@ import {
   Volume2,
   Loader2,
   Music2,
+  Check,
 } from 'lucide-react';
 import type { DoorData } from '../types';
 import { getAudioStreamUrl } from '../utils/api';
@@ -56,6 +57,7 @@ export function AudioPlayerModal({
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const restoredForDayRef = useRef<number | null>(null);
   const initialPositionRef = useRef(initialPosition);
+  const shouldAutoPlayRef = useRef(false);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoading, setIsLoading] = useState(door.hasAudio);
   const [audioError, setAudioError] = useState<string | null>(null);
@@ -77,6 +79,9 @@ export function AudioPlayerModal({
   useEffect(() => {
     restoredForDayRef.current = null;
     initialPositionRef.current = initialPosition;
+    if (!door.hasAudio) {
+      shouldAutoPlayRef.current = false;
+    }
     setIsPlaying(false);
     setAudioError(null);
     setIsLoading(door.hasAudio);
@@ -134,8 +139,24 @@ export function AudioPlayerModal({
       if (!audio || typeof details.seekTime !== 'number') return;
       audio.currentTime = details.seekTime;
     });
-    navigator.mediaSession.setActionHandler('nexttrack', hasNextUnlocked ? onPlayNext : null);
-    navigator.mediaSession.setActionHandler('previoustrack', onPlayPrev ?? null);
+    navigator.mediaSession.setActionHandler(
+      'nexttrack',
+      hasNextUnlocked
+        ? () => {
+            shouldAutoPlayRef.current = true;
+            onPlayNext();
+          }
+        : null,
+    );
+    navigator.mediaSession.setActionHandler(
+      'previoustrack',
+      onPlayPrev
+        ? () => {
+            shouldAutoPlayRef.current = true;
+            onPlayPrev();
+          }
+        : null,
+    );
 
     return () => {
       navigator.mediaSession.setActionHandler('play', null);
@@ -267,6 +288,15 @@ export function AudioPlayerModal({
                       setCurrentTime(startPos);
                     }
                   }
+                  if (shouldAutoPlayRef.current) {
+                    shouldAutoPlayRef.current = false;
+                    void audio.play().catch(() => {
+                      setIsPlaying(false);
+                      setAudioError(
+                        'Wiedergabe konnte nicht automatisch gestartet werden. Tippe bitte auf Play.',
+                      );
+                    });
+                  }
                 }}
                 onDurationChange={(e) => {
                   const d = e.currentTarget.duration;
@@ -315,6 +345,7 @@ export function AudioPlayerModal({
                   onMarkCompleted(door.day);
                   onSavePosition(door.day, 0);
                   if (autoPlayNext && hasNextUnlocked) {
+                    shouldAutoPlayRef.current = true;
                     onPlayNext();
                   }
                 }}
@@ -404,13 +435,23 @@ export function AudioPlayerModal({
                     {playbackRate}× Tempo
                   </button>
 
-                  <label className="inline-flex cursor-pointer items-center gap-2 text-amber-100/80">
+                  <label className="inline-flex cursor-pointer select-none items-center gap-2 rounded-xl border border-amber-200/15 bg-amber-200/8 px-3 py-1.5 font-medium text-amber-100/85 transition hover:border-amber-300/35 hover:bg-amber-200/15">
                     <input
                       type="checkbox"
                       checked={autoPlayNext}
                       onChange={(e) => onToggleAutoPlayNext(e.target.checked)}
-                      className="h-4 w-4 rounded border-amber-300/40 bg-[#0a1324] accent-amber-400"
+                      className="peer sr-only"
                     />
+                    <span
+                      aria-hidden="true"
+                      className={`flex h-4 w-4 items-center justify-center rounded-md border transition peer-focus-visible:ring-2 peer-focus-visible:ring-amber-300/60 ${
+                        autoPlayNext
+                          ? 'border-amber-300/80 bg-gradient-to-br from-amber-300 via-amber-400 to-amber-500 text-[#1b1204] shadow-[0_0_10px_rgba(245,158,11,0.35)]'
+                          : 'border-amber-200/30 bg-[#0a1324]/80 text-transparent'
+                      }`}
+                    >
+                      <Check className="h-3 w-3 stroke-[3]" />
+                    </span>
                     <span>Nächstes Kapitel automatisch</span>
                   </label>
                 </div>
@@ -422,7 +463,10 @@ export function AudioPlayerModal({
           {hasNextUnlocked && (
             <button
               type="button"
-              onClick={onPlayNext}
+              onClick={() => {
+                shouldAutoPlayRef.current = true;
+                onPlayNext();
+              }}
               className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-2xl border border-amber-300/20 bg-amber-300/8 px-4 py-2.5 text-sm font-medium text-amber-100 transition hover:border-amber-300/40 hover:bg-amber-300/15"
             >
               <span>Weiter zu Türchen {door.day + 1}</span>
