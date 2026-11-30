@@ -51,7 +51,7 @@ Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprec
 
 - **Standard-`style` statt Einzelregie pro Szene (wichtig gegen Stimm-Brüche):**
   - Da jede Szene ein eigener API-Call ohne Audio-Historie ist, führen ständig wechselnde `style`-Anweisungen zu hörbaren Timbre- und Mikrofon-Nähe-Sprüngen zwischen zwei Szenen.
-  - **Standard für alle regulären Erzähl- und Dialogszenen:** Einheitlich `natural, expressive storytelling` verwenden – der `baseStyle` liefert bereits die warme Hörbuch-Grundfarbe, und der deutsche Text (*flüsterte*, *grinste*, `...`, Gedankenstriche) steuert die Betonung von selbst.
+  - **Standard für alle regulären Erzähl- und Dialogszenen:** Einheitlich `steady, natural storytelling` verwenden – der `baseStyle` liefert bereits die warme Hörbuch-Grundfarbe, und der deutsche Text (*flüsterte*, *grinste*, `...`, Gedankenstriche) steuert die Betonung von selbst.
   - **Abweichungen nur bei echten dramaturgischen Ausnahmen (kurz, ca. 4–8 Wörter auf Englisch):**
     - **Kapitel-Ansage (`00-ansage`):** `warm, inviting chapter opening`
     - **Cliffhanger / echte Spannungsspitze:** `slightly slower, rising suspense`
