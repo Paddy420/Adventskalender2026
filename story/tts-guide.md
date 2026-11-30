@@ -29,9 +29,9 @@ Damit *Charon* über alle 24 Türchen wie ein einziger, vertrauter Hörbuchsprec
 ## 3. Szenen-Splitting (Dramaturgie & Chunk-Größe)
 
 1. **Szene 0 (`00-ansage`):** Immer separat nur die erste Zeile (`Türchen eins. Bernsteinlicht.`) mit `pauseAfterMs: 1600`.
-2. **Inhaltsszenen (`150–300 Wörter` pro Chunk):**
-   - Trenne an **echten Stimmungs-, Orts- oder Zeitwechseln** – nie mitten im Dialog.
-   - **Maximal ~300 Wörter pro Chunk:** Ab ca. 500 Input-Tokens (~350+ deutsche Wörter / ~2 Minuten) teilt `gemini-3.8-flash-tts` lange Requests intern selbst auf, was zu plötzlichen Tonhöhen-Sprüngen mitten im Chunk führen kann. Lange Passagen daher lieber an einem natürlichen Absatzwechsel unterhalb von ~300 Wörtern splitten (`pauseAfterMs: 600–800`), mit demselben Standard-`style`.
+2. **Inhaltsszenen (`150–350 Wörter` pro Chunk, Ziel ~1:45 Min. / ~250–340 Wörter):**
+   - **Nicht zu kleinteilig splitten:** Jeder manuelle Chunk-Schnitt birgt das Risiko eines hörbaren Stimm-Wechsels – daher zusammenhängende Szenen möglichst am Stück lassen und erst **ab ~350 Wörtern** (~1:45–2:00 Min., kurz bevor der interne Modell-Drift einsetzt) an einem natürlichen Absatzwechsel teilen (`pauseAfterMs: 600–800`, gleicher Standard-`style`).
+   - Trenne ansonsten nur an **echten Stimmungs-, Orts- oder Zeitwechseln** – nie mitten im Dialog.
    - **Cliffhanger-Regel:** Die letzten 1–3 Absätze als eigener kurzer Chunk, damit Tempo und Spannung gezielt gedrosselt werden können (`pauseAfterMs: 0` am Kapitelende).
 
 ### Pausen-Richtwerte (`pauseAfterMs`)
