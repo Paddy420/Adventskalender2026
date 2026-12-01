@@ -12,11 +12,11 @@ Unten in der Küche roch es warm nach frischem Kaffee, während hinter der groß
 
 Svenja warf einen schnellen Blick auf die Uhr und seufzte leise. „Du... ich bin heute Morgen einfach nicht aus dem Bett gekommen. Kannst du bitte mit May Gassi gehen?“
 
-Patrick sah kurz zu May hinunter, die sich gerade genüsslich streckte und geräuschvoll mit eingerollter Zungenspitze gähnte. „Okay“, sagte er nüchtern. „Bevor dann niemand mit ihr geht, versuch ich es irgendwie dazwischenzuquetschen.“
+Patrick sah kurz zu May hinunter, die sich gerade genüsslich streckte und geräuschvoll mit eingerollter Zungenspitze gähnte. „Okay“, sagte er nüchtern. „Bevor sonst niemand mit ihr geht, versuch ich es irgendwie dazwischenzuquetschen.“
 
 „Danke“, murmelte Svenja und schraubte den Deckel auf den Becher. Der Kaffee dampfte wie immer, doch der Tresen zwischen ihnen fühlte sich breiter an als sonst.
 
-Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Zweimal hatte sie in der Pause versucht, Doktor Brenner anzurufen, doch jedes Mal war nur der Anrufbeantworter rangegangen. Als eine Kollegin sie auf dem Flur besorgt auf ihre Blässe ansprach und ihr riet, sich auszuruhen, griff Svenja dankbar nach der Ausrede, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
+Bis zum frühen Nachmittag versuchte sich Svenja in Gau-Odernheim auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Zweimal hatte sie in der Pause versucht, Doktor Brenner anzurufen, doch jedes Mal war nur der Anrufbeantworter rangegangen. Als eine Kollegin sie auf dem Flur besorgt auf ihre Blässe ansprach und ihr riet, sich auszuruhen, griff Svenja dankbar nach der Ausrede, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
 
 Statt erst nach Hause zu fahren, bog sie in Lambsheim direkt zum Antiquariat ab.
 
@@ -34,7 +34,7 @@ Doktor Brenners Hand verharrte auf der dunklen Holzplatte. „Sie waren bei eine
 
 „Sie hat keine Ahnung, was der Stein wirklich ist“, beruhigte Svenja ihn rasch. „Für sie ist es bloß ein altes Erbstück mit Riss. Aber sie braucht die exakte Zusammensetzung der Legierung – sonst muss sie tagelang Proben nehmen und testen. In Ihrer Goldschmiede-Chronik standen doch diese Tabellen direkt vor der Zeichnung. Gewichte und Mischungen. Wenn wir die jetzt heraussuchen, kann ich ihr die Werte heute noch durchgeben – dann rührt sie das Bad direkt an.“
 
-Im Laden wurde es totenstill. Nur das gleichmäßige Ticken einer alten Standuhr in der Ecke zählte die Sekunden.
+Im Laden wurde es totenstill. Nur das leise Knacken der alten Dielen unter Doktor Brenners Schuhen unterbrach die Ruhe.
 
 Doktor Brenner sah auf seine Hände hinunter. Als er den Blick hob, lag in seinen grauen Augen ein tiefer, unerschütterlicher Ernst.
 
