@@ -1,16 +1,20 @@
 Türchen zehn. Die Warnung.
 
-Svenja saß noch einen Moment auf der Bettkante und starrte auf das dunkle Display ihres Handys. Ein kurzer Wisch hätte gereicht. Sie hätte sofort gewusst, ob die Fotos aus Kroatien noch da waren – oder ob der Stein über Nacht schon weitergefressen hatte.
+Nach dem Schock vom Vorabend, dass der Stein plötzlich ganze Jahre auf einmal verschluckte, hatte Svenja kaum ein Auge zugetan. Als der Wecker schon zum zweiten Mal klingelte, fühlten sich ihre Beine bleischwer an. Neben ihr rollte May sich genüsslich auf den Rücken, streckte die Pfoten in die Luft und sah sie so unverschämt süß an, dass Svenja wieder unter die Decke sank und ihr ausgiebig den warmen Bauch kraulte. Für ein paar Minuten war dieses verschlafene Kuscheln genau die Ablenkung, die ihr Kopf brauchte – auch wenn sie eigentlich längst aufstehen musste.
 
-Sie ließ das Handy liegen und stand auf. Es brachte nichts, sich verrückt zu machen. Heute zählte nur das, was sie selbst in der Hand hatte.
+Schließlich zwang sie sich doch auf die Bettkante und starrte einen Moment auf das dunkle Display ihres Handys. Ein kurzer Wisch hätte gereicht. Sie hätte sofort gewusst, ob die Fotos aus Kroatien noch da waren – oder ob der Stein über Nacht schon weitergefressen hatte.
+
+Sie ließ das Handy liegen und zog sich rasch an. Es brachte nichts, sich verrückt zu machen. Heute zählte nur das, was sie selbst in der Hand hatte.
 
 Unten in der Küche roch es warm nach frischem Kaffee, während hinter der großen Glastür die feuchte Terrasse unter dem grauen Morgenhimmel glänzte. Patrick lehnte am Tresen, drückte den Stempel der French Press hinunter und goss zuerst in Svenjas Thermobecher, dann in seine eigene Tasse.
 
 „Morgen“, sagte er knapp und schob ihr den Thermobecher über den Tresen, ohne den Blick lange zu heben. „Kaffee ist fertig, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
 
-Im Vorbeigehen kraulte er May, die sich genüsslich lang streckte, geräuschvoll mit eingerollter Zungenspitze gähnte und dann munter hinter ihm her die Treppe hinauf trottete.
+Svenja warf einen schnellen Blick auf die Uhr und seufzte leise. „Du... ich bin heute früh einfach nicht aus dem Bett gekommen. Meinst du, du könntest gleich noch kurz mit May raus?“
 
-Svenja schraubte den Deckel auf den Becher. Der Kaffee dampfte wie immer, doch der Tresen zwischen ihnen fühlte sich breiter an als sonst.
+Patrick sah kurz zu May hinunter, die sich gerade genüsslich streckte und geräuschvoll mit eingerollter Zungenspitze gähnte. „Klar“, sagte er sachlich. „Bevor sie hier noch länger wartet, dreh ich vor meinem Meeting noch eine schnelle Runde mit ihr.“
+
+„Danke“, murmelte Svenja und schraubte den Deckel auf den Becher. Der Kaffee dampfte wie immer, doch der Tresen zwischen ihnen fühlte sich breiter an als sonst.
 
 Bis zum frühen Nachmittag versuchte Svenja in Gau-Odernheim, sich auf ihre Gespräche und Berichte zu konzentrieren. Vergeblich. Zweimal hatte sie in der Pause versucht, Doktor Brenner anzurufen, doch jedes Mal war nur der Anrufbeantworter rangegangen. Als eine Kollegin sie auf dem Flur besorgt auf ihre Blässe ansprach und ihr riet, sich auszuruhen, griff Svenja dankbar nach der Ausrede, murmelte etwas von einer beginnenden Erkältung und machte früher Schluss.
 
