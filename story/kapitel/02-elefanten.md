@@ -16,13 +16,13 @@ Patrick griff nach seiner Tasse und beugte sich für einen schnellen Kuss zu ihr
 
 Patricks Schritte verklangen oben, bis nur noch das leise Murmeln seines Termins durch die offene Tür des Arbeitszimmers drang. Svenja stellte ihre Tasse ab und blickte hinüber zu ihrem Mantel am Haken. Wenn sie den Stein jetzt einfach wegwarf – ganz bewusst, bei vollem Tageslicht –, dann hätte sie endlich Gewissheit. Und diese kleine, lästige Stimme in ihrem Kopf würde Ruhe geben.
 
-Statt wie sonst hinaus in die Felder zu laufen, bog Svenja heute in Richtung Dorfmitte ab. Sie wollte an dem großen, grünen Straßenmülleimer neben der Bushaltestelle vorbeikommen.
+Svenja und May liefen ihre gewohnte Runde über die Bahngleise hinaus. Genau in der Ecke, kurz bevor es in den Feldweg ging, stand der grüne Mülleimer.
 
 Dort blieb sie stehen und zog den Stein aus der Manteltasche. Jetzt war er wieder völlig gewöhnlich – stumpf, milchig und eiskalt. Kein Schimmern, keine Wärme, nur ein Stück dreckiges Glas in angelaufenem Metall.
 
 Ohne zu zögern warf Svenja ihn tief durch den Einwurf.
 
-Ein hohles, klares Klonk hallte aus dem Inneren herauf, als der Stein zwischen zerknüllten Pappbechern auf dem Boden aufschlug.
+Ein hohles, klares Klonk hallte aus dem Inneren herauf, als der Stein zwischen zerknülltem Papier auf dem Boden aufschlug.
 
 Svenja atmete auf. Zur Sicherheit drehte sie beide Manteltaschen komplett nach außen, schüttelte den Stoff aus und fuhr jede Naht entlang. Alles leer. Neben ihr saß May, den Kopf schief gelegt, und beobachtete sie mit wachem, misstrauischem Blick.
 
