@@ -1,8 +1,8 @@
 Türchen zehn. Die Warnung.
 
-Nach dem Schock vom Vorabend, dass der Stein plötzlich ganze Jahre auf einmal verschluckte, hatte Svenja kaum ein Auge zugetan. Als der Wecker schon zum zweiten Mal klingelte, fühlten sich ihre Beine bleischwer an. Neben ihr rollte May sich genüsslich auf den Rücken, streckte die Pfoten in die Luft und sah sie so unverschämt süß an, dass Svenja wieder unter die Decke sank und ihr ausgiebig den warmen Bauch kraulte. Für ein paar Minuten war dieses verschlafene Kuscheln genau die Ablenkung, die ihr Kopf brauchte – auch wenn sie eigentlich längst aufstehen musste.
+Svenja hatte kaum ein Auge zugetan. Der Stein schluckte plötzlich ganze Jahre auf einmal – dieser Gedanke ließ sie die halbe Nacht nicht los. Als der Wecker am Morgen schon zum zweiten Mal klingelte, schaffte sie es trotzdem kaum aus dem Bett. Neben ihr rollte May sich genüsslich auf den Rücken, streckte die Pfoten in die Luft und sah sie so unverschämt süß an, dass Svenja nicht widerstehen konnte. Sie rückte noch näher an das warme Fell, streichelte über Mays weichen Bauch und kraulte sie ausgiebig. Für ein paar Minuten war dieses verschlafene Kuscheln genau die Ablenkung, die ihr Kopf brauchte – auch wenn sie eigentlich längst aufstehen musste.
 
-Schließlich zwang sie sich doch auf die Bettkante und starrte einen Moment auf das dunkle Display ihres Handys. Ein kurzer Wisch hätte gereicht. Sie hätte sofort gewusst, ob die Fotos aus Kroatien noch da waren – oder ob der Stein über Nacht schon weitergefressen hatte.
+Schließlich zwang sie sich doch auf die Bettkante und starrte einen Moment auf das dunkle Display ihres Handys. Ein kurzer Wisch hätte gereicht. Dann wüsste sie sofort, ob die Fotos aus Kroatien noch da waren – oder ob der Stein über Nacht schon weitergefressen hatte.
 
 Sie ließ das Handy liegen und zog sich rasch an. Es brachte nichts, sich verrückt zu machen. Heute zählte nur das, was sie selbst in der Hand hatte.
 
@@ -10,9 +10,9 @@ Unten in der Küche roch es warm nach frischem Kaffee, während hinter der groß
 
 „Morgen“, sagte er knapp und schob ihr den Thermobecher über den Tresen, ohne den Blick lange zu heben. „Kaffee ist fertig, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
 
-Svenja warf einen schnellen Blick auf die Uhr und seufzte leise. „Du... ich bin heute früh einfach nicht aus dem Bett gekommen. Meinst du, du könntest gleich noch kurz mit May raus?“
+Svenja warf einen schnellen Blick auf die Uhr und seufzte leise. „Du... ich bin heute Morgen einfach nicht aus dem Bett gekommen. Kannst du bitte mit May Gassi gehen?“
 
-Patrick sah kurz zu May hinunter, die sich gerade genüsslich streckte und geräuschvoll mit eingerollter Zungenspitze gähnte. „Klar“, sagte er sachlich. „Bevor sie hier noch länger wartet, dreh ich vor meinem Meeting noch eine schnelle Runde mit ihr.“
+Patrick sah kurz zu May hinunter, die sich gerade genüsslich streckte und geräuschvoll mit eingerollter Zungenspitze gähnte. „Okay“, sagte er nüchtern. „Bevor dann niemand mit ihr geht, versuch ich es irgendwie dazwischenzuquetschen.“
 
 „Danke“, murmelte Svenja und schraubte den Deckel auf den Becher. Der Kaffee dampfte wie immer, doch der Tresen zwischen ihnen fühlte sich breiter an als sonst.
 
