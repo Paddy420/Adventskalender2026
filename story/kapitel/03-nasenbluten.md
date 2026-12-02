@@ -20,35 +20,35 @@ Am Samstagmorgen drückte ein feuchter Wind die tiefhängenden Wolken gegen die 
 
 Stirnrunzelnd blickte sie auf ihre nackten Finger – weder Ehering noch Verlobungsring waren da.
 
-Reflexartig lief sie hinüber ins Schlafzimmer zum Nachttisch. Nichts. Mit einem kalten Ziehen im Bauch griff sie nach ihrem Handy und öffnete die Galerie. Hastig wischte sie zurück bis in den Mai zweitausendfünfundzwanzig, den Monat ihrer Hochzeit. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein einziges Foto von diesem Tag. Ihr Brustkorb zog sich zusammen, als fehlte ihr plötzlich die Luft. Sie ließ das Telefon auf das Holz sinken und stützte sich einen Moment lang an der Bettkante ab, bis das Zittern in ihren Händen nachließ.
+Reflexartig lief sie hinüber ins Schlafzimmer zum Nachttisch. Nichts. Hastig griff sie nach ihrem Handy und öffnete die Galerie. Sie wischte zurück bis in den Mai zweitausendfünfundzwanzig, den Monat ihrer Hochzeit. Alltagsbilder waren da, ein paar Schnappschüsse mit Freunden – doch kein weißes Kleid, keine Trauung, kein einziges Foto von diesem Tag. Ihr Brustkorb zog sich zusammen, als fehlte ihr plötzlich die Luft. Sie ließ das Telefon auf das Holz sinken und stützte sich einen Moment lang an der Bettkante ab, bis das Zittern in ihren Händen nachließ.
 
-Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem French-Press-Kaffee und warmem Rührei herüber. Patrick stand hinter dem Tresen und schnitt Brötchen auf, während May zusammengerollt auf der Couch lag.
+Langsam ging Svenja die Treppe hinunter. Aus der Küche zog der Duft von frischem Kaffee und warmem Rührei herüber. Patrick stand hinter dem Herd und wendete das Rührei in der Pfanne, während May zusammengerollt auf der Couch lag.
 
-Svenjas Blick fiel sofort auf seine rechte Hand am Brotmesser. Sein Ringfinger war genauso nackt wie ihrer.
+Svenja blieb vor dem Tresen stehen. Ihr Blick fiel sofort auf seine rechte Hand am Pfannenwender. Sein Ringfinger war genauso nackt wie ihrer.
 
-Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. „Du, Schatz“, sagte sie vom Türrahmen aus. „Du hast doch gestern Abend selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
+Ihr Puls raste, doch sie zwang sich, ruhig zu bleiben. „Du, Schatz“, sagte sie leise. „Du hast doch gestern Abend selbst gesagt, wir waren nach unserer Hochzeit in Belgien.“
 
 Seine Hand hielt mitten in der Bewegung inne. Für den Bruchteil einer Sekunde wirkte Patricks Blick seltsam leer. Er verzog leicht das Gesicht, als würde ihm ein scharfer Stich durch den Kopf fahren. Dann blinzelte er und lächelte wieder ganz entspannt.
 
-„Wieso sollte ich sowas sagen? Wir haben nur über den Kurztrip nach Belgien gesprochen.“ Er legte das aufgeschnittene Brötchen auf einen Teller und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
+„Wieso sollte ich sowas sagen? Wir haben nur über den Kurztrip nach Belgien gesprochen.“ Er schob die Pfanne zur Seite, stellte einen Teller mit aufgeschnittenen Brötchen bereit und sah sie mit einem schiefen Grinsen an. „Schatz, wir sind doch gar nicht verheiratet. Ist das etwa ein weiterer Wink mit dem Zaunpfahl? Du weißt schon, was das alles kostet.“
 
-Alle Vorsicht fiel von ihr ab. Svenja trat rasch an den Tresen. „Doch, sind wir! Du hast vor all unseren Freunden gestanden und dein Ehegelübde vorgelesen – deine Stimme ist gekippt, du hast fast geweint!“
+Alle Vorsicht fiel von ihr ab. Svenja trat rasch an Patrick heran. „Doch, sind wir! Du hast vor all unseren Freunden gestanden und dein Ehegelübde vorgelesen – deine Stimme ist gekippt, du hast fast geweint!“
 
-Patrick legte das Messer ab. Seine Brauen zogen sich tief zusammen, und er rieb sich kurz über die Stirn. „Schatz, ich mach mir langsam Sorgen um dich... wovon redest du?“
+Patrick legte den Pfannenwender ab. Seine Brauen zogen sich tief zusammen, und er rieb sich kurz über die Stirn. „Schatz, ich mach mir langsam Sorgen um dich... wovon redest du?“
 
-„Und danach die fette Technoparty bis fünf Uhr morgens!“, drängte sie verzweifelt und fasste über die Arbeitsplatte nach seinem Handgelenk. „Alle haben getanzt, es war die schönste Nacht unseres Lebens – denk nach, bitte.“
+„Und danach die fette Technoparty bis fünf Uhr morgens!“, drängte sie verzweifelt und fasste direkt nach seinem Handgelenk. „Alle haben getanzt, es war die schönste Nacht unseres Lebens – denk nach, bitte.“
 
 Sein Blick hing an ihrem Gesicht, wanderte dann angestrengt ins Leere – und da traf es ihn. Er zog scharf die Luft ein, zuckte heftig zusammen, riss den Arm weg und presste beide Handballen fest gegen seine Schläfen.
 
 „Warte mal...“, stöhnte er heiser. Alle Farbe wich aus seinem Gesicht. „Alter, mein Kopf.“
 
-Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante des Tresens fest. Sein ganzer Körper war angespannt, sein Atem ging flach und stoßweise. Als er kurz aufsah, flackerte blanke Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
+Seine Knie gaben leicht nach. Er ließ die Hände sinken und krallte sich an der Kante der Arbeitsplatte fest. Sein ganzer Körper war angespannt, sein Atem ging flach und stoßweise. Als er kurz aufsah, flackerte blanke Verwirrung in seinen Augen, als würde der ganze Raum vor ihm verschwimmen.
 
 Im nächsten Moment lief ein feines, hellrotes Rinnsal aus seiner Nase über seine Oberlippe.
 
 Svenjas Herz setzte einen Schlag aus.
 
-„Oh Gott, Schatz, es tut mir leid!“, keuchte sie, riss ein Stück Küchenrolle ab und eilte zu ihm hinüber. „Ganz ruhig, atme tief durch.“
+„Oh Gott, Schatz, es tut mir leid!“, keuchte sie und riss ein Stück Küchenrolle ab. „Ganz ruhig, atme tief durch.“
 
 Behutsam tupfte sie das Blut weg. Leise fiepend sprang May von der Couch, trabte herüber und drückte ihre kalte Nase gegen Patricks Beine. Er zitterte leicht und hielt die Augen gegen das grelle Tageslicht zusammengekniffen.
 
