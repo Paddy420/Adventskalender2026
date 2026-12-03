@@ -107,12 +107,12 @@ Diese realen Meilensteine von Svenja & Patrick dienen als emotionale Anker beim 
 
 ## 7. Familie & enges Umfeld (für Konsistenz ohne Namens-Erfindungen)
 
-- **Trauzeugin / enge Freundin:** **Janina** *(Türchen 3 & 4; verheiratet mit **Sebb**, hat mittlerweile ein Kind)*
+- **Trauzeugin / enge Freundin:** **Janina** *(Türchen 3 & 4; verheiratet mit **Sebb**, hat mittlerweile ein Kind namens **Mika**)*
 - **Weitere enge Freundin:** **Marie** *(wird von Janina in Türchen 4 als alternative Trauzeugin vorgeschlagen)*
 - **Arbeitskollege (Südafrika-Mitbringsel):** **Jan** *(Türchen 2)*
-- **Patricks Familie** *(typischer Wochenend-Treffpunkt – ohne besonderen Anlass meist zum Abendessen bei Ilona & Andi; **May ist dabei**; die Sitzgelegenheiten am Esstisch haben **keine Stuhllehnen**)*:
-  - **Mutter:** **Ilona** *(wünscht sich sehr Hochzeit & weitere Enkelkinder)*
-  - **Stiefvater:** **Andi**
+- **Patricks Familie** *(typischer Wochenend-Treffpunkt – ohne besonderen Anlass meist zum Abendessen bei Ilona & Andy; **May ist dabei und liegt brav auf ihrer Decke**; die Sitzgelegenheiten am Esstisch haben **keine Stuhllehnen**)*:
+  - **Mutter:** **Ilona** *(wünscht sich sehr Hochzeit & weitere Enkelkinder; trinkt mit Andy gern Weinschorle)*
+  - **Stiefvater:** **Andy**
   - **Schwester:** **Laura** & ihr Mann **Rudi** *(bauen gerade ein Haus – Rudi redet gern technisch über Baustelle/Statik)*
   - **Kinder von Laura & Rudi:** **Erik** (6–7 Jahre) und **Mona** (2 Jahre)
   - *(Hinweis: In Szenen nicht alle aufzählen wie eine Liste – nur 2–3 gezielt und natürlich einbinden.)*
