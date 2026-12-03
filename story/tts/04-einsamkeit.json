@@ -1,0 +1,58 @@
+{
+  "day": 4,
+  "slug": "04-einsamkeit",
+  "sourceFile": "story/kapitel/04-einsamkeit.md",
+  "outputFile": "content/audio/04.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Patrick": "Patrik",
+    "Patricks": "Patriks"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening",
+      "pauseAfterMs": 1600,
+      "text": "Türchen vier. Einsamkeit."
+    },
+    {
+      "id": "01-samstag-telefonat",
+      "label": "Samstag: Telefonat mit Janina",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2400,
+      "text": "Svenja stand reglos in der stillen Küche und presste das Handy ans Ohr. Aus dem Hörer drang nur schwaches Rauschen. Ihr Kopf war wie leergefegt.\n\n„Mai zweitausendfünfundzwanzig“, flüsterte sie verzweifelt. „Du hast bei der Trauung Wünsche für uns vorgelesen – und wir hatten sogar Jannik als Fotografen, genau wie bei eurer Hochzeit.“\n\nAm Telefon wurde es still, als versuche Janina tatsächlich, danach zu greifen. „Jannik... warte mal“, murmelte sie zögernd – und zog dann plötzlich scharf die Luft ein. „Au... keine Ahnung, was das eben war. Mir ist auf einmal ein richtig fieser Stich durch den Kopf gefahren. Svenja, sag mal, ist bei dir wirklich alles okay? Du machst mir echt ein bisschen Angst.“\n\nEisige Kälte schoss Svenja in die Glieder. Nicht schon wieder. Nicht auch noch bei Janina.\n\n„Alles gut, entschuldige“, presste sie hastig hervor und zwang ihre Stimme in ein bemüht lockeres Lachen. „Ich... ich wollte eigentlich nur wissen: Falls Patrick mir irgendwann doch mal einen Antrag macht – würdest du dann meine Trauzeugin sein?“\n\nJanina atmete hörbar erleichtert aus und lachte kurz auf, noch immer ein wenig irritiert. „Ach so! Mann, du hast mir gerade echt einen Schrecken eingejagt.“ Einen Moment lang sagte sie nichts, dann fügte sie warm hinzu: „Aber ganz ehrlich, jetzt mit Mika schaffe ich das organisatorisch einfach nicht mehr. Frag doch lieber Marie, die macht das bestimmt wunderbar.“\n\nSvenja murmelte irgendeinen Abschied und legte rasch auf. Ihre Hände zitterten so stark, dass das Handy gegen die Arbeitsplatte schlug."
+    },
+    {
+      "id": "02-sonntag-familienessen",
+      "label": "Sonntagabend: Familienessen bei Ilona und Andy",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2400,
+      "text": "Den Rest des Samstags hielt Svenja sich zurück und fragte kein einziges Mal mehr nach. Erst am Sonntagabend, am großen Esstisch ihrer Schwiegereltern, merkte sie, wie unerträglich dieses Schweigen war. Zwischen Schüsseln, Gläsern und dem vertrauten Stimmengewirr erklärte Rudi begeistert irgendetwas über Porenbeton, Ringanker und die Statik ihrer Baustelle. Svenja verstand kein Wort. Neben ihr klopfte die kleine Mona mit dem Löffel gegen den Teller, während May brav auf ihrer Decke lag.\n\nAuf ihrer anderen Seite saß Patrick ganz entspannt und legte beiläufig eine Hand auf ihr Knie. Von der Migräne und dem Nasenbluten am Vortag war keine Spur mehr zu sehen. Er sah gesund aus, warm und völlig bei sich – und genau das machte Svenja fast wahnsinnig.\n\n„Ach, ihr zwei“, sagte Ilona irgendwann lächelnd, als sie sich und Andy Weinschorle nachschenkte. „Wann ist es bei euch eigentlich mal so weit mit dem Heiraten? Und ein paar weitere Enkelkinder würden hier am Tisch ja auch nicht schaden.“\n\nDurch die Runde ging ein warmes, vergnügtes Schmunzeln.\n\nNormalerweise hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlich wussten Patrick und sie noch nicht einmal, ob sie überhaupt Kinder wollten. Doch heute fehlte ihr selbst dafür die Kraft.\n\n„Genau, Patrick“, neckte Laura ihren Bruder von gegenüber. „Nach zehn Jahren wird es langsam mal Zeit, oder? Meine Kinder wünschen sich Cousins und Cousinen.“\n\nPatrick lachte leise, zog Svenja kurz an sich und drückte ihr einen Kuss auf die Wange. „Sie hat gestern Morgen beim Frühstück schon mal angetestet, wie ich reagiere“, sagte er gut gelaunt und grinste sie an. „Scheint, als würde hier jemand sehr deutliche Signale senden.“\n\nSvenja blieb die Luft weg. In seiner Erinnerung war ihre Verzweiflung von gestern Morgen einfach zu einem harmlosen Scherz geschrumpft. Und das Blut? Erinnerte er sich daran? Sie traute sich nicht zu fragen.\n\nSie sah in lauter vertraute, herzliche Gesichter. Niemand spielte hier ein Spiel, niemand zwinkerte heimlich dem anderen zu. Stumm biss sie sich auf die Lippe. Sie wagte kein Wort mehr. Nicht, solange eine einzige falsche Frage jedem in dieser Runde wehtun konnte."
+    },
+    {
+      "id": "03-montag-chats",
+      "label": "Montag: Büro-Abschied, gelöschte Chats & Wutausbruch",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 1100,
+      "text": "Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Sonst machte Svenjas Herz bei dem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den Kaffee zum Mitnehmen in die Hand und küsste sie auf die Stirn. „Bis heute Abend, mein Engel“, sagte er sanft. „Ich bin gegen sechs wieder da.“\n\nAls sie am Nachmittag nach der Schule und einer schnellen Gassirunde durch die feuchte Kälte wieder im stillen Haus war, hielt sie es nicht mehr aus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein einziges Bild vom Mai.\n\nMit klammen Fingern tippte sie auf ihr eigenes Profil. Dort stand wieder ihr alter Name. Svenja Hinz.\n\nNiemand auf der Welt wusste es mehr. Niemand außer ihr.\n\nEine heiße, hilflose Wut stieg in ihr auf, so plötzlich, dass ihr die Tränen in die Augen schossen. Sie ging in die Küche, riss die Schublade auf und kippte den Stein aus der Metalldose auf den Tresen. Sofort zuckte May im Wohnzimmer hoch und begann, sich unruhig hinter dem Ohr zu kratzen.\n\nUnter der milchigen Oberfläche zog sich tief im Inneren wieder dieses warme, verhasste Bernsteinlicht durch den Kern.\n\n„Es reicht“, flüsterte Svenja mit bebender Stimme. „Du nimmst mir das nicht weg.“"
+    },
+    {
+      "id": "04-keller-hammer",
+      "label": "Keller: Der Hammer-Versuch",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 1300,
+      "text": "Ohne weiter nachzudenken, griff sie nach dem Stein und lief die Treppe hinunter in den Keller. Aus der Abstellkammer nahm sie den schweren Hammer und ein altes Flammkuchenbrettchen, um den Vinylboden nicht zu ruinieren. Sie kniete sich hin, legte es vor sich ab und setzte das verfluchte Ding in die Mitte. Dann holte sie mit beiden Händen aus.\n\nDer Schlag krachte laut durch den Keller.\n\nEin harter, metallischer Rückstoß schoss bis in ihre Handgelenke und ließ ihre Finger taub kribbeln. Das Eisen prallte scharf ab, als hätte sie auf massiven Fels geschlagen. Schwer atmend schlug sie noch einmal zu, härter diesmal, mit aller Verzweiflung, die sich seit Tagen in ihrer Brust gestaut hatte.\n\nWieder dieses helle, unnachgiebige Klirren – und direkt darunter ein trockenes Knacken.\n\nSie ließ den Hammer neben sich sinken und starrte hinunter. Unter der Wucht war das Brettchen glatt durchgebrochen. Doch auf dem Stein war nicht ein Kratzer. Er lag mitten zwischen den beiden Hälften – nicht einmal weggesprungen, unversehrt und stumpf wie zuvor."
+    },
+    {
+      "id": "05-praegung-cliffhanger",
+      "label": "Küchenfenster: Alte Kerben & Prägung",
+      "style": "slightly slower, rising suspense",
+      "pauseAfterMs": 0,
+      "text": "Mit zitternden Fingern hob Svenja ihn auf. Er war auf einmal wieder eiskalt. Sie ging zurück nach oben ans Küchenfenster und hielt ihn ins schwindende Tageslicht. Sie wollte sehen, ob der Schlag wenigstens eine winzige Spur hinterlassen hatte.\n\nDer Stein selbst war völlig glatt – bis auf den vertrauten Haarriss. Doch als sie das Metall langsam drehte, stutzte sie.\n\nEntlang der Messingfassung zogen sich mehrere tiefe Kerben – nicht frisch und hell glänzend wie von ihrem Hammer, sondern angelaufen, alt und abgegriffen.\n\nJemand vor ihr hatte schon einmal versucht, genau diese Fassung aufzuhebeln. Vorsichtig wendete sie den Stein auf die Rückseite und beugte sich dichter darüber.\n\nDort, kaum größer als ein Stecknadelkopf ins dunkle Messing geschlagen, saß eine alte, feine Prägung. Zwei ineinander verschlungene Ringe – und mitten dazwischen eine winzige Sanduhr."
+    }
+  ]
+}
