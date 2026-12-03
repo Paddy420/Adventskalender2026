@@ -22,13 +22,15 @@ Auf ihrer anderen Seite saß Patrick ganz entspannt und legte beiläufig eine Ha
 
 Durch die Runde ging ein warmes, vergnügtes Schmunzeln.
 
+Normalerweise hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlich wussten Patrick und sie noch nicht einmal, ob sie überhaupt Kinder wollten. Doch heute fehlte ihr selbst dafür die Kraft.
+
 „Genau, Patrick“, neckte Laura ihren Bruder von gegenüber. „Nach zehn Jahren wird es langsam mal Zeit, oder? Meine Kinder wünschen sich Cousins und Cousinen.“
 
 Patrick lachte leise, zog Svenja kurz an sich und drückte ihr einen Kuss auf die Wange. „Sie hat gestern Morgen beim Frühstück schon mal angetestet, wie ich reagiere“, sagte er gut gelaunt und grinste sie an. „Scheint, als würde hier jemand sehr deutliche Signale senden.“
 
 Svenja blieb die Luft weg. In seiner Erinnerung war ihre Verzweiflung von gestern Morgen einfach zu einem harmlosen Scherz geschrumpft. Und das Blut? Erinnerte er sich daran? Sie traute sich nicht zu fragen.
 
-Normalerweise hätte Svenja sich über Ilonas Enkel-Spruch sofort geärgert. Schließlich wussten Patrick und sie noch nicht einmal, ob sie überhaupt Kinder wollten. Doch heute fehlte ihr selbst dafür die Kraft. Sie sah in lauter vertraute, herzliche Gesichter. Niemand spielte hier ein Spiel, niemand zwinkerte heimlich dem anderen zu. Stumm biss sie sich auf die Lippe. Sie wagte kein Wort mehr. Nicht, solange eine einzige falsche Frage jedem in dieser Runde wehtun konnte.
+Sie sah in lauter vertraute, herzliche Gesichter. Niemand spielte hier ein Spiel, niemand zwinkerte heimlich dem anderen zu. Stumm biss sie sich auf die Lippe. Sie wagte kein Wort mehr. Nicht, solange eine einzige falsche Frage jedem in dieser Runde wehtun konnte.
 
 Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Sonst machte Svenjas Herz bei dem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den French-Press-Kaffee zum Mitnehmen in die Hand und küsste sie auf die Stirn. „Bis heute Abend, mein Engel“, sagte er sanft. „Ich bin gegen sechs wieder da.“
 
