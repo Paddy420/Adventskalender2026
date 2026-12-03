@@ -32,7 +32,7 @@ Svenja blieb die Luft weg. In seiner Erinnerung war ihre Verzweiflung von gester
 
 Sie sah in lauter vertraute, herzliche Gesichter. Niemand spielte hier ein Spiel, niemand zwinkerte heimlich dem anderen zu. Stumm biss sie sich auf die Lippe. Sie wagte kein Wort mehr. Nicht, solange eine einzige falsche Frage jedem in dieser Runde wehtun konnte.
 
-Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Sonst machte Svenjas Herz bei dem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den French-Press-Kaffee zum Mitnehmen in die Hand und küsste sie auf die Stirn. „Bis heute Abend, mein Engel“, sagte er sanft. „Ich bin gegen sechs wieder da.“
+Der Montagmorgen begann grau und viel zu früh. Draußen nieselte es gegen die Scheiben, und drinnen stand Patrick ausnahmsweise schon im Hemd in der Küche, weil er an diesem Tag ins Büro fuhr. Sonst machte Svenjas Herz bei dem Anblick immer einen kleinen, stolzen Sprung. Heute schaffte sie kaum ein müdes Lächeln. Wie jeden Morgen drückte er ihr den Kaffee zum Mitnehmen in die Hand und küsste sie auf die Stirn. „Bis heute Abend, mein Engel“, sagte er sanft. „Ich bin gegen sechs wieder da.“
 
 Als sie am Nachmittag nach der Schule und einer schnellen Gassirunde durch die feuchte Kälte wieder im stillen Haus war, hielt sie es nicht mehr aus. Das ganze Wochenende über hatte sie sich nicht getraut, in ihre Chats zu sehen. Jetzt öffnete Svenja auf dem Handy doch die Hochzeitsgruppe – oder versuchte es zumindest. Der Chat war einfach weg. Auch im Familienchat fand sich kein Glückwunsch, kein einziges Bild vom Mai.
 
