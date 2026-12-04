@@ -1,6 +1,6 @@
 Türchen vierzehn. In Scherben.
 
-Svenja eilte die letzten Schritte über das Pflaster und trat auf die Schwelle der weit offenen grünen Holztür – und augenblicklich schlug ihr eine Welle entgegen, die sie jäh zurückzucken ließ.
+Svenja eilte die letzten Schritte über das Pflaster und trat auf die Schwelle der weit offenen grünen Holztür. Augenblicklich schlug ihr eine Welle entgegen, die sie jäh zurückzucken ließ.
 
 Kein warmer Duft nach Bienenwachs, Tee und Zimt. Stattdessen hing eine scharfe, beißend-säuerliche Wolke in der Werkstatt, die sich sofort wie Nadeln in Svenjas Nase bohrte. Reflexartig hielt sie die Luft an, zog den Wollschal hoch über Mund und Nasenrücken und blinzelte gegen das leichte Brennen in ihren Augen. Es roch stechend nach Essig, altem Metall und etwas seltsam Bitterem, das sich schwer auf die Zunge legte.
 
@@ -10,9 +10,9 @@ Die beiden großen Sprossenfenster standen weit auf Kipp, doch die kalte Dezembe
 
 Frida richtete sich steif auf und wischte sich mit dem Handrücken eine Strähne aus der Stirn. Sie trug noch ihren dicken Steppmantel über der bunten Strickjacke, als sei sie selbst erst vor wenigen Minuten angekommen. Ihre Augen hinter der runden Brille wirkten müde und fassungslos.
 
-„Bleib bloß an der Tür stehen, Svenja“, warnte sie heiser und schob das Kehrblech mit dem Fuß zur Seite. „Hier liegen überall winzige Splitter, und wenn du in die Lache trittst, kriegst du diesen Gestank nie wieder aus den Schuhen.“
+„Bleib bloß an der Tür stehen, Svenja“, warnte sie heiser und schob das Kehrblech mit dem Fuß zur Seite. „Hier liegen überall feine Splitter, und wenn du in die Lache trittst, kriegst du diesen Gestank nie wieder aus den Schuhen.“
 
-Svenja gehorchte und ließ den Blick ungläubig durch den Raum wandern. Hinter dem Tresen standen zwei Schubladen weit herausgezogen, dazwischen lagen verstreute Quittungen und kleine Schachteln auf dem Boden. Und die kleine graue Geldkasse stand mit aufgebrochenem Deckel sperrangelweit offen.
+Svenja gehorchte und ließ den Blick ungläubig durch den Raum wandern. Hinter dem Tresen standen zwei Schubladen weit herausgezogen, dazwischen lagen verstreute Quittungen und geöffnete Schachteln auf dem Boden. Und die graue Geldkasse stand mit aufgebrochenem Deckel sperrangelweit offen.
 
 „Hat jemand bei dir eingebrochen?“, fragte sie leise und ließ den Schal ein Stück sinken, nur um sofort wieder flach durch den Mund zu atmen.
 
@@ -20,7 +20,7 @@ Frida nickte stumm und stützte sich an der Kante der Werkbank ab. „Hinten zum
 
 „Und was fehlt?“, hakte Svenja nach. „Hat er die Kasse ausgeräumt?“
 
-„Die Scheine sind fast alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen vor der Werkbank. „Das große Glas mit deinem fertigen Spezialbad hat er auf den Steinboden geknallt. Bis auf den letzten Tropfen hinüber.“
+„Die Scheine sind fast alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen auf dem kalten Boden. „Das große Glas mit deinem fertigen Spezialbad hat er auf den Steinboden geknallt. Bis auf den letzten Tropfen hinüber.“
 
 In Svenjas Brust sackte alles schwer in die Tiefe. Die runde Metalldose in ihrer Manteltasche fühlte sich plötzlich an wie ein Klumpen Blei, dumpf und fiebrig warm durch den dicken Stoff.
 
@@ -50,7 +50,7 @@ Svenja ließ das Handy auf den Beifahrersitz sinken und fuhr weiter nach Lambshe
 
 Als Svenja ausstieg und auf das gepflegte Fachwerkhaus zuging, bremste sie unwillkürlich ab.
 
-Hinter der Glasscheibe der Ladentür hing das kleine Schild auf Geschlossen – an einem Dienstagmorgen um kurz nach neun. Die schweren Vorhänge hinter dem Schaufenster waren bis auf den letzten Zentimeter zugezogen, und auch oben hinter den Fenstern der Wohnung regte sich nichts.
+Hinter der Glasscheibe der Ladentür stand das kleine Schild auf Geschlossen – an einem Dienstagmorgen um kurz nach neun. Die schweren Vorhänge hinter dem Schaufenster waren bis auf den letzten Zentimeter zugezogen, und auch oben hinter den Fenstern der Wohnung regte sich nichts.
 
 Svenja stieg die zwei flachen Steinstufen hinauf und drückte den Messingknopf der Klingel. Irgendwo tief im Haus schrillte ein gedämpfter Ton.
 
@@ -60,7 +60,7 @@ Sie zählte stumm bis zehn, dann drückte sie erneut auf die Klingel – diesmal
 
 Endlich knarrte drinnen eine Diele. Zögernde Schritte näherten sich der Tür. Ein Schlüssel drehte sich im Schloss.
 
-Die schwere Holztür öffnete sich nur einen schmalen Spalt weit. Doktor Brenner blieb halb im Schatten des dunklen Ladens stehen, eine Hand fest an der Türklinke, die andere von innen gegen das Türblatt gestemmt. Er trug keinen Pullover und keine Brille, nur ein zerknittertes Hemd. Sein Gesicht war kalkweiß, die tiefen Schatten unter seinen Augen wirkten noch dunkler als am Samstag. Als er Svenja erkannte, zuckte sein Blick für einen winzigen Moment nervös zur Seite.
+Die schwere Holztür öffnete sich nur einen schmalen Spalt weit. Doktor Brenner blieb halb im Schatten des dunklen Ladens stehen, eine Hand fest an der Klinke, die andere von innen gegen das Holz gestemmt. Er trug keinen Pullover und keine Brille, nur ein zerknittertes Hemd. Sein Gesicht war kalkweiß, die tiefen Schatten unter seinen Augen wirkten noch dunkler als am Samstag. Als er Svenja erkannte, zuckte sein Blick für einen winzigen Moment nervös zur Seite.
 
 „Frau Noll“, sagte er gepresst und straffte mühsam die Schultern. „Bitte entschuldigen Sie. Mir geht es heute überhaupt nicht gut – mein Kreislauf macht Probleme. Ich habe den Laden deshalb geschlossen gelassen.“
 
