@@ -6,15 +6,15 @@ Auf der Rückseite der dunklen Messingfassung saß der winzige, sauber eingeschl
 
 Svenja riss ein Blatt Küchenpapier von der Rolle, legte den Stein darauf und hielt ihr Handy dicht darüber. Zweimal drückte sie ab, zweimal entstand nur ein verschwommener Fleck. Erst als sie das Blitzlicht auf Dauerbetrieb schaltete und den Winkel leicht drehte, zeichnete sich die Prägung endlich glasklar auf dem Bildschirm ab.
 
-Im Wohnzimmer gab May ein kurzes, missmutiges Schnaufen von sich. Svenja ließ den Stein rasch zurück in die Metalldose gleiten, drückte den Deckel fest zu und nahm sie mit hinüber aufs Sofa. Patrick würde erst gegen sechs aus dem Büro zurück sein – sie hatte noch Zeit für sich.
+Im Wohnzimmer gab May ein kurzes, missmutiges Schnaufen von sich. Svenja ließ den Stein rasch zurück in die Metalldose gleiten, drückte den Deckel fest zu und lehnte sich an den Küchentresen. Patrick würde erst gegen sechs aus dem Büro zurück sein – sie hatte noch Zeit für sich.
 
-Sie stellte die verschlossene Dose neben sich auf den Wohnzimmertisch. Für endlose Suchlisten hatte sie keine Geduld. Stattdessen öffnete sie direkt auf dem Handy Claude und lud das scharfe Foto der Prägung hoch. Dazu tippte sie ein paar Stichworte – alte Messingfassung, historischer Schmuck, zwei verschlungene Ringe mit einer Sanduhr dazwischen.
+Für endlose Suchlisten hatte sie keine Geduld. Stattdessen öffnete sie Claude auf dem Handy und lud das scharfe Foto der Prägung hoch. Dazu tippte sie ein paar Stichworte – alte Messingfassung, historischer Schmuck, zwei verschlungene Ringe mit einer Sanduhr dazwischen.
 
-Während die Antwort Zeile für Zeile über das Display lief, legte Svenja ihre freie Hand auf den Tisch – und streifte mit den Knöcheln die Dose.
+Während die Antwort Zeile für Zeile über das Display lief, stützte Svenja sich mit der freien Hand auf dem Tresen ab – und streifte mit den Fingern die Dose.
 
 Sie stutzte.
 
-Das Metall war deutlich wärmer als die kühle Tischplatte, fast wie eine Tasse Tee, die schon eine Weile stand. Mit klopfendem Herzen hob Svenja den Deckel nur einen winzigen Spalt weit an. Sofort hob May am anderen Ende des Sofas misstrauisch den Kopf. Aus dem Inneren der Dose schimmerte ein ruhiges, bernsteinfarbenes Licht – heller und stetiger als je zuvor. Rasch klappte sie den Deckel wieder zu. Die Zeit lief ihr davon.
+Das Metall war deutlich wärmer als die kühle Arbeitsplatte, fast wie eine Tasse Tee, die schon eine Weile stand. Mit klopfendem Herzen hob Svenja den Deckel nur einen winzigen Spalt weit an. Aus dem Inneren schimmerte ein ruhiges, bernsteinfarbenes Licht – heller und stetiger als je zuvor. Rasch klappte sie den Deckel wieder zu. Die Zeit lief ihr davon.
 
 Dann richtete sich ihr Blick zurück auf das Handy – und sie hielt mitten in der Bewegung inne.
 
