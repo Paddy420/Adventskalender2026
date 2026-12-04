@@ -6,7 +6,7 @@ Der erste Schnee im Dezember schluckte jedes Geräusch. Nur das helle Knirschen 
 
 Vor ihnen tobte May ausgelassen durch das dünne Weiß am Wegesrand. Eine besonders große Flocke landete direkt auf ihrer feuchten schwarzen Nase. Die Hündin hielt abrupt inne, schielte nach unten und nieste so empört, dass Svenja auflachen musste. Ein Ohr lag nach hinten geklappt, das andere stand steil in die kalte Luft.
 
-Patrick lachte mit ihr, bückte sich und formte aus dem frischen Schnee einen kleinen Ball. Kaum hatte er ihn in hohem Bogen geworfen, schoss May los, schnappte mitten im Sprung danach, sodass der Schneeball in einer weißen Wolke zerplatzte, und trottete stolz zu ihm zurück. Zielstrebig stupste sie ihm ans Schienbein und sah ihn aus dunklen Augen auffordernd an.
+Patrick lachte mit ihr, bückte sich und formte aus dem frischen Schnee einen kleinen Ball. Er warf ihn in hohem Bogen den Weg entlang. May schoss sofort los und schnappte mitten im Sprung danach. Der Schneeball zerplatzte in einer weißen Wolke, und May trottete stolz zu ihm zurück. Zielstrebig stupste sie ihm ans Schienbein und sah ihn aus dunklen Augen auffordernd an.
 
 Patrick ging in die Hocke und kraulte ihr ausgiebig den Nacken. „Dein Hund mag mich ja schneller als erwartet“, sagte er grinsend und sah zu Svenja hoch. „Die weiß genau, wie sie Leute um den Finger wickelt.“
 
@@ -18,7 +18,7 @@ Als sie langsam Richtung Ortsrand umkehrten, blieben feine Flocken auf Patricks 
 
 Svenja schmunzelte, und selbst in der klaren Frostluft stieg ihr eine angenehme Wärme in die Wangen. „Ich wollte dem Koch nicht den Abend verderben. Die Soße war ja trotzdem richtig gut.“
 
-„Gemerkte Regel Nummer eins“, murmelte Patrick und sein Lächeln wurde breiter. „Keine Pilze. Niemals.“
+„Ist notiert“, murmelte Patrick, und sein Lächeln wurde breiter. „Keine Pilze. Niemals.“
 
 Kurz vor den ersten Häusern von Lambsheim wurde er langsamer. Er blieb am Rand des Feldwegs stehen und musterte ihre gerötete Nasenspitze einen Herzschlag länger als nötig – mit diesem offenen, fast schüchternen Strahlen, das Svenja so lange nicht mehr in seinem Gesicht gesehen hatte.
 
@@ -28,15 +28,15 @@ Svenja hielt für einen Moment den Atem an. So mühelos hatte sein Kopf die fehl
 
 „Ja“, antwortete sie sanft, und ihr Hals wurde eng. „Ziemlich verrückt.“
 
-Zurück in der Küche drückte Patrick die French Press hinunter und goss zwei dampfende Tassen ein. Ohne zu fragen, schüttete er genau den Schuss Milch in ihren Kaffee, den sie immer mochte – als erinnerten sich seine Hände an Dinge, die sein Kopf längst verloren hatte. Kurz darauf musste er nach oben an den Schreibtisch, nicht ohne ihr von der Treppe aus noch einmal zuzuzwinkern.
+Zurück in der Küche drückte Patrick die French Press hinunter und goss zwei dampfende Tassen ein. Ohne zu fragen, ob sie Milch oder Zucker wollte, schob er ihr den tiefschwarzen Kaffee in ihrer Lieblingstasse über den Tresen – als wüssten seine Hände noch Dinge, die sein Kopf längst verloren hatte. Kurz darauf musste er nach oben an den Schreibtisch, nicht ohne ihr von der Treppe aus noch einmal zuzuzwinkern.
 
 Draußen vor den dünnen Vorhängen schimmerten die Straßenlaternen am Abend nur noch als matte Lichthöfe im feinen Schneetreiben.
 
 Im Wohnzimmer brannte eine einzelne Kerze auf dem niedrigen Tisch. Svenja hatte die Beine unter eine weiche Decke gezogen, während Patrick neben ihr auf der Couch saß – etwas näher als am Abend zuvor, aufmerksam, charmant und mit jener leisen Nervosität, als sei es erst ihr drittes oder viertes Treffen.
 
-„Heute kein Risiko am Herd“, verkündete er und stellte feierlich einen Teller mit dampfenden, überbackenen Käsebroten zwischen sie. „Garantiert pilzfrei.“
+„Heute kein Risiko am Herd“, verkündete er und stellte feierlich einen Teller mit dampfenden, überbackenen Knoblauchbaguettes zwischen sie. „Garantiert pilzfrei.“
 
-„Beeindruckende Lernkurve“, erwiderte Svenja und griff nach einer Scheibe. „Wenn du so weitermachst, darfst du nächste Woche wieder an die Pfanne.“
+„Beeindruckende Lernkurve“, erwiderte Svenja und griff nach einem Stück. „Wenn du so weitermachst, darfst du nächste Woche wieder an die Pfanne.“
 
 „Nächste Woche schon?“, fragte Patrick und zog amüsiert eine Augenbraue hoch. „Dann muss ich mir ja langsam wirklich Mühe geben.“
 
@@ -44,21 +44,23 @@ Seine Schulter streifte ihre, warm und vertraut. Wenn Svenja lachte, sah er sie 
 
 Plötzlich stand May von ihrem Platz auf dem Teppich auf. Sie tapste herüber zur Couch und schob sich ohne das geringste Zögern zwischen Patricks Knie, bis sie ganz durch seine Beine hindurchgerutscht war und ihr schweres Kinn auf seinem Oberschenkel ablegte. Mit einem tiefen, zufriedenen Seufzer blinzelte sie zu ihm hinauf.
 
-Patrick hielt mitten in der Bewegung inne, die Teetasse halb erhoben. Dann brach ein ungläubiges, vergnügtes Lachen aus ihm heraus. „Macht sie das bei jedem?“
+Patrick hielt mitten in der Bewegung inne, sein Wasserglas halb erhoben. Dann brach ein ungläubiges, vergnügtes Lachen aus ihm heraus. „Macht sie das bei jedem?“
 
 Eine warme Welle schlug in Svenjas Brust hoch und schnürte ihr gleichzeitig die Kehle zu. May hatte ihn nicht vergessen. Während die ganze Welt ihre zehn gemeinsamen Jahre ausradierte, wusste ihre Hündin noch ganz genau, wer zu ihnen gehörte.
 
 „Nein“, sagte Svenja leise und strich mit den Fingern über Mays glänzenden Kopf. „Nur bei Menschen, die sie wirklich liebt.“
 
-Patrick sah zu May hinunter, dann langsam wieder zu Svenja. Das unbeschwerte Grinsen wich einem stillen, warmen Ausdruck, der ihr den Atem nahm.
+Patrick kraulte May sanft hinter den Ohren und flüsterte ihr zu: „Ich finde auch, dass du eine ganz tolle Maus bist.“ Dann hob er den Blick zu Svenja – und das unbeschwerte Grinsen wich einem stillen, warmen Ausdruck, der ihr den Atem nahm.
 
-Später, als die Kerze heruntergebrannt war und sie gemeinsam nach oben gingen, blieb Patrick im gedämpften Flurlicht vor der Schlafzimmertür stehen. Einen Moment lang sah er sie schweigend an, ein kurzes Zögern im Blick, als frage er sich, ob er ihr schon so nahe kommen dürfe.
+Die Kerze im Wohnzimmer war längst erloschen. Oben vor der Schlafzimmertür blieb Patrick im gedämpften Flurlicht stehen. Einen Moment lang sah er sie schweigend an, ein kurzes Zögern im Blick, als frage er sich, ob er ihr schon so nahe kommen dürfe.
 
 Dann trat er einen halben Schritt vor, legte seine warme Hand behutsam an ihre Wange und drückte ihr einen langsamen, zärtlichen Kuss auf die Stirn.
 
 Svenja schloss die Augen. Ein schmerzhaft schönes Ziehen lief durch ihre Brust. Ganz am Anfang, noch bevor sie überhaupt richtig zusammen gewesen waren, hatte sie einmal zu ihm gesagt, er solle aufhören, sie ständig auf die Stirn zu küssen – sonst würde sie sich noch in ihn verlieben. Und direkt nach diesem Satz hatte er sie genau dorthin noch einmal geküsst.
 
-Keine einzige Erinnerung an ihre Ehe war in seinem Kopf geblieben. Und doch fand seine Zärtlichkeit sie im Dunkeln noch immer. In diesem stillen Flur wusste Svenja mit jeder Faser, warum sie diesen Mann seit zehn Jahren liebte – und dass sie bis zum Letzten um ihn kämpfen würde.
+Diesmal ließ sie ihn nicht einfach gehen. Sie legte ihre Finger an seinen Nacken, zog ihn sanft zu sich herunter und küsste ihn – erst zögerlich, dann immer tiefer, bis sein leises Aufatmen an ihren Lippen hing. Seine Hände fanden wie von selbst an ihre Hüften.
+
+Drinnen im Schlafzimmer verlor die Zeit jedes Maß. Zwischen Küssen, warmen Berührungen und halb geflüsterten Sätzen lagen sie noch lange wach aneinandergekuschelt und redeten, bis draußen kein Auto mehr fuhr – so nah und selbstverständlich, als hätten sie sich erst gestern gefunden und doch schon ewig gekannt. Keine einzige Erinnerung an ihre Ehe war in seinem Kopf geblieben. Und doch fand seine Zärtlichkeit sie im Dunkeln noch immer. In dieser stillen Nacht wusste Svenja mit jeder Faser, warum sie diesen Mann seit zehn Jahren liebte – und dass sie bis zum Letzten um ihn kämpfen würde.
 
 Am nächsten Morgen lag klare Frostluft über Frankenthal.
 
