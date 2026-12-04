@@ -30,11 +30,11 @@ Sie lauschte kurz nach oben. Kein Rascheln, kein Schritt. Patrick schlief tief.
 
 Neben ihr klopfte Mays Rute zweimal dumpf und begeistert gegen die Wand. Ein Überraschungsspaziergang mitten in der Nacht war aus Sicht der Hündin offenbar der beste Einfall, den Svenja seit Wochen gehabt hatte.
 
-Svenja ging kurz in die Hocke, legte einen Finger an die Lippen und hauchte kaum hörbar: „Pst, ganz leise, Maus.“
+Svenja ging kurz in die Hocke, legte einen Finger an die Lippen und hauchte kaum hörbar: „Pst, ganz leise, Puppi.“
 
 May spitzte beide Ohren, die Rute verharrte sofort, und sie schob sich aufmerksam dicht neben Svenjas Knie.
 
-Behutsam drückte Svenja die Klinke der Haustür ganz nach unten, schlüpfte mit May hinaus in die frostige Dunkelheit und zog die Tür so langsam hinter sich zu, bis die Falle fast ohne Geräusch einrastete.
+Behutsam drückte Svenja die Klinke der Haustür ganz nach unten, schlüpfte mit May hinaus in die frostige Dunkelheit und zog die Tür ganz langsam hinter sich zu.
 
 Draußen hatte sich der dünne Dunst vom Abend zu einer dichten, feuchten Nebelwand verdichtet. Die Straßenlaternen von Lambsheim leuchteten nur noch wie trübe Flecken durch das kalte Grau und schluckten Gärten und parkende Autos schon nach wenigen Schritten. Die Luft roch nach nassem Stein und fernem Kaminrauch.
 
