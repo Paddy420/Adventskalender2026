@@ -2,7 +2,7 @@ Türchen fünf. Der Verbündete.
 
 Svenja hielt den Atem an und kippte den Stein ein Stück weiter ins schwindende Tageslicht am Küchenfenster. Ihre Handgelenke kribbelten noch immer vom Rückstoß des Hammers. Doch jetzt zitterten ihre Finger nicht mehr vor Wut, sondern vor Anspannung.
 
-Auf der Rückseite der dunklen Messingfassung saß tatsächlich ein winziger, sauber eingeschlagener Stempel. Die beiden ineinander verschlungenen Ringe und die feine Sanduhr dazwischen waren mit bloßem Auge kaum auszumachen – und doch unverkennbar.
+Auf der Rückseite der dunklen Messingfassung saß der winzige, sauber eingeschlagene Stempel. Die beiden ineinander verschlungenen Ringe und die feine Sanduhr dazwischen waren mit bloßem Auge kaum auszumachen – und doch unverkennbar.
 
 Svenja riss ein Blatt Küchenpapier von der Rolle, legte den Stein darauf und hielt ihr Handy dicht darüber. Zweimal drückte sie ab, zweimal entstand nur ein verschwommener Fleck. Erst als sie das Blitzlicht auf Dauerbetrieb schaltete und den Winkel leicht drehte, zeichnete sich die Prägung endlich glasklar auf dem Bildschirm ab.
 
@@ -18,7 +18,7 @@ Das Metall war deutlich wärmer als die kühle Tischplatte, fast wie eine Tasse 
 
 Dann richtete sich ihr Blick zurück auf das Handy – und sie hielt mitten in der Bewegung inne.
 
-Claude bestätigte zwar, dass es keine gängige Meistermarke war. Doch es gab genau einen Treffer – einen knappen Fachbeitrag samt Suchaufruf nach erhaltenen Stücken zu einem äußerst seltenen Zunftzeichen aus dem siebzehnten Jahrhundert. Der Text stand auf der unscheinbaren Internetseite eines Gutachters, samt einer Schwarzweiß-Zeichnung.
+Claude bestätigte zwar, dass es keine gängige Meistermarke war. Doch es gab genau einen Treffer: einen knappen Fachbeitrag über ein äußerst seltenes Zunftzeichen aus dem siebzehnten Jahrhundert, verbunden mit einem Suchaufruf nach erhaltenen Stücken. Der Text stand auf der unscheinbaren Internetseite eines Gutachters, direkt neben einer kleinen Schwarzweiß-Zeichnung.
 
 Svenja tippte auf den Link und zog das Bild mit zwei Fingern größer. Bis in die feinste Linie stimmte die Zeichnung mit der Prägung auf dem Messing überein.
 
@@ -30,7 +30,7 @@ Am nächsten Nachmittag war die Luft klirrend kalt geworden. Über den Feldern s
 
 Vor einem gepflegten alten Fachwerkhaus entdeckte Svenja schließlich das schlichte Firmenschild neben einer schweren Holztür. Darüber lagen die Fenster einer Wohnung mit zugezogenen Gardinen.
 
-Svenja zog die Schultern gerade, strich sich kurz über die Manteltasche mit der Metalldose und drückte die Klinke hinunter.
+Svenja zog die Schultern gerade, strich sich über die Manteltasche mit der Metalldose und drückte die Klinke hinunter.
 
 Über ihr bimmelte eine helle Ladenglocke. Sofort umfing sie eine wohlige Wärme. Es roch nach altem Papier, geöltem Holz, trockenem Leder und einem leisen Hauch von Metallpolitur. Ein angenehmer, ehrwürdiger Geruch, der nichts Muffiges an sich hatte. Hohe Regale voller schwerer Bücher säumten die Wände, dazwischen standen Glasvitrinen mit angelaufenem Silberbesteck, alten Taschenuhren und winzigen Medaillons. Ganz im hinteren Teil des Ladens führte eine enge Holztreppe hinauf in das Stockwerk darüber.
 
@@ -40,7 +40,7 @@ Hinter einem wuchtigen Schreibtisch erhob sich ein Mann Ende fünfzig. Er war ha
 
 „Hallo“, antwortete Svenja und trat zwei Schritte näher. „Svenja Noll. Ich hoffe, ich störe nicht – ich habe gestern Ihren Beitrag im Internet gefunden. Es geht um eine sehr alte Prägung auf einem Schmuckstück.“
 
-Erst als der Name schon im Raum hing, stach ihr kurz der Gedanke durch den Kopf, dass sie für die Welt da draußen eigentlich wieder eine Hinz war. Doch hier widersprach ihr niemand.
+Erst als der Name schon im Raum hing, stach ihr der Gedanke durch den Kopf, dass sie für die Welt da draußen eigentlich wieder eine Hinz war. Doch hier widersprach ihr niemand.
 
 „Sie stören keineswegs, Frau Noll“, erwiderte Doktor Brenner freundlich und deutete auf den Besucherstuhl. „Nehmen Sie doch gern Platz.“
 
