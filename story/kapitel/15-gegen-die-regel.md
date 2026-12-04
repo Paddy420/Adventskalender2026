@@ -18,7 +18,7 @@ Frida brauchte mindestens eine Woche für eine neue Mischung. Eine ganze Woche. 
 
 Die warme Stille im eigenen Flur traf Svenja fast genauso unvorbereitet wie die Kälte draußen. Sie zog die Metalldose aus der Tasche, behielt sie fest in der Faust und hängte den Mantel an den Haken.
 
-Aus dem Wohnzimmer tapste May herüber, die Rute in freudiger Bewegung. Doch zwei Schritte vor Svenja bremste die Hündin abrupt ab. Sie schnupperte in Richtung von Svenjas geschlossener Hand, legte die Ohren an und wich mit einem tiefen, unruhigen Brummen zurück. Kurz setzte sie sich hin und kratzte sich nervös hinter dem Ohr.
+Aus dem Wohnzimmer kam kein freudiges Pfotengetrappel. May stand nur stumm im Türrahmen, beobachtete Svenjas geschlossene Faust mit wachsamen dunklen Augen und machte von selbst einen Schritt zur Seite, als Svenja an ihr vorbei wollte.
 
 Oben im Arbeitszimmer rollte ein Stuhl über den Boden. Gleich darauf kamen vertraute Schritte die Treppe herunter.
 
@@ -38,9 +38,9 @@ Doch was blieb ihr noch? Keine Werkstatt. Kein Verbündeter. Keine Zeit.
 
 Patricks leichtes Lächeln wich sofort echtem Ernst. „Hey... ist irgendwas passiert?“
 
-Wortlos ging sie voran und ließ sich vor dem niedrigen Wohnzimmertisch auf den Teppich nieder. Patrick folgte ihr, musterte sie verwirrt und setzte sich ihr gegenüber auf die Kante der Couch. Aus dem Türrahmen beobachtete May die beiden mit angespanntem Blick. Als Svenja die kleine Metalldose auf das dunkle Holz stellte, fiepte die Hündin gepresst und trottete unruhig in den Flur zurück.
+Wortlos ging sie voran, setzte sich vor dem niedrigen Wohnzimmertisch auf den Teppich und stellte die kleine Metalldose auf das dunkle Holz. Patrick folgte ihr, musterte sie verwirrt und ließ sich ihr gegenüber auf die Kante der Couch sinken. May blieb auf Abstand im Flur sitzen und ließ die beiden nicht aus den Augen.
 
-„Was hast du denn da?“, fragte Patrick und sah May irritiert hinterher.
+„Was hast du denn da?“, fragte Patrick und sah auf die Dose herunter.
 
 Svenjas Finger bebten leicht, als sie den Deckel aufdrehte. Sofort stieg ihr eine trockene, brennende Wärme entgegen. Ohne zu zögern kippte sie den Stein offen auf die Tischplatte.
 
@@ -54,17 +54,17 @@ Patrick zögerte einen Moment, dann streckte er die Hand aus und berührte den R
 
 „Verdammt, der ist ja glühend heiß“, murmelte er fassungslos und starrte auf den Stein. „Wie kann ein Stück Glas so warm sein?“
 
-„Ich weiß, wie verrückt das klingt“, sagte Svenja rasch, während ihr die ersten Tränen in den Augen brannten. „Aber du musst mir glauben. Dieses Ding nimmt dir unsere ganzen Jahre weg. Wir haben uns nicht einfach nach langer Zeit wiedergetroffen, Patrick. Wir sind seit zehn Jahren zusammen. Wir sind verheiratet.“
+„Ich weiß, wie verrückt das klingt“, sagte Svenja rasch, während ihr die ersten Tränen in den Augen brannten. „Aber du musst mir glauben. Dieses Ding nimmt dir unsere ganzen Jahre weg. Wir haben uns nicht einfach nach langer Zeit wiedergetroffen, Paddy. Wir sind seit zehn Jahren zusammen. Wir sind verheiratet.“
 
 Patrick lachte nicht. Er schüttelte nicht den Kopf. Sein Blick hing wie festgesaugt an dem pulsierenden Gold im Inneren des Steins. Langsam, fast gegen seinen eigenen Willen, schlossen sich seine Finger noch einmal um die heiße Messingfassung.
 
 Mit einem Mal veränderte sich etwas hinter seinen Augen. Seine Pupillen weiteten sich, sein Atem ging flach.
 
-„Svenja...“, hauchte er. Seine Stimme klang plötzlich rau und völlig anders, als käme sie aus großer Tiefe. „Warum seh ich gerade... einen riesigen grauen Elefanten? Ganz nah – ich riech sogar den trockenen Staub.“
+„Schatz...“, hauchte er. Seine Stimme klang plötzlich rau und völlig anders, als käme sie aus großer Tiefe. „Warum seh ich gerade... einen riesigen Elefanten? Ganz nah – ich riech sogar den trockenen Staub.“
 
 Svenjas Herz machte einen wilden Satz. Sie lehnte sich über den Tisch, die Hände zitternd an der Kante. „Südafrika! Ja, das waren wir – du hast die Fotos gemacht, ich hab ihn umarmt. Halt es fest, bitte.“
 
-Patricks Brauen zogen sich angestrengt zusammen, sein Blick flackerte, als jagte er Bildern im Dunkeln hinterher. „Und dich“, flüsterte er, und für einen atemlosen Moment brach schieres Staunen durch seine Stimme. „Du trägst ein weißes Kleid. Du lachst und hältst meine Hand... und irgendwo spielt viel zu laute Musik...“
+Patricks Brauen zogen sich angestrengt zusammen, sein Blick flackerte, als jagte er Bildern im Dunkeln hinterher. „Und dich“, flüsterte er, und für einen atemlosen Moment brach schieres Staunen durch seine Stimme. „Du trägst ein weißes Kleid. Du lachst und hältst meine Hand... und überall dröhnt lauter Techno...“
 
 Zwei Sekunden lang durchflutete eine so heftige Hoffnung Svenjas Brust, dass ihr die Luft wegblieb. Es funktionierte. Die Mauer bekam Risse.
 
@@ -72,30 +72,26 @@ Dann schlug der Stein zurück.
 
 Mit einem plötzlichen, gierigen Aufbäumen flammte das bernsteinfarbene Licht im Haarriss grell und blendend auf – als hätte Patricks Widerstand es nicht geschwächt, sondern gefüttert. Eine stechende Hitze schlug über die Tischplatte herüber.
 
-Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein schlug hart auf das Holz. Gleichzeitig krümmte Patrick sich auf der Couch zusammen, drückte beide Handballen gewaltsam gegen seine Schläfen und stieß ein ersticktes Stöhnen aus.
+Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein prallte von der Tischkante ab und fiel auf den Teppich. Gleichzeitig krümmte Patrick sich auf der Couch zusammen, drückte beide Handballen gewaltsam gegen seine Schläfen und stieß ein ersticktes Stöhnen aus.
 
-„Alter... hör auf!“, keuchte er. Alle Farbe wich aus seinem Gesicht. „Mein Kopf – das zerreißt mir den Schädel!“
+„Alter...“, keuchte er. Alle Farbe wich aus seinem Gesicht. „Mein Kopf – es fühlt sich an, als platzt mir gleich der Schädel!“
 
-Dunkelrotes Blut schoss ihm aus der Nase, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers. Aus dem Flur drang ein kurzes, heiseres Bellen von May, die unruhig hin und her lief, aber vor dem grellen Licht nicht ins Zimmer kam.
+Dunkelrotes Blut schoss ihm aus der Nase, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers.
 
-Blankes Entsetzen ergriff Svenja. Hastig zog sie ihren Ärmel über die Finger, griff nach dem brennend heißen Stein, warf ihn in die Metalldose und knallte den Deckel darauf. Augenblicklich war das grelle Leuchten abgeschnitten, doch das Blech pochte noch immer unruhig gegen ihre Handfläche.
+Blankes Entsetzen ergriff Svenja. Sie vergaß das glühende Ding vor sich, sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und kniete im nächsten Moment neben Patrick auf dem Boden.
 
-Sie schob die Dose hinter sich, sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und kniete im nächsten Moment neben Patrick auf dem Boden.
+„Es tut mir leid, es tut mir so unendlich leid“, flüsterte sie zitternd und drückte das weiche Papier behutsam unter seine Nase. Ihre freie Hand legte sie auf sein Knie. „Ganz ruhig. Atme einfach tief durch.“
 
-„Es tut mir leid, es tut mir so unendlich leid“, flüsterte sie zitternd und drückte das weiche Papier behutsam unter seine Nase. Ihre freie Hand legte sie auf sein Knie. „Ganz ruhig. Atme einfach tief durch. Ich hab ihn weggesperrt, ich versprech es dir.“
+In diesem Augenblick schoss May aus dem Flur ins Zimmer. Mit angelegten Ohren und einem tiefen, trotzigen Knurren schnappte sie den glühenden Stein vorsichtig zwischen den Zähnen vom Teppich, trug ihn ein paar Meter weit bis zur Haustür und ließ ihn dort mit einem angewiderten Kopfschütteln auf die Fliesen fallen. Gleich darauf trabte sie zurück ins Wohnzimmer und drückte ihre feuchte Nase besorgt gegen Patricks Bein.
 
 Patrick saß lange nach vorn gebeugt, die Schultern angespannt, die Augen fest geschlossen.
 
-Erst nach quälenden Minuten wurde sein Atem wieder ruhiger. Langsam nahm er die Hände von den Schläfen, blinzelte mehrmals wie jemand, der aus einem dichten Nebel auftaucht, und nahm Svenja das blutbefleckte Tuch aus den Fingern.
+Erst nach quälenden Minuten wurde sein Atem wieder ruhiger. Langsam nahm er die Hände von den Schläfen, blinzelte benommen gegen das fahle Licht und nahm Svenja das blutbefleckte Tuch aus den Fingern.
 
-Als er schließlich den Kopf hob und sie ansah, rutschte Svenja das Herz in den Magen.
+Svenja atmete zittrig aus. Das Schlimmste war vorbei. Instinktiv griff sie vorsichtig nach seiner Hand, einfach nur froh, dass er wieder bei sich war.
 
-Alles war weg. Die scheue Zärtlichkeit aus dem Flur, das warme Lächeln von gestern Abend – sauber abgeschnitten, als hätte jemand hinter seinen Augen das Licht ausgeknipst.
+Noch bevor ihre Finger ihn berühren konnten, zog Patrick den Arm ruckartig zurück und rückte ein Stück tiefer in die Polster.
 
-Instinktiv griff Svenja vorsichtig nach seiner Hand, verzweifelt auf der Suche nach einem letzten Rest von vorhin.
-
-Noch bevor ihre Finger ihn berühren konnten, zog Patrick den Arm zurück und rückte ein Stück tiefer in die Polster.
-
-Er wischte sich mit dem Tuch die letzte Spur Blut von der Lippe und musterte sie mit kühler, fremder Distanz.
+Er wischte sich mit dem Tuch die letzte Spur Blut von der Lippe und hob den Blick – und erst da traf es Svenja wie ein Schlag. In seinen Augen lag keine Benommenheit mehr und kein einziger Rest von der Wärme von vorhin, sondern nur noch kühle, fremde Distanz.
 
 „Was war das gerade?“, fragte er leise. „Lass gut sein, Svenja – wir sollten es hier nicht unnötig kompliziert machen.“
