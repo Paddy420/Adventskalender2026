@@ -51,7 +51,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 7. **Abwechslung, Pacing & Dosierung**
    - Keine Setting-, Wetter- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel – und keine wiederholten „November-…“-Komposita (*Novembersonne, Novemberlicht, Novemberwind*) oder Standard-Lichtfloskeln (*blasses/tiefes Sonnenlicht*).
    - Maximal 2–3 ausgespielte Szenen, keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„wenig später“*) und kein gehetztes Ende zugunsten der Wortzahl.
-   - *Show, don't tell* (körperliche, sinnliche Details statt abstrakter Gefühls-Erklärungen) und sparsame Dosierung wiederkehrender Motive/Gesten (z. B. Mays schiefes Ohr).
+   - *Show over Tell* (körperliche, sinnliche Details bei zentralen Emotionen, aber kein dogmatisches *Tell*-Verbot: einzelne, kurze *Tell*-Sätze in homöopathischer Dosis nicht reflexhaft ankreiden, nur zähe *Tell*-Passagen oder übererklärte Gefühlsblöcke monieren) und sparsame Dosierung wiederkehrender Motive/Gesten (z. B. Mays schiefes Ohr).
 
 ---
 

@@ -12,9 +12,10 @@ Verbindlicher Leitfaden für Ton, Sprache, Dramaturgie und Gemini-TTS-Optimierun
   - Magie wirkt im bodenständigen Spätherbst- und Winter-Alltag umso stärker, wenn sie auf echte, kleine Beobachtungen trifft (nasses Laub, dampfender Kaffee, Mays schiefes Ohr, klirrendes Porzellan).
   - **Kein Kitsch**, keine pathetischen Phrasen – Emotionen entstehen durch kleine Gesten und Kontraste.
   - **Kein kaltes Krimi-Deutsch** – auch wenn es spannend oder unheimlich wird, bleibt die Erzählstimme menschlich und warm.
-- **Show, don't tell (sinnlich statt abstrakt):**
-  - Keine langen, verkopften Gefühls-Erklärungen (*„Svenja spürte tiefe Verzweiflung und Angst“*).
-  - Stattdessen körperliche, hör- und spürbare Details (*„Ihr Hals wurde eng“*, *„Die Tasse in ihrer Hand schien plötzlich doppelt so schwer“*).
+- **Show over Tell (sinnlich statt abstrakt, aber kein dogmatisches Tell-Verbot):**
+  - Grundprinzip ist **Show over Tell** – nicht, dass überhaupt kein *Tell* vorkommen darf.
+  - Zentrale Emotionen und Schlüsselmomente durch körperliche, hör- und spürbare Details erlebbar machen (*„Ihr Hals wurde eng“*, *„Die Tasse in ihrer Hand schien plötzlich doppelt so schwer“*), statt lange, verkopfte Gefühls-Erklärungen abzuspulen (*„Svenja spürte tiefe Verzweiflung und Angst“*).
+  - Ein vereinzelter, gezielt eingestreuter *Tell*-Satz (in homöopathischer Dosis, z. B. als knappe Einordnung oder Tempo-Wechsel) ist völlig in Ordnung, solange *Show* die Szene trägt.
 - **Emotionale Sogwirkung & Figurenchemie (ACOTAR-Hebel):**
   - **Unzerstörbares Band (Körpergedächtnis statt Erinnerung):** Patricks Kopf vergisst Svenja, aber sein Instinkt vergisst nicht – er macht ihren Kaffee automatisch richtig, greift im Reflex nach ihrer Hand oder spürt am Nullpunkt eine unerklärliche, magnetische Vertrautheit.
   - **Yearning & Mikro-Spannung:** Je fremder Patrick wird, desto stärker die körperliche Nähe und schmerzhafte Sehnsucht (Slow-Burn) aufladen – ein zu langer Blick im Flur, ein Zögern vor einer Berührung, ein vertrauter Reflex, den er selbst nicht versteht.
