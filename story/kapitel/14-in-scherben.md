@@ -26,9 +26,9 @@ In Svenjas Brust sackte alles schwer in die Tiefe. Die runde Metalldose in ihrer
 
 „Kannst du es noch mal neu ansetzen?“, fragte sie rasch, obwohl sie die Antwort längst in Fridas trauriger Miene las. „Heute noch? Ich bezahl dir alles doppelt, Frida, wirklich – ich brauch das Bad so schnell wie möglich.“
 
-Frida kam vorsichtig um die Scherben herum auf sie zu und legte ihr behutsam eine Hand auf den Unterarm. „Svenja, ich würde sofort anfangen, wenn ich könnte. Aber die speziellen Salze für diese hohe Zinn-Legierung hab ich gestern beim Großhändler komplett aufgebraucht. Die haben Lieferzeit. Mit Bestellen, Anmischen und Ausreifen reden wir von mindestens einer Woche, eher zehn Tagen.“
+Frida kam vorsichtig um die Scherben herum auf sie zu und legte ihr behutsam eine Hand auf den Unterarm. „Svenja, ich würde sofort anfangen, wenn ich könnte. Aber die speziellen Salze für diese hohe Zinn-Legierung hab ich gestern komplett aufgebraucht, und der Großhändler hat Lieferzeit. Mit Bestellen, Anmischen und Ausreifen reden wir von mindestens einer Woche, eher zehn Tagen.“
 
-Eine Woche. Svenja musste die freie Hand gegen den Türrahmen pressen, damit ihr nicht schwindelig wurde. Gestern Abend hatte Patrick sie noch geküsst wie ganz am Anfang. In einer Woche würde in seinem Kopf nichts mehr von ihr übrig sein.
+Eine Woche. Svenja musste eine Hand gegen den Türrahmen pressen, damit ihr nicht schwindelig wurde. Gestern Abend hatte Patrick sie noch geküsst wie ganz am Anfang. In einer Woche würde in seinem Kopf nichts mehr von ihr übrig sein.
 
 Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die Werkstatt – von der aufgebrochenen Kasse hinüber zu den unberührten Regalen und zurück zu den Scherben vor der Werkbank.
 
@@ -36,13 +36,13 @@ Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal g
 
 Für einen kurzen Augenblick schoss Svenja ein hässlicher Verdacht durch den Kopf. Sie sah ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
 
-Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war aufgebrochen, die Schubladen durchwühlt – das war ein stinknormaler Einbruch. Und Doktor Brenner hatte ihr am Samstag im halbdunklen Hinterzimmer mit bodenloser Trauer in den Augen von seiner verstorbenen Frau erzählt und ihr am Ende sogar seine eigenen Aufzeichnungen gegeben, damit sie Patrick retten konnte. Vielleicht hatte ein nervöser Einbrecher im Dunkeln einfach die Werkbank abgeräumt und war bei diesem entsetzlichen Gestank in Panik davongerannt.
+Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war aufgebrochen, die Schubladen durchwühlt – das war ein stinknormaler Einbruch. Und Doktor Brenner hatte ihr am Samstag mit echter Trauer von seiner verstorbenen Frau erzählt und ihr sogar seine eigenen Aufzeichnungen anvertraut. Vielleicht hatte ein nervöser Einbrecher im Dunkeln einfach die Werkbank abgeräumt und war bei diesem entsetzlichen Gestank in Panik davongerannt.
 
-„Ich ruf jetzt erst mal die Polizei an“, sagte Frida matt und griff nach dem Telefon auf dem Tresen. „Auch wenn ich mir wenig Hoffnung mache. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
+„Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein“, sagte Frida matt. „Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
 
 Svenja brachte kaum mehr als ein heiseres Nicken heraus. Sie drehte sich um und stolperte zurück in die klirrende Kälte der Sackgasse.
 
-Im Auto drehte sie die Heizung auf höchste Stufe, doch ihre Finger am Lenkrad blieben eisig. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Vielleicht wusste er aus seinen alten Büchern noch einen anderen Weg – und tief in sich drin wollte sie einfach nur seine ruhige, bedachte Stimme hören, um diesen absurden Verdacht endlich wieder loszuwerden.
+Im Auto drehte sie die Heizung auf höchste Stufe, doch ihre Finger am Lenkrad blieben eisig. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Vielleicht wusste er aus seinen alten Büchern noch einen anderen Weg – und irgendwie brauchte sie jetzt einfach seine ruhige Stimme.
 
 Doch statt eines Freizeichens meldete sich sofort eine kühle Bandansage. Der gewünschte Gesprächspartner war zurzeit nicht erreichbar.
 
@@ -76,4 +76,4 @@ Der Geruch traf sie wie ein Schlag.
 
 Beißend. Säuerlich. Unverwechselbar. Bis auf den letzten bitteren Hauch war es genau der Gestank aus Fridas Werkstatt.
 
-Dann fiel die Tür mit einem leisen, endgültigen Klicken ins Schloss. Es war kein Einbrecher gewesen.
+Dann fiel die Tür mit einem leisen, endgültigen Klicken ins Schloss.
