@@ -6,13 +6,13 @@ Kein warmer Duft nach Bienenwachs, Tee und Zimt. Stattdessen hing eine scharfe, 
 
 Die beiden großen Sprossenfenster standen weit auf Kipp, doch die kalte Dezemberluft kam gegen den Gestank kaum an. Mitten vor der Werkbank kniete Frida auf dem grauen Steinboden, ein kleines Kehrblech neben sich, und fegte behutsam winzige Glassplitter zusammen. Dazwischen lagen hastig hingeworfene Putzlappen, die eine gelblich-trübe Lache aufgesaugt hatten.
 
-„Frida?“, brachte Svenja gedämpft durch den Schal hervor. „Um Gottes willen, was ist hier passiert?“
+„Frida?“, brachte Svenja gedämpft durch den Schal hervor. „Was zur Hölle ist hier passiert?“
 
 Frida richtete sich steif auf und wischte sich mit dem Handrücken eine Strähne aus der Stirn. Sie trug noch ihren dicken Steppmantel über der bunten Strickjacke, als sei sie selbst erst vor wenigen Minuten angekommen. Ihre Augen hinter der runden Brille wirkten müde und fassungslos.
 
-„Bleib bloß an der Tür stehen, Svenja“, warnte sie heiser und schob das Kehrblech mit dem Fuß zur Seite. „Lauf da nicht rein, sonst frisst dir das Zeug noch die Sohlen an.“
+„Bleib bloß an der Tür stehen, Svenja“, warnte sie heiser und schob das Kehrblech mit dem Fuß zur Seite. „Hier liegen überall winzige Splitter, und wenn du in die Lache trittst, kriegst du diesen Gestank nie wieder aus den Schuhen.“
 
-Svenja gehorchte und ließ den Blick ungläubig durch den Raum wandern. Auf den Regalen stapelten sich noch immer die alten Kerzenleuchter, die verzierten Holzkästchen und die zerlegten Uhren. Selbst die kleine graue Geldkasse hinter dem Tresen stand geschlossen an ihrem gewohnten Platz.
+Svenja gehorchte und ließ den Blick ungläubig durch den Raum wandern. Hinter dem Tresen standen zwei Schubladen weit herausgezogen, dazwischen lagen verstreute Quittungen und kleine Schachteln auf dem Boden. Und die kleine graue Geldkasse stand mit aufgebrochenem Deckel sperrangelweit offen.
 
 „Hat jemand bei dir eingebrochen?“, fragte sie leise und ließ den Schal ein Stück sinken, nur um sofort wieder flach durch den Mund zu atmen.
 
@@ -20,7 +20,7 @@ Frida nickte stumm und stützte sich an der Kante der Werkbank ab. „Hinten zum
 
 „Und was fehlt?“, hakte Svenja nach. „Hat er die Kasse ausgeräumt?“
 
-Frida schüttelte ungläubig den Kopf. „Nichts. Gar nichts. In der Kasse liegt jeder einzelne Schein, die kleinen Goldringe in der Schublade sind noch da, selbst mein altes Silberbesteck im Schaufenster hat keiner angerührt.“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen. „Wer auch immer heute Nacht hier drin war – er ist schnurstracks an die Werkbank gegangen, hat sich das große Glas mit deinem fertigen Spezialbad geschnappt und es auf den Boden geknallt.“
+„Die Scheine sind fast alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen vor der Werkbank. „Das große Glas mit deinem fertigen Spezialbad hat er auf den Steinboden geknallt. Bis auf den letzten Tropfen hinüber.“
 
 In Svenjas Brust sackte alles schwer in die Tiefe. Die runde Metalldose in ihrer Manteltasche fühlte sich plötzlich an wie ein Klumpen Blei, dumpf und fiebrig warm durch den dicken Stoff.
 
@@ -30,19 +30,13 @@ Frida kam vorsichtig um die Scherben herum auf sie zu und legte ihr behutsam ein
 
 Eine Woche. Svenja musste die freie Hand gegen den Türrahmen pressen, damit ihr nicht schwindelig wurde. Gestern Abend hatte Patrick sie noch geküsst wie ganz am Anfang. In einer Woche würde in seinem Kopf nichts mehr von ihr übrig sein.
 
-Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die unberührten Regale, dann zu Svenja hinüber.
+Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die Werkstatt – von der aufgebrochenen Kasse hinüber zu den unberührten Regalen und zurück zu den Scherben vor der Werkbank.
 
-„Aber mal ganz ehrlich“, murmelte sie leise und schüttelte den Kopf. „Das war kein Einbruch zum Klauen. Da wollte jemand ganz gezielt genau diese eine Mischung zerstören. Und ich versteh beim besten Willen nicht, warum – wer wusste denn überhaupt, dass das Bad heute früh fertig ist?“
+„Irgendwas passt hier trotzdem nicht zusammen“, murmelte sie leise und schüttelte den Kopf. „Er nimmt sich hastig das bisschen Bargeld aus der Kasse, lässt aber die Goldringe in der Vitrine und mein altes Silberbesteck im Schaufenster komplett liegen. Und stattdessen läuft er bis ganz hinten an die Werkbank und schmeißt ausgerechnet das große Glas mit der fertigen Mischung auf den Boden? Da stößt man im Vorbeigehen nicht einfach so dagegen.“
 
-Die Frage fiel in die kalte Werkstatt wie ein Stein in stilles Wasser.
+Ein leises, kaltes Ziehen lief durch Svenjas Magen. Für einen flüchtigen Augenblick sah sie ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
 
-Niemand. Nicht Patrick. Nicht Janina. Niemand auf der ganzen Welt wusste von diesem Dienstagmorgen – außer ihr, Frida und einem einzigen anderen Menschen.
-
-Svenjas Magen zog sich schmerzhaft zusammen. Vor ihrem inneren Auge sah sie ihre eigene Nachricht vom Sonntagabend auf dem Display. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand.
-
-Sofort bäumte sich alles in ihr gegen diesen Gedanken auf. Nein. Das war völlig absurd. Sie erinnerte sich an Samstagvormittag im halbdunklen Hinterzimmer – an seine hängenden Schultern, an die bodenlose Trauer in seinen Augen, als er auf das dunklere Rechteck an der verblichenen Tapete gestarrt hatte. Ein Mann, der seine eigene Frau verloren hatte. Der ihr am Ende sogar seine sorgfältigen Aufzeichnungen über den Tisch geschoben hatte, damit sie Patrick retten konnte.
-
-Vielleicht hatte einfach ein nervöser Einbrecher im Dunkeln das Glas von der Bank gestoßen und war bei diesem entsetzlichen Gestank in Panik davongerannt.
+Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war aufgebrochen, die Schubladen durchwühlt – das war ein stinknormaler Einbruch. Und Doktor Brenner hatte ihr am Samstag im halbdunklen Hinterzimmer mit bodenloser Trauer in den Augen von seiner verstorbenen Frau erzählt und ihr am Ende sogar seine eigenen Aufzeichnungen gegeben, damit sie Patrick retten konnte. Vielleicht hatte ein nervöser Einbrecher im Dunkeln einfach die Werkbank abgeräumt und war bei diesem entsetzlichen Gestank in Panik davongerannt.
 
 „Ich ruf jetzt erst mal die Polizei an“, sagte Frida matt und griff nach dem Telefon auf dem Tresen. „Auch wenn ich mir wenig Hoffnung mache. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
 
@@ -60,7 +54,7 @@ Hinter der Glasscheibe der Ladentür hing das kleine Schild auf Geschlossen – 
 
 Svenja stieg die zwei flachen Steinstufen hinauf und drückte den Messingknopf der Klingel. Irgendwo tief im Haus schrillte ein gedämpfter Ton.
 
-Nichts. Nur der kalte Wind raschelte im trockenen Efeu an der Hauswand.
+Nichts. Nur in der Ferne brummte ein Auto über die Hauptstraße, und der kalte Wind fegte ein paar dürre Blätter über das Pflaster.
 
 Sie zählte stumm bis zehn, dann drückte sie erneut auf die Klingel – diesmal länger – und klopfte mit den Knöcheln fest gegen das dunkle Holz.
 
@@ -70,15 +64,15 @@ Die schwere Holztür öffnete sich nur einen schmalen Spalt weit. Doktor Brenner
 
 „Frau Noll“, sagte er gepresst und straffte mühsam die Schultern. „Bitte entschuldigen Sie. Mir geht es heute überhaupt nicht gut – mein Kreislauf macht Probleme. Ich habe den Laden deshalb geschlossen gelassen.“
 
-„Doktor Brenner, warten Sie bitte kurz“, sagte Svenja hastig und trat einen halben Schritt näher an die Schwelle. „Ich komme gerade aus Frankenthal. In der Werkstatt wurde heute Nacht eingebrochen. Jemand hat das fertige Spezialbad zerschlagen – sonst hat er nichts angerührt.“
+„Doktor Brenner, warten Sie bitte kurz“, sagte Svenja hastig und trat einen halben Schritt näher an die Schwelle. „Ich komme gerade aus Frankenthal. In der Werkstatt wurde heute Nacht eingebrochen. Die Kasse ist leer – und jemand hat das fertige Spezialbad zerschlagen.“
 
 Sie beobachtete sein Gesicht genau. Doch da war kein ungläubiges Nachfragen, kein echtes Erschrecken – nur ein kurzes, angespanntes Zucken um seine Mundwinkel.
 
 „Das... das tut mir aufrichtig leid zu hören“, brachte er fahrig hervor und begann bereits, die Tür wieder zuzuziehen. „Ich kann jetzt wirklich nicht, Frau Noll. Bitte – ein anderes Mal.“
 
-Genau in diesem Augenblick, als der Spalt schmaler wurde, wehte ein kühler Luftzug aus dem halbdunklen Eingangsbereich an ihm vorbei – direkt von seinem dicken Wollmantel herüber, der nur einen Schritt hinter ihm am Garderobenhaken hing.
+Mit dieser Bewegung drückte ein schwacher Luftzug aus dem dunklen Ladeninneren an ihm vorbei – mitten in Svenjas Gesicht.
 
-Der Geruch traf Svenja wie ein Schlag ins Gesicht.
+Der Geruch traf Svenja wie ein Schlag.
 
 Beißend. Säuerlich. Unverwechselbar. Bis auf den letzten bitteren Hauch war es genau der Gestank aus Fridas Werkstatt.
 
@@ -86,4 +80,4 @@ Svenjas Atem stockte. Ihr Blick schnellte hinunter zu Doktor Brenners Hand, die 
 
 Quer über seinem rechten Zeigefinger klebte ein frisches, weißes Pflaster.
 
-Dann fiel die Tür mit einem leisen, endgültigen Klicken ins Schloss – und in Svenjas Brust zerbrach jeder letzte Zweifel.
+Dann fiel die Tür mit einem leisen, endgültigen Klicken ins Schloss. Es war kein Einbrecher gewesen.
