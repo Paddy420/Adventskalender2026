@@ -2,13 +2,13 @@ Türchen sechzehn. Der Absturz.
 
 Das kurze Summen des Fingersensors an der Haustür riss Svenja aus ihren Gedanken. Gleich darauf klickte das Schloss, und aus dem Flur drang ein Schwall eisiger Dezemberluft.
 
-Sie stand am Küchentresen, die Hände um eine längst lauwarme Teetasse gelegt. Draußen über den Gärten zog bereits die frühe, blaugraue Dämmerung auf. Der ganze Nachmittag war wie in Watte vergangen, zäh und still, seit sie gestern Vormittag diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
+Sie stand am Küchentresen, die Hände um eine längst lauwarme Teetasse gelegt. Draußen über den Gärten zog bereits die frühe, blaugraue Dämmerung auf. Schon der zweite Tag war zäh und quälend still vergangen, seit sie gestern Vormittag diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
 
 Im Flur war sofort das eifrige Trappeln von Pfoten zu hören. May drängelte sich wie immer als Erste vor, die Rute in wilder Bewegung, und stieß mit der Nase begeistert gegen Patricks Knie.
 
 „Na, du?“, lachte Patrick gedämpft und bückte sich, um der Hündin kräftig durch das schwarze Fell zu wuscheln. „Hast du hier schön aufgepasst?“
 
-Er hängte seine Winterjacke an einen Haken und trat in die Küche. Heute war er ausnahmsweise im Büro gewesen – er trug ein dunkelblaues Hemd, ordentlich gekleidet, die Haare noch leicht zerzaust vom Wind draußen. Für einen einzigen, verräterischen Augenblick machte Svenjas Herz noch immer diesen vertrauten, stolzen Sprung bei dem Anblick.
+Er hängte seine Winterjacke an einen Haken und trat in die Küche. Heute war er ausnahmsweise im Büro gewesen – er trug ein dunkelblaues Hemd, ordentlich gekleidet, die Wangen noch leicht gerötet von der Kälte draußen. Für einen einzigen, verräterischen Augenblick machte Svenjas Herz noch immer diesen vertrauten, stolzen Sprung bei dem Anblick.
 
 Dann sah er zu ihr herüber, und die Wärme in ihrer Brust kühlte schlagartig ab.
 
@@ -18,7 +18,7 @@ Er lächelte sie an – offen, charmant, völlig unbefangen. Keine Spur mehr von
 
 Svenja umschloss ihre Tasse fester. „Und dein Kopf? Geht es wieder?“
 
-Patrick blinzelte verblüfft, dann winkte er mit einem schiefen Grinsen ab. „Mein Kopf? Ach, wegen gestern – keine Ahnung, was das für ein komischer Aussetzer war. Ein bisschen Ruhe, ordentlich Wasser, alles wieder bestens.“ Er öffnete den Kühlschrank, holte eine Flasche Sprudel heraus und lehnte sich lässig an den Tresen. „Du warst gestern aber auch ganz schön durch den Wind. Ein bisschen viel Drama für einen Dienstagvormittag, oder?“
+Patrick blinzelte verblüfft, dann winkte er mit einem schiefen Grinsen ab. „Mein Kopf? Ach, wegen gestern – keine Ahnung, was das für ein komischer Aussetzer war. Ein bisschen Ruhe, ordentlich Wasser, alles wieder bestens.“ Er holte ein Glas aus dem Schrank, füllte es am Hahn mit Leitungswasser und lehnte sich lässig an den Tresen. „Du warst gestern aber auch ganz schön durch den Wind. Ein bisschen viel Drama für einen Dienstagvormittag, oder?“
 
 Seine Stimme klang nicht böse. Nicht einmal genervt. Sie klang leicht, neckend und völlig unbeschwert – und genau das schnitt tiefer als jeder Vorwurf.
 
