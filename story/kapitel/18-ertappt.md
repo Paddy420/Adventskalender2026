@@ -8,11 +8,11 @@ Sein Blick fiel auf Svenja. Und sofort danach auf das schwere, abgegriffene Lede
 
 „Frau Noll...“, stieß er heiser hervor.
 
-In seiner Stimme lag kein Zorn. Nur nackte, blasse Panik. Mit einem schnellen Schritt trat er in den Raum, die Hände halb erhoben – und im harten Lichtkegel leuchtete das helle Pflaster quer über seinem Handrücken.
+In seiner Stimme lag kein Zorn. Nur nackte, blasse Panik. Mit einem schnellen Schritt trat er in den Raum, die Hände halb erhoben.
 
 Svenja wich zurück, bis die Kante des langen Arbeitstisches gegen ihren Rücken drückte. Mit klammen Fingern ließ sie die ausgeschaltete Taschenlampe in die Manteltasche gleiten. Ihr Herz hämmerte schmerzhaft gegen die Rippen.
 
-„Bleiben Sie stehen“, sagte sie. Ihre Stimme zitterte, doch sie hob das Kinn. „Ich hab es gerochen, Doktor Brenner. Vor Ihrer Tür. Fridas Spezialbad. Und das Pflaster an Ihrer Hand.“
+„Bleiben Sie stehen“, sagte sie. Ihre Stimme zitterte, doch sie hob das Kinn. „Ich hab es gerochen, Doktor Brenner. Vor Ihrer Tür. Fridas Spezialbad.“
 
 Er zuckte kaum merklich zusammen, als hätte das Wort ihn getroffen. Seine kultivierte, ruhige Haltung brach in diesem einen Augenblick in sich zusammen. Er wirkte plötzlich alt, hager und verzweifelt.
 

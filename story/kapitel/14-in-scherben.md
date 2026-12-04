@@ -34,7 +34,7 @@ Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal g
 
 „Irgendwas passt hier trotzdem nicht zusammen“, murmelte sie leise und schüttelte den Kopf. „Er nimmt sich hastig das bisschen Bargeld aus der Kasse, lässt aber die Goldringe in der Vitrine und mein altes Silberbesteck im Schaufenster komplett liegen. Und stattdessen läuft er bis ganz hinten an die Werkbank und schmeißt ausgerechnet das große Glas mit der fertigen Mischung auf den Boden? Da stößt man im Vorbeigehen nicht einfach so dagegen.“
 
-Ein leises, kaltes Ziehen lief durch Svenjas Magen. Für einen flüchtigen Augenblick sah sie ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
+Für einen kurzen Augenblick schoss ihr ein hässlicher Verdacht durch den Kopf. Sie sah ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
 
 Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war aufgebrochen, die Schubladen durchwühlt – das war ein stinknormaler Einbruch. Und Doktor Brenner hatte ihr am Samstag im halbdunklen Hinterzimmer mit bodenloser Trauer in den Augen von seiner verstorbenen Frau erzählt und ihr am Ende sogar seine eigenen Aufzeichnungen gegeben, damit sie Patrick retten konnte. Vielleicht hatte ein nervöser Einbrecher im Dunkeln einfach die Werkbank abgeräumt und war bei diesem entsetzlichen Gestank in Panik davongerannt.
 
@@ -42,7 +42,7 @@ Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war
 
 Svenja brachte kaum mehr als ein heiseres Nicken heraus. Sie drehte sich um und stolperte zurück in die klirrende Kälte der Sackgasse.
 
-Im Auto drehte sie die Heizung auf höchste Stufe, doch ihre Finger am Lenkrad blieben eisig. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Er musste wissen, was geschehen war. Vielleicht gab es in seinen alten Büchern noch einen anderen Weg – und tief in sich drin wollte sie einfach nur seine ruhige, bedachte Stimme hören, um dieses hässliche Ziehen im Bauch endlich zum Schweigen zu bringen.
+Im Auto drehte sie die Heizung auf höchste Stufe, doch ihre Finger am Lenkrad blieben eisig. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Vielleicht wusste er aus seinen alten Büchern noch einen anderen Weg – und tief in sich drin wollte sie einfach nur seine ruhige, bedachte Stimme hören, um diesen absurden Verdacht endlich wieder loszuwerden.
 
 Doch statt eines Freizeichens meldete sich sofort eine kühle Bandansage. Der gewünschte Gesprächspartner war zurzeit nicht erreichbar.
 
@@ -75,9 +75,5 @@ Mit dieser Bewegung drückte ein schwacher Luftzug aus dem dunklen Ladeninneren 
 Der Geruch traf Svenja wie ein Schlag.
 
 Beißend. Säuerlich. Unverwechselbar. Bis auf den letzten bitteren Hauch war es genau der Gestank aus Fridas Werkstatt.
-
-Svenjas Atem stockte. Ihr Blick schnellte hinunter zu Doktor Brenners Hand, die noch fest um die Messingklinke geschlossen lag.
-
-Quer über seinem rechten Zeigefinger klebte ein frisches, weißes Pflaster.
 
 Dann fiel die Tür mit einem leisen, endgültigen Klicken ins Schloss. Es war kein Einbrecher gewesen.
