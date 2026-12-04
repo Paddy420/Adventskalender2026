@@ -42,7 +42,7 @@ Im Wohnzimmer brannte eine einzelne Kerze auf dem niedrigen Tisch. Svenja hatte 
 
 Seine Schulter streifte ihre, warm und vertraut. Wenn Svenja lachte, sah er sie an, als könne er sein Glück kaum fassen, und sog jedes Wort auf. Für einen flüchtigen Abend rückte die kleine Metalldose in der Küchenschublade ganz weit weg.
 
-Plötzlich stand May von ihrem Platz auf dem Teppich auf. Sie tapste herüber zur Couch und schob sich ohne das geringste Zögern zwischen Patricks Knie, bis sie ganz durch seine Beine hindurchgerutscht war und ihr schweres Kinn auf seinem Oberschenkel ablegte. Mit einem tiefen, zufriedenen Seufzer blinzelte sie zu ihm hinauf.
+Kaum hatte Patrick den leeren Teller beiseitegeschoben und sich entspannt zurückgelehnt, hob May am anderen Ende der Couch den Kopf. Sie sprang hinunter, tapste vor ihn hin und schob sich ohne das geringste Zögern zwischen seine Knie. Beharrlich drückte sie sich durch seine Beine hindurch und legte ihr schweres Kinn auf seinem Oberschenkel ab. Mit einem tiefen, zufriedenen Seufzer blinzelte sie zu ihm hinauf.
 
 Patrick hielt mitten in der Bewegung inne, sein Wasserglas halb erhoben. Dann brach ein ungläubiges, vergnügtes Lachen aus ihm heraus. „Macht sie das bei jedem?“
 
@@ -52,7 +52,7 @@ Eine warme Welle schlug in Svenjas Brust hoch und schnürte ihr gleichzeitig die
 
 Patrick kraulte May sanft hinter den Ohren und flüsterte ihr zu: „Ich finde auch, dass du eine ganz tolle Maus bist.“ Dann hob er den Blick zu Svenja – und das unbeschwerte Grinsen wich einem stillen, warmen Ausdruck, der ihr den Atem nahm.
 
-Die Kerze im Wohnzimmer war längst erloschen. Oben vor der Schlafzimmertür blieb Patrick im gedämpften Flurlicht stehen. Einen Moment lang sah er sie schweigend an, ein kurzes Zögern im Blick, als frage er sich, ob er ihr schon so nahe kommen dürfe.
+Im gedämpften Flurlicht oben vor der Schlafzimmertür blieb Patrick stehen. Einen Moment lang sah er sie schweigend an, ein kurzes Zögern im Blick, als frage er sich, ob er ihr schon so nahe kommen dürfe.
 
 Dann trat er einen halben Schritt vor, legte seine warme Hand behutsam an ihre Wange und drückte ihr einen langsamen, zärtlichen Kuss auf die Stirn.
 
