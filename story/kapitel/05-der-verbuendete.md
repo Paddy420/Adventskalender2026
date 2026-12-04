@@ -10,11 +10,11 @@ Im Wohnzimmer gab May ein kurzes, missmutiges Schnaufen von sich. Svenja ließ d
 
 Sie stellte die verschlossene Dose neben sich auf den Wohnzimmertisch. Für endlose Suchlisten hatte sie keine Geduld. Stattdessen öffnete sie direkt auf dem Handy Claude und lud das scharfe Foto der Prägung hoch. Dazu tippte sie ein paar Stichworte – alte Messingfassung, historischer Schmuck, zwei verschlungene Ringe mit einer Sanduhr dazwischen.
 
-Während die Antwort Zeile für Zeile über das Display lief, stützte Svenja ihre freie Hand auf dem Tisch ab – und streifte mit dem Handrücken die Dose.
+Während die Antwort Zeile für Zeile über das Display lief, legte Svenja ihre freie Hand auf den Tisch – und streifte mit den Knöcheln die Dose.
 
-Sie zuckte unwillkürlich zurück.
+Sie stutzte.
 
-Das Metall fühlte sich seltsam warm an, fast so, als hätte es auf einer voll aufgedrehten Heizung gestanden. Mit klopfendem Herzen hob Svenja den Deckel nur einen schmalen Spalt weit an. Aus dem Inneren schimmerte ein ruhiges, bernsteinfarbenes Licht – heller und stetiger als je zuvor. Rasch klappte sie den Deckel wieder zu. Die Zeit lief ihr davon.
+Das Metall war deutlich wärmer als die kühle Tischplatte, fast wie eine Tasse Tee, die schon eine Weile stand. Mit klopfendem Herzen hob Svenja den Deckel nur einen winzigen Spalt weit an. Sofort hob May am anderen Ende des Sofas misstrauisch den Kopf. Aus dem Inneren der Dose schimmerte ein ruhiges, bernsteinfarbenes Licht – heller und stetiger als je zuvor. Rasch klappte sie den Deckel wieder zu. Die Zeit lief ihr davon.
 
 Dann richtete sich ihr Blick zurück auf das Handy – und sie hielt mitten in der Bewegung inne.
 
@@ -24,9 +24,9 @@ Svenja tippte auf den Link und zog das Bild mit zwei Fingern größer. Bis in di
 
 Ihr Herz schlug bis zum Hals, während sie bis ans Ende der Seite scrollte. Dort stand ein Name. Doktor Arthur Brenner. Antiquariat und Gutachten für historischen Schmuck. Und als Svenja die Adresse darunter las, blieb ihr Daumen mitten auf dem Bildschirm stehen.
 
-Kein Museum in einer fernen Großstadt. Der Laden lag direkt hier im Ort – mitten in Lambsheim. In einer der ruhigen Seitenstraßen, durch die sie sonst nie bog, keine zehn Minuten zu Fuß entfernt.
+Kein Museum in einer fernen Großstadt. Der Laden lag direkt hier im Ort – mitten in Lambsheim. In einer der ruhigen Seitenstraßen, durch die sie sonst nie bog, keine zehn Minuten zu Fuß entfernt. Ein schneller Blick auf die Öffnungszeiten dämpfte ihren ersten Impuls sofort wieder. Montags geschlossen.
 
-Am nächsten Nachmittag war die Luft klirrend kalt geworden. Über den Feldern lag ein blasser, klarer Himmel, und bei jedem Ausatmen stiegen zarte weiße Wölkchen vor Svenjas Gesicht auf. Sie hatte den Weg ins Antiquariat bewusst mit einer ausgiebigen Gassirunde verbunden – und May auch ein bisschen zur eigenen Sicherheit mitgenommen.
+Am nächsten Nachmittag war die Luft klirrend kalt geworden. Über den Feldern spannte sich ein hoher, klarer Himmel, und bei jedem Ausatmen stiegen weiße Wölkchen vor Svenjas Gesicht auf. May trabte munter neben ihr her, schnupperte an jedem gefrorenen Grasbüschel und sah Svenja am Ende der Runde fragend an, als sie nicht wie gewohnt nach Hause gingen, sondern weiter in den alten Ortskern hinein. Svenja hatte den Weg ins Antiquariat bewusst mit einer ausgiebigen Gassirunde verbunden – und May auch ein bisschen zur eigenen Sicherheit mitgenommen.
 
 Vor einem gepflegten alten Fachwerkhaus entdeckte Svenja schließlich das schlichte Firmenschild neben einer schweren Holztür. Darüber lagen die Fenster einer Wohnung mit zugezogenen Gardinen.
 
@@ -46,13 +46,13 @@ Erst als der Name schon im Raum hing, stach ihr kurz der Gedanke durch den Kopf,
 
 Dann fiel sein Blick auf May, und für einen Moment wurde das ernste Gesicht weicher. „Na, wen haben wir denn hier?“, fragte er ruhig, trat um den Tisch herum und hielt ihr mit einem warmen Lächeln locker die Hand hin.
 
-Sofort zog May freudig an der Leine, der Schwanz schlug eifrig hin und her. Bei so viel ruhiger Herzlichkeit ließ Svenja die Leine locker. May drängte begeistert zu ihm hinüber, schnüffelte an seiner Hand und ließ sich kurz hinter den Ohren kraulen, ehe sie sich mit einem zufriedenen Seufzer auf dem gemusterten Teppich zusammenrollte.
+Sofort zog May freudig an der Leine, der Schwanz schlug eifrig hin und her. Bei so viel unaufgeregter Herzlichkeit gab Svenja nach. May drängte begeistert zu ihm hinüber, schnüffelte an seiner Hand und ließ sich den Kopf kraulen. Einen Moment später rollte sie sich mit einem zufriedenen Seufzer auf dem gemusterten Teppich zusammen.
 
-Während Doktor Brenner wieder auf seinem Stuhl Platz nahm, spürte Svenja, wie ein schwerer Knoten in ihrer Brust nachgab. Sie setzte sich, zog die Metalldose aus der Manteltasche und öffnete vorsichtig den Deckel.
+Während Doktor Brenner wieder auf seinem Stuhl Platz nahm, spürte Svenja, wie ein schwerer Knoten in ihrer Brust nachgab. Sie setzte sich, zog die Metalldose aus der Manteltasche, öffnete den Deckel und nahm den Stein heraus.
 
-Kaum lag der Stein frei, hob May den Kopf. Sie stand auf, wich mit einem leisen, tiefen Brummen ein paar Schritte von der Tischkante zurück und kratzte sich flüchtig hinter dem Ohr. Erst auf sicherem Abstand ließ sie sich wieder auf den Teppich sinken, legte das Kinn auf die Vorderpfoten und blickte friedlich zu Doktor Brenner hinüber.
+Sofort hob May den Kopf. Sie stand auf und wich mit einem leisen, tiefen Brummen ein paar Schritte von der Tischkante zurück. Erst in sicherem Abstand ließ sie sich wieder auf den Teppich sinken, legte das Kinn auf die Vorderpfoten – und klopfte einmal träge mit dem Schwanz, als Doktor Brenner sie anlächelte.
 
-Svenja atmete erleichtert aus. May reagierte wirklich nur auf das verfluchte Ding in ihrer Hand. Hier war sie richtig.
+Svenja atmete leise aus. Hier war sie richtig.
 
 Vorsichtig legte sie den trüben Stein auf die abgegriffene Schreibunterlage. „Ich habe den hier vor ein paar Tagen gefunden“, sagte sie. „Und auf der Rückseite ist genau das Zeichen aus Ihrem Artikel – die zwei Ringe mit der Sanduhr.“
 
