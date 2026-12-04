@@ -34,7 +34,7 @@ Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal g
 
 „Irgendwas passt hier trotzdem nicht zusammen“, murmelte sie leise und schüttelte den Kopf. „Er nimmt sich hastig das bisschen Bargeld aus der Kasse, lässt aber die Goldringe in der Vitrine und mein altes Silberbesteck im Schaufenster komplett liegen. Und stattdessen läuft er bis ganz hinten an die Werkbank und schmeißt ausgerechnet das große Glas mit der fertigen Mischung auf den Boden? Da stößt man im Vorbeigehen nicht einfach so dagegen.“
 
-Für einen kurzen Augenblick schoss ihr ein hässlicher Verdacht durch den Kopf. Sie sah ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
+Für einen kurzen Augenblick schoss Svenja ein hässlicher Verdacht durch den Kopf. Sie sah ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
 
 Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war aufgebrochen, die Schubladen durchwühlt – das war ein stinknormaler Einbruch. Und Doktor Brenner hatte ihr am Samstag im halbdunklen Hinterzimmer mit bodenloser Trauer in den Augen von seiner verstorbenen Frau erzählt und ihr am Ende sogar seine eigenen Aufzeichnungen gegeben, damit sie Patrick retten konnte. Vielleicht hatte ein nervöser Einbrecher im Dunkeln einfach die Werkbank abgeräumt und war bei diesem entsetzlichen Gestank in Panik davongerannt.
 
@@ -72,7 +72,7 @@ Sie beobachtete sein Gesicht genau. Doch da war kein ungläubiges Nachfragen, ke
 
 Mit dieser Bewegung drückte ein schwacher Luftzug aus dem dunklen Ladeninneren an ihm vorbei – mitten in Svenjas Gesicht.
 
-Der Geruch traf Svenja wie ein Schlag.
+Der Geruch traf sie wie ein Schlag.
 
 Beißend. Säuerlich. Unverwechselbar. Bis auf den letzten bitteren Hauch war es genau der Gestank aus Fridas Werkstatt.
 
