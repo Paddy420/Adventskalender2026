@@ -64,5 +64,5 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
    - **1 großer/komplexer Punkt** einzeln,
    - **2 thematisch zusammengehörige** mittlere/größere Punkte gemeinsam, oder
    - **bis zu 3 kleine Punkte** (z. B. Wortwiederholungen/TTS-Details) gebündelt.
-   - Nach dem Gesamtüberblick direkt das **erste Häppchen** zur Diskussion stellen und erst nach Rückmeldung zum nächsten weitergehen.
-3. **Umsetzung erst nach Freigabe:** Änderungen erst nach ausdrücklichem Go direkt ins Kapitel einarbeiten (falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren).
+   - Nach dem Gesamtüberblick direkt das **erste Häppchen** zur Diskussion stellen.
+3. **Sofortige Einarbeitung pro Häppchen:** Sobald ein Häppchen besprochen und freigegeben bzw. entschieden ist, die Änderungen **sofort direkt ins Kapitel einarbeiten** (nicht erst sammeln, bis alle Häppchen durch sind) – und direkt danach das nächste Häppchen vorstellen. Falls bereits eine zugehörige `story/tts/XX-*.json` existiert, diese direkt mit-synchronisieren. Änderungen ohne ausdrückliches Go bleiben weiterhin tabu.
