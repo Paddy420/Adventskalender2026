@@ -4,17 +4,17 @@ Leise, schwere Flocken segelten aus dem weißgrauen Himmel und legten sich wie f
 
 Der erste Schnee im Dezember schluckte jedes Geräusch. Nur das helle Knirschen unter ihren Stiefeln begleitete sie über den schmalen Feldweg. Svenja schob die Hände tiefer in ihre Manteltaschen und warf einen verstohlenen Blick zur Seite. Es war Montagmorgen, gerade erst halb acht. Normalerweise saß Patrick um diese Uhrzeit längst oben im Arbeitszimmer, den ersten Kaffee neben der Tastatur, schon mitten in seinen Mails. Heute hatte er einfach seine Winterjacke vom Haken genommen und gefragt, ob er noch mit ihr und May vor die Tür gehen dürfe, bevor er anfing.
 
-Vor ihnen stob May ausgelassen durch das dünne Weiß am Wegesrand. Eine besonders große Flocke landete direkt auf ihrer feuchten schwarzen Nase. Die Hündin hielt abrupt inne, schielte nach unten und nieste so empört, dass Svenja auflachen musste. Ein Ohr lag nach hinten geklappt, das andere stand steil in die kalte Luft.
+Vor ihnen tobte May ausgelassen durch das dünne Weiß am Wegesrand. Eine besonders große Flocke landete direkt auf ihrer feuchten schwarzen Nase. Die Hündin hielt abrupt inne, schielte nach unten und nieste so empört, dass Svenja auflachen musste. Ein Ohr lag nach hinten geklappt, das andere stand steil in die kalte Luft.
 
-Patrick lachte mit ihr, bückte sich und hob einen kurzen, bereiften Ast auf. Kaum hatte er ihn geworfen, schoss May los, schnappte sich das Holz im vollen Lauf und trottete stolz zu ihm zurück. Zielstrebig drückte sie ihm den feuchten Stock gegen das Schienbein und sah ihn aus dunklen Augen auffordernd an.
+Patrick lachte mit ihr, bückte sich und formte aus dem frischen Schnee einen kleinen Ball. Kaum hatte er ihn in hohem Bogen geworfen, schoss May los, schnappte mitten im Sprung danach, sodass der Schneeball in einer weißen Wolke zerplatzte, und trottete stolz zu ihm zurück. Zielstrebig stupste sie ihm ans Schienbein und sah ihn aus dunklen Augen auffordernd an.
 
 Patrick ging in die Hocke und kraulte ihr ausgiebig den Nacken. „Dein Hund mag mich ja schneller als erwartet“, sagte er grinsend und sah zu Svenja hoch. „Die weiß genau, wie sie Leute um den Finger wickelt.“
 
-Bei diesen beiden Worten zog sich in Svenjas Brust etwas schmerzhaft zusammen. Sie schluckte das stechende Gefühl hinunter und lächelte zurück. „Bei dir gibt sie sich aber auch besonders Mühe.“
+Bei diesen Worten zog sich in Svenjas Brust etwas schmerzhaft zusammen. Sie schluckte das stechende Gefühl hinunter und lächelte zurück. „Bei dir gibt sie sich aber auch besonders Mühe.“
 
-Als sie langsam Richtung Ortsschild umkehrten, blieben weiße Flocken in Patricks dunklem Haar hängen. Er fiel neben ihr in einen ruhigen Schritt und warf ihr von der Seite einen leicht verlegenen Blick zu.
+Als sie langsam Richtung Ortsrand umkehrten, blieben feine Flocken auf Patricks Mütze liegen. Er fiel neben ihr in einen ruhigen Schritt und warf ihr von der Seite einen leicht verlegenen Blick zu.
 
-„Übrigens hab ich gestern Abend genau gesehen, wie akkurat du jeden einzelnen Pilz an den Tellerrand geschoben hast“, gab er mit einem schiefen Grinsen zu. „Eine sehr diplomatische Rettungsaktion.“
+„Übrigens hab ich gestern Abend genau gesehen, wie kunstvoll du jeden einzelnen Pilz in dem kleinen Rest Nudeln versteckt hast“, gab er mit einem schiefen Grinsen zu. „Vor allem nachdem du dir erst noch Nachschlag geholt hast.“
 
 Svenja schmunzelte, und selbst in der klaren Frostluft stieg ihr eine angenehme Wärme in die Wangen. „Ich wollte dem Koch nicht den Abend verderben. Die Soße war ja trotzdem richtig gut.“
 
