@@ -4,7 +4,7 @@ Svenja eilte die letzten Schritte über das Pflaster und trat auf die Schwelle d
 
 Kein warmer Duft nach Bienenwachs, Tee und Zimt. Stattdessen hing eine scharfe, beißend-säuerliche Wolke in der Werkstatt, die sich sofort wie Nadeln in Svenjas Nase bohrte. Reflexartig hielt sie die Luft an, zog den Wollschal hoch über Mund und Nasenrücken und blinzelte gegen das leichte Brennen in ihren Augen. Es roch stechend nach Essig, altem Metall und etwas seltsam Bitterem, das sich schwer auf die Zunge legte.
 
-Die beiden großen Sprossenfenster standen weit auf Kipp, doch die kalte Dezemberluft kam gegen den Gestank kaum an. Mitten vor der Werkbank kniete Frida auf dem grauen Steinboden, ein kleines Kehrblech neben sich, und fegte behutsam winzige Glassplitter zusammen. Dazwischen lagen hastig hingeworfene Putzlappen, die eine gelblich-trübe Lache aufgesaugt hatten.
+Die beiden großen Sprossenfenster standen weit auf Kipp, doch die kalte Morgenluft kam gegen den Gestank kaum an. Mitten vor der Werkbank kniete Frida auf dem grauen Steinboden, ein kleines Kehrblech neben sich, und fegte behutsam winzige Glassplitter zusammen. Dazwischen lagen hastig hingeworfene Putzlappen, die eine gelblich-trübe Lache aufgesaugt hatten.
 
 „Frida?“, brachte Svenja gedämpft durch den Schal hervor. „Was zur Hölle ist hier passiert?“
 
@@ -40,7 +40,7 @@ Sofort schüttelte sie innerlich den Kopf. Was für ein Blödsinn. Die Kasse war
 
 „Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein“, sagte Frida matt. „Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
 
-Svenja brachte kaum mehr als ein heiseres Nicken heraus. Sie drehte sich um und stolperte zurück in die klirrende Kälte der Sackgasse.
+Svenja brachte kaum mehr als ein heiseres Nicken heraus. Sie drehte sich um und stolperte hinaus auf das eisige Pflaster der Sackgasse.
 
 Im Auto drehte sie die Heizung auf höchste Stufe, doch ihre Finger am Lenkrad blieben eisig. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Vielleicht wusste er aus seinen alten Büchern noch einen anderen Weg – und irgendwie brauchte sie jetzt einfach seine ruhige Stimme.
 

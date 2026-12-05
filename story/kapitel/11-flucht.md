@@ -2,7 +2,7 @@ Türchen elf. Flucht.
 
 Dichter, milchiger Nebel lag vor dem Badezimmerfenster und schluckte die Dächer der Nachbarhäuser. Svenja stand am Waschbecken, tupfte sich das kühle Wasser von den Wangen und starrte in den Spiegel.
 
-In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. „Willst du nicht langsam mal richtig bei mir einziehen?“ Sie hatte irgendwie gelacht, irgendetwas von den nächsten Tagen gemurmelt und sich dann viel zu früh ins Bett geflüchtet. Geschlafen hatte sie kaum.
+In ihrem Kopf hing noch immer Patricks arglose Frage vom Vorabend. „Willst du nicht langsam mal richtig bei mir einziehen?“ Sie hatte hastig gelacht, eine vage Ausrede von den nächsten Tagen gemurmelt und sich viel zu früh ins Bett geflüchtet. Ihr eigenes Spiegelbild wirkte übernächtigt und fremd.
 
 Sie griff nach ihrem Handy auf der Ablage, öffnete die Fotogalerie und prüfte mit einem schnellen Wisch, was noch übrig war.
 
@@ -18,7 +18,7 @@ Im Flur roch es nach frisch aufgebrühtem Kaffee. Patrick kam im dunkelblauen Pu
 
 Patrick nickte gelassen und nahm einen Schluck. „Alles klar. Dann dreh ich nachher eine große Runde mit May. Fahr vorsichtig bei der Suppe draußen.“
 
-Svenja lächelte tapfer, kraulte May kurz hinter den Ohren und tastete in ihrer Manteltasche nach der bauchigen Metalldose. Durch das dünne Blech hindurch spürte sie sofort die unruhige Wärme des Steins. Sie griff nach der Klinke und trat hinaus in die feuchte Luft.
+Svenja lächelte tapfer, kraulte May kurz hinter den Ohren und vergewisserte sich mit einem schnellen Griff in die Manteltasche, dass die Metalldose an ihrem Platz lag. Sie griff nach der Klinke und trat hinaus in die feuchte Luft.
 
 Pünktlich um neun bog Svenja in die schmale Straße vor dem Antiquariat ein. Zwischen den alten Häusern hing der Nebel wie Watte und dämpfte jedes Geräusch.
 
@@ -52,7 +52,7 @@ Doktor Brenner blieb zwei Schritte vor dem Eingang stehen, warf einen kurzen Bli
 
 Sie drückte die Tür auf, und die kleine Messingglocke bimmelte hell.
 
-Sofort empfing sie die wohlige Wärme der Werkstatt, zusammen mit dem vertrauten Geruch von altem Holz, Bienenwachs, heißem Kräutertee und Zimt. Hinter dem Tresen stand Frida in ihrer bunten Strickjacke. Sie rührte gerade mit einer langen Zimtstange in ihrem Becher, dass es leise gegen das Porzellan klirrte, bevor sie aufblickte und lächelnd zum Eingang sah.
+Drinnen roch es warm nach Zimt, und hinter dem Tresen stand Frida in ihrer bunten Strickjacke. Sie rührte gerade mit einer langen Zimtstange in ihrem Becher, dass es leise gegen das Porzellan klirrte, bevor sie aufblickte und lächelnd zum Eingang sah.
 
 „Guten Morgen, Svenja!“, rief Frida herzlich und schob ihre runde Brille ein Stück höher auf die Nase. „Schön, dass es heute geklappt hat – und deinen Experten hast du auch gleich mitgebracht.“
 

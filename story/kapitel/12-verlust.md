@@ -12,7 +12,7 @@ Frida stand noch immer hinter dem Tresen, die runde Brille auf der Nasenspitze, 
 
 Frida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst abschütteln, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Mit Herumprobieren dauert das allerdings ein paar Tage – vor Mittwoch oder Donnerstag steht das Spezialbad wohl nicht.“
 
-Svenjas Magen zog sich zusammen. Mittwoch oder Donnerstag – bis dahin war von ihnen vielleicht gar nichts mehr übrig. „Geht es nicht schneller?“
+Svenja schluckte trocken. Mittwoch oder Donnerstag – bis dahin war von ihnen vielleicht gar nichts mehr übrig. „Geht es nicht schneller?“
 
 „Ohne die alten Werte leider kaum“, sagte Frida bedauernd und klopfte auf die Werkbank. „Aber lass mir das gute Stück einfach übers Wochenende da, dann lege ich nachher gleich los.“
 
@@ -22,21 +22,19 @@ Svenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die bauchige M
 
 Frida hob eine Augenbraue, dann schmunzelte sie bloß. „Na gut, wenn dein Herz so dran hängt. Zeig mal her.“
 
-Svenja legte den Anhänger auf das dunkle Samttuch. Im Licht der Arbeitslampe wirkte der Stein wieder völlig unauffällig, stumpf und trüb wie altes Glas. Frida spannte das Stück vorsichtig ein, setzte eine feine Diamantfeile an der abgebrochenen Öse an und rieb behutsam ein paar winzige Metallspäne auf ein gefaltetes Pergamentpapier. Zwei Minuten später reichte sie Svenja den Anhänger zurück.
+Svenja legte den Anhänger auf das dunkle Samttuch. Unter der hellen Arbeitslampe lag er still und unauffällig da – kein Glühen, keine Bewegung hinter dem feinen Riss. Frida spannte das Stück vorsichtig ein, setzte eine feine Diamantfeile an der abgebrochenen Öse an und rieb behutsam ein paar winzige Metallspäne auf ein gefaltetes Pergamentpapier. Zwei Minuten später reichte sie Svenja den Anhänger zurück.
 
 „So“, sagte Frida zufrieden. „Ich melde mich, sobald ich weiß, womit wir es zu tun haben.“
 
 Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto fassungsloser wurde sie – eben noch hatte Doktor Brenner so ruhig und hilfsbereit gewirkt, und dann war er an der Werkstatttür einfach davongerannt.
 
-Als sie zurück in Lambsheim war, bog sie nicht nach Hause ab. Sie lenkte den Wagen direkt in die schmale Straße vor dem Antiquariat.
+Zurück in Lambsheim fuhr sie nicht nach Hause, sondern direkt in den Ortskern zum Antiquariat.
 
-Das Schild an der Ladentür stand auf Geschlossen, obwohl Samstagvormittag war. Doch durch das Schaufenster sah Svenja hinten im Raum schwaches Licht brennen. Sie stieg aus, ging zum Eingang und klopfte dreimal fest gegen die Scheibe.
+Als sie in die schmale Straße einbog, sah sie ihn sofort. Doktor Brenner stand im feuchten Nebel vor seiner Ladentür und suchte mit steifen Fingern nach dem richtigen Schlüssel. Sein langer Wollmantel war an den Schultern dunkel vom Niesel, die abgegriffene Ledertasche hing schwer an seiner Hand. Als Svenja den Wagen am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die schwere Holztür auf.
 
-Erst nach einer ganzen Weile bewegte sich im Halbdunkel eine Gestalt. Als Doktor Brenner öffnete, wirkte er, als sei er innerhalb weniger Stunden um Jahre gealtert. Seine Schultern hingen schlaff, sein Gesicht war grau vor Erschöpfung. Wortlos trat er zur Seite und ließ sie herein.
+Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Dort streifte er den feuchten Mantel ab, legte ihn über eine Stuhllehne und stellte die Ledertasche auf den langen Holztisch. Erst im fahlen Licht des engen Raums sah sie ihm richtig ins Gesicht. Er wirkte, als sei er innerhalb einer halben Stunde um Jahre gealtert – die Schultern hingen schlaff, seine Haut war grau vor Erschöpfung.
 
-Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Über einer Stuhllehne hing noch sein feuchter Wollmantel, und auf dem langen Holztisch lag die abgegriffene braune Ledertasche, ungeöffnet.
-
-„Warum sind Sie einfach weggelaufen?“, platzte es aus Svenja heraus. Ihre Stimme zitterte vor Zorn. „Wegen Ihrem Sammlerstück? Weil Sie Angst haben, dass meine Goldschmiedin dem kostbaren Anhänger einen Kratzer verpasst? Sie haben heute Morgen noch gehört, dass schon zweitausendzwanzig weg ist, Doktor Brenner!“
+„Warum sind Sie einfach weggelaufen?“, platzte es dennoch aus Svenja heraus. Ihre Stimme zitterte vor Zorn. „Wegen Ihrem Sammlerstück? Weil Sie Angst haben, dass meine Goldschmiedin dem kostbaren Anhänger einen Kratzer verpasst? Sie haben heute Morgen noch gehört, dass schon zweitausendzwanzig weg ist, Doktor Brenner!“
 
 Er antwortete nicht. Schleppend ging er um den Tisch herum, ließ sich auf seinen Stuhl sinken und stützte die Ellbogen auf das zerkratzte Holz.
 
@@ -54,7 +52,7 @@ Im engen Hinterzimmer war es auf einmal so still, dass Svenja draußen nur das l
 
 „Man glaubt irgendwann, man hätte es überstanden“, sprach er gedämpft weiter, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es mit Alkohol zu vergessen. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck – sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat, als wäre es gestern gewesen.“
 
-Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Ihr Hals wurde eng. Kurz fiel ihr wieder ein, wie still und entschieden er damals ihren Scherz über den doppelten Schnaps abgewiesen hatte.
+Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Sie senkte den Blick. Kurz fiel ihr wieder ein, wie still und entschieden er damals ihren Scherz über den doppelten Schnaps abgewiesen hatte.
 
 „Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das habe ich nicht gewusst. Ich hab Sie so angefahren – das war völlig daneben.“
 

@@ -52,6 +52,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
    - Keine Setting-, Wetter- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel – und keine wiederholten „November-…“-Komposita (*Novembersonne, Novemberlicht, Novemberwind*) oder Standard-Lichtfloskeln (*blasses/tiefes Sonnenlicht*).
    - Maximal 2–3 ausgespielte Szenen, keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„wenig später“*) und kein gehetztes Ende zugunsten der Wortzahl.
    - *Show over Tell* (körperliche, sinnliche Details bei zentralen Emotionen, aber kein dogmatisches *Tell*-Verbot: einzelne, kurze *Tell*-Sätze in homöopathischer Dosis nicht reflexhaft ankreiden, nur zähe *Tell*-Passagen oder übererklärte Gefühlsblöcke monieren) und sparsame Dosierung wiederkehrender Motive/Gesten (z. B. Mays schiefes Ohr).
+   - **Keine wiederkehrenden Schablonen:** Körperliche Stress-Signale (*Herz rast/pocht, Hals eng, Magen zieht sich zusammen, klamme Finger*) regelmäßig über äußere Mikro-Handlungen variieren; bereits etablierte Orte (Antiquariat, Werkstatt) bei Folgebesuchen nicht erneut mit kompletter Türglocken-/Wärme-/Geruchs-Aufzählung einleiten; Figuren-Tics (z. B. Brenners Brille abnehmen) sparsam dosieren.
 
 ---
 

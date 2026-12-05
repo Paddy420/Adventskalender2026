@@ -2,7 +2,7 @@ Türchen sieben. Die Notlüge.
 
 Svenja schob die aufgeschlagene Chronik langsam über den zerkratzten Holztisch, bis die Zeichnung genau vor Doktor Brenner lag. „Sehen Sie sich das an“, sagte sie leise. „Der Stein ist gar kein Fluch.“
 
-Doktor Brenner nahm seine Brille ab, beugte sich dicht über die vergilbte Seite und strich mit dem Zeigefinger sacht am Rand des Papiers entlang, ohne die Tinte zu berühren. Für ein paar Atemzüge war nur Mays leises, regelmäßiges Schnaufen unterm Tisch zu hören, während sie im Schlaf leicht fiepte. Dann stieß er langsam die Luft aus.
+Doktor Brenner zog die Chronik ein Stück näher zu sich heran, beugte sich dicht über die vergilbte Seite und strich mit dem Zeigefinger sacht am Rand des Papiers entlang, ohne die Tinte zu berühren. Für ein paar Atemzüge war nur Mays leises, regelmäßiges Schnaufen unterm Tisch zu hören, während sie im Schlaf leicht fiepte. Dann stieß er langsam die Luft aus.
 
 „Bemerkenswert“, murmelte er, und in seiner Stimme klang echtes Staunen mit. „Diese Quelle habe ich bisher übersehen. Ein Liebestalisman, der durch den Druck der Fassung gesprungen ist... das erklärt tatsächlich, warum er nimmt statt zu bewahren.“
 
@@ -40,7 +40,7 @@ Patrick zuckte im Reflex zurück, hielt die Dose aber noch fest. Das lockere Lä
 
 Patricks Blick blieb an ihren verkrampften Fingern hängen. „Eine Überraschung, die du ganz hinten in der Küchenschublade versteckst?“, fragte er gedämpft. „Wegen der du kreidebleich wirst und mir eine Teedose aus der Hand reißt?“
 
-„Es ist kompliziert“, murmelte Svenja und spürte, wie ihr der Hals eng wurde. Sie ließ die Teedose rasch in ihre Manteltasche gleiten. „Bitte frag jetzt einfach nicht weiter, ja?“
+„Es ist kompliziert“, murmelte Svenja und wich seinem Blick aus. Sie ließ die Teedose rasch in ihre Manteltasche gleiten. „Bitte frag jetzt einfach nicht weiter, ja?“
 
 Ein schweres Schweigen legte sich über die Küche. Patrick lehnte sich mit der Hüfte gegen den Tresen und verschränkte die Arme. Er wirkte nicht wütend – das wäre fast leichter zu ertragen gewesen. In seinen Augen lag eine stille, verletzte Distanz.
 

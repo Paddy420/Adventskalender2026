@@ -6,9 +6,9 @@ Schließlich zwang sie sich doch auf die Bettkante und starrte einen Moment auf 
 
 Sie ließ das Handy liegen und zog sich rasch an. Es brachte nichts, sich verrückt zu machen. Heute zählte nur das, was sie selbst in der Hand hatte.
 
-Unten in der Küche roch es warm nach frischem Kaffee, während hinter der großen Glastür die feuchte Terrasse unter dem grauen Morgenhimmel glänzte. Patrick lehnte am Tresen, drückte den Stempel der French Press hinunter und goss zuerst in Svenjas Thermobecher, dann in seine eigene Tasse.
+Unten in der Küche roch es nach frischem Kaffee, während hinter der großen Glastür die feuchte Terrasse unter dem grauen Morgenhimmel glänzte. Svenjas Thermobecher stand bereits gefüllt auf dem Tresen. Patrick räumte gerade noch die Spülmaschine ein und griff dann nach seiner eigenen Tasse.
 
-„Morgen“, sagte er knapp und schob ihr den Thermobecher über den Tresen, ohne den Blick lange zu heben. „Kaffee ist fertig, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
+„Morgen“, sagte er knapp, ohne den Blick lange zu heben. „Kaffee steht da, du kannst direkt los. Ich muss gleich hoch in ein Meeting.“
 
 Svenja warf einen schnellen Blick auf die Uhr und seufzte leise. „Du... ich bin heute Morgen einfach nicht aus dem Bett gekommen. Kannst du bitte mit May Gassi gehen?“
 
@@ -20,13 +20,13 @@ Bis zum frühen Nachmittag versuchte sich Svenja in Gau-Odernheim auf ihre Gespr
 
 Statt erst nach Hause zu fahren, bog sie in Lambsheim direkt zum Antiquariat ab.
 
-Die kleine Ladenglocke über der Tür bimmelte, als sie hastig eintrat. Der vertraute Geruch von altem Papier, Holz und Politur schlug ihr entgegen. Doktor Brenner stand hinter der hölzernen Theke, eine Lupe neben sich, und blickte überrascht über den Rand seiner Brille auf.
+Svenja stieß die schwere Holztür etwas zu hastig auf, sodass die Ladenglocke scheppernd anschlug. Doktor Brenner stand hinter der Theke, eine Lupe neben sich, und blickte überrascht über den Rand seiner Brille auf.
 
 „Frau Noll?“, fragte er. „Ich hatte gar nicht mit Ihnen gerechnet. Ist etwas geschehen?“
 
 Ohne den Mantel auszuziehen, trat Svenja dichter heran. „Der Stein – die Wirkung beschleunigt sich“, sagte sie ohne Umschweife. „Gestern Abend war die Lücke in meiner Fotogalerie schon bis September zweitausendzweiundzwanzig. Vor ein paar Tagen war es noch die Hochzeit – jetzt frisst er ganze Jahre auf einmal. Heute Morgen hab ich mich nicht einmal getraut nachzusehen, was über Nacht schon wieder weg ist.“
 
-Doktor Brenner nahm seine Brille ab und legte sie neben das offene Register. Die tiefen Falten um seine Augen gruben sich noch schärfer in sein hageres Gesicht. „Er wird nicht einfach schneller, Frau Noll“, sagte er ernst. „In den alten Quellen heißt es, der Stein arbeitet in unberechenbaren Schüben. Wahrscheinlich hängt es damit zusammen, wie dicht schöne Erinnerungen an einem Abschnitt liegen – aber etwas Unbekanntes scheint da ebenfalls mitzuspielen. Manches zieht sich über Tage hin, andere Jahre reißt er plötzlich auf einmal weg.“
+Doktor Brenner klappte das offene Register langsam zu und legte beide Hände flach auf den dunklen Einband. Sein Blick wurde mit einem Mal tief ernst. „Er wird nicht einfach schneller, Frau Noll“, sagte er ernst. „In den alten Quellen heißt es, der Stein arbeitet in unberechenbaren Schüben. Wahrscheinlich hängt es damit zusammen, wie dicht schöne Erinnerungen an einem Abschnitt liegen – aber etwas Unbekanntes scheint da ebenfalls mitzuspielen. Manches zieht sich über Tage hin, andere Jahre reißt er plötzlich auf einmal weg.“
 
 „Genau weil es so unberechenbar ist, kann ich nicht länger abwarten“, sagte Svenja entschlossen. „Ich war gestern bei einer Goldschmiedin in Frankenthal. Eine Restauratorin für historischen Schmuck. Mit Werkzeug gibt die Fassung keinen Millimeter nach – aber sie kann das Messing in einem Spezialbad sanft anlösen, ganz ohne Druck auf den Stein.“
 
@@ -44,7 +44,7 @@ Svenja blinzelte verblüfft. „Wie bitte?“
 
 „Ich verstehe Ihre Verzweiflung, wirklich. Aber Sie spielen mit einem Feuer, das niemand von uns einschätzen kann.“ Er stützte beide Hände auf die Holzplatte, seine Worte ruhig und eindringlich. „Ein chemischer Eingriff an einem aktiv gebundenen Stück ist ein reiner Blindflug. Niemand weiß, wie dieser gesprungene Kern auf Säure oder Lauge reagiert. Wenn die Fassung nachgibt, könnte sich die ganze gespeicherte Spannung unkontrolliert entladen – und Patricks Erinnerungen in einem einzigen Schlag endgültig auslöschen. Dafür gebe ich meine Unterlagen nicht her.“
 
-Svenjas Herz schlug bis in die Schläfen, doch diesmal wich sie nicht zurück. Sie hielt seinem Blick stand.
+Ihre Hände ballten sich in den Manteltaschen zu Fäusten, doch diesmal wich sie nicht zurück. Sie hielt seinem Blick stand.
 
 „Wenn ich nichts tue, verliere ich ihn sowieso“, sagte sie leise, aber so fest, dass ihre Stimme nicht einmal zitterte. „Sie haben es doch selbst gehört. In ein paar Tagen weiß er vielleicht gar nicht mehr, wer ich bin.“
 
@@ -52,7 +52,7 @@ Svenjas Herz schlug bis in die Schläfen, doch diesmal wich sie nicht zurück. S
 
 „Nein“, unterbrach Svenja ihn. „Ich bin Ihnen wirklich dankbar für alles, Doktor Brenner. Aber es ist mein Mann. Und wenn Sie mir die Mischung aus der Chronik nicht geben, rufe ich die Goldschmiedin eben gleich an und sage ihr, sie soll selbst Proben nehmen. Dann macht sie es ohne Ihre Daten. Es dauert nur länger – und genau diese Tage habe ich nicht.“
 
-Sekundenlang hing die Stille zwischen den vollen Regalen. Doktor Brenner musterte sie lange. Hinter seiner beherrschten Miene arbeitete es – ein kaum merkliches Zucken lief um seinen Mund, als ringe er schwer mit sich selbst.
+Sekundenlang hing die Stille zwischen den vollen Regalen. Doktor Brenner musterte sie lange. Hinter seiner beherrschten Miene arbeitete es – er presste die Lippen aufeinander, als ringe er schwer mit sich selbst.
 
 Schließlich stieß er langsam die Luft aus, und seine Schultern sanken ein Stück herab. „Sie lassen sich nicht davon abbringen, nicht wahr?“
 

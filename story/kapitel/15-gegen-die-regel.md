@@ -10,9 +10,9 @@ Stille. Kein Knarren einer Diele, kein Schritt, kein Laut.
 
 Nur dieser beißend-säuerliche Geruch hing noch immer in der eisigen Luft am Türrahmen und biss in ihrer Nase.
 
-Mit klammen Fingern zog Svenja ihr Handy aus der Manteltasche und wählte seine Nummer. Noch einmal. Sofort meldete sich wieder die kühle Bandansage. Der gewünschte Gesprächspartner war zurzeit nicht erreichbar.
+Hastig zog Svenja ihr Handy aus der Manteltasche und wählte seine Nummer. Noch einmal. Sofort meldete sich wieder die kühle Bandansage. Der gewünschte Gesprächspartner war zurzeit nicht erreichbar.
 
-Sie ließ die Hand sinken und trat langsam die zwei Steinstufen hinunter auf das Pflaster. Der scharfe Dezemberwind schnitt in ihre Lungen. Am Samstag hatte sie in seinem Hinterzimmer noch Mitleid mit ihm gehabt. Sie hatte ihm geglaubt, hatte ihm am Sonntagabend dankbar den genauen Termin für heute früh geschrieben. Und er war in der Nacht nach Frankenthal gefahren und hatte ihre einzige Rettung zerschlagen.
+Sie ließ die Hand sinken und trat langsam die zwei Steinstufen hinunter auf das Pflaster. Der scharfe Wind schnitt in ihre Lungen. Am Samstag hatte sie in seinem Hinterzimmer noch Mitleid mit ihm gehabt. Sie hatte ihm geglaubt, hatte ihm am Sonntagabend dankbar den genauen Termin für heute früh geschrieben. Und er war in der Nacht nach Frankenthal gefahren und hatte ihre einzige Rettung zerschlagen.
 
 Frida brauchte mindestens eine Woche für eine neue Mischung. Eine ganze Woche. Und in Svenjas rechter Manteltasche pochte die runde Metalldose so schwer und heiß gegen ihre Handfläche, als wollte das Ding darin gleich durch das Blech brechen.
 
@@ -42,7 +42,7 @@ Wortlos ging sie voran, setzte sich vor dem niedrigen Wohnzimmertisch auf den Bo
 
 „Was hast du denn da?“, fragte Patrick und sah auf die Dose herunter.
 
-Svenjas Finger bebten leicht, als sie den Deckel aufdrehte. Sofort stieg ihr eine trockene, brennende Wärme entgegen. Ohne zu zögern kippte sie den Stein offen auf die Tischplatte.
+Svenjas Finger bebten leicht, als sie den Deckel aufdrehte. Sofort schlug ihr eine scharfe, brennende Hitze entgegen. Ohne zu zögern kippte sie den Stein offen auf die Tischplatte.
 
 Durch die dünnen Vorhänge fiel nur das fahle Licht des späten Vormittags ins Zimmer – und doch strahlte der Stein auf dem Holz wie eine kleine, eingefangene Glut. Von dem alten milchigen Grau war fast nichts mehr übrig, nur noch ein dünner Schleier am Rand. Dahinter war das Innere beinahe klar, und entlang des feinen Haarrisses pulsierten lebendige, bernsteinfarbene Lichtschlieren.
 
@@ -62,7 +62,7 @@ Mit einem Mal veränderte sich etwas hinter seinen Augen. Seine Pupillen weitete
 
 „Schatz...“, hauchte er. Seine Stimme klang plötzlich rau und völlig anders, als käme sie aus großer Tiefe. „Warum seh ich gerade... einen riesigen Elefanten? Ganz nah – ich riech sogar den trockenen Staub.“
 
-Svenjas Herz machte einen wilden Satz. Sie lehnte sich über den Tisch, die Hände zitternd an der Kante. „Südafrika! Ja, das waren wir – du hast die Fotos gemacht, ich hab ihn umarmt. Halt es fest, bitte.“
+Svenja schnappte nach Luft und lehnte sich über den Tisch, die Hände zitternd an der Kante. „Südafrika! Ja, das waren wir – du hast die Fotos gemacht, ich hab ihn umarmt. Halt es fest, bitte.“
 
 Patricks Brauen zogen sich angestrengt zusammen, sein Blick flackerte, als jagte er Bildern im Dunkeln hinterher. „Und dich“, flüsterte er, und für einen atemlosen Moment brach schieres Staunen durch seine Stimme. „Du trägst ein weißes Kleid. Du lachst und hältst meine Hand... und überall dröhnt lauter Techno...“
 
@@ -72,9 +72,9 @@ Dann schlug der Stein zurück.
 
 Mit einem plötzlichen, gierigen Aufbäumen flammte das bernsteinfarbene Licht im Haarriss grell und blendend auf – als hätte Patricks Widerstand es nicht geschwächt, sondern gefüttert. Eine stechende Hitze schlug über die Tischplatte herüber.
 
-Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein prallte von der Tischkante ab und rollte klackernd über das Laminat. Gleichzeitig krümmte Patrick sich auf der Couch zusammen, drückte beide Handballen gewaltsam gegen seine Schläfen und stieß ein ersticktes Stöhnen aus.
+Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein prallte von der Tischkante ab und rollte klackernd über das Laminat. Gleichzeitig krümmte Patrick sich auf der Couch zusammen, umklammerte mit beiden Händen seinen Kopf und stieß ein ersticktes Stöhnen aus.
 
-„Alter...“, keuchte er. Alle Farbe wich aus seinem Gesicht. „Mein Kopf – es fühlt sich an, als platzt mir gleich der Schädel!“
+„Alter...“, keuchte er, während ihm sofort der Schweiß auf die Stirn trat. „Mein Kopf – es fühlt sich an, als platzt mir gleich der Schädel!“
 
 Dunkelrotes Blut schoss ihm aus beiden Nasenlöchern, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers.
 
@@ -82,11 +82,11 @@ Im selben Augenblick rannte May aus dem Flur ins Zimmer. Mit entschlossenem Blic
 
 Blankes Entsetzen ergriff Svenja. Sie sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und kniete im nächsten Moment neben Patrick vor der Couch.
 
-„Es tut mir leid, es tut mir so unendlich leid“, flüsterte sie zitternd und drückte das weiche Papier behutsam unter seine Nase. Ihre freie Hand legte sie auf sein Knie. „Ganz ruhig. Atme einfach tief durch.“
+„Es tut mir leid, es tut mir so unendlich leid“, flüsterte sie zitternd und drückte das weiche Papier behutsam unter seine Nase. Ihre freie Hand legte sie auf sein Knie. „Ich bin da. Ganz langsam ausatmen.“
 
 Patrick saß lange nach vorn gebeugt, die Schultern angespannt, die Augen fest geschlossen.
 
-Erst nach quälenden Minuten wurde sein Atem wieder ruhiger. Langsam nahm er die Hände von den Schläfen, blinzelte benommen gegen das fahle Licht und nahm Svenja das blutbefleckte Tuch aus den Fingern.
+Erst nach quälenden Minuten wurde sein Atem wieder ruhiger. Langsam ließ er die Hände sinken, blinzelte benommen gegen das fahle Licht und nahm Svenja das blutbefleckte Tuch aus den Fingern.
 
 Svenja atmete zittrig aus. Das Schlimmste war vorbei. Erleichtert griff sie nach seiner Hand, doch Patrick zog sie nicht etwa weg – er drückte ihre Finger nur kurz und viel zu beiläufig, ließ wieder los und warf einen schiefen Blick auf das rote Papier.
 

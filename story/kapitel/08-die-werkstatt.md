@@ -30,7 +30,7 @@ Svenja stellte ihren warmen Becher auf einer freien Ecke der Werkbank ab und gri
 
 Sie hob den Deckel ab und kippte den Stein vorsichtig auf das dunkle Samttuch, das neben der Arbeitslampe lag.
 
-In diesem Moment wirkte er wieder völlig harmlos. Stumpf, kühl und unauffällig wie ein Stück abgeriebenes, dreckiges Glas in dunkel angelaufener Fassung. Als hätte er vor einer halben Stunde nicht noch warm gegen ihre Handfläche gepocht. Nur wer genau hinsah, erkannte das leichte, fahle Aufklaren tief im milchigen Inneren.
+In diesem Moment wirkte er wieder völlig harmlos – kühl, unscheinbar und reglos in seiner dunklen Fassung, als hätte er vor einer halben Stunde nicht noch warm gegen ihre Handfläche gepocht. Nur wer genau hinsah, erkannte das leichte, fahle Aufklaren tief im milchigen Inneren.
 
 „Oh“, machte Frida leise, und sofort wurde ihr Gesicht ganz ernst. Sie zog sich einen Hocker heran, rückte die große Arbeitslampe näher und schob sich eine Uhrmacherlupe vor das rechte Auge. „Na, sieh mal einer an.“
 
@@ -40,7 +40,7 @@ Behutsam nahm sie den Anhänger zwischen Daumen und Zeigefinger und drehte ihn i
 
 Frida brummte zustimmend, ohne den Blick von dem Stück zu heben. „Die Öse oben ist abgebrochen, das siehst du ja selbst. Aber diese Legierung hier...“ Sie drehte den Anhänger um und gab ein anerkennendes Pfeifen von sich. „Schau dir mal das Zeichen auf der Rückseite an. Zwei verschlungene Ringe mit einer winzigen Sanduhr dazwischen. Wunderbare alte Arbeit. Sowas liegt nicht alle Tage auf meinem Tisch.“
 
-Svenjas Herz schlug ein bisschen schneller. „Kannst du die Fassung lösen?“
+Svenja beugte sich unwillkürlich vor. „Kannst du die Fassung lösen?“
 
 Frida neigte den Kopf, hielt den Rand dicht unter die Lampe und runzelte plötzlich die Stirn. „Moment mal. Wer war da denn schon am Werk?“
 

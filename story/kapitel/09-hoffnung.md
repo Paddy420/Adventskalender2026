@@ -34,11 +34,11 @@ Fridas Gesicht hellte sich auf. „Das wär ja wie ein Sechser im Lotto. Bring m
 
 Behutsam löste Frida die Schraube der Spannvorrichtung. Noch bevor Frida den Anhänger erneut anfassen konnte, nahm Svenja ihn rasch mit dem Samttuch auf. Sie ließ ihn zurück in die Teedose gleiten. Selbst durch den dünnen Stoff hindurch fühlte er sich schwer und unangenehm warm an.
 
-„Ich besorge die Zusammensetzung und komme morgen wieder“, sagte Svenja und trat mit klopfendem Herzen hinaus in die klirrende Abendluft.
+„Ich besorge die Zusammensetzung und komme morgen wieder“, sagte Svenja und trat mit neuer Hoffnung hinaus in die eisige Abendluft.
 
 Eine halbe Stunde später stellte sie den Wagen vor dem Haus ab. Es war bereits stockdunkel. Der erste Frost glitzerte auf den Windschutzscheiben der Nachbarn, und hinter den Wohnzimmerfenstern brannte warmes Licht.
 
-Kaum schloss sie die Haustür hinter sich, hörte sie Mays vertrautes Tapsen. Doch die Hündin stürmte nicht wie sonst gegen ihre Beine. Zwei Schritte vor ihr bremste May abrupt ab, streckte die Nase vorsichtig Richtung Manteltasche und ließ ein leises, ängstliches Fiepen hören. Nervös kratzte sie sich am Ohr. Dann wich sie langsam zurück – erst einen Schritt, dann noch einen, bis sie um die Ecke verschwand.
+Kaum schloss sie die Haustür hinter sich, hörte sie Mays vertrautes Tapsen. Doch die Hündin stürmte nicht wie sonst gegen ihre Beine. Zwei Schritte vor ihr bremste May abrupt ab, streckte die Nase vorsichtig Richtung Manteltasche und ließ ein leises, ängstliches Fiepen hören. Die Rute sank tief zwischen die Hinterbeine. Dann wich sie langsam zurück – erst einen Schritt, dann noch einen, bis sie um die Ecke verschwand.
 
 Svenja zog die Luft ein. So verängstigt hatte May noch nie reagiert.
 
@@ -60,7 +60,7 @@ Er hatte ohne sie gegessen. Zum ersten Mal seit Wochen.
 
 Sie wartete, bis er im Wohnzimmer verschwunden war, und ging dann langsam die Treppe hinauf.
 
-Im Schlafzimmer schloss sie die Tür leise hinter sich, setzte sich auf die Bettkante und hob den Deckel der Teedose ab. Sofort schlug ihr eine trockene Wärme entgegen.
+Im Schlafzimmer schloss sie die Tür leise hinter sich, setzte sich auf die Bettkante und hob den Deckel der Teedose ab. Schon beim Aufdrehen spürte sie die strahlende Hitze an ihren Fingerkuppen.
 
 Als hätte Fridas abgebrochenes Eisen den Stein gereizt, glühte er heller und wärmer als je zuvor. Das bernsteinfarbene Licht pulsierte unruhig tief im Haarriss, beinahe so, als würde etwas darin atmen. Und das milchige Grau, das ihn am ersten Tag noch völlig undurchsichtig gemacht hatte, war zurückgewichen. Fast bis zur Hälfte hatte sich das Innere bereits geklärt.
 

@@ -26,7 +26,7 @@ Kurz vor den ersten Häusern von Lambsheim wurde er langsamer. Er blieb am Rand 
 
 Svenja hielt für einen Moment den Atem an. So mühelos hatte sein Kopf die fehlenden zehn Jahre geflickt – kein gemeinsames Leben, keine Ehe, nur ein unverhofftes Wiedersehen nach langer Zeit.
 
-„Ja“, antwortete sie sanft, und ihr Hals wurde eng. „Ziemlich verrückt.“
+„Ja“, antwortete sie sanft und spürte ein plötzliches Brennen hinter den Augen. „Ziemlich verrückt.“
 
 Zurück in der Küche drückte Patrick die French Press hinunter und goss zwei dampfende Tassen ein. Ohne zu fragen, ob sie Milch oder Zucker wollte, schob er ihr den tiefschwarzen Kaffee in ihrer Lieblingstasse über den Tresen – als wüssten seine Hände noch Dinge, die sein Kopf längst verloren hatte. Kurz darauf musste er nach oben an den Schreibtisch, nicht ohne ihr von der Treppe aus noch einmal zuzuzwinkern.
 
@@ -64,11 +64,11 @@ Drinnen im Schlafzimmer verlor die Zeit jedes Maß. Zwischen Küssen, warmen Ber
 
 Am nächsten Morgen lag klare Frostluft über Frankenthal.
 
-Die Kälte biss in Svenjas Wangen, als sie aus dem Auto stieg. Ihr Atem zog als weiße Wolke vor ihrem Gesicht davon, und der dünne Schnee von gestern knirschte grau und festgetreten am Bordstein. Tief in ihrer Manteltasche umschlossen ihre Finger die runde Metalldose. Selbst durch das kühle Blech hindurch spürte sie, wie schwer der Stein darin geworden war – und wie fiebrig warm er gegen ihre Handfläche pochte.
+Die Kälte biss in Svenjas Wangen, als sie aus dem Auto stieg. Ihr Atem zog als weiße Wolke vor ihrem Gesicht davon, und der dünne Schnee von gestern knirschte grau und festgetreten am Bordstein. Tief in ihrer Manteltasche umschlossen ihre Finger die runde Metalldose. Das Blech war längst nicht mehr kalt – es wärmte ihre klamme Hand wie ein frisch gekochter Tee.
 
 Doch heute zählte das nicht mehr. Heute war Dienstag. Fridas Spezialbad stand bereit, und in einer Stunde wäre dieser ganze Spuk endlich vorbei.
 
-Mit klopfendem Herzen und schnellen Schritten bog Svenja in die schmale Sackgasse ein, in der die kleine Werkstatt lag.
+Mit schnellen Schritten bog Svenja in die schmale Sackgasse ein, in der die kleine Werkstatt lag.
 
 Auf halbem Weg über das Pflaster blieb sie stehen.
 
