@@ -76,9 +76,9 @@ Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein prallte von der 
 
 „Alter...“, keuchte er. Alle Farbe wich aus seinem Gesicht. „Mein Kopf – es fühlt sich an, als platzt mir gleich der Schädel!“
 
-Dunkelrotes Blut schoss ihm aus der Nase, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers.
+Dunkelrotes Blut schoss ihm aus beiden Nasenlöchern, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers.
 
-Im selben Augenblick rannte May aus dem Flur ins Zimmer. Mit angelegten Ohren und einem tiefen, trotzigen Knurren schnappte sie den glühenden Stein vorsichtig zwischen den Zähnen vom Boden auf, trug ihn ein paar Meter weit bis zur Haustür und ließ ihn dort mit einem angewiderten Kopfschütteln auf die Fliesen fallen. Gleich darauf stürmte sie zurück und drückte ihre feuchte Nase besorgt gegen Patricks Bein.
+Im selben Augenblick rannte May aus dem Flur ins Zimmer. Ohne zu zögern – als wäre ihre ganze Angst vor dem Stein mit einem Mal verflogen – schnappte sie das glühende Ding entschlossen zwischen den Zähnen vom Boden auf, trug es ein paar Meter weit bis zur Haustür und ließ es dort mit einem angewiderten Kopfschütteln auf die Fliesen fallen. Gleich darauf stürmte sie zurück und drückte ihre feuchte Nase besorgt gegen Patricks Bein.
 
 Blankes Entsetzen ergriff Svenja. Sie sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und kniete im nächsten Moment neben Patrick vor der Couch.
 
@@ -90,8 +90,10 @@ Erst nach quälenden Minuten wurde sein Atem wieder ruhiger. Langsam nahm er die
 
 Svenja atmete zittrig aus. Das Schlimmste war vorbei. Erleichtert griff sie nach seiner Hand, doch Patrick zog sie nicht etwa weg – er drückte ihre Finger nur kurz und viel zu beiläufig, ließ wieder los und warf einen schiefen Blick auf das rote Papier.
 
-„Also ich bin ja echt experimentierfreudig“, murmelte er mit einem lockeren, leicht verlegenen Grinsen. „Aber Schläge ins Gesicht gehören eigentlich nicht dazu.“
+„Also ich bin ja echt experimentierfreudig im Schlafzimmer“, murmelte er mit einem lockeren, leicht verlegenen Grinsen. „Aber Schläge ins Gesicht gehören eigentlich nicht dazu.“
 
-Svenja blinzelte fassungslos. Er lachte leise, lehnte sich entspannt in die Polster zurück und sah sie mit einem charmanten, völlig unverbindlichen Funkeln an – kein einziger Rest von der zarten Verliebtheit von gestern Abend.
+Svenja blinzelte fassungslos. „Schatz, hör auf zu scherzen“, brachte sie brüchig hervor, noch immer zitternd. „Geht es dir wirklich wieder gut?“
 
-„Komm mal wieder runter, Svenja“, sagte er leichthin. „Alles gut bei mir – wir haben doch einfach nur unseren Spaß miteinander. Wir sind ja schließlich nicht verheiratet.“
+Für einen winzigen Moment hob Patrick überrascht die Brauen. Dann lachte er leise, lehnte sich entspannt in die Polster zurück und zwinkerte ihr mit einem charmanten, völlig unverbindlichen Funkeln zu.
+
+„Schatz?“, wiederholte er amüsiert. „Hey, alles gut bei mir – aber jetzt mach mal halblang, Svenja. Wir sind doch kein Paar.“
