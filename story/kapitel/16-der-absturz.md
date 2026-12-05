@@ -58,13 +58,13 @@ May merkte, dass Svenja nicht weiterging. Die Hündin drehte sich um, kam zurüc
 
 Svenjas Blick glitt von dem hellen Fenster hinunter zu dem schmalen, dunklen Durchgang neben dem Geschäft, der nach hinten zum ummauerten Hof führte.
 
-Plötzlich war ein Bild von letzter Woche wieder gestochen klar vor ihren Augen. Der scharfe Windstoß im kleinen Hinterhof. Das harte Klacken der schweren Holztür, die hinter ihnen ins Schloss gefallen war. Und Doktor Brenner, wie er sich verlegen den Nacken rieb, sich neben dem Türrahmen bückte und den schweren, gusseisernen Blumentopf zur Seite kippte. Darunter hatte ein kleiner, dunkel angelaufener Ersatzschlüssel gelegen.
+Plötzlich war ein Bild von letzter Woche wieder gestochen klar vor ihren Augen. Der scharfe Windstoß im kleinen Hinterhof. Das harte Klacken der schweren Holztür, die hinter ihnen ins Schloss gefallen war. Und Doktor Brenner, wie er sich verlegen den Nacken rieb, sich neben dem Türrahmen bückte und den alten, gusseisernen Blumentopf zur Seite kippte. Darunter hatte ein kleiner, dunkel angelaufener Ersatzschlüssel gelegen.
 
 Svenjas Herz klopfte mit einem Mal laut gegen ihre Rippen. Sie war noch nie in ihrem Leben irgendwo eingebrochen. Sie entschuldigte sich normalerweise sogar, wenn jemand anderes sie im Supermarkt anrempelte.
 
-Und doch begann in ihr, während sie hinauf in das warme Licht über dem Laden starrte, ein waghalsiger Gedanke zu reifen.
+Und doch begann in ihr, während sie hinauf in den hellen Schein über dem Laden starrte, ein waghalsiger Gedanke zu reifen.
 
-Fast eine Stunde später trat Svenja mit vor Kälte brennenden Wangen zurück in den warmen Flur. Sie leinte May ab, hängte ihren Mantel an den Haken und strich sich die feuchten Strähnen aus dem Gesicht. Aus der Küche drang das leise Klirren eines Glases.
+Mit vor Kälte brennenden Wangen trat Svenja eine knappe Stunde später zurück in den Flur. Sie leinte May ab, hängte ihren Mantel an den Haken und strich sich die feuchten Strähnen aus dem Gesicht. Aus der Küche drang das leise Klirren eines Glases.
 
 Sie trat durch die Tür.
 
