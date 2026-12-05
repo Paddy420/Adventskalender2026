@@ -78,7 +78,7 @@ Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein prallte von der 
 
 Dunkelrotes Blut schoss ihm aus beiden Nasenlöchern, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers.
 
-Im selben Augenblick rannte May aus dem Flur ins Zimmer. Ohne zu zögern – als wäre ihre ganze Angst vor dem Stein mit einem Mal verflogen – schnappte sie das glühende Ding entschlossen zwischen den Zähnen vom Boden auf, trug es ein paar Meter weit bis zur Haustür und ließ es dort mit einem angewiderten Kopfschütteln auf die Fliesen fallen. Gleich darauf stürmte sie zurück und drückte ihre feuchte Nase besorgt gegen Patricks Bein.
+Im selben Augenblick rannte May aus dem Flur ins Zimmer. Mit entschlossenem Blick – als wäre ihre ganze Angst vor dem Stein mit einem Mal verflogen – schnappte sie das glühende Ding vorsichtig zwischen den Zähnen vom Boden auf, trug es ein paar Meter weit bis zur Haustür und ließ es dort mit einem angewiderten Kopfschütteln auf die Fliesen fallen. Gleich darauf stürmte sie zurück und drückte ihre feuchte Nase besorgt gegen Patricks Bein.
 
 Blankes Entsetzen ergriff Svenja. Sie sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und kniete im nächsten Moment neben Patrick vor der Couch.
 
@@ -90,10 +90,10 @@ Erst nach quälenden Minuten wurde sein Atem wieder ruhiger. Langsam nahm er die
 
 Svenja atmete zittrig aus. Das Schlimmste war vorbei. Erleichtert griff sie nach seiner Hand, doch Patrick zog sie nicht etwa weg – er drückte ihre Finger nur kurz und viel zu beiläufig, ließ wieder los und warf einen schiefen Blick auf das rote Papier.
 
-„Also ich bin ja echt experimentierfreudig im Schlafzimmer“, murmelte er mit einem lockeren, leicht verlegenen Grinsen. „Aber Schläge ins Gesicht gehören eigentlich nicht dazu.“
+„Also ich bin ja echt offen für Experimente im Schlafzimmer“, murmelte er mit einem lockeren, leicht verlegenen Grinsen. „Aber Schläge ins Gesicht gehören eigentlich nicht dazu.“
 
 Svenja blinzelte fassungslos. „Schatz, hör auf zu scherzen“, brachte sie brüchig hervor, noch immer zitternd. „Geht es dir wirklich wieder gut?“
 
 Für einen winzigen Moment hob Patrick überrascht die Brauen. Dann lachte er leise, lehnte sich entspannt in die Polster zurück und zwinkerte ihr mit einem charmanten, völlig unverbindlichen Funkeln zu.
 
-„Schatz?“, wiederholte er amüsiert. „Hey, alles gut bei mir – aber jetzt mach mal halblang, Svenja. Wir sind doch kein Paar.“
+„Schatz?“, wiederholte er amüsiert. „Also bei mir ist alles gut. Aber seit wann geben wir uns denn solche Kosenamen?“
