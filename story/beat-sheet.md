@@ -89,7 +89,7 @@
 - **Hochspannung im eigenen Wohnzimmer:** Kurz vor dem Aufbruch entdeckt **Patrick zufällig die weggesperrte Metalldose** in der Schublade und nimmt sie neugierig in die Hand (*„Was hast du denn da versteckt?“*). **May knurrt sofort tief** Richtung Dose. Svenja gerät in maximale Erklärungsnot: Sie darf Patrick nicht die Wahrheit sagen (Migräne-Gefahr!), muss ihm die Dose aber unter einem klapprigen Vorwand abnehmen, bevor er sie öffnet. Zum ersten Mal entsteht echtes Misstrauen zwischen ihnen, weil Patrick spürt, dass sie ihm etwas verheimlicht.
 - **Cliffhanger *(Alterslogischer May-Stich)*:** Als Svenja die Situation hastig abbiegt und mit May aufbrechen will, erwähnt sie unbedacht, wie sie May damals gemeinsam im Saarland bei den Hobby-Schäfern geholt haben – Patrick stutzt verwirrt: *„Zusammen im Saarland? Svenja, da war ich doch gar nicht dabei – du hast dir May damals doch allein geholt, weil ich mir wegen einem Hund noch nicht sicher war… Svenja, was ist eigentlich los mit dir?“*
 
-#### Türchen 8 – Die Werkstatt *(Erster Besuch bei Frida Lindner & der Werkstatt-Test)*
+#### Türchen 8 – Zimt und Messing *(Erster Besuch bei Frida Lindner & der Werkstatt-Test)*
 *Patrick-Status: Langzeit-Partner*
 - **Aufgewühlter Aufbruch (direkter Nachhall aus Türchen 7):** Mit Patricks Satz noch im Ohr und dem Gefühl, dass ihr die Zeit davonläuft, fährt Svenja entschlossen *(bewusst ohne weiteres Gespräch mit Arthur vorab)* zur schrulligen Goldschmiedin & Flohmarkt-Restauratorin **Frida Lindner** nach Frankenthal.
 - Erste Begegnung in Fridas chaotischer Werkstatt voller Flohmarkt-Schätze, Metallspäne und dem warmen Duft von Tee – **Frida rührt ihren Tee gedankenverloren mit einer Zimtstange um**.
