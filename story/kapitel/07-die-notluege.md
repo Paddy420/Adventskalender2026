@@ -46,7 +46,7 @@ Ein schweres Schweigen legte sich über die Küche. Patrick lehnte sich mit der 
 
 „Du verheimlichst mir etwas“, sagte er ruhig. „Seit Tagen bist du völlig neben der Spur. Du zuckst zusammen, wenn ich eine normale Frage stelle. Und jetzt stehst du hier im Mantel und lügst mir ins Gesicht.“
 
-Svenja biss sich auf die Innenseite der Wange. Jedes Wort von ihm stimmte – und genau das machte sie stumm. Sie trat einen Schritt zurück Richtung Flur und nahm Mays Leine vom Haken, bloß um ihre zitternden Hände zu beschäftigen.
+Svenja biss sich auf die Innenseite der Wange. Jedes Wort von ihm stimmte – und genau das machte sie stumm. Sie trat einen Schritt zurück Richtung Flur und zog ihren Mantel enger um sich, bloß um ihre zitternden Hände zu beschäftigen.
 
 „Ich lüge dich nicht an, ich will dich nur nicht verrückt machen“, sagte sie und versuchte ein kleines, versöhnliches Lächeln, während May sich eng an ihr Knie drückte. „Ich drehe bloß kurz eine Runde und fahre schnell nach Frankenthal. Danach bin ich wieder normal, versprochen.“
 
@@ -58,8 +58,8 @@ Die Stille, die auf ihren Satz folgte, war anders als eben. Kälter.
 
 Patrick blinzelte langsam, als hätte er sich verhört. Zwischen seinen Brauen grub sich eine tiefe Falte.
 
-„Im Saarland?“, fragte er leise, fast vorsichtig. „Svenja, da war ich doch gar nicht dabei. Du hast dir May damals allein geholt, weil ich mir wegen einem Hund noch nicht sicher war.“
+„Im Saarland?“, fragte er leise, fast vorsichtig. „Da war ich doch gar nicht dabei. Du hast dir May damals allein geholt, weil ich mir wegen einem Hund noch nicht sicher war.“
 
 Er löste sich vom Tresen und machte einen halben Schritt auf sie zu. Das Misstrauen in seinem Blick war verschwunden – und hatte einer ehrlichen, tief sitzenden Sorge Platz gemacht.
 
-„Svenja... was ist eigentlich los mit dir?“
+„Schatz... was ist eigentlich los mit dir?“

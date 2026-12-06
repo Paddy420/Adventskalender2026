@@ -1,8 +1,8 @@
 Türchen acht. Zimt und Messing.
 
-Svenja parkte den Wagen am Straßenrand, schaltete den Motor ab und stützte für einen Moment die Stirn ans kalte Lenkrad. In ihrem Kopf hallte noch immer Patricks ruhige, zutiefst besorgte Stimme nach. Svenja, was ist eigentlich los mit dir?
+Svenja parkte den Wagen am Straßenrand, schaltete den Motor ab und stützte für einen Moment die Stirn ans kalte Lenkrad. In ihrem Kopf hallte noch immer Patricks ruhige, zutiefst besorgte Stimme nach. Schatz, was ist eigentlich los mit dir?
 
-Sie hatte Mays Leine hastig wieder an den Haken gehängt, etwas von knappen Öffnungszeiten gemurmelt und war ohne Hund aus dem Haus geflüchtet. Bloß weg, bevor sie ihm noch eine Sekunde länger in die Augen sehen musste. Wenn sie geblieben wäre, hätte sie vielleicht doch angefangen zu reden – und sie wusste, was mit ihm geschah, sobald sie gegen seine falschen Erinnerungen ankämpfte.
+Sie hatte hastig etwas von knappen Öffnungszeiten gemurmelt, May kurz über den Kopf gestrichen und war ohne Hund aus dem Haus geflüchtet. Bloß weg, bevor sie ihm noch eine Sekunde länger in die Augen sehen musste. Wenn sie geblieben wäre, hätte sie vielleicht doch angefangen zu reden – und sie wusste, was mit ihm geschah, sobald sie gegen seine falschen Erinnerungen ankämpfte.
 
 Sie atmete tief durch, tastete nach der Metalldose in ihrer Manteltasche und stieg aus.
 
