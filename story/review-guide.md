@@ -21,6 +21,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 ## 3. Review-Checkliste
 
 1. **Spannungsbogen, Inhalt & Dramaturgie**
+   - **Kapiteltitel (Abgleich mit der Reihe):** Prüfen, ob der Titel ideal zum Kapitel und zum bisherigen Titel-Stil passt (Abgleich mit den vorherigen Kapiteltiteln: kurz, 1–3 Wörter, prägnant, stimmungsvoll/symbolisch und **spoilerfrei** – wie *„Bernsteinlicht“*, *„In Scherben“* oder *„Leere Hände“* statt erklärender Doppeltitel oder Pointen-Verrat; zudem keine direkte Wortdopplung bzw. zu große Ähnlichkeit zu Nachbarkapiteln). Falls nicht ideal, konkrete Alternativen vorschlagen *(bei Umbenennung `content/calendar.config.json` und ggf. `story/tts/XX-*.json` mit-anpassen)*.
    - Packender Einstieg (Hook mitten in der Szene, kein trockenes *„Am Tag zuvor…“*).
    - Spürbare emotionale Kurve / Stimmungswechsel innerhalb des Kapitels.
    - Scharfer, nachhallender Cliffhanger in den letzten 1–3 Sätzen – nicht übererklären, sondern sauber abschneiden.
@@ -60,7 +61,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 ## 4. Review-Output & Ablauf (Überblick → Häppchen)
 1. **Kompakter Gesamtüberblick (zuerst):** Alle Befunde knapp und klar nach Priorität auflisten (ohne schon jede einzelne Textänderung auszubreiten):
    - **Blocker / Logik & Kontinuität** (muss korrigiert werden)
-   - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen – inklusive konkretem Hinweis auf **Ausbau- & Vertiefungspotenzial**, wo eine Szene durch mehr Atem, Atmosphäre oder Figurentiefe spürbar gewinnt)
+   - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen – inklusive Bewertung des **Kapiteltitels** im Abgleich mit dem Stil der vorherigen Kapitel sowie konkretem Hinweis auf **Ausbau- & Vertiefungspotenzial**, wo eine Szene durch mehr Atem, Atmosphäre oder Figurentiefe spürbar gewinnt)
    - **Sprache, TTS & Wortwiederholungen** (stilistische Glättungen)
 2. **Häppchenweise Abstimmung (1–3 Punkte pro Runde):** Die konkreten Änderungsvorschläge (mit Textstelle und direktem Vorher/Nachher – chirurgisch statt Kahlschlag, damit das Kapitel nicht komplett neu kuratiert werden muss; bei echten Längen auch konkrete Kürzungs-/Streichvorschläge mit exaktem Satz und kurzer Begründung, nur bei Bedarf) **nicht alle auf einmal**, sondern in gut diskutierbaren Paketen abfragen:
    - **1 großer/komplexer Punkt** einzeln,
