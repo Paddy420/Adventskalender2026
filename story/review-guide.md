@@ -51,6 +51,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 7. **Abwechslung, Pacing & Dosierung**
    - Keine Setting-, Wetter- oder Ablauf-Aufgüsse zum direkten Vorgängerkapitel – und keine wiederholten „November-…“-Komposita (*Novembersonne, Novemberlicht, Novemberwind*) oder Standard-Lichtfloskeln (*blasses/tiefes Sonnenlicht*).
    - Maximal 2–3 ausgespielte Szenen, keine Zeitraffer-Zusammenfassungen (*„er erzählte von seinem Tag“*, *„wenig später“*) und kein gehetztes Ende zugunsten der Wortzahl.
+   - **Aktiver Check auf Atem & Vertiefung:** Gezielt prüfen, ob wichtige emotionale Momente, Übergänge, Konflikte oder Alltags-Wärme zu schnell abgehakt werden und durch 2–4 zusätzliche Sätze für Atmosphäre, sinnliche Details oder Figuren-Reibung spürbar gewinnen würden (nur bei echtem Mehrwert vorschlagen, kein künstliches Strecken).
    - *Show over Tell* (körperliche, sinnliche Details bei zentralen Emotionen, aber kein dogmatisches *Tell*-Verbot: einzelne, kurze *Tell*-Sätze in homöopathischer Dosis nicht reflexhaft ankreiden, nur zähe *Tell*-Passagen oder übererklärte Gefühlsblöcke monieren) und sparsame Dosierung wiederkehrender Motive/Gesten (z. B. Mays schiefes Ohr).
    - **Keine wiederkehrenden Schablonen:** Körperliche Stress-Signale (*Herz rast/pocht, Hals eng, Magen zieht sich zusammen, klamme Finger*) regelmäßig über äußere Mikro-Handlungen variieren; bereits etablierte Orte (Antiquariat, Werkstatt) bei Folgebesuchen nicht erneut mit kompletter Türglocken-/Wärme-/Geruchs-Aufzählung einleiten; Figuren-Tics (z. B. Brenners Brille abnehmen) sparsam dosieren.
 
@@ -59,7 +60,7 @@ Verbindliche Checkliste für jede Review-Iteration eines Kapitels (`story/kapite
 ## 4. Review-Output & Ablauf (Überblick → Häppchen)
 1. **Kompakter Gesamtüberblick (zuerst):** Alle Befunde knapp und klar nach Priorität auflisten (ohne schon jede einzelne Textänderung auszubreiten):
    - **Blocker / Logik & Kontinuität** (muss korrigiert werden)
-   - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen)
+   - **Spannung, Pacing & Figuren** (dramaturgische Verbesserungen – inklusive konkretem Hinweis auf **Ausbau- & Vertiefungspotenzial**, wo eine Szene durch mehr Atem, Atmosphäre oder Figurentiefe spürbar gewinnt)
    - **Sprache, TTS & Wortwiederholungen** (stilistische Glättungen)
 2. **Häppchenweise Abstimmung (1–3 Punkte pro Runde):** Die konkreten Änderungsvorschläge (mit Textstelle und direktem Vorher/Nachher – chirurgisch statt Kahlschlag, damit das Kapitel nicht komplett neu kuratiert werden muss; bei echten Längen auch konkrete Kürzungs-/Streichvorschläge mit exaktem Satz und kurzer Begründung, nur bei Bedarf) **nicht alle auf einmal**, sondern in gut diskutierbaren Paketen abfragen:
    - **1 großer/komplexer Punkt** einzeln,
