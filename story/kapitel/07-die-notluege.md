@@ -1,8 +1,8 @@
 Türchen sieben. Die Notlüge.
 
-Svenja schob die aufgeschlagene Chronik langsam über den zerkratzten Holztisch, bis die Zeichnung genau vor Doktor Brenner lag. „Sehen Sie sich das an“, sagte sie leise. „Der Stein ist gar kein Fluch.“
+Svenja schob die aufgeschlagene Chronik über den zerkratzten Holztisch zu Doktor Brenner hinüber. „Sehen Sie sich das an“, sagte sie leise. „Der Stein ist gar kein Fluch.“
 
-Doktor Brenner zog die Chronik näher zu sich heran und beugte sich über die vergilbte Seite. Mit dem Zeigefinger strich er sacht am Papierrand entlang, ohne die Tinte zu berühren. Für ein paar Atemzüge war nur Mays leises, regelmäßiges Schnaufen unterm Tisch zu hören, während sie im Schlaf leicht fiepte. Dann stieß er langsam die Luft aus.
+Doktor Brenner zog die Chronik näher zu sich heran und beugte sich über die vergilbte Seite. Mit dem Zeigefinger strich er vorsichtig am Papierrand entlang, ohne die Tinte zu berühren. Für ein paar Atemzüge war nur Mays leises, regelmäßiges Schnaufen unterm Tisch zu hören, während sie im Schlaf leicht fiepte. Dann stieß er langsam die Luft aus.
 
 „Bemerkenswert“, murmelte er, und in seiner Stimme klang echtes Staunen mit. „Diese Quelle kannte ich noch nicht. Ein Liebestalisman, der durch den Druck der Fassung gesprungen ist – das erklärt tatsächlich, warum er nimmt statt zu bewahren.“
 
