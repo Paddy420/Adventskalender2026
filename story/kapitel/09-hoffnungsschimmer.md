@@ -34,7 +34,7 @@ Auf einmal hatte sie wieder die vergilbten Seiten aus dem Hinterzimmer des Antiq
 
 Fridas Gesicht hellte sich auf. „Das wär ja wie ein Sechser im Lotto. Bring mir die Werte, dann rühre ich das Bad in Rekordzeit an.“
 
-Behutsam löste Frida die Schraube der Spannvorrichtung. Noch bevor sie den Anhänger erneut anfassen konnte, nahm Svenja ihn rasch mit dem Samttuch auf. Sie ließ ihn zurück in die Teedose gleiten. Selbst durch den dünnen Stoff hindurch fühlte er sich schwer und unangenehm warm an.
+Behutsam löste Frida die Schraube der Spannvorrichtung. Noch bevor sie den Anhänger erneut anfassen konnte, nahm Svenja ihn rasch mit dem Samttuch auf. Sie ließ ihn zurück in die Teedose gleiten. Selbst durch den weichen Stoff hindurch fühlte er sich schwer und unangenehm warm an.
 
 „Ich besorge die Zusammensetzung und komme so schnell wie möglich wieder“, sagte Svenja und trat mit neuer Hoffnung hinaus in die eisige Abendluft.
 
@@ -48,7 +48,7 @@ Svenja zog die Luft ein. So verängstigt hatte May noch nie reagiert.
 
 „Quatsch, ich hab gar nichts gesagt“, log Svenja schnell und streifte sich die Schuhe ab. „Vielleicht riecht mein Mantel einfach komisch nach Werkstatt.“
 
-Patrick nickte langsam. Kein Kosename, kein kurzes Vorbeugen für einen Kuss. Reflexhaft machte Svenja einen halben Schritt auf ihn zu – und hielt inne, weil er im Türrahmen stehen blieb, das Geschirrtuch noch immer zwischen den Händen geknetet. „Und? Alles gut gelaufen in Frankenthal?“
+Patrick nickte langsam. Kein Kosename, kein kurzes Vorbeugen für einen Kuss. Reflexhaft machte Svenja einen halben Schritt auf ihn zu – und hielt inne, weil er einfach stehen blieb, das Geschirrtuch noch immer in den Händen. „Und? Alles gut gelaufen in Frankenthal?“
 
 Seine Stimme war nicht einmal unfreundlich, und doch fühlte sich diese vorsichtige Distanz schlimmer an als jeder Streit.
 
@@ -78,7 +78,7 @@ Ganz oben war davon nichts mehr zu sehen. Südafrika war weg. Die Hochzeit. Der 
 
 Svenja setzte den Daumen aufs Display und wischte weiter zurück, auf der Suche nach dem ersten gemeinsamen Bild, das der Stein noch verschont hatte.
 
-Einzelne Bilder von May zogen vorbei, ein Sonnenuntergang über den Feldern, ein paar Schnappschüsse mit Freundinnen – aber der ganze Rest von zweitausenddreiundzwanzig blieb leer von Patrick. Kein einziges Foto von ihnen beiden.
+Einzelne Bilder von May zogen vorbei, ein Sonnenuntergang über den Feldern, ein paar Schnappschüsse mit Freundinnen – aber im ganzen Rest von zweitausenddreiundzwanzig fehlte jede Spur von Patrick. Kein einziges Foto von ihnen beiden.
 
 Ihr Daumen glitt hastiger über den Bildschirm, immer weiter hinein ins Jahr zweitausendzweiundzwanzig. Erst beim Kroatienurlaub im September – strahlende Sonne, türkisblaues Wasser, Patrick mit dem Arm um ihre Schultern neben Janina und ihrem Mann Sebb – tauchte endlich wieder ein gemeinsames Bild auf.
 
