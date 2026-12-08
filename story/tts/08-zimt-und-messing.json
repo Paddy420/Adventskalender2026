@@ -1,0 +1,58 @@
+{
+  "day": 8,
+  "slug": "08-zimt-und-messing",
+  "sourceFile": "story/kapitel/08-zimt-und-messing.md",
+  "outputFile": "content/audio/08.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Patrick": "Patrik",
+    "Patricks": "Patriks"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening",
+      "pauseAfterMs": 1600,
+      "text": "Türchen acht. Zimt und Messing."
+    },
+    {
+      "id": "01-ankunft-werkstatt",
+      "label": "Ankunft in Frankenthal & Eintritt in Fridas Werkstatt",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 300,
+      "text": "Svenja parkte den Wagen am Straßenrand, schaltete den Motor ab und stützte für einen Moment die Stirn ans kalte Lenkrad. In ihrem Kopf hallte noch immer Patricks ruhige, zutiefst besorgte Stimme nach. Schatz, was ist eigentlich los mit dir?\n\nSie hatte hastig etwas von knappen Öffnungszeiten gemurmelt, May kurz über den Kopf gestrichen und war ohne Hund aus dem Haus geflüchtet. Bloß weg, bevor sie ihm noch eine Sekunde länger in die Augen sehen musste. Wenn sie geblieben wäre, hätte sie vielleicht doch angefangen zu reden – und sie wusste, was mit ihm geschah, sobald sie gegen seine falschen Erinnerungen ankämpfte.\n\nSie atmete tief durch, tastete nach der Metalldose in ihrer Manteltasche und stieg aus.\n\nDie Luft über Frankenthal war klar und beißend kalt. Über den Dächern lag schon dieses tiefe Abendblau, das Frost ankündigte. Svenja folgte den Hausnummern bis ans Ende einer ruhigen Sackgasse.\n\nDort schimmerte warmes Licht aus zwei breiten Sprossenfenstern, hinter denen sich alte Kerzenleuchter, Messingkästchen und kleine Gläser voller bunter Steine stapelten. Neben der grünen Holztür hing ein handbemaltes, leicht verwittertes Schild mit der Aufschrift „Feinschmiede und Fundstücke, Restaurierung“. Ein Name stand nicht darauf.\n\nAls Svenja die Tür aufstieß, klang ihr leise Musik aus einem alten Radio entgegen – und der warme Duft von Bienenwachs, heißem Tee und Zimt. Nach der eisigen Stille zwischen ihr und Patrick fühlte sich dieser herrlich vollgestopfte Raum sofort an wie eine andere Welt. In der Mitte stand eine breite Werkbank, auf der Metallspäne im Licht einer großen Schwenklampe glänzten."
+    },
+    {
+      "id": "02a-begruessung-und-stein",
+      "label": "Werkstatt: Begrüßung durch Frida, Zimttee & Auspacken des Steins",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 300,
+      "text": "„Tür zu, sonst haut die ganze Wärme ab“, rief eine herzliche, bodenständige Stimme.\n\nHinter dem niedrigen Tresen tauchte eine Frau Mitte fünfzig auf, die sich gerade aus einem Regal hochrichtete. Sie trug eine dicke, bunte Strickjacke mit hochgekrempelten Ärmeln, eine runde Brille auf der Nasenspitze und eine dunkle Schürze voller Staubspuren. „Ich bin Frida. Wir bleiben beim Du, oder? In dem Chaos hier kommt mir das Siezen sowieso albern vor.“\n\nSvenja spürte sofort, wie ein Teil der Anspannung von ihr abfiel. „Sehr gern“, sagte sie und lächelte zum ersten Mal an diesem Tag ehrlich. „Ich bin Svenja – wir haben gestern kurz telefoniert wegen der alten Fassung.“\n\n„Ach, du bist das!“, rief Frida und winkte sie näher. „Schön, dass du es noch vor Feierabend geschafft hast.“ Sie wandte sich um, griff nach zwei Keramikbechern und schenkte aus einer großen Steingutkanne ein. „Hier, wärm dir erst mal die Finger. Ist ja bitterkalt draußen.“\n\nSie schob Svenja einen der dampfenden Becher über den Tresen. Für sich selbst zog sie aus einem kleinen Glas daneben ganz selbstverständlich eine lange Zimtstange. Gedankenverloren rührte sie damit ihren Tee um – ein leises, gemütliches Klirren begleitete jede Runde am Keramikrand. Svenja sah ihr einen Moment lang verblüfft zu. Frida legte die Stange auf ein Untertässchen, nahm ihre eigene Tasse und kam um die Theke herum. „Also – zeig mal her dein Schätzchen. Dann schauen wir mal, womit wir es zu tun haben.“\n\nSvenja folgte ihr zur Werkbank, stellte die warme Tasse auf einer freien Ecke ab und kramte in ihrer Manteltasche. Zuerst fischte sie versehentlich ein zerknülltes Hundekotbeutelchen heraus, stopfte es verlegen wieder zurück und zog schließlich die bauchige Teedose hervor. „Es ist ein altes Erbstück.“\n\nSie hob den Deckel ab und kippte den Stein vorsichtig auf das dunkle Samttuch, das neben der Arbeitslampe lag.\n\nIn diesem Moment wirkte er wieder völlig harmlos – kühl, unscheinbar und reglos in seiner dunklen Fassung, als hätte er vor einer halben Stunde nicht noch warm gegen ihre Handfläche gepocht. Nur wer genau hinsah, erkannte das leichte, fahle Aufklaren tief im milchigen Inneren."
+    },
+    {
+      "id": "02b-lupe-und-kerben",
+      "label": "Werkbank: Untersuchung unter der Lupe & die Kerben am Rand",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 300,
+      "text": "„Oh“, machte Frida leise, und sofort wurde ihr Gesicht ganz ernst. Sie zog sich einen Hocker heran, rückte die große Arbeitslampe näher und schob sich eine Uhrmacherlupe vor das rechte Auge. „Na, sieh mal einer an.“\n\nBehutsam nahm sie den Anhänger zwischen Daumen und Zeigefinger und drehte ihn ins Licht.\n\n„Der Stein hat einen Riss“, sagte Svenja leise und trat einen Schritt näher an die Werkbank. „Ich hab nachgelesen, dass man bei altem Schmuck manchmal den Druck von der Fassung nehmen kann. Ohne den Stein zu beschädigen.“\n\nFrida brummte zustimmend, ohne den Blick von dem Stück zu heben. „Die Öse oben ist abgebrochen, das siehst du ja selbst. Aber diese Legierung hier...“ Sie drehte den Anhänger um und gab ein anerkennendes Pfeifen von sich. „Schau dir mal das Zeichen auf der Rückseite an. Zwei verschlungene Ringe mit einer winzigen Sanduhr dazwischen. Wunderbare alte Arbeit. So was liegt nicht alle Tage auf meinem Tisch.“\n\nSvenja beugte sich unwillkürlich vor. „Kannst du die Fassung lösen?“\n\nFrida neigte den Kopf, hielt den Rand dicht unter die Lampe und runzelte plötzlich die Stirn. „Moment mal. Wer war da denn schon am Werk?“\n\nSvenja blinzelte. „Wie meinst du das?“\n\n„Siehst du die feinen Kerben hier am Rand?“, fragte Frida und tippte mit einer Pinzette sacht an die dunkle Messingkante. „Da hat mal jemand ganz schön grob mit dem falschen Werkzeug dran rumgehebelt. Frisch ist das nicht – dafür ist das Metall in den Kratzern schon viel zu stumpf angelaufen. Aber jahrhundertealt auch nicht, dafür sind die Kanten noch zu scharf und innen deutlich heller als die dunkle Patina drumherum. Ein paar Jahre vielleicht, oder ein gutes Jahrzehnt.“\n\nSvenja fröstelte. Doktor Brenner hatte den Stein bis vor zwei Tagen für eine bloße Legende gehalten – und dabei hatte ihn gar nicht so lange vor ihr schon einmal jemand in den Händen gehalten. Irgendjemand, der offenbar genauso verzweifelt versucht hatte, ihn aufzubrechen wie sie."
+    },
+    {
+      "id": "02c-spannvorrichtung-und-hebeleisen",
+      "label": "Werkbank: Einspannen & Ansetzen des Hebeleisens",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 600,
+      "text": "„Das muss schon vor meiner Zeit gewesen sein“, murmelte Svenja und schlang die Arme um sich. „Es ist nur... mir liegt wahnsinnig viel daran. Ich hab Angst, dass er sonst ganz zerspringt. Je schneller, desto besser.“\n\nFrida nahm die Lupe vom Auge und sah Svenja einen Moment lang ruhig und aufmerksam an. Vielleicht hörte sie das leise Zittern in ihrer Stimme, denn ihr Blick wurde sofort weicher.\n\n„Gut“, sagte sie pragmatisch, nahm einen schnellen Schluck aus ihrem Becher und stellte ihn zur Seite. „Dann reden wir nicht lange drum herum, sondern schauen erst mal, wie stur das gute Stück wirklich ist.“\n\nSvenja verschränkte die Finger ineinander, während Frida den Anhänger behutsam in eine mit Leder gepolsterte Spannvorrichtung auf der Werkbank setzte und die Schraube gerade so fest drehte, dass nichts verrutschen konnte.\n\n„Das Messing hier ist ungewöhnlich hart“, erklärte Frida ruhig, während sie aus einem Holzständer ein schmales Hebeleisen zog. „Eine uralte Legierung. Ich gehe nur ganz vorsichtig in eine der Kerben und prüfe, ob sich überhaupt etwas rührt. Keine Sorge – ich breche hier nichts übers Knie.“\n\nSie beugte sich vor, legte die Finger der linken Hand stützend an den Rand der Fassung, damit die Klinge nicht abrutschte, und setzte die dünne Spitze präzise an.\n\nSvenja rührte sich nicht. Für einen winzigen Augenblick wagte sie zu hoffen, das Metall würde einfach nachgeben – und der ganze Spuk wäre vorbei."
+    },
+    {
+      "id": "03-cliffhanger",
+      "label": "Cliffhanger: Gebrochene Stahlspitze & aufflammendes Bernsteinlicht",
+      "style": "slightly slower, rising suspense",
+      "pauseAfterMs": 0,
+      "text": "Frida übte sanften Druck aus.\n\nEin scharfes Knacken schnitt durch die Stille. Die gehärtete Stahlspitze brach glatt ab und sprang klirrend über den Tisch. Die Fassung hatte sich keinen Millimeter gerührt.\n\nIm selben Augenblick zuckte Frida zusammen und zog die linke Hand zurück. „Au – verdammt!“, keuchte sie und schüttelte verblüfft die Finger, als hätte sie auf eine glühende Herdplatte gefasst.\n\nDoch Svenja hörte sie kaum. Ihr Blick hing starr an dem Stein zwischen den Lederbacken. Tief im Haarriss war ein grelles, bernsteinfarbenes Licht aufgeflammt – hell, flackernd und unruhig wie ein aufgeschrecktes Tier."
+    }
+  ]
+}
