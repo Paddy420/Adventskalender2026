@@ -2,7 +2,7 @@ Türchen sechzehn. Der Absturz.
 
 Das kurze Summen des Fingersensors an der Haustür riss Svenja aus ihren Gedanken. Gleich darauf klickte das Schloss, und aus dem Flur drang ein Schwall eisiger Dezemberluft.
 
-Sie stand am Küchentresen, die Hände um eine längst lauwarme Teetasse gelegt. Draußen über den Gärten zog bereits die frühe, blaugraue Dämmerung auf. Schon der zweite Tag war zäh und quälend still vergangen, seit sie gestern Vormittag diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
+Sie stand am Küchentresen, die Hände um eine längst lauwarme Teetasse gelegt. Draußen über den Gärten zog bereits die frühe, blaugraue Dämmerung auf. Der ganze Mittwoch war zäh und quälend still vergangen, seit sie gestern diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
 
 Im Flur war sofort das eifrige Trappeln von Pfoten zu hören. May drängelte sich wie immer als Erste vor, die Rute in wilder Bewegung, und stieß mit der Nase begeistert gegen Patricks Knie.
 
