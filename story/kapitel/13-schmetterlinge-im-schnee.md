@@ -60,7 +60,7 @@ Svenja schloss die Augen. Ein schmerzhaft schönes Ziehen lief durch ihre Brust.
 
 Diesmal ließ sie ihn nicht einfach gehen. Sie legte ihre Finger an seinen Nacken, zog ihn sanft zu sich herunter und küsste ihn – erst zögerlich, dann immer tiefer, bis sein leises Aufatmen an ihren Lippen hing. Seine Hände fanden wie von selbst an ihre Hüften.
 
-Drinnen im Schlafzimmer gab es nur noch sie beide im Dunkeln, warme Haut und leise Küsse, die nicht enden wollten. Lange nachdem draußen das letzte Auto vorbeigefahren war, lagen sie noch eng aneinandergekuschelt und flüsterten – so vertraut, als hätten sie sich erst gestern gefunden und doch schon ewig gekannt. Keine einzige Erinnerung an ihre Ehe war in seinem Kopf geblieben. Und doch fand seine Zärtlichkeit sie im Dunkeln noch immer. In dieser stillen Nacht spürte Svenja wieder ganz genau, warum sie diesen Mann seit zehn Jahren liebte.
+Drinnen im Schlafzimmer gab es nur noch sie beide im Dunkeln, warme Haut und leise Küsse, die nicht enden wollten. Lange nachdem das ganze Viertel zur Ruhe gekommen war, lagen sie noch eng aneinandergekuschelt und flüsterten – so vertraut, als hätten sie sich erst gestern gefunden und doch schon ewig gekannt. Keine einzige Erinnerung an ihre Ehe war in seinem Kopf geblieben. Und doch fand seine Zärtlichkeit sie im Dunkeln noch immer. In dieser stillen Nacht spürte Svenja wieder ganz genau, warum sie diesen Mann seit zehn Jahren liebte.
 
 Am nächsten Morgen lag klare Frostluft über Frankenthal.
 

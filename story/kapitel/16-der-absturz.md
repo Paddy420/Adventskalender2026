@@ -36,7 +36,7 @@ Patrick fing ihren Blick auf. In seinen Augen lag ein attraktives, amüsiertes F
 
 Svenja blieb allein am Tresen zurück. Er mochte sie noch. Er fand sie noch immer anziehend. Und doch war alles, was sie verbunden hatte, auf eine lockere, unverbindliche Spielerei zusammengeschrumpft – Spaß ohne Tiefe, Nähe ohne jedes Versprechen.
 
-Draußen hatte der Himmel aufgerissen, und klirrender Frost lag über den Straßen von Lambsheim. Aus den Vorgärten stieg bereits ein dünner, weißer Nebelschleier auf, in dem die Straßenlaternen wie matte Höfe leuchteten.
+Draußen hatte der Himmel aufgerissen, und klirrender Frost lag über den Straßen von Lambsheim. Aus den Vorgärten stieg bereits ein dünner, weißer Nebelschleier auf und dämpfte das kalte Licht der Laternen.
 
 Svenja zog den Schal bis über das Kinn und stapfte mit schnellen Schritten über das gefrorene Pflaster. Die kalte Luft tat gut. Sie brannte in den Lungen und klärte ihren Kopf ein wenig von der Enge im Haus. Vor ihr zog May neugierig an der Leine, schnüffelte an vereisten Grasbüscheln und blieb plötzlich vor einer raschelnden Plastiktüte in einer Hecke stehen. Einen Moment lang beäugte die Hündin das Ding voller Misstrauen, schnaubte dann verächtlich durch die Nase und trabte weiter.
 

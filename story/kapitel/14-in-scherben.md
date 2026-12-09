@@ -54,7 +54,7 @@ Hinter der Glasscheibe der Ladentür stand das kleine Schild auf Geschlossen –
 
 Svenja stieg die zwei flachen Steinstufen hinauf und drückte den Messingknopf der Klingel. Irgendwo tief im Haus schrillte ein gedämpfter Ton.
 
-Nichts. Nur in der Ferne brummte ein Auto über die Hauptstraße, und der kalte Wind fegte ein paar dürre Blätter über das Pflaster.
+Nichts. Nur der kalte Wind strich um die Hausecke und fegte ein paar dürre Blätter über das Pflaster.
 
 Sie zählte stumm bis zehn, dann drückte sie erneut auf die Klingel – diesmal länger – und klopfte mit den Knöcheln fest gegen das dunkle Holz.
 
