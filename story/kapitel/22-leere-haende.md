@@ -20,7 +20,7 @@ Svenja schloss die Finger um das kalte Messing und ging langsam auf ihn zu. May 
 
 Dicht vor ihm blieb Svenja stehen. Sie griff nach seiner rechten Hand, die schlaff an seiner Seite hing, und drückte ihm den schweren, toten Stein hinein. Seine zitternden Finger schlossen sich reflexartig um die Fassung.
 
-„Hier“, sagte sie. Ihre Stimme klang flach und fremd in ihren eigenen Ohren. „Er ist kalt. Wo ist Ihr Wunder?“
+„Hier“, sagte sie leise, ohne jede Schärfe, ohne Zorn. „Er ist kalt. Wo ist Ihr Wunder?“
 
 Doktor Brenner blickte hinab in seine Hand. Ein brüchiges, kaum hörbares Ausatmen löste sich aus seiner Kehle, als fiele eine Last von zwölf Jahren endlich von seinen Schultern. Mit einer behutsamen, fast feierlichen Bewegung wandte er sich von Svenja ab und drehte sich zu Frida um.
 
@@ -28,7 +28,7 @@ Zwei unsichere Schritte trugen ihn in die Mitte der Werkstatt. Dort blieb er ste
 
 Nichts geschah.
 
-Durch das gekippte Fenster drang das ferne Klappen einer Autotür aus der Nebenstraße. Zwischen den Regalen hing noch immer der leise Geruch von kaltem Tee und Metallspänen.
+Draußen vor dem gekippten Fenster raschelte der kalte Wind in den dürren Zweigen eines Strauchs. Zwischen den Regalen hing noch immer der leise Geruch von kaltem Tee und Metallspänen.
 
 Frida rührte sich nicht. Kein Erkennen flackerte in ihren Augen auf, kein plötzliches Stocken, keine Wärme. Nur nacktes Unbehagen. Langsam wich sie einen Schritt hinter die Werkbank zurück und umklammerte mit beiden Händen die hölzerne Tischkante.
 
@@ -38,7 +38,7 @@ Doktor Brenner blinzelte. Einmal. Dann noch einmal, als habe er die Sprache nich
 
 „Frida...“, flüsterte er. Kaum mehr als ein Hauch.
 
-Diesmal zuckte Frida nicht vor einem plötzlichen Schmerz zusammen. Keine Falte grub sich zwischen ihre Brauen. Sie sah ihn einfach nur an wie einen verstörten Fremden, der sich in ihren Laden verirrt hatte. „Raus hier“, wiederholte sie mit festerer Stimme. „Auf der Stelle.“
+Frida blieb völlig reglos. Kein Zucken ging über ihr Gesicht, kein fernes Echo flackerte hinter ihren Augen auf. Sie sah ihn einfach nur an wie einen verstörten Fremden, der sich in ihren Laden verirrt hatte. „Raus hier“, wiederholte sie mit festerer Stimme. „Auf der Stelle.“
 
 Ein langes, qualvolles Schweigen legte sich zwischen sie.
 
@@ -102,7 +102,7 @@ Sie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine 
 
 Vor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille im Wagen schien auf ihren Schultern zu lasten.
 
-Hinter den dünnen, geschlossenen Vorhängen des Wohnzimmerfensters schimmerte warmes Licht. Alles sah genau so aus wie an hundert anderen Winterabenden.
+Hinter dem Wohnzimmerfenster schimmerte warmes Licht durch den hellen Stoff. Alles sah genau so aus wie an hundert anderen Winterabenden.
 
 Svenja stieg aus, öffnete die hintere Tür für May und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ihre Hände hingen leer an ihren Seiten.
 

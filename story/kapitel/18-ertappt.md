@@ -28,17 +28,17 @@ Im selben Sekundenbruchteil explodierte neben Svenjas Bein die Stille.
 
 May schoss zwischen sie. Aus der Kehle der Hündin rollte ein tiefes, grollendes Knurren, so fremd und gewaltig, dass Svenja selbst kurz die Luft anhielt. Mays Nackenfell sträubte sich, die Lippen zogen sich über den hellen Zähnen zurück, und mit der ganzen Kraft ihres Körpers warf sie sich vor Svenja gegen Doktor Brenners Knie.
 
-„Zurück!“, keuchte Arthur erschrocken und riss die Hände von Svenjas Arm.
+„Zurück!“, keuchte Doktor Brenner erschrocken und riss die Hände von Svenjas Arm.
 
 In seinen glatten Pantoffeln rutschte er auf den Holzdielen aus, taumelte einen Schritt rückwärts und prallte mit der Schulter hart gegen das überladene Regal. Ein Stapel vergilbter Aktenmappen geriet ins Rutschen und klatschte dumpf auf den Boden.
 
 Svenja überlegte keine Sekunde länger. Sie riss die Leine an sich, klemmte das Notizbuch unter den freien Arm und warf sich gegen die massive Holztür zum Hof. Die Klinke gab sofort nach. Eisige Nachtluft schlug ihr ins Gesicht, als sie mit May hinaus auf das nasse Kopfsteinpflaster stolperte und die Tür hinter sich zudrückte.
 
-„Frau Noll!“, drang Arthurs verzweifelter Ruf gedämpft durch das alte Holz. „Bitte...“
+„Frau Noll!“, drang Doktor Brenners verzweifelter Ruf gedämpft durch das alte Holz. „Bitte...“
 
 Sie blieb nicht stehen. Sie rannte durch den finsteren, schmalen Durchgang neben dem Haus, hinaus auf die verlassene Straße und direkt hinein in die dichte weiße Nebelwand. Ihre Stiefel hämmerten über das gefrorene Pflaster, die kalte Luft brannte wie Glas in ihren Lungen. Neben ihr hielt May mühelos Schritt, den Körper tief und wachsam gespannt.
 
-Erst zwei Straßen weiter, im trüben Hof einer Straßenlaterne, wagte Svenja das Tempo zu drosseln. Schwer atmend drehte sie sich um.
+Erst zwei Straßen weiter, im fahlen Licht einer Laterne an der Ecke, wagte Svenja das Tempo zu drosseln. Schwer atmend drehte sie sich um.
 
 Hinter ihr schluckte der Nebel alles. Keine Schritte. Kein Schatten. Nur die feuchte, lautlose Winternacht von Lambsheim.
 
@@ -80,7 +80,7 @@ Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – 
 
 „Svenja Noll. Der Zyklus läuft.“
 
-Darunter folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Die Goldschmiedin in Frankenthal. Ihre eigene, dankbare Nachricht vom Sonntagabend über den Termin am Dienstag. Und ganz am unteren Rand der Seite, mit dem Datum der vorletzten Nacht, die letzte Zeile.
+Darunter folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der plötzliche Schock in der Werkstatt in Frankenthal – und eine knappe, eiskalte Zeile darunter, warum er ihr die Legierungswerte danach dennoch ausgehändigt hatte: Wenn sie mir vertraut, nennt sie mir den genauen Termin. Ohne mich arbeitet sie im Verborgenen weiter. Direkt darunter stand ihre eigene, dankbare Nachricht vom Sonntagabend über den Termin am Dienstag. Und ganz am unteren Rand der Seite, mit dem Datum der vorletzten Nacht, die letzte Zeile.
 
 „Werkstatt aufgebrochen. Bad zerstört. Keine zwei Tage mehr.“
 

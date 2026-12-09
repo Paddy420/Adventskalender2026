@@ -4,13 +4,13 @@ Seine Worte hingen noch warm in der Luft, so leise und nah, dass Svenja seinen A
 
 Langsam öffnete sie die Augen. Patrick war keinen Handbreit von ihr entfernt. Im weichen Schein der Stehlampe sah sie jede kleine Linie um seine Augen, das ruhige, ernste Flackern darin – und die Entschlossenheit, die ihn still hielt. Seine Finger umschlossen noch immer ihre Hand.
 
-Doch für einen einzigen, atemlosen Herzschlag schoss ihr das Bild von vorgestern durch den Kopf. Wie er genau hier auf dieser Couch zusammengeknickt war, blass vor Schmerz, mit Blut unter der Nase.
+Doch für einen einzigen, atemlosen Moment schoss ihr die Angst von vorgestern wieder in die Glieder. Das plötzliche Stöhnen. Seine Hände an den Schläfen. Die Gewissheit, ihm noch einmal wehzutun.
 
-Ein feines Zittern lief durch Svenjas Schultern. Unwillkürlich spannte sie sich an, als müsse sie jeden Moment zurückweichen, um ihn vor sich selbst zu schützen.
+Ein feines Zittern lief durch Svenjas Schultern. Unwillkürlich spannte sie sich an und flüsterte kaum hörbar: „Dein Kopf...“
 
-Patrick spürte es sofort. Er ließ ihre Hand nicht los, sondern strich mit dem Daumen ruhig über ihren Handrücken. Ein leises, vollkommen klares Lächeln breitete sich in seinem Gesicht aus.
+Patrick spürte ihr Zögern sofort. Er ließ ihre Hand nicht los, sondern strich mit dem Daumen ruhig über ihren Handrücken. Ein leises, vollkommen klares Lächeln breitete sich in seinem Gesicht aus.
 
-„Ich hab keine Kopfschmerzen, Svenja“, sagte er sanft.
+„Mir geht es gut, Svenja“, sagte er sanft. „Keine Kopfschmerzen. Gar nichts.“
 
 Kein Nebel lag in seinem Blick. Kein Zögern, kein innerer Widerstand. Nur ein Mann, der nicht wusste, warum er gerade genau das tat – und dem es in diesem Augenblick völlig egal war.
 
@@ -74,7 +74,7 @@ Erst jetzt, in der stillen Wärme seiner Arme, fiel ihr jener eine Satz aus dem 
 
 Nur aus dem Nichts kann die alte Erinnerung entspringen.
 
-Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte. Der Stein hatte nur auf eine einzige Weise brechen können – indem zwei Menschen, denen alles genommen worden war, einander aus der vollkommenen Leere heraus noch einmal freiwillig wählten.
+Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte. Und deshalb war der Stein heute Abend selbst nach dem Erlöschen zu ihr zurückgekehrt – weil zwischen ihr und Patrick eben doch ein letzter, unzerstörbarer Funke geblieben war. Der Fluch hatte nur auf eine einzige Weise brechen können: indem zwei Menschen, denen alles genommen worden war, einander aus der vollkommenen Leere heraus noch einmal freiwillig wählten.
 
 Ende und Anfang im selben Atemzug.
 

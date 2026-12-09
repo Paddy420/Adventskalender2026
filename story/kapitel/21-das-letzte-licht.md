@@ -12,7 +12,7 @@ Frida legte den Lappen beiseite, schob sich die Brille von der Stirn auf die Nas
 
 Doktor Brenner löste den Blick von ihr, als koste es ihn körperliche Kraft, und sah hinüber zu Svenja. Sein Gesicht war aschfahl.
 
-„Ich wusste, dass Sie zu ihr fahren“, presste er heiser hervor. Seine Augen glitten an Svenja vorbei zum schweren Schleifgerät am Rand der Werkbank – und sofort verlor er den letzten Rest seiner gewohnten Fassung. „Frau Noll, bitte. Tun Sie das nicht.“
+„Ich habe vor Ihrem Haus gewartet, seit es hell wurde – ich wusste, dass Sie zu ihr fahren“, presste er heiser hervor. Seine Augen glitten an Svenja vorbei zum schweren Schleifgerät am Rand der Werkbank – und sofort verlor er den letzten Rest seiner gewohnten Fassung. „Frau Noll, bitte. Tun Sie das nicht.“
 
 Svenja zog langsam die rechte Hand aus ihrer Manteltasche. Selbst durch das dünne Metall der Dose stach die Hitze inzwischen fast schmerzhaft gegen ihre Handfläche.
 
@@ -42,7 +42,7 @@ Doktor Brenner starrte auf das grelle Licht in Svenjas Hand. Seine Schultern san
 
 Die Worte schlugen in die stille Werkstatt wie ein kalter Windstoß.
 
-Einen Herzschlag lang rührte sich niemand. Dann drehte Frida langsam den Kopf zu Doktor Brenner. Alle Farbe wich aus ihrem Gesicht.
+Kein Laut fiel in die Stille. Dann drehte Frida langsam den Kopf zu Doktor Brenner. Alle Farbe wich aus ihrem Gesicht.
 
 „Moment mal“, sagte sie leise. „Woher kennen Sie meinen Vornamen? Und was um Himmels willen meinen Sie mit zurückgeben?“
 

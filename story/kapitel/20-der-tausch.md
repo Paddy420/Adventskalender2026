@@ -1,4 +1,4 @@
-Türchen zwanzig. Die letzte Chance.
+Türchen zwanzig. Der Tausch.
 
 Zimtstange.
 
@@ -10,11 +10,11 @@ Frida Lindner hatte ihn nicht bloß an seine Frau erinnert.
 
 Frida war seine Frau.
 
-Vor zwölf Jahren hatte Doktor Brenner sie gar nicht durch den Tod verloren. Er hatte sie an genau diesen Stein verloren – und sie lebte kaum zwanzig Minuten von seinem Antiquariat entfernt, ohne die leiseste Ahnung, wer er war.
+Zwanzig Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, lebte die Frau aus dem Notizbuch weiter – ohne die leiseste Ahnung, wer er war.
 
-Svenjas Hände zitterten, als sie das Leder-Notizbuch wieder an sich zog. Hastig schlug sie die Seiten zurück – vorbei an der breiten Kluft aus unbeschriebenem Papier, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch in Frankenthal. Erst ganz hinten, auf den letzten beiden beschriebenen Blättern, fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
+Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Hastig blätterte sie wieder zurück nach hinten – vorbei an der breiten Kluft aus unbeschriebenem Papier, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den letzten beiden beschriebenen Blättern fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
 
-Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner gegen seine eigenen Zweifel angeschrieben. Er bezog sich auf jene eine Zeile aus der vergilbten Archiv-Abschrift – den rätselhaften Satz über das Nichts und die alte Erinnerung. Niemand wusste mehr, wie der gesprungene Stein vor Jahrhunderten einmal gebrochen worden war. Vor zwölf Jahren war er im Schock vor Fridas fremdem Lächeln geflohen und danach zehn Jahre lang im Alkohol versunken. In seiner Verzweiflung hatte er sich an eine einzige, grausame Erklärung geklammert.
+Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner gegen seine eigenen Zweifel angeschrieben. Er bezog sich auf jene eine Zeile aus der vergilbten Archiv-Abschrift – den rätselhaften Satz über das Nichts und die alte Erinnerung. Weil niemand mehr wusste, wie der gesprungene Stein vor Jahrhunderten einmal gebrochen worden war, hatte er sich in seiner Verzweiflung an eine einzige, grausame Erklärung geklammert.
 
 Einen Tausch.
 

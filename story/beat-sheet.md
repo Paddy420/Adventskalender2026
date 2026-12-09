@@ -176,7 +176,7 @@
 
 ### Block 4: Showdown, Nullpunkt & Finale (Türchen 20–24)
 
-#### Türchen 20 – Die letzte Chance *(Echtzeit-Showdown: Morgen/Mittag – Realisation & Flucht zu Frida)*
+#### Türchen 20 – Der Tausch *(Echtzeit-Showdown: Morgen/Mittag – Realisation & Flucht zu Frida)*
 *Patrick-Status: Äußerster Rand von ONS (kaum noch Nähe, fast nur noch Mitbewohner)*
 - Direkter Anschluss an den harten Schnitt von Türchen 19: **Realisation** – Frida Lindner ist Arthurs vergessene Ehefrau! Und auf den letzten Seiten des Notizbuchs entdeckt Svenja **Arthurs tragische Fehlinterpretation & seinen Plan (die Tausch-Theorie)**: Aus einer uralten, halb mythischen Zunft-Überlieferung kennt Arthur nur den einen Satz (*„Nur aus dem Nichts kann die alte Erinnerung entspringen“*) über einen gesprungenen Stein, der einst gebrochen wurde und zerbarst – doch niemand weiß mehr, *wie* es damals gelang. Bei seinem eigenen Zyklus vor zwölf Jahren war Arthur im Schock und Alkohol vor Frida geflohen. So hat er sich verzweifelt eingeredet, es brauche einen **Tausch**: Sobald ein neuer Zyklus mit einer ausreichend tiefen, echten Bindung als Gegenwert den Nullpunkt erreicht und der Stein erkaltet, treten **Patricks Erinnerungen an die Stelle von Fridas Erinnerungen** *(Patricks Jahre bleiben nach Arthurs Verständnis für immer verloren, während Fridas alte Erinnerungen am Nullpunkt automatisch freigegeben werden – ganz egal, wo sie gerade ist, sodass er sie danach endlich wiedersehen könnte)*. Genau deshalb die tiefen Schuldgefühle im Notizbuch – er opfert Svenjas Ehe bewusst für seine Chance auf Frida.
 - Kurze, schmerzhafte Morgen-Begegnung mit Patrick (kaum noch Erinnerung an irgendetwas, fast schon höflich-fremd) – Svenja spürt: *Es bleiben nur noch Stunden.*
