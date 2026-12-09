@@ -80,7 +80,7 @@ Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – 
 
 „Svenja Noll. Der Zyklus läuft.“
 
-Darunter folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der plötzliche Schock in der Werkstatt in Frankenthal – und eine knappe, eiskalte Zeile darunter, warum er ihr die Legierungswerte danach dennoch ausgehändigt hatte: Wenn sie mir vertraut, nennt sie mir den genauen Termin. Ohne mich arbeitet sie im Verborgenen weiter. Direkt darunter stand ihre eigene, dankbare Nachricht vom Sonntagabend über den Termin am Dienstag. Und ganz am unteren Rand der Seite, mit dem Datum der vorletzten Nacht, die letzte Zeile.
+Darunter folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der plötzliche Schock in der Werkstatt in Frankenthal – und eine knappe, gehetzte Zeile darunter: Sie war misstrauisch nach meiner Flucht. Hätte ich ihr das Blatt verweigert, hätte ich ihr Vertrauen endgültig verloren – mir blieb keine Wahl, als es herauszugeben. Direkt darunter stand ihre eigene, dankbare Nachricht vom Sonntagabend über den Termin am Dienstag. Und ganz am unteren Rand der Seite, mit dem Datum der vorletzten Nacht, die letzte Zeile.
 
 „Werkstatt aufgebrochen. Bad zerstört. Keine zwei Tage mehr.“
 
