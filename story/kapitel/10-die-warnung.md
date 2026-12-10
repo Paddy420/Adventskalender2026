@@ -58,7 +58,7 @@ Schließlich stieß er langsam die Luft aus, und seine Schultern sanken ein Stü
 
 Er nickte mit müder Entschlossenheit. „Gut. Ich sehe die Chronik heute Abend durch und rechne die alten Gewichte um. Aber unter einer Bedingung.“ Er sah ihr direkt in die Augen. „Wenn Sie dieses Risiko wirklich eingehen, lasse ich Sie damit nicht allein. Ich komme morgen früh mit zu dieser Werkstatt. Ich möchte zumindest sicherstellen, dass die Dame weiß, womit sie es handwerklich zu tun hat.“
 
-Eine warme Welle der Erleichterung strömte durch Svenja. Zum ersten Mal seit Tagen spürte sie wieder festen Boden unter den Füßen. „Morgen ist Samstag, da hab ich frei“, sagte sie und atmete tief durch. „Ich hole Sie um neun hier ab. Und... danke, Doktor Brenner.“
+Eine warme Welle der Erleichterung strömte durch Svenja. Endlich spürte sie wieder festen Boden unter den Füßen. „Morgen ist Samstag, da hab ich frei“, sagte sie und atmete tief durch. „Ich hole Sie um neun hier ab. Und... danke, Doktor Brenner.“
 
 Er neigte nur stumm den Kopf.
 
