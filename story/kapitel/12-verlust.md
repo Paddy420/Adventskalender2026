@@ -10,7 +10,7 @@ Frida stand noch immer hinter dem Tresen, die runde Brille auf der Nasenspitze, 
 
 „Nein, du doch nicht“, murmelte Svenja, und die Wut schoss ihr heiß ins Gesicht. „Er hat wohl Angst um sein kostbares Sammlerstück. Tut mir leid, Frida – seine Notizen mit der Legierung hat er gleich mitgenommen.“
 
-Frida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst abschütteln, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Mit Herumprobieren dauert das allerdings ein paar Tage – vor Mittwoch oder Donnerstag steht das Spezialbad wohl nicht.“
+Frida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst vertreiben, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Mit Herumprobieren dauert das allerdings ein paar Tage – vor Mittwoch oder Donnerstag steht das Spezialbad wohl nicht.“
 
 Svenja schluckte trocken. Mittwoch oder Donnerstag – bis dahin war von ihnen vielleicht gar nichts mehr übrig. „Geht es nicht schneller?“
 
@@ -22,7 +22,7 @@ Svenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die bauchige M
 
 Frida hob eine Augenbraue, dann schmunzelte sie bloß. „Na gut, wenn dein Herz so dran hängt. Zeig mal her.“
 
-Svenja legte den Anhänger auf das dunkle Samttuch. Unter der hellen Arbeitslampe lag er still und unauffällig da – kein Glühen, keine Bewegung hinter dem feinen Riss. Frida spannte das Stück vorsichtig ein, setzte eine feine Diamantfeile an der abgebrochenen Öse an und rieb behutsam ein paar winzige Metallspäne auf ein gefaltetes Pergamentpapier. Zwei Minuten später reichte sie Svenja den Anhänger zurück.
+Svenja legte den Anhänger auf das dunkle Samttuch. Unter der hellen Arbeitslampe lag er still und unauffällig da – kein Glühen, keine Bewegung hinter dem feinen Riss. Frida spannte das Stück vorsichtig ein, setzte eine schmale Diamantfeile an der abgebrochenen Öse an und rieb behutsam ein paar winzige Metallspäne auf ein gefaltetes Pergamentpapier. Zwei Minuten später reichte sie Svenja den Anhänger zurück.
 
 „So“, sagte Frida zufrieden. „Ich melde mich, sobald ich weiß, womit wir es zu tun haben.“
 
@@ -30,9 +30,9 @@ Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je 
 
 Zurück in Lambsheim fuhr sie nicht nach Hause, sondern direkt in den Ortskern zum Antiquariat.
 
-Als sie in die schmale Straße einbog, sah sie ihn sofort. Doktor Brenner stand im feuchten Nebel vor seiner Ladentür und suchte mit steifen Fingern nach dem richtigen Schlüssel. Sein langer Wollmantel war an den Schultern dunkel vom Niesel, die abgegriffene Ledertasche hing schwer an seiner Hand. Als Svenja den Wagen am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die schwere Holztür auf.
+Als sie in die schmale Straße einbog, rollte gerade ein hellbeiges Taxi vor dem kleinen Fachwerkhaus an und bog am Ende der Gasse um die Ecke. Auf dem Bürgersteig davor stand Doktor Brenner im grauen Niesel und suchte mit steifen Fingern nach dem richtigen Schlüssel. Sein langer Wollmantel war an den Schultern dunkel von der Nässe, die abgegriffene Ledertasche hing schwer in seiner Hand. Als Svenja den Wagen am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die Holztür auf.
 
-Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Dort streifte er den feuchten Mantel ab, legte ihn über eine Stuhllehne und stellte die Ledertasche auf den langen Holztisch. Erst im fahlen Licht des engen Raums sah sie ihm richtig ins Gesicht. Er wirkte, als sei er innerhalb einer halben Stunde um Jahre gealtert – die Schultern hingen schlaff, seine Haut war grau vor Erschöpfung.
+Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Dort streifte er den klammen Mantel ab, legte ihn über eine Stuhllehne und stellte die Ledertasche auf den langen Holztisch. Erst im fahlen Licht des engen Raums sah sie ihm richtig ins Gesicht. Er wirkte, als sei er innerhalb einer halben Stunde um Jahre gealtert – die Schultern hingen schlaff, seine Haut war grau vor Erschöpfung.
 
 „Warum sind Sie einfach weggelaufen?“, platzte es dennoch aus Svenja heraus. Ihre Stimme zitterte vor Zorn. „Wegen Ihrem Sammlerstück? Weil Sie Angst haben, dass meine Goldschmiedin dem kostbaren Anhänger einen Kratzer verpasst? Sie haben heute Morgen noch gehört, dass schon zweitausendzwanzig weg ist, Doktor Brenner!“
 
@@ -40,7 +40,7 @@ Er antwortete nicht. Schleppend ging er um den Tisch herum, ließ sich auf seine
 
 Erst jetzt sah Svenja, wohin er starrte. Nicht zu ihr, nicht zur Tasche – sondern an ihr vorbei auf die verblichene Tapete hinter dem halb leeren Regal. Auf das dunklere Rechteck und den einzelnen, leicht verbogenen Nagel darüber.
 
-Ein merkwürdiger Druck legte sich auf Svenjas Brust.
+Die scharfen Worte, die ihr eben noch auf der Zunge gelegen hatten, blieben mit einem Mal aus.
 
 Schließlich hob Doktor Brenner den Kopf. In seinen Augen stand keine Ausrede und keine Kälte, sondern eine stille, bodenlose Trauer.
 
@@ -50,29 +50,29 @@ Er schluckte und strich sich mit einer zittrigen Hand über das Gesicht. „Ich 
 
 Im engen Hinterzimmer war es auf einmal so still, dass Svenja draußen nur das leise Rauschen eines einzelnen Autos auf der nassen Straße hörte.
 
-„Man glaubt irgendwann, man hätte es überstanden“, sprach er gedämpft weiter, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es mit Alkohol zu vergessen. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck – sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat, als wäre es gestern gewesen.“
+„Man glaubt irgendwann, man hätte es überstanden“, fuhr er gedämpft fort, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es mit Alkohol zu vergessen. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck. Aber sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat – als wäre es gestern gewesen.“
 
 Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Sie senkte den Blick. Kurz fiel ihr wieder ein, wie still und entschieden er damals ihren Scherz über den doppelten Schnaps abgewiesen hatte.
 
-„Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das habe ich nicht gewusst. Ich hab Sie so angefahren – das war völlig daneben.“
+„Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das hab ich nicht gewusst. Und dann fahr ich Sie hier auch noch so an – das war völlig daneben.“
 
 Doktor Brenner hob schwach die Hand. „Sie konnten es nicht wissen. Es war falsch von mir, Sie dort ohne Vorwarnung stehen zu lassen.“ Er sah zu ihr auf, und in seiner Stimme klang ehrliche Sorge mit. „Hat Ihre Goldschmiedin Sie denn überhaupt noch weiterbringen können?“
 
 Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Sie hat eine winzige Metallprobe genommen“, sagte sie behutsam. „Aber ohne die alten Angaben dauert die Analyse mindestens bis Mittwoch oder Donnerstag.“ Sie warf einen scheuen Blick auf die geschlossene Ledertasche auf dem Tisch. „Doktor Brenner – bis dahin könnte es schon zu spät sein. Würden Sie mir Ihre Notizen vielleicht doch mitgeben?“
 
-Doktor Brenner sah kurz zur Tasche, dann wieder in ihr Gesicht. Einen Moment lang schloss er die Augen, als wolle er einen inneren Widerstand niederringen. Schließlich öffnete er den Messingverschluss und reichte ihr das eng beschriebene Blatt. „Hier“, sagte er leise. „Aber bitte – lassen Sie mich wissen, wann es so weit ist. Ich möchte zumindest erfahren, ob es klappt, Frau Noll.“
+Doktor Brenner sah kurz zur Tasche, dann wieder in ihr Gesicht. Einen Moment lang schloss er die Augen, als müsse er einen schweren inneren Widerstand niederringen. Als seine Finger schließlich die Schnalle öffneten, zitterten sie noch leicht. Er zog das eng beschriebene Blatt heraus und schob es ihr hinüber. „Hier“, sagte er leise. „Halten Sie mich auf dem Laufenden, Frau Noll – ich hoffe wirklich, dass Ihre Goldschmiedin damit weiterkommt.“
 
-Svenja nickte dankbar, fotografierte die saubere Handschrift sofort für Frida ab und schob ihm das Blatt wieder über den Tisch. Bevor sie aufstand, legte sie ihm kurz die Hand auf den Unterarm. Als sie den Laden wieder verließ, war von ihrer Wut nichts mehr übrig. Zum ersten Mal hatte sie nicht mehr nur einen verschlossenen Gutachter vor sich gesehen, sondern einen Menschen, der genau wusste, wie es sich anfühlt, jemanden zu verlieren.
+Svenja nickte dankbar, fotografierte die saubere Handschrift ab, schickte das Bild direkt an Frida weiter und legte ihm das Blatt behutsam zurück auf den Tisch. „Danke, Doktor Brenner“, sagte sie, als sie aufstand. „Für alles.“ Er hob nur kurz die Hand zum Abschied. Noch bevor sie die Tür zum Laden erreichte, hing sein Blick längst wieder an dem dunklen Rechteck und dem leeren Nagel an der Wand.
 
 Am Sonntagabend vibrierte Svenjas Handy auf dem Wohnzimmertisch, genau als sie eine Decke über die Sofalehne legte.
 
 Eine Nachricht von Frida.
 
-Svenjas Herz machte einen wilden Sprung, als sie die kurzen Zeilen las. Mit den Angaben vom Zettel – vor allem dem ungewöhnlich hohen Zinngehalt – hatte Frida sich tagelanges Rätselraten gespart. Sie musste am Montagmorgen nur noch spezielle Salze für die Mischung besorgen, die sie sonntags nicht bekam, das Bad ansetzen – und am Dienstag früh stand der Termin.
+Svenjas Herz machte einen Sprung, als sie die kurzen Zeilen überflog. „Der hohe Zinngehalt erklärt alles“, hatte Frida geschrieben. „Das spart mir tagelanges Rätselraten. Ich hol mir morgen früh die passenden Salze beim Händler, setz das Bad direkt an – Dienstag um halb neun kannst du kommen!“
 
-Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war. Rasch tippte sie Doktor Brenner eine dankbare Nachricht, dass der Termin am Dienstag früh stand.
+Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war. Rasch tippte sie Doktor Brenner eine dankbare Nachricht: Nur wegen seiner Notizen war das Bad jetzt schon am Dienstagmorgen fertig – endlich gab es wieder echte Hoffnung.
 
-Ohne zu zögern schrieb sie eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.
+Ohne zu zögern schickte sie anschließend eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.
 
 Aus der Küche zog ein warmer, würziger Duft herüber. Angebratenes Fleisch, Sahne, ein feiner Hauch von Sherry – ihr Lieblingsgericht. Ein weiches Lächeln huschte über Svenjas Lippen. Vielleicht war heute Abend endlich wieder ein bisschen Normalität möglich.
 
@@ -82,7 +82,7 @@ Patrick stand am Herd und rührte gut gelaunt in der großen Pfanne. Als er sie 
 
 Doch als er sie ansah, blieb Svenja mitten auf der Schwelle stehen. In seinem Blick lag keine ruhige Selbstverständlichkeit mehr – sondern ein offenes, fast schüchternes Strahlen.
 
-Svenjas Blick glitt unwillkürlich hinunter in die dampfende Pfanne. Zwischen dem zarten Fleisch in der hellen Rahmsoße schwammen zahllose braune Scheiben.
+Svenjas Augen glitten unwillkürlich hinunter in die dampfende Pfanne. Zwischen dem zarten Fleisch in der hellen Rahmsoße schwammen zahllose braune Scheiben.
 
 Patrick bemerkte ihr Stocken nicht. Er schaltete die Herdplatte herunter und schenkte ihr ein charmantes, leicht verlegenes Lächeln.
 

@@ -34,7 +34,7 @@ Bevor er einsteigen konnte, beugte Svenja sich hastig hinüber und fegte eine zu
 
 Svenja fuhr an und lenkte den Wagen aus Lambsheim hinaus auf die Landstraße Richtung Frankenthal. Die Wischer strichen mit einem gleichmäßigen Quietschen die feinen Tropfen vom Glas.
 
-Nach dem zähen Ringen gestern im Antiquariat hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Messingverschluss seiner Tasche und zog ein gefaltetes Blatt heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
+Nach dem zähen Ringen gestern im Antiquariat hatte Svenja befürchtet, er würde auf der Fahrt noch einmal versuchen, sie umzustimmen. Doch Doktor Brenner wirkte vollkommen gefasst. Er öffnete den Verschluss seiner Tasche und zog ein gefaltetes Blatt heraus, eng beschrieben mit sauberer, leicht geschwungener Handschrift.
 
 „Ich habe gestern Abend die alten Angaben zur Legierung aus der Chronik herausgeschrieben“, erklärte er gelassen. „Aber bevor Ihre Goldschmiedin irgendetwas ansetzt, möchte ich zuerst selbst mit ihr sprechen.“
 
