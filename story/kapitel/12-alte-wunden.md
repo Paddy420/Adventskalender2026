@@ -1,4 +1,4 @@
-Türchen zwölf. Verlust.
+Türchen zwölf. Alte Wunden.
 
 Die kleine Messingglocke über der Tür schwang noch nach, als Svenja hinter Doktor Brenner her auf das nasse Pflaster stolperte.
 
