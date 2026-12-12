@@ -16,7 +16,7 @@ Svenja wich zurück, bis die Kante des langen Arbeitstisches gegen ihren Rücken
 
 Er zuckte kaum merklich zusammen, als hätte der Name ihn getroffen. Seine kultivierte Ruhe kippte in diesem einen Augenblick. Sein Kiefer spannte sich an, der Blick blieb fiebrig an dem Lederband in ihren Händen hängen, und er kam entschlossen noch einen Schritt näher.
 
-„Sie haben hier nichts zu suchen, Frau Noll“, sagte er gepresst, die Stimme vor Anspannung rau. „Geben Sie mir das Buch zurück. Sie haben keine Ahnung, was hier auf dem Spiel steht.“
+„Sie haben hier nichts zu suchen, Frau Noll“, sagte er gepresst. „Geben Sie mir das Buch zurück. Sie haben keine Ahnung, was hier auf dem Spiel steht.“
 
 „Was auf dem Spiel steht?“, fuhr Svenja ihn an, während ihr die Kehle eng wurde. „Sie haben meine letzte Chance zerschlagen. Sie haben mich angelogen, mir ins Gesicht gesehen und mich einfach zuschauen lassen, wie ich Patrick Stück für Stück verliere!“
 
@@ -36,7 +36,7 @@ Svenja überlegte keine Sekunde länger. Sie klemmte das Notizbuch unter den Arm
 
 „Frau Noll!“, drang Doktor Brenners verzweifelter Ruf gedämpft durch das alte Holz. „Bitte...“
 
-Sie blieb nicht stehen. Sie rannte durch den finsteren, schmalen Durchgang neben dem Haus, hinaus auf die verlassene Straße und direkt hinein in die dichte weiße Nebelwand. Ihre Stiefel hämmerten über das gefrorene Pflaster, die kalte Luft brannte wie Glas in ihren Lungen. Neben ihr hielt May mühelos Schritt, den Körper tief und wachsam gespannt.
+Sie blieb nicht stehen. Sie rannte durch den finsteren, schmalen Durchgang neben dem Haus, hinaus auf die verlassene Straße und direkt hinein in die weiße Nebelwand. Ihre Stiefel hämmerten über das gefrorene Pflaster, die kalte Luft brannte wie Glas in ihren Lungen. Neben ihr hielt May mühelos Schritt, den Körper tief und wachsam gespannt.
 
 Erst zwei Straßen weiter, im fahlen Licht einer Laterne an der Ecke, wagte Svenja das Tempo zu drosseln. Schwer atmend drehte sie sich um.
 
@@ -44,17 +44,17 @@ Hinter ihr schluckte der Nebel alles. Keine Schritte. Kein Schatten. Nur die feu
 
 Ihre Knie gaben fast nach. Sie stützte eine Hand auf den Oberschenkel und schnappte nach Luft, während weiße Atemwolken vor ihrem Gesicht in die Kälte stiegen. Neben ihr hielt May an, sah kurz zurück in das Grau und drückte dann ihre warme Flanke fest gegen Svenjas Bein.
 
-Svenja ging in die Hocke, schlang beide Arme um den dunklen Hundekörper und vergrub für einen Moment das Gesicht in dem weichen Fell. „Danke, Maus“, flüsterte sie heiser. „Mein tapferes Mädchen.“
+Svenja ging in die Hocke, schlang beide Arme um den dunklen Hundekörper und vergrub für einen Moment das Gesicht in dem weichen Fell. „Danke, Maus“, flüsterte sie heiser. „Mein tapferes Mädchen.“ Beim Aufstehen griff sie nach dem Ende der schleifenden Leine und machte sich rasch auf den Heimweg.
 
 Der Fingersensor an der Haustür summte leise, und das Schloss klickte.
 
 Drinnen empfing sie wohlige Wärme und tiefe Stille. Von oben drang kein einziger Laut. Patrick schlief fest.
 
-Im dunklen Flur bückte Svenja sich nach ihren Schnürstiefeln. Ihre Finger waren noch so klamm und zittrig, dass sie erst den falschen Knoten zuzog und beim Aufstehen beinahe über ihre eigenen abgestellten Schuhe stolperte. Mit einem tiefen Ausatmen fing sie sich an der Wand ab, hängte den Mantel an den Haken und tappte auf Socken hinüber ins Wohnzimmer.
-
-Hinter ihr schlapperte May lautstark aus ihrem Wassernapf, schüttelte sich einmal so kräftig, dass ihre Ohren klatschten, und trabte ihr nach. Ohne ein weiteres Zeichen von Aufregung drehte sich die Hündin zweimal auf ihrer Decke im Kreis und ließ sich mit einem langen, zufriedenen Grunzen genau an Svenjas Füße fallen – als hätte sie mitten in der Nacht bloß eine freche Katze vom Gartenzaun verjagt.
+Im dunklen Flur hakte Svenja May von der Leine und bückte sich nach ihren Schnürstiefeln. Ihre Finger waren noch so klamm und zittrig, dass sie erst den falschen Knoten zuzog und beim Aufstehen beinahe über ihre eigenen abgestellten Schuhe stolperte. Mit einem tiefen Ausatmen fing sie sich an der Wand ab, hängte den Mantel an den Haken und tappte auf Socken hinüber ins Wohnzimmer.
 
 Svenja knipste die kleine Stehlampe neben dem Sofa an. Ein weicher, schmaler Lichtkegel breitete sich über den Tisch und ihre Knie aus. Sie setzte sich auf das Polster, zog die Füße unter sich und legte das Leder-Notizbuch auf ihren Schoß.
+
+Neben ihrem Hundebett schlapperte May lautstark aus ihrem Wassernapf, schüttelte sich so kräftig, dass ihre Ohren klatschten, und trottete herüber. Mit einem leichten Satz sprang sie aufs Sofa, drehte sich zweimal neben Svenja im Kreis und ließ sich mit einem langen, zufriedenen Schnaufen nieder – als hätte sie mitten in der Nacht bloß eine freche Katze vom Gartenzaun verjagt.
 
 Der abgegriffene Einband roch nach altem Papier, trockenem Leim und demselben geölten Holz wie das Antiquariat. Für einen Augenblick lagen ihre Handflächen einfach nur still auf dem weichen Leder. Dann griff sie nach dem dunklen Lesebändchen, das seitlich aus den Blättern hing, und schlug das Buch genau an dieser Stelle auf.
 
@@ -76,7 +76,7 @@ Die Buchstaben verschwammen für eine Sekunde vor ihren Augen.
 
 Die silberne Folie im Matsch. Ihr eigener kleiner Reflex, keinen Müll auf den Wegen liegen zu lassen. Der einzige Treffer bei ihrer Suche im Internet. Jedes einzelne Stück ihres Weges war ausgelegt gewesen wie eine Spur aus Brotkrumen.
 
-Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – genau der Tag ihres ersten Besuchs im Antiquariat. Und dort, zum allerersten Mal, stand ein Name in der sauberen, schwarzen Tinte.
+Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – genau der Tag ihres ersten Besuchs im Antiquariat. Und dort, zum allerersten Mal, stand ein Name in der dunklen Tinte.
 
 „Svenja Noll. Der Zyklus läuft.“
 

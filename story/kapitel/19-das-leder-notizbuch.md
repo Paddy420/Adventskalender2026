@@ -6,7 +6,7 @@ Svenjas Finger krallten sich in den weichen Einband, während ihr Blick an der l
 
 Ihr eigener Name stand nur eine Handbreit darüber – ordentlich, kühl, in gestochen sauberer Tinte. Als wäre ihr ganzes Leben nichts weiter als ein Posten in einer Inventarliste.
 
-Im Wohnzimmer war es so still, dass sie das leise Brummen des Kühlschranks aus der Küche hörte. Unten auf ihrer Decke zuckte May im Schlaf kurz mit einer Pfote und stieß ein tiefes, verschlafenes Seufzen aus. Über ihnen rührte sich nichts.
+Im Wohnzimmer war es so still, dass sie das leise Brummen des Kühlschranks aus der Küche hörte. Neben ihr auf dem Sofa zuckte May im Schlaf kurz mit einer Pfote und stieß ein tiefes, verschlafenes Seufzen aus. Über ihnen rührte sich nichts.
 
 Svenja zog die eiskalten Füße enger unter sich auf das Sofa. Ihr Hals brannte vor Wut und Fassungslosigkeit, doch sie zwang sich, die nächste Seite aufzuschlagen.
 
