@@ -14,7 +14,7 @@ Svenjas Lächeln stockte kaum merklich. Sie schluckte den bitteren Stich hinunte
 
 Als sie langsam Richtung Ortsrand umkehrten, blieben feine Flocken auf Patricks Mütze liegen. Er fiel neben ihr in einen ruhigen Schritt und warf ihr von der Seite einen leicht verlegenen Blick zu.
 
-„Übrigens hab ich gestern Abend genau gesehen, wie kunstvoll du jeden einzelnen Pilz in dem kleinen Rest Nudeln versteckt hast“, gab er mit einem schiefen Grinsen zu. „Vor allem nachdem du dir erst noch Nachschlag geholt hast.“
+„Übrigens hab ich gestern Abend genau gesehen, wie kunstvoll du jeden einzelnen Pilz in dem kleinen Rest Nudeln versteckt hast“, neckte er sie mit einem schiefen Grinsen. „Vor allem nachdem du dir erst noch Nachschlag geholt hast.“
 
 Svenja schmunzelte, und selbst in der klaren Frostluft stieg ihr eine angenehme Wärme in die Wangen. „Ich wollte dem Koch nicht den Abend verderben. Die Soße war ja trotzdem richtig gut.“
 
@@ -28,7 +28,7 @@ Svenja hielt den Atem an. Zehn gemeinsame Jahre – einfach durch ein zufällige
 
 „Ja“, antwortete sie sanft und spürte ein plötzliches Brennen hinter den Augen. „Ziemlich verrückt.“
 
-Zurück in der Küche drückte Patrick die French Press hinunter und goss zwei dampfende Tassen ein. Ohne zu fragen, ob sie Milch oder Zucker wollte, schob er ihr den tiefschwarzen Kaffee in ihrer Lieblingstasse über den Tresen – als wüssten seine Hände noch Dinge, die sein Kopf längst verloren hatte. Kurz darauf musste er nach oben an den Schreibtisch, nicht ohne ihr von der Treppe aus noch einmal zuzuzwinkern.
+Zurück in der Küche drückte Patrick die French Press hinunter und goss zwei dampfende Tassen ein. Ohne zu fragen, ob sie Milch oder Zucker wollte, schob er ihr den tiefschwarzen Kaffee über den Tresen – als wüssten seine Hände noch Dinge, die sein Kopf längst verloren hatte. Oben auf der Treppe drehte er sich noch einmal zu ihr um, zwinkerte ihr kurz zu und verschwand im Arbeitszimmer.
 
 Draußen vor den dünnen Vorhängen schimmerten die Straßenlaternen am Abend nur noch als matte Lichthöfe im feinen Schneetreiben.
 
@@ -42,7 +42,7 @@ Im Wohnzimmer brannte eine einzelne Kerze auf dem niedrigen Tisch. Svenja hatte 
 
 Seine Schulter streifte ihre, nah und vertraut. Immer wenn Svenja lachte, blieb sein Blick einen Moment zu lange an ihren Lippen hängen, weich und beinahe ungläubig. Für einen flüchtigen Abend rückte die kleine Metalldose in der Küchenschublade ganz weit weg.
 
-Kaum hatte Patrick den leeren Teller beiseitegeschoben und sich entspannt zurückgelehnt, hob May am anderen Ende der Couch den Kopf. Sie sprang hinunter, tapste vor ihn hin und schob sich ohne das geringste Zögern zwischen seine Knie. Beharrlich drückte sie Kopf und Schultern immer tiefer zwischen seine Beine, bis sie mit ihrem schweren Kinn auf seinem Oberschenkel lag. Mit einem tiefen, zufriedenen Seufzer blinzelte sie zu ihm hinauf.
+Kaum hatte Patrick den leeren Teller beiseitegeschoben und sich entspannt zurückgelehnt, hob May am anderen Ende der Couch den Kopf. Sie sprang hinunter, tapste vor ihn hin und schob sich ohne das geringste Zögern zwischen seine Knie. Beharrlich drückte sie sich ein Stück weiter hindurch, legte ihr schweres Kinn auf seinem Oberschenkel ab und blinzelte mit einem tiefen, zufriedenen Seufzer zu ihm hinauf.
 
 Patrick hielt mitten in der Bewegung inne, sein Wasserglas halb erhoben. Dann brach ein ungläubiges, vergnügtes Lachen aus ihm heraus. „Macht sie das bei jedem?“
 
@@ -52,7 +52,7 @@ Ein stiller Trost stieg in Svenja auf, sanft und unerwartet. May hatte ihn nicht
 
 Patrick kraulte May sanft hinter den Ohren und flüsterte ihr zu: „Ich finde auch, dass du eine ganz tolle Maus bist.“ Dann hob er den Blick zu Svenja – und das unbeschwerte Grinsen wich einem stillen, warmen Ausdruck, der ihr den Atem nahm.
 
-Im gedämpften Flurlicht oben vor der Schlafzimmertür blieb Patrick stehen. Sein Blick ruhte still auf ihrem Gesicht – mit diesem leisen Zögern, als frage er sich, ob er ihr schon so nahe kommen dürfe.
+Als sie eine Weile später nach oben gingen, blieb Patrick im gedämpften Flurlicht vor der Schlafzimmertür stehen. Sein Blick ruhte auf ihrem Gesicht – mit diesem leisen Zögern, als frage er sich, ob er ihr schon so nahe kommen dürfe.
 
 Dann trat er einen halben Schritt vor, legte seine Hand behutsam an ihre Wange und drückte ihr einen langsamen, zärtlichen Kuss auf die Stirn.
 
@@ -64,9 +64,9 @@ Drinnen im dunklen Schlafzimmer schien die Zeit stillzustehen. Lange nachdem dra
 
 Am nächsten Morgen lag klare Frostluft über Frankenthal.
 
-Die Kälte biss in Svenjas Wangen, als sie aus dem Auto stieg. Ihr Atem zog als weiße Wolke vor ihrem Gesicht davon, und der festgetretene Schnee von gestern knirschte grau am Bordstein. In ihrer Manteltasche lag die runde Metalldose – selbst durch das Blech hindurch spürte sie das unruhige, fiebrige Glühen des Steins.
+Die Kälte biss in Svenjas Wangen, als sie aus dem Auto stieg. Ihr Atem zog als weiße Wolke vor ihrem Gesicht davon, und der festgetretene Schnee von gestern knirschte grau am Bordstein. In ihrer Manteltasche lag die runde Metalldose – selbst durch das Blech hindurch spürte sie die unruhige, fiebrige Hitze des Steins.
 
-Doch heute zählte das nicht mehr. Heute war Dienstag. Fridas Spezialbad stand bereit, und in einer Stunde wäre dieser ganze Spuk endlich vorbei.
+Doch heute zählte das nicht mehr. Heute war Dienstag. Fridas Spezialbad stand bereit, und in einer Stunde war dieser ganze Spuk endlich vorbei.
 
 Mit schnellen Schritten bog Svenja in die schmale Sackgasse ein, in der die kleine Werkstatt lag.
 
