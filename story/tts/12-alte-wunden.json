@@ -1,0 +1,73 @@
+{
+  "day": 12,
+  "slug": "12-alte-wunden",
+  "sourceFile": "story/kapitel/12-alte-wunden.md",
+  "outputFile": "content/audio/12.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Patrick": "Patrik",
+    "Patricks": "Patriks"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening",
+      "pauseAfterMs": 1600,
+      "text": "Türchen zwölf. Alte Wunden."
+    },
+    {
+      "id": "01a-werkstatt-nach-flucht",
+      "label": "Werkstatt: Direkt nach Brenners Flucht & Fridas Reaktion",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "Die kleine Glocke über der Tür schwang noch nach, als Svenja hinter Doktor Brenner her auf das nasse Pflaster stolperte.\n\nDie Sackgasse war leer. Nur feuchter Nebel hing zwischen den Hauswänden, und vorne an der Hauptstraße verhallten hastige Schritte. Mit ihnen waren seine Ledertasche und die abgeschriebenen Angaben zur Legierung verschwunden.\n\nSvenja ballte in der kalten Luft die Fäuste, drehte sich um und kehrte in die Werkstatt zurück.\n\nFrida stand noch immer hinter dem Tresen, die runde Brille auf der Nasenspitze, den Becher unberührt neben sich. „Was war denn bitte mit dem los?“, fragte sie verblüfft und schaute an Svenja vorbei zum Eingang. „Hab ich irgendwas Falsches gesagt?“\n\n„Nein, du doch nicht“, murmelte Svenja, und die Wut schoss ihr heiß ins Gesicht. „Er hat wohl Angst um sein kostbares Sammlerstück. Tut mir leid, Frida – seine Notizen mit der Legierung hat er gleich mitgenommen.“\n\nFrida schüttelte noch einmal ungläubig den Kopf, als müsse sie das Bild vor der Tür erst vertreiben, dann winkte sie pragmatisch ab. „Na, der Mann hat Nerven. Aber mach dir keinen Kopf – wäre nicht das erste Mal, dass ich mich ohne alte Unterlagen durchbeiße.“ Sie kam hinter dem Tresen hervor und schob die Ärmel ihrer bunten Strickjacke hoch. „Dann mache ich eben selbst eine feine Metallanalyse. Mit Herumprobieren dauert das allerdings ein paar Tage – vor Mittwoch oder Donnerstag steht das Spezialbad wohl nicht.“\n\nSvenja schluckte trocken. Mittwoch oder Donnerstag – bis dahin war von ihnen vielleicht gar nichts mehr übrig. „Geht es nicht schneller?“"
+    },
+    {
+      "id": "01b-metallprobe-und-rueckweg",
+      "label": "Werkstatt: Winzige Metallprobe & wütende Rückfahrt",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2400,
+      "text": "„Ohne die alten Werte leider kaum“, sagte Frida bedauernd und klopfte auf die Werkbank. „Aber lass mir das gute Stück einfach übers Wochenende da, dann lege ich nachher gleich los.“\n\nSvenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die bauchige Metalldose. Wenn sie den Stein hier ließ, lag er heute Abend ohnehin wieder auf ihrem Küchentresen.\n\n„Das geht nicht“, rutschte es ihr zu schnell heraus. Als Frida stutzte, zwang Svenja sich zu einem schiefen Lächeln. „Klingt bestimmt völlig albern, aber der Stein ist seit Jahren so was wie mein Glücksbringer – ohne den bei mir werde ich ganz nervös. Reicht dir nicht eine kleine Probe?“\n\nFrida hob eine Augenbraue, dann schmunzelte sie bloß. „Na gut, wenn dein Herz so dran hängt. Zeig mal her.“\n\nSvenja legte den Anhänger auf das dunkle Samttuch. Unter der hellen Arbeitslampe lag er still und unauffällig da – kein Glühen, keine Bewegung hinter dem feinen Riss. Frida spannte das Stück vorsichtig ein, setzte eine schmale Diamantfeile an der abgebrochenen Öse an und rieb behutsam ein paar winzige Metallspäne auf ein gefaltetes Pergamentpapier. Zwei Minuten später reichte sie Svenja den Anhänger zurück.\n\n„So“, sagte Frida zufrieden. „Ich melde mich, sobald ich weiß, womit wir es zu tun haben.“\n\nSvenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je länger sie auf dem Rückweg im Auto saß, desto fassungsloser wurde sie – eben noch hatte Doktor Brenner so ruhig und hilfsbereit gewirkt, und dann war er an der Werkstatttür einfach davongerannt."
+    },
+    {
+      "id": "02a-antiquariat-konfrontation",
+      "label": "Antiquariat: Taxi, Konfrontation im Hinterzimmer & leerer Nagel",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 300,
+      "text": "Zurück in Lambsheim fuhr sie nicht nach Hause, sondern direkt in den Ortskern zum Antiquariat.\n\nAls sie in die schmale Straße einbog, kam ihr gerade ein hellbeiges Taxi entgegen. Erst als der Wagen an ihr vorbeigezogen war, sah sie Doktor Brenner im grauen Niesel vor seiner Ladentür stehen und mit steifen Fingern nach dem richtigen Schlüssel suchen. Sein langer Wollmantel war an den Schultern dunkel von der Nässe, die abgegriffene Ledertasche hing schwer in seiner Hand. Als Svenja ihr Auto am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die Holztür auf.\n\nSvenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Dort streifte er den klammen Mantel ab, legte ihn über eine Stuhllehne und stellte die Ledertasche auf den langen Holztisch. Erst im fahlen Licht des engen Raums sah sie ihm richtig ins Gesicht. Er wirkte, als sei er innerhalb einer halben Stunde um Jahre gealtert – die Schultern hingen schlaff, seine Haut war grau vor Erschöpfung.\n\n„Warum sind Sie einfach weggelaufen?“, platzte es dennoch aus Svenja heraus. Ihre Stimme zitterte vor Zorn. „Wegen Ihrem Sammlerstück? Weil Sie Angst haben, dass meine Goldschmiedin dem kostbaren Anhänger einen Kratzer verpasst? Sie haben heute Morgen noch gehört, dass schon zweitausendzwanzig weg ist, Doktor Brenner!“\n\nEr antwortete nicht. Schleppend ging er um den Tisch herum, ließ sich auf seinen Stuhl sinken und stützte die Ellbogen auf das zerkratzte Holz.\n\nErst jetzt sah Svenja, wohin er starrte. Nicht zu ihr, nicht zur Tasche – sondern an ihr vorbei auf die verblichene Tapete hinter dem halb leeren Regal. Auf das dunklere Rechteck und den einzelnen, leicht verbogenen Nagel darüber.\n\nDie scharfen Worte, die ihr eben noch auf der Zunge gelegen hatten, blieben mit einem Mal aus.\n\nSchließlich hob Doktor Brenner den Kopf. In seinen Augen stand keine Ausrede und keine Kälte, sondern eine stille, bodenlose Trauer."
+    },
+    {
+      "id": "02b-arthurs-beichte",
+      "label": "Hinterzimmer: Doktor Brenners halbe Wahrheit",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 300,
+      "text": "„Sie müssen mir glauben, Frau Noll“, sagte er rau. „Das heute Morgen hatte nicht das Geringste mit dem Anhänger zu tun.“\n\nEr schluckte und strich sich mit einer zittrigen Hand über das Gesicht. „Ich habe vor zwölf Jahren meine Frau verloren.“\n\nIm engen Hinterzimmer war es auf einmal so still, dass Svenja draußen nur das leise Rauschen eines einzelnen Autos auf der nassen Straße hörte.\n\n„Man glaubt irgendwann, man hätte es überstanden“, fuhr er gedämpft fort, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es mit Alkohol zu vergessen. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck. Aber sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat – als wäre es gestern gewesen.“\n\nSvenjas ganze Wut fiel mit einem Schlag in sich zusammen. Sie senkte den Blick. Kein Wunder, dass er ihr Bild damals von der Wand genommen hatte – und kurz fiel ihr auch wieder ein, wie still und entschieden er ihren Scherz über den doppelten Schnaps abgewiesen hatte."
+    },
+    {
+      "id": "02c-notizen-und-abschied",
+      "label": "Hinterzimmer: Übergabe der Legierungs-Notizen & stiller Abschied",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2500,
+      "text": "„Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das hab ich nicht gewusst. Und dann fahr ich Sie hier auch noch so an – das war völlig daneben.“\n\nDoktor Brenner hob schwach die Hand. „Sie konnten es nicht wissen. Es war falsch von mir, Sie dort ohne Vorwarnung stehen zu lassen.“ Er sah zu ihr auf, und in seiner Stimme klang ehrliche Sorge mit. „Hat Ihre Goldschmiedin Sie denn überhaupt noch weiterbringen können?“\n\nSvenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Sie hat eine winzige Metallprobe genommen“, sagte sie behutsam. „Aber ohne die alten Angaben dauert die Analyse mindestens bis Mittwoch oder Donnerstag.“ Sie warf einen scheuen Blick auf die geschlossene Ledertasche auf dem Tisch. „Doktor Brenner – bis dahin könnte es schon zu spät sein. Würden Sie mir Ihre Notizen vielleicht doch mitgeben?“\n\nDoktor Brenner sah kurz zur Tasche, dann wieder in ihr Gesicht. Einen Moment lang schloss er die Augen, als müsse er einen schweren inneren Widerstand niederringen. Als seine Finger schließlich die Schnalle öffneten, zitterten sie noch leicht. Er zog das eng beschriebene Blatt heraus und schob es ihr hinüber. „Hier“, sagte er leise. „Halten Sie mich auf dem Laufenden, Frau Noll – ich hoffe wirklich, dass Ihre Goldschmiedin damit weiterkommt.“\n\nSvenja nickte dankbar, fotografierte die saubere Handschrift ab, schickte das Bild direkt an Frida weiter und legte ihm das Blatt behutsam zurück auf den Tisch. „Danke, Doktor Brenner“, sagte sie, als sie aufstand. „Für alles.“ Er hob nur kurz die Hand zum Abschied. Noch bevor sie die Tür zum Laden erreichte, hing sein Blick längst wieder an der kahlen Stelle an der Wand."
+    },
+    {
+      "id": "03-sonntagabend-hoffnung",
+      "label": "Sonntagabend: Fridas Nachricht, Krankmeldung & Duft aus der Küche",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 600,
+      "text": "Am Sonntagabend vibrierte Svenjas Handy auf dem Wohnzimmertisch, genau als sie eine Decke über die Sofalehne legte.\n\nEine Nachricht von Frida.\n\nSvenjas Herz machte einen Sprung, als sie die kurzen Zeilen überflog. „Der hohe Zinngehalt erklärt, warum das Metall so bockig war“, hatte Frida geschrieben. „Deine Notizen sparen mir tagelanges Rätselraten. Ich hol mir morgen früh die passenden Salze beim Händler, setz das Bad direkt an – Dienstag um halb neun kannst du kommen!“\n\nZum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war. Rasch tippte sie Doktor Brenner eine dankbare Nachricht: Nur wegen seiner Notizen war das Bad jetzt schon am Dienstagmorgen fertig – endlich gab es wieder echte Hoffnung.\n\nOhne zu zögern schickte sie anschließend eine knappe Mail an die Schulleitung in Gau-Odernheim und meldete sich für die kommenden Tage krank. Morgen hätte sie ohnehin keinen klaren Gedanken an Gespräche oder Berichte fassen können. Alles, was zählte, war dieser eine Termin.\n\nAus der Küche zog ein warmer, würziger Duft herüber. Angebratenes Fleisch, Sahne, ein feiner Hauch von Sherry – ihr Lieblingsgericht. Ein weiches Lächeln huschte über Svenjas Lippen. Vielleicht war heute Abend endlich wieder ein bisschen Normalität möglich.\n\nSie legte das Handy weg und ging hinüber in die Küche.\n\nPatrick stand am Herd und rührte gut gelaunt in der großen Pfanne. Als er sie hörte, drehte er sich um."
+    },
+    {
+      "id": "04-cliffhanger",
+      "label": "Cliffhanger: Pilze in der Pfanne",
+      "style": "slightly slower, rising suspense",
+      "pauseAfterMs": 0,
+      "text": "Doch als er sie ansah, blieb Svenja mitten auf der Schwelle stehen. In seinem Blick lag keine ruhige Selbstverständlichkeit mehr – sondern ein offenes, fast schüchternes Strahlen.\n\nSvenjas Augen glitten unwillkürlich hinunter in die dampfende Pfanne. Zwischen dem zarten Fleisch in der hellen Rahmsoße schwammen zahllose braune Scheiben.\n\nPatrick bemerkte ihr Stocken nicht. Er schaltete die Herdplatte herunter und schenkte ihr ein charmantes, leicht verlegenes Lächeln.\n\n„Hey... ich hoffe, es ist okay, dass ich schon mal gekocht habe“, sagte er warm. „Ich war mir gar nicht mehr sicher, ob du Pilze magst.“"
+    }
+  ]
+}
