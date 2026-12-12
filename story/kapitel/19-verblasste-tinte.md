@@ -42,7 +42,7 @@ Svenja ließ die leeren Bögen fallen und schlug das Notizbuch ganz vorn auf, au
 
 Das Papier hier war an den Rändern dunkler, leicht gewellt und weicher. Und darauf standen wieder Zeilen – in einer verblassten, bräunlichen Tinte. Die Handschrift war unverkennbar dieselbe, doch sie wirkte offener, ruhiger, weniger verschlossen.
 
-Sie beugte sich näher in den schmalen Lichtkegel der Stehlampe und entzifferte das Datum in der oberen Ecke.
+Sie hielt das Buch etwas höher ins warme Wohnzimmerlicht und entzifferte das Datum in der oberen Ecke.
 
 November zweitausendvierzehn. Vor genau zwölf Jahren.
 

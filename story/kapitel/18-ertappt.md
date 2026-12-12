@@ -52,7 +52,7 @@ Drinnen empfing sie wohlige Wärme und tiefe Stille. Von oben drang kein einzige
 
 Im dunklen Flur hakte Svenja May von der Leine und bückte sich nach ihren Schnürstiefeln. Ihre Finger waren noch so klamm und zittrig, dass sie erst den falschen Knoten zuzog und beim Aufstehen beinahe über ihre eigenen abgestellten Schuhe stolperte. Mit einem tiefen Ausatmen fing sie sich an der Wand ab, hängte den Mantel an den Haken und tappte auf Socken hinüber ins Wohnzimmer.
 
-Svenja knipste die kleine Stehlampe neben dem Sofa an. Ein weicher, schmaler Lichtkegel breitete sich über den Tisch und ihre Knie aus. Sie setzte sich auf das Polster, zog die Füße unter sich und legte das Leder-Notizbuch auf ihren Schoß.
+Svenja schaltete das Wohnzimmerlicht an. Ein warmes, nicht zu helles Licht legte sich über den Tisch und das Sofa. Sie setzte sich auf das Polster, zog die Füße unter sich und legte das Leder-Notizbuch auf ihren Schoß.
 
 Neben ihrem Hundebett schlapperte May lautstark aus ihrem Wassernapf, schüttelte sich so kräftig, dass ihre Ohren klatschten, und trottete herüber. Mit einem leichten Satz sprang sie aufs Sofa, drehte sich zweimal neben Svenja im Kreis und ließ sich mit einem langen, zufriedenen Schnaufen nieder – als hätte sie mitten in der Nacht bloß eine freche Katze aus dem Garten verjagt.
 

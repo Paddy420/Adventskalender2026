@@ -30,7 +30,7 @@ Warum war es dann zurückgekommen?
 
 Svenja schloss langsam die Finger um das eisige Gewicht. Sie hatte keine Antwort mehr. Und zum ersten Mal seit Wochen fehlte ihr selbst die Kraft, eine zu suchen. Stumm ließ sie den Stein in ihre rechte Hosentasche gleiten, hängte den Mantel an den Haken und ging ins Wohnzimmer hinüber.
 
-Vor den Fenstern lag längst die dunkle Dezembernacht. Nur die kleine Stehlampe neben der Couch warf ein weiches, warmes Licht über das Laminat. Alles stand an seinem gewohnten Platz. Die zusammengelegte Decke auf der Armlehne, die Fernbedienung auf dem Wohnzimmertisch, die leise tickende Uhr im Flur. Ein Zuhause, das ihr plötzlich nicht mehr gehörte.
+Vor den Fenstern lag längst die dunkle Dezembernacht. Nur die kleine Kugellampe auf dem Schränkchen neben der Couch warf ein weiches, warmes Licht über das Laminat. Alles stand an seinem gewohnten Platz. Die zusammengelegte Decke auf der Armlehne, die Fernbedienung auf dem Wohnzimmertisch, die leise tickende Uhr im Flur. Ein Zuhause, das ihr plötzlich nicht mehr gehörte.
 
 Aus der Küche kam das vertraute Klirren von Keramik. Einen Moment später trat Patrick mit zwei dampfenden Tassen ins Wohnzimmer. Ohne nachzudenken stellte er die große, dunkelgrüne Tasse vor Svenja auf den Wohnzimmertisch – genau die, aus der sie im Winter immer ihren Tee trank.
 

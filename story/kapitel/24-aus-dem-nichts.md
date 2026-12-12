@@ -2,7 +2,7 @@ Türchen vierundzwanzig. Aus dem Nichts.
 
 Seine Worte hingen noch warm in der Luft, so leise und nah, dass Svenja seinen Atem auf ihrer Wange spürte.
 
-Langsam öffnete sie die Augen. Patrick war keinen Handbreit von ihr entfernt. Im weichen Schein der Stehlampe sah sie jede kleine Linie um seine Augen, das ruhige, ernste Flackern darin – und die Entschlossenheit, die ihn still hielt. Seine Finger umschlossen noch immer ihre Hand.
+Langsam öffnete sie die Augen. Patrick war keinen Handbreit von ihr entfernt. Im weichen Schein der Kugellampe sah sie jede kleine Linie um seine Augen, das ruhige, ernste Flackern darin – und die Entschlossenheit, die ihn still hielt. Seine Finger umschlossen noch immer ihre Hand.
 
 Doch für einen einzigen, atemlosen Moment schoss ihr die Angst von vorgestern wieder in die Glieder. Das plötzliche Stöhnen. Seine Hände an den Schläfen. Die Gewissheit, ihm noch einmal wehzutun.
 
@@ -30,7 +30,7 @@ Dann folgte ein einziger, heller, kristalliner Knall.
 
 Erschrocken lösten sie sich voneinander und fuhren herum zum Tisch.
 
-Das goldene Licht war fort. Auf der dunklen Holzplatte neben den beiden Teetassen lag die uralte, dunkel angelaufene Messingfassung – aufgebogen und leer. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Stehlampe, nicht schärfer als feiner Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
+Das goldene Licht war fort. Auf der dunklen Holzplatte neben den beiden Teetassen lag die uralte, dunkel angelaufene Messingfassung – aufgebogen und leer. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Kugellampe, nicht schärfer als feiner Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
 
 Zu ihren Füßen hob May den Kopf von Svenjas Schuh. Beide Ohren stellten sich steil auf. Mit einem einzigen, federnden Satz sprang die Hündin hoch, wedelte so heftig mit der ganzen Hinterhand, dass sie fast ins Rutschen geriet, und stieß ein kurzes, fröhliches Bellen aus – als sei eine schwere Tür im Haus endlich wieder weit aufgesprungen.
 
