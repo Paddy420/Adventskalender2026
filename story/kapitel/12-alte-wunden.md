@@ -1,6 +1,6 @@
 Türchen zwölf. Alte Wunden.
 
-Die kleine Messingglocke über der Tür schwang noch nach, als Svenja hinter Doktor Brenner her auf das nasse Pflaster stolperte.
+Die kleine Glocke über der Tür schwang noch nach, als Svenja hinter Doktor Brenner her auf das nasse Pflaster stolperte.
 
 Die Sackgasse war leer. Nur feuchter Nebel hing zwischen den Hauswänden, und vorne an der Hauptstraße verhallten hastige Schritte. Mit ihnen waren seine Ledertasche und die abgeschriebenen Angaben zur Legierung verschwunden.
 
@@ -30,7 +30,7 @@ Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je 
 
 Zurück in Lambsheim fuhr sie nicht nach Hause, sondern direkt in den Ortskern zum Antiquariat.
 
-Als sie in die schmale Straße einbog, kam ihr gerade ein hellbeiges Taxi entgegen. Erst als der Wagen an ihr vorbeigezogen war, sah sie Doktor Brenner im grauen Niesel vor seiner Ladentür stehen und mit steifen Fingern nach dem richtigen Schlüssel suchen. Sein langer Wollmantel war an den Schultern dunkel von der Nässe, die abgegriffene Ledertasche hing schwer in seiner Hand. Als Svenja den Wagen am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die Holztür auf.
+Als sie in die schmale Straße einbog, kam ihr gerade ein hellbeiges Taxi entgegen. Erst als der Wagen an ihr vorbeigezogen war, sah sie Doktor Brenner im grauen Niesel vor seiner Ladentür stehen und mit steifen Fingern nach dem richtigen Schlüssel suchen. Sein langer Wollmantel war an den Schultern dunkel von der Nässe, die abgegriffene Ledertasche hing schwer in seiner Hand. Als Svenja ihr Auto am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die Holztür auf.
 
 Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Dort streifte er den klammen Mantel ab, legte ihn über eine Stuhllehne und stellte die Ledertasche auf den langen Holztisch. Erst im fahlen Licht des engen Raums sah sie ihm richtig ins Gesicht. Er wirkte, als sei er innerhalb einer halben Stunde um Jahre gealtert – die Schultern hingen schlaff, seine Haut war grau vor Erschöpfung.
 
