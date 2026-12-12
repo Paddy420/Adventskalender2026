@@ -80,9 +80,9 @@ Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – 
 
 „Svenja Noll. Der Zyklus läuft.“
 
-Darunter folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der plötzliche Schock in der Werkstatt in Frankenthal – und eine knappe, gehetzte Zeile darunter: Sie war misstrauisch nach meiner Flucht. Hätte ich ihr das Blatt verweigert, hätte ich ihr Vertrauen endgültig verloren – mir blieb keine Wahl, als die korrekten Zahlen herauszugeben. Direkt darunter stand ihre eigene, dankbare Nachricht vom Sonntagabend über den Termin am Dienstag. Und ganz am unteren Rand der Seite, mit dem Datum der vorletzten Nacht, die letzte Zeile.
+Es folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der Samstag in Frankenthal – und dahinter eine hastig gekritzelte Zeile: „Nach Flucht misstrauisch. Echte Zahlen herausgegeben, um Vertrauen zu wahren.“ Eine Zeile tiefer hatte er ihre dankbare Nachricht vom Sonntagabend über den Termin am Dienstag notiert. Ganz unten auf der Seite stand der Eintrag von vorletzter Nacht.
 
-„Werkstatt aufgebrochen. Bad zerstört. Zyklus läuft geschätzt noch zwei Tage.“
+„Werkstatt aufgebrochen. Spezialbad zerstört. Zyklus läuft geschätzt noch zwei Tage.“
 
 Svenja starrte auf ihren eigenen Namen auf dem blassen Papier, bis ihre Finger auf dem Leder zu zittern begannen.
 

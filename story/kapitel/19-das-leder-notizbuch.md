@@ -2,7 +2,7 @@ Türchen neunzehn. Das Leder-Notizbuch.
 
 Svenjas Finger krallten sich in den weichen Einband, während ihr Blick an der letzten Zeile kleben blieb.
 
-Werkstatt aufgebrochen. Bad zerstört. Keine zwei Tage mehr.
+„Werkstatt aufgebrochen. Spezialbad zerstört. Zyklus läuft geschätzt noch zwei Tage.“
 
 Ihr eigener Name stand nur eine Handbreit darüber – ordentlich, kühl, in gestochen sauberer Tinte. Als wäre ihr ganzes Leben nichts weiter als ein Posten in einer Inventarliste.
 
