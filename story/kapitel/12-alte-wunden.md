@@ -2,7 +2,7 @@ Türchen zwölf. Alte Wunden.
 
 Die kleine Messingglocke über der Tür schwang noch nach, als Svenja hinter Doktor Brenner her auf das nasse Pflaster stolperte.
 
-Die Sackgasse war leer. Nur feuchter Nebel hing zwischen den Hauswänden, und vorne an der Hauptstraße verhallten hastige Schritte. Mit ihnen waren seine Ledertasche und das eng beschriebene Blatt verschwunden.
+Die Sackgasse war leer. Nur feuchter Nebel hing zwischen den Hauswänden, und vorne an der Hauptstraße verhallten hastige Schritte. Mit ihnen waren seine Ledertasche und die abgeschriebenen Angaben zur Legierung verschwunden.
 
 Svenja ballte in der kalten Luft die Fäuste, drehte sich um und kehrte in die Werkstatt zurück.
 
@@ -30,7 +30,7 @@ Svenja bedankte sich und steckte die Dose zurück in ihre Manteltasche. Doch je 
 
 Zurück in Lambsheim fuhr sie nicht nach Hause, sondern direkt in den Ortskern zum Antiquariat.
 
-Als sie in die schmale Straße einbog, rollte gerade ein hellbeiges Taxi vor dem kleinen Fachwerkhaus an und bog am Ende der Gasse um die Ecke. Auf dem Bürgersteig davor stand Doktor Brenner im grauen Niesel und suchte mit steifen Fingern nach dem richtigen Schlüssel. Sein langer Wollmantel war an den Schultern dunkel von der Nässe, die abgegriffene Ledertasche hing schwer in seiner Hand. Als Svenja den Wagen am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die Holztür auf.
+Als sie in die schmale Straße einbog, kam ihr gerade ein hellbeiges Taxi entgegen. Erst als der Wagen an ihr vorbeigezogen war, sah sie Doktor Brenner im grauen Niesel vor seiner Ladentür stehen und mit steifen Fingern nach dem richtigen Schlüssel suchen. Sein langer Wollmantel war an den Schultern dunkel von der Nässe, die abgegriffene Ledertasche hing schwer in seiner Hand. Als Svenja den Wagen am Straßenrand anhielt und ausstieg, drehte er sich langsam um, sagte kein Wort und stieß die Holztür auf.
 
 Svenja folgte ihm an den dunklen Regalen vorbei ins Hinterzimmer. Dort streifte er den klammen Mantel ab, legte ihn über eine Stuhllehne und stellte die Ledertasche auf den langen Holztisch. Erst im fahlen Licht des engen Raums sah sie ihm richtig ins Gesicht. Er wirkte, als sei er innerhalb einer halben Stunde um Jahre gealtert – die Schultern hingen schlaff, seine Haut war grau vor Erschöpfung.
 
@@ -52,7 +52,7 @@ Im engen Hinterzimmer war es auf einmal so still, dass Svenja draußen nur das l
 
 „Man glaubt irgendwann, man hätte es überstanden“, fuhr er gedämpft fort, die Hände vor sich gefaltet. „Die ersten zehn Jahre habe ich versucht, es mit Alkohol zu vergessen. Ich habe fast alles verspielt, was noch übrig war – meinen Ruf, meine Gesundheit, jedes Maß. Erst seit knapp zwei Jahren bin ich trocken.“ Er atmete schwer aus. „Und als Ihre Goldschmiedin mich eben so angelächelt hat... Es war nur ein flüchtiger Ausdruck. Aber sie hat mich für eine Sekunde so entsetzlich an meine Frau erinnert, dass es mir den Boden unter den Füßen weggezogen hat – als wäre es gestern gewesen.“
 
-Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Sie senkte den Blick. Kurz fiel ihr wieder ein, wie still und entschieden er damals ihren Scherz über den doppelten Schnaps abgewiesen hatte.
+Svenjas ganze Wut fiel mit einem Schlag in sich zusammen. Sie senkte den Blick. Kein Wunder, dass er ihr Bild damals von der Wand genommen hatte – und kurz fiel ihr auch wieder ein, wie still und entschieden er ihren Scherz über den doppelten Schnaps abgewiesen hatte.
 
 „Es tut mir so leid“, flüsterte sie und trat einen Schritt näher. „Das hab ich nicht gewusst. Und dann fahr ich Sie hier auch noch so an – das war völlig daneben.“
 
@@ -62,13 +62,13 @@ Svenja zog sich einen Stuhl heran und setzte sich ihm gegenüber. „Sie hat ein
 
 Doktor Brenner sah kurz zur Tasche, dann wieder in ihr Gesicht. Einen Moment lang schloss er die Augen, als müsse er einen schweren inneren Widerstand niederringen. Als seine Finger schließlich die Schnalle öffneten, zitterten sie noch leicht. Er zog das eng beschriebene Blatt heraus und schob es ihr hinüber. „Hier“, sagte er leise. „Halten Sie mich auf dem Laufenden, Frau Noll – ich hoffe wirklich, dass Ihre Goldschmiedin damit weiterkommt.“
 
-Svenja nickte dankbar, fotografierte die saubere Handschrift ab, schickte das Bild direkt an Frida weiter und legte ihm das Blatt behutsam zurück auf den Tisch. „Danke, Doktor Brenner“, sagte sie, als sie aufstand. „Für alles.“ Er hob nur kurz die Hand zum Abschied. Noch bevor sie die Tür zum Laden erreichte, hing sein Blick längst wieder an dem dunklen Rechteck und dem leeren Nagel an der Wand.
+Svenja nickte dankbar, fotografierte die saubere Handschrift ab, schickte das Bild direkt an Frida weiter und legte ihm das Blatt behutsam zurück auf den Tisch. „Danke, Doktor Brenner“, sagte sie, als sie aufstand. „Für alles.“ Er hob nur kurz die Hand zum Abschied. Noch bevor sie die Tür zum Laden erreichte, hing sein Blick längst wieder an der kahlen Stelle an der Wand.
 
 Am Sonntagabend vibrierte Svenjas Handy auf dem Wohnzimmertisch, genau als sie eine Decke über die Sofalehne legte.
 
 Eine Nachricht von Frida.
 
-Svenjas Herz machte einen Sprung, als sie die kurzen Zeilen überflog. „Der hohe Zinngehalt erklärt alles“, hatte Frida geschrieben. „Das spart mir tagelanges Rätselraten. Ich hol mir morgen früh die passenden Salze beim Händler, setz das Bad direkt an – Dienstag um halb neun kannst du kommen!“
+Svenjas Herz machte einen Sprung, als sie die kurzen Zeilen überflog. „Der hohe Zinngehalt erklärt, warum das Metall so bockig war“, hatte Frida geschrieben. „Deine Notizen sparen mir tagelanges Rätselraten. Ich hol mir morgen früh die passenden Salze beim Händler, setz das Bad direkt an – Dienstag um halb neun kannst du kommen!“
 
 Zum ersten Mal seit Tagen fühlte sich die Luft in ihrer Lunge wieder ein wenig leichter an. Noch zwei Tage. Es würde verdammt knapp werden, doch vielleicht reichte es gerade noch, bevor nichts mehr von ihnen übrig war. Rasch tippte sie Doktor Brenner eine dankbare Nachricht: Nur wegen seiner Notizen war das Bad jetzt schon am Dienstagmorgen fertig – endlich gab es wieder echte Hoffnung.
 
