@@ -54,7 +54,7 @@ Im dunklen Flur hakte Svenja May von der Leine und bückte sich nach ihren Schn�
 
 Svenja knipste die kleine Stehlampe neben dem Sofa an. Ein weicher, schmaler Lichtkegel breitete sich über den Tisch und ihre Knie aus. Sie setzte sich auf das Polster, zog die Füße unter sich und legte das Leder-Notizbuch auf ihren Schoß.
 
-Neben ihrem Hundebett schlapperte May lautstark aus ihrem Wassernapf, schüttelte sich so kräftig, dass ihre Ohren klatschten, und trottete herüber. Mit einem leichten Satz sprang sie aufs Sofa, drehte sich zweimal neben Svenja im Kreis und ließ sich mit einem langen, zufriedenen Schnaufen nieder – als hätte sie mitten in der Nacht bloß eine freche Katze vom Gartenzaun verjagt.
+Neben ihrem Hundebett schlapperte May lautstark aus ihrem Wassernapf, schüttelte sich so kräftig, dass ihre Ohren klatschten, und trottete herüber. Mit einem leichten Satz sprang sie aufs Sofa, drehte sich zweimal neben Svenja im Kreis und ließ sich mit einem langen, zufriedenen Schnaufen nieder – als hätte sie mitten in der Nacht bloß eine freche Katze aus dem Garten verjagt.
 
 Der abgegriffene Einband roch nach altem Papier, trockenem Leim und demselben geölten Holz wie das Antiquariat. Für einen Augenblick lagen ihre Handflächen einfach nur still auf dem weichen Leder. Dann griff sie nach dem dunklen Lesebändchen, das seitlich aus den Blättern hing, und schlug das Buch genau an dieser Stelle auf.
 
