@@ -1,8 +1,8 @@
-Türchen sechzehn. Der Absturz.
+Türchen sechzehn. Freundschaft plus.
 
 Das kurze Summen des Fingersensors an der Haustür riss Svenja aus ihren Gedanken. Gleich darauf klickte das Schloss, und aus dem Flur drang ein Schwall eisiger Dezemberluft.
 
-Sie stand am Küchentresen, die Hände um eine längst lauwarme Teetasse gelegt. Draußen über den Gärten zog bereits die frühe, blaugraue Dämmerung auf. Der ganze Mittwoch war zäh und quälend still vergangen, seit sie gestern diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
+Sie stand am Küchentresen, die Hände um eine lauwarme Teetasse gelegt. Draußen über den Gärten lag längst die dunkle Dezembernacht. Der ganze Mittwoch war zäh und quälend still vergangen, seit sie gestern diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
 
 Im Flur war sofort das eifrige Trappeln von Pfoten zu hören. May drängelte sich wie immer als Erste vor, die Rute in wilder Bewegung, und stieß mit der Nase begeistert gegen Patricks Knie.
 
@@ -10,23 +10,23 @@ Im Flur war sofort das eifrige Trappeln von Pfoten zu hören. May drängelte sic
 
 Er hängte seine Winterjacke an einen Haken und trat in die Küche. Heute war er ausnahmsweise im Büro gewesen – er trug ein dunkelblaues Hemd, ordentlich gekleidet, die Wangen noch leicht gerötet von der Kälte draußen. Für einen einzigen, verräterischen Augenblick machte Svenjas Herz noch immer diesen vertrauten, stolzen Sprung bei dem Anblick.
 
-Dann sah er zu ihr herüber, und die Wärme in ihrer Brust kühlte schlagartig ab.
+Dann sah er zu ihr herüber – und ihr Griff um die Tasse wurde starr.
 
-Er lächelte sie an – offen, charmant, völlig unbefangen. Keine Spur mehr von der vernichtenden Migräne von gestern Vormittag, kein Zucken, keine Irritation, kein Schatten eines leuchtenden Steins. Als hätte die Gegenreaktion des Fluchs jede unnatürliche Erinnerung über Nacht sauber glattgebügelt.
+Er lächelte sie an, offen, charmant, völlig unbefangen. Keine Spur mehr von der vernichtenden Migräne von gestern Vormittag, kein Zucken, kein Misstrauen, kein Schatten eines leuchtenden Steins. Über Nacht war jede Erinnerung daran einfach weggewischt worden.
 
 „Hey“, sagte Patrick beiläufig, während er die Hemdsärmel bis zu den Unterarmen hochkrempelte. „Im Büro war heute Nachmittag eh nichts mehr los, da hab ich einfach früher Schluss gemacht.“
 
 Svenja umschloss ihre Tasse fester. „Und dein Kopf? Geht es wieder?“
 
-Patrick blinzelte verblüfft, dann winkte er mit einem schiefen Grinsen ab. „Mein Kopf? Ach, wegen gestern – keine Ahnung, was das für ein komischer Aussetzer war. Ein bisschen Ruhe, ordentlich Wasser, alles wieder bestens.“ Er holte ein Glas aus dem Schrank, füllte es am Hahn mit Leitungswasser und lehnte sich lässig an den Tresen. „Du warst gestern aber auch ganz schön durch den Wind. Ein bisschen viel Drama für einen Dienstagvormittag, oder?“
+Patrick blinzelte verblüfft, dann winkte er mit einem schiefen Grinsen ab. „Mein Kopf? Ach, wegen gestern – keine Ahnung, was das für ein komischer Aussetzer war. Etwas Ruhe, ordentlich Wasser, alles wieder bestens.“ Er holte ein Glas aus dem Schrank, füllte es am Hahn mit Leitungswasser und lehnte sich lässig an den Tresen. „Du warst gestern aber auch ganz schön durch den Wind. Ein bisschen viel Drama für einen Dienstagvormittag, oder?“
 
 Seine Stimme klang nicht böse. Nicht einmal genervt. Sie klang leicht, neckend und völlig unbeschwert – und genau das schnitt tiefer als jeder Vorwurf.
 
 May tippelte zwischen ihnen hindurch, ließ ihr abgekautes Stoffseil direkt auf Patricks Schuh fallen und sah ihn erwartungsvoll an. Patrick grinste, hob das Seil auf und warf es ihr ins Wohnzimmer, bevor er ein Stück näher an Svenja herantrat, um sein Glas neben ihrer Tasse abzustellen.
 
-Für einen Augenblick stand er dicht bei ihr. Sie roch sein vertrautes Parfüm und die klare Kälte in seinem Hemd. Unwillkürlich musste Svenja an Montagabend oben im Flur denken – an seine warme Hand an ihrer Wange, an dieses zarte Zögern vor dem langsamen Kuss auf ihre Stirn. Ohne es zu wollen, hob sie den Blick ein kleines Stück zu ihm.
+Für einen Augenblick stand er dicht bei ihr. Sie roch die klare Kälte in seinem Hemd und diesen ganz eigenen, vertrauten Geruch nach ihm. Unwillkürlich schoss ihr Montagabend oben im Flur durch den Kopf – seine warme Hand an ihrer Wange, das zarte Zögern vor dem langsamen Kuss auf ihre Stirn. Ohne es zu wollen, hob sie das Gesicht ein winziges Stück zu ihm.
 
-Patrick fing ihren Blick auf. In seinen Augen lag ein attraktives, amüsiertes Funkeln, aber nicht ein Hauch von jener tiefen Zärtlichkeit. Er drückte ihr beiläufig den Oberarm, schenkte ihr ein flüchtiges Zwinkern und ließ sofort wieder los.
+Patrick fing ihren Blick auf. In seinen Augen lag ein charmantes, amüsiertes Funkeln, aber kein Hauch jener stillen Zärtlichkeit. Er drückte ihr kurz den Oberarm, schenkte ihr ein flüchtiges Zwinkern und trat schon wieder einen Schritt zurück.
 
 „Ich geh mal nach oben und zieh mir was Bequemeres an“, sagte er gut gelaunt, schon halb auf dem Weg zur Treppe. „Wenn du Bock hast, bestellen wir uns nachher eine Pizza und schauen irgendeinen Quatsch. Ganz entspannt. Heute mal ohne schwere Gespräche, abgemacht?“
 
@@ -34,7 +34,7 @@ Patrick fing ihren Blick auf. In seinen Augen lag ein attraktives, amüsiertes F
 
 „Klar, mach das“, rief er noch leichthin von den Stufen, und dann fiel oben im Flur leise eine Tür ins Schloss.
 
-Svenja blieb allein am Tresen zurück. Er mochte sie noch. Er fand sie noch immer anziehend. Und doch war alles, was sie verbunden hatte, auf eine lockere, unverbindliche Spielerei zusammengeschrumpft – Spaß ohne Tiefe, Nähe ohne jedes Versprechen.
+Svenja blieb allein am Tresen zurück und starrte auf das Wasserglas neben ihrer kalten Tasse. Er fand sie noch immer anziehend. Nur war aus zehn Jahren genau das geworden – ein flüchtiges Zwinkern und ein Abend für zwischendurch.
 
 Draußen hatte der Himmel aufgerissen, und klirrender Frost lag über den Straßen von Lambsheim. Aus den Vorgärten stieg bereits ein dünner, weißer Nebelschleier auf und dämpfte das kalte Licht der Laternen.
 
@@ -50,7 +50,7 @@ Svenja hob den Blick zum oberen Stockwerk, genau über dem Laden.
 
 Hinter den weißen Gardinen der Wohnung brannte ein warmes, ruhiges Licht.
 
-Ein eiskaltes Ziehen lief ihr über den Rücken. Einen Augenblick später glitt eine dunkle Silhouette langsam hinter der beleuchteten Scheibe vorbei und verschwand wieder aus dem Sichtfeld.
+Svenjas Finger verkrampften sich in der Leine. Einen Augenblick später glitt eine dunkle Silhouette langsam hinter der beleuchteten Scheibe vorbei und verschwand wieder im Raum.
 
 Er war nicht geflohen. Er war nicht einmal verreist. Er saß einfach da oben im Warmen, ignorierte ihre Anrufe und wartete hinter verschlossenen Türen ab, während ihr ganzes Leben Stunde um Stunde zerfiel.
 
@@ -64,22 +64,20 @@ Svenjas Herz klopfte mit einem Mal laut gegen ihre Rippen. Sie war noch nie in i
 
 Und doch begann in ihr, während sie hinauf in den hellen Schein über dem Laden starrte, ein waghalsiger Gedanke zu reifen.
 
-Mit vor Kälte brennenden Wangen trat Svenja eine knappe Stunde später zurück in den Flur. Sie leinte May ab, hängte ihren Mantel an den Haken und strich sich die feuchten Strähnen aus dem Gesicht. Aus der Küche drang das leise Klirren eines Glases.
+Mit vor Kälte brennenden Wangen trat Svenja über eine Stunde später zurück in den Flur. Sie leinte May ab, hängte ihren Mantel an den Haken und strich sich die feuchten Strähnen aus dem Gesicht. Aus der Küche drang das leise Klappern von Geschirr.
 
 Sie trat durch die Tür.
 
-Patrick stand im schlichten dunklen Pullover am Tresen und spülte ein Wasserglas unter dem Hahn aus. Als er sich umdrehte und sie sah, ging eine kaum merkliche Veränderung durch seine Haltung.
+Patrick stand im schlichten dunklen Pullover an der Spülmaschine und schob die Klappe zu. Als er sich umdrehte und sie sah, ging eine kaum merkliche Veränderung durch seine Haltung.
 
-Die charmante Leichtigkeit vom Nachmittag war wie weggewischt.
+Die charmante Leichtigkeit von vorhin war wie verflogen.
 
-Seine Schultern wirkten mit einem Mal steif. Er stellte das Glas ab, strich sich über den Nacken und wich ihrem Blick für den Bruchteil einer Sekunde aus – mit jener vorsichtigen, leicht verlegenen Höflichkeit eines Menschen, der etwas Unangenehmes aus der Welt schaffen will.
+Seine Schultern wirkten plötzlich steif. Er trocknete sich die Hände an einem Küchentuch ab und wich ihrem Blick für den Bruchteil einer Sekunde aus – mit jener vorsichtigen, leicht verlegenen Höflichkeit eines Menschen, der etwas Unangenehmes aus der Welt schaffen will.
 
-May, die gerade von ihrem Napf aufgeschaut hatte, blieb mitten auf den Fliesen stehen. Die Hündin spürte die plötzliche Kälte zwischen ihnen sofort, setzte sich unruhig hin und begann, sich hinter dem Ohr zu kratzen.
+May, die Svenja aus dem Flur hinterhergetrottet war, blieb mitten auf den Fliesen stehen. Die Hündin spürte die plötzliche Kälte zwischen ihnen sofort, setzte sich unruhig hin und begann, sich hinter dem Ohr zu kratzen.
 
 Patrick räusperte sich leise und sah Svenja an.
 
 „Hey, Svenja... ich wollte noch kurz was sagen“, begann er zögernd, die Stimme ruhig und distanziert. „Wegen neulich – alles cool zwischen uns, oder? Ich mein, wir kennen uns ja schon von früher, aber solange du noch für den Übergang hier im Haus wohnst, will ich nicht, dass es irgendwie komisch wird.“
 
-Svenjas Atem setzte aus. Eine einzige Stunde draußen in der Kälte – und auch der letzte Rest von heute Nachmittag war ausgelöscht.
-
-Ihre echte erste Nacht hatten sie bis in den hellen Morgen durchgequatscht, als würden sie sich ein ganzes Leben lang kennen. Jetzt war selbst daraus nur noch ein flüchtiges Versehen geworden.
+Svenja rührte sich nicht. Eine einzige Stunde draußen in der Kälte – und selbst ihre echte erste Nacht, in der sie bis in den hellen Morgen durchgequatscht hatten, war nur noch ein flüchtiges Versehen.
