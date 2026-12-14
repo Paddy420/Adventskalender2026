@@ -20,33 +20,27 @@ Frida nickte stumm und stützte sich an der Kante der Werkbank ab. „Hinten zum
 
 „Und was fehlt?“, hakte Svenja nach. „Hat er die Kasse ausgeräumt?“
 
-„Die Scheine sind fast alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen vor der Werkbank. „Das große Glas mit deinem fertigen Spezialbad hat er auf den Steinboden geknallt. Bis auf den letzten Tropfen hinüber.“
+„Die Scheine sind fast alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen vor der Werkbank. „Das große Glas mit deinem fertigen Spezialbad hat er von der Werkbank gerissen. Bis auf den letzten Tropfen hinüber.“
 
 Svenja starrte auf die Scherben, als hätte sie sich verhört. Ihre Finger schlossen sich in der Manteltasche so fest um die kleine Metalldose, dass der Rand schmerzhaft in ihre Handfläche schnitt.
 
-„Kannst du es noch mal neu ansetzen?“, fragte sie rasch, obwohl sie die Antwort längst in Fridas trauriger Miene las. „Heute noch? Ich bezahl dir alles doppelt, Frida, wirklich – ich brauch das Bad so schnell wie möglich.“
+„Kannst du es noch mal neu ansetzen?“, fragte sie rasch. „Heute noch? Ich bezahl dir alles doppelt, Frida, wirklich – ich brauch das Bad so schnell wie möglich.“
 
 Frida kam vorsichtig um die Scherben herum auf sie zu und legte ihr behutsam eine Hand auf den Unterarm. „Svenja, ich würde sofort anfangen, wenn ich könnte. Aber die speziellen Salze für diese hohe Zinn-Legierung waren gestern beim Händler schon die letzte Dose – und ich hab sie komplett aufgebraucht. Bis die nächste Lieferung vom Hersteller da ist und das Bad wieder angesetzt ist, reden wir von mindestens einer Woche, eher zehn Tagen.“
 
-Eine Woche. Svenja musste eine Hand gegen den Türrahmen pressen, damit ihr nicht schwindelig wurde. Gestern Abend hatte Patrick sie noch geküsst wie ganz am Anfang. In einer Woche würde in seinem Kopf nichts mehr von ihr übrig sein.
+Eine Woche. Svenja musste eine Hand gegen den Türrahmen pressen, damit ihr nicht schwindelig wurde. Gestern Abend hatte Patrick sie noch geküsst wie in ihrer Kennenlernphase. In einer Woche würde in seinem Kopf nichts mehr von ihr übrig sein.
 
-Neben ihr ließ Frida die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die Werkstatt – von der aufgebrochenen Kasse hinüber zu den unberührten Regalen und zurück zu den Scherben vor der Werkbank.
+Frida ließ die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die Werkstatt – von der aufgebrochenen Kasse an der Werkbank vorbei hinüber zur unberührten Glasvitrine.
 
-„Irgendwas passt hier trotzdem nicht zusammen“, murmelte sie leise und schüttelte den Kopf. „Er nimmt sich hastig das bisschen Bargeld aus der Kasse, lässt aber die Goldringe in der Vitrine und mein altes Silberbesteck im Schaufenster komplett liegen. Und stattdessen läuft er bis ganz hinten an die Werkbank und schmeißt ausgerechnet das große Glas mit der fertigen Mischung auf den Boden? Da stößt man im Vorbeigehen nicht einfach so dagegen.“
+„Glück im Unglück war wohl nur, dass dein Glas direkt auf dem Weg zur Vitrine stand“, murmelte sie leise und schüttelte den Kopf. „Im Dunkeln muss er dagegen gestoßen sein – und bei dem bestialischen Gestank ist er gerannt, bevor er überhaupt an die Ringe gekommen ist.“ Sie atmete schwer aus. „Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein. Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
 
-Für einen kurzen Augenblick blitzte ein hässlicher Verdacht in Svenja auf. Sie sah ihre eigene Nachricht vom Sonntagabend vor sich. Dankbar und erleichtert hatte sie Doktor Brenner geschrieben, dass der Termin am Dienstag früh stand. Außer Frida und ihr wusste niemand sonst davon.
+Svenja brachte kein Wort mehr heraus. Sie nickte nur stumm, drehte sich um und stolperte hinaus auf das frostige Pflaster der Sackgasse.
 
-Sofort wischte sie den Gedanken wieder weg. Was für ein Blödsinn. Die Kasse war aufgebrochen, die Schubladen durchwühlt – das war ein stinknormaler Einbruch. Und Doktor Brenner hatte ihr am Samstag mit echter Trauer von seiner verstorbenen Frau erzählt und ihr sogar seine eigenen Aufzeichnungen anvertraut. Vielleicht hatte ein nervöser Einbrecher im Dunkeln einfach die Werkbank abgeräumt und war bei diesem entsetzlichen Gestank in Panik davongerannt.
-
-„Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein“, sagte Frida matt. „Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
-
-Svenja brachte kaum mehr als ein heiseres Nicken heraus. Sie drehte sich um und stolperte hinaus auf das frostige Pflaster der Sackgasse.
-
-Im Auto drehte sie das Gebläse auf höchste Stufe, doch ihre Hände zitterten so sehr, dass sie den Schlüssel erst beim zweiten Versuch ins Zündschloss bekam. Noch vor einer Stunde hatte sie an Patricks Kuss im dunklen Flur gedacht und geglaubt, heute würde endlich alles gut. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Vielleicht wusste er aus seinen alten Büchern noch einen anderen Weg – und gerade brauchte sie einfach seine ruhige Stimme.
+Im Auto drehte sie die Heizung auf höchste Stufe, doch ihre Finger am Lenkrad wollten einfach nicht warm werden. Noch vor einer Stunde hatte sie an Patricks Kuss im dunklen Flur gedacht und geglaubt, heute würde endlich alles gut. An der ersten roten Ampel griff sie nach ihrem Handy und tippte auf Doktor Brenners Nummer. Vielleicht wusste er aus seinen alten Büchern noch einen anderen Weg – und gerade brauchte sie einfach seine ruhige Stimme.
 
 Doch statt eines Freizeichens meldete sich sofort eine kühle Bandansage. Der gewünschte Gesprächspartner war zurzeit nicht erreichbar.
 
-Svenja ließ das Handy auf den Beifahrersitz sinken und fuhr weiter nach Lambsheim. Sie bog nicht nach Hause ab, sondern lenkte den Wagen direkt in die schmale Seitenstraße vor dem Antiquariat. Ein kleiner Lieferwagen rollte im Schritttempo an ihr vorbei, die Reifen knirschten hell auf dem gestreuten Split.
+Svenja ließ das Handy auf den Beifahrersitz sinken. Zehn Minuten später rollte sie bereits durch die schmale Seitenstraße in Lambsheim und stellte den Wagen schräg gegenüber dem Antiquariat ab. Ein kleiner Lieferwagen zog im Schritttempo an ihr vorbei, die Reifen knirschten hell auf dem gestreuten Split.
 
 Als Svenja ausstieg und auf das gepflegte Fachwerkhaus zuging, bremste sie unwillkürlich ab.
 
