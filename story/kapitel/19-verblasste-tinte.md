@@ -6,7 +6,7 @@ Sie holte tief Luft, schluckte gegen ihre enge Kehle an und schlug die rechte Se
 
 Dahinter brach die makellose Ordnung von Doktor Brenners Handschrift zum ersten Mal auf. Die Buchstaben neigten sich unruhig nach rechts, manche Wörter waren so fest aufs Papier gedrückt, dass man die Rillen noch auf der Rückseite spürte. Doch es blieben dieselben knappen, abgerissenen Notizen – geschrieben noch in derselben Nacht, nachdem er aus Frankenthal zurückgekehrt war.
 
-„Säuregeruch hängt noch im Mantel“, las Svenja stumm. „Hat mir vor Tagen dankbar die Hand auf den Arm gelegt. Ertrage ihren Blick kaum noch.“
+„Sie hat mir vor Tagen dankbar die Hand auf den Arm gelegt“, las Svenja stumm. „Ertrage ihren Blick kaum noch. Sie hat das nicht verdient.“
 
 Ein schmaler Abstand folgte, darunter wirkte die Schrift gedrängter, fast gehetzt.
 
@@ -18,39 +18,31 @@ Als sie den Finger wieder an den Seitenrand legte, blieb sie an einer spröden K
 
 Vorsichtig zog sie es hervor und klappte es auf ihrem Knie auseinander. Das Papier war an den Knicken ganz weich und brüchig, die Schrift darauf deutlich älter als die frischen Einträge im Buch. Es sah aus wie eine alte Archiv-Abschrift – eine völlig andere Quelle als die Chronik, die Doktor Brenner ihr damals im Hinterzimmer gezeigt hatte.
 
-Oben standen ein paar knappe Zeilen aus einer uralten Warnung der Goldschmiedezunft über fehlerhafte, ins Gegenteil verkehrte Bindungen. Kein Werkzeug, kein Feuer und keine Gewalt könne einen einmal versiegelten Erinnerungsstein brechen. Überdauert hatte allein eine einzige, rätselhafte Zeile am Ende – und Doktor Brenner hatte sie mit seiner dunklen Tinte zweimal fest unterstrichen.
+Oben standen ein paar knappe Zeilen aus einer uralten Warnung der Goldschmiedezunft über gesprungene Erinnerungssteine. Werde ein solcher Stein mit einem Riss versiegelt, verkehre sich seine Wirkung ins Gegenteil – und kein Werkzeug, kein Feuer und keine Gewalt könne ihn je wieder brechen. Überdauert hatte allein eine einzige, rätselhafte Zeile am Ende – und Doktor Brenner hatte sie mit seiner dunklen Tinte zweimal fest unterstrichen.
 
 „Nur aus dem Nichts kann die alte Erinnerung entspringen.“
 
-Svenja las den Satz einmal. Dann noch einmal.
-
-In diesem Augenblick raschelte oben im Schlafzimmer kurz das Bettzeug, als drehte Patrick sich im Schlaf um.
-
-Sie hielt den Atem an und rührte sich keinen Millimeter. Unten auf ihrer Decke zuckte May kurz mit einem Ohr, schnaufte leise und ließ den Kopf wieder auf die Pfoten sinken. Gleich darauf legte sich wieder tiefe Stille über das Haus.
-
-Svenja atmete langsam aus. Die Worte auf dem vergilbten Blatt hallten noch immer in ihrem Kopf nach. Welches Nichts? Und welche alte Erinnerung?
+Svenja las den Satz einmal. Dann noch einmal. Welches Nichts? Und welche alte Erinnerung?
 
 Noch bevor sie weiter nach hinten blätterte, legte sie die Abschrift neben sich auf das Sofa und schlug die Seiten vor dem Lesebändchen zurück.
 
 Die erste war leer. Die zweite auch. Und die dritte.
 
-Drei leere Seiten wie ein stummer Trennstrich – und direkt dahinter tauchte plötzlich wieder Schrift auf, in einer verblassten, bräunlichen Tinte. Das Papier hier war an den Rändern dunkler, leicht gewellt und weicher. Svenja sah nur kurz die schiefen, abgebrochenen Zeilen am unteren Rand – dann schob sie den Daumen ganz nach vorn und schlug das Notizbuch auf der allerersten Seite auf, um von Anfang an zu begreifen, was damals geschehen war.
+Drei leere Seiten wie ein stummer Trennstrich – und direkt dahinter tauchte plötzlich wieder Schrift auf, in einer verblassten, bräunlichen Tinte. Das Papier hier war an den Rändern dunkler, leicht gewellt und weicher. Svenja warf nur einen flüchtigen Blick auf die schiefen Zeilen, schob dann den Daumen nach vorn und blätterte an den Anfang des Buches, um zu sehen, wo diese alten Einträge begannen.
 
-Sie hielt das Buch etwas höher ins warme Wohnzimmerlicht und entzifferte das Datum in der oberen Ecke.
+Die ersten Seiten enthielten nichts Besonderes – nüchterne Schätzungen, Kaufpreise und kurze Notizen zu alten Nachlässen. Svenja überflog sie rasch, bis ihr Blick an einem Datum hängen blieb.
 
 November zweitausendvierzehn. Vor genau zwölf Jahren.
 
 Ihr Herz machte einen harten Schlag.
 
-Von dieser ersten Seite an las sie langsam vorwärts. Und sofort fiel ihr der Unterschied auf. Kein kühler Gutachterton mehr, keine knappen, abgezählten Stichpunkte. Hier vorn schrieb ein anderer Mensch – ausführlich, offen und warm, wie in einem echten Tagebuch.
+Hier beschrieb Doktor Brenner ein unscheinbares Stück aus einem alten Nachlass, eine ungewöhnlich harte Messingfassung mit der seltenen Prägung zweier verschlungener Ringe und einer winzigen Sanduhr dazwischen. Und schon eine Zeile darunter veränderte sich sein Ton. Kein kühler Gutachter mehr, keine abgezählten Stichpunkte – sondern ein Mann, der ganz persönlich festhielt, wie sehr er sich darauf freute, das kleine Stück seiner Frau zu schenken.
 
-Beinahe begeistert beschrieb Doktor Brenner ein unscheinbares Stück aus einem alten Nachlass, eine ungewöhnlich harte Messingfassung mit der seltenen Prägung zweier verschlungener Ringe und einer winzigen Sanduhr dazwischen. Ein überraschendes Geschenk für seine Frau.
+Nur zwei Seiten weiter kippte die Stimmung völlig. Aus den ruhigen Notizen wurde ein echtes, immer verzweifelteres Tagebuch.
 
-Nur zwei Seiten weiter kippte der Ton.
+„Sie wusste heute Abend nicht mehr, wo wir im vorletzten Sommer waren“, las Svenja. Seine Handschrift wurde hier enger und unruhiger. „Zuerst dachte ich, sie sei einfach übermüdet. Aber unsere Urlaubsfotos sind spurlos verschwunden – aus dem Fotoalbum genauso wie vom Rechner.“
 
-„Sie wusste heute Abend nicht mehr, wo wir im vorletzten Sommer waren“, las Svenja. Die Züge wurden enger, unruhiger. „Zuerst dachte ich an Erschöpfung. Doch die Fotos sind fort. Aus dem Album. Aus dem Rechner.“
-
-Svenjas Finger wurden kalt. Er hatte seine Frau damals gar nicht durch den Tod verloren – er hatte sie an genau denselben Stein verloren.
+Svenja blickte von der Seite auf, während es ihr langsam dämmerte. Seine Frau war vor zwölf Jahren gar nicht gestorben. Derselbe Fluch hatte sie ihm genommen.
 
 Sie blätterte weiter, hinein in das unheimliche Spiegelbild ihrer eigenen letzten Wochen. Auf den nächsten Seiten fanden sich abgebrochene Notizen über zerbrochene Feilen und tiefe Kerben in dem unnachgiebigen Messing. An einer Stelle war die verblasste Tinte zu einem runden, verschwommenen Fleck verlaufen, als wäre ein Tropfen darauf gefallen.
 
@@ -68,7 +60,7 @@ Svenjas Kehle schnürte sich zu. Die ausgeblichene Wand. Der leere Nagel, den si
 
 Danach brachen die Sätze immer abrupter ab. Drei schiefe Zeilen über das erste Glas am Abend, um die unerträgliche Stille im Haus zu betäuben. Kurze, verzweifelte Daten von Tagen, die ihm zwischen den Fingern zerrannen, während der Stein heller glühte und ihre Blicke fremder wurden.
 
-Schließlich erreichte Svenja genau jene letzte beschriebene Seite vor den drei leeren Blättern.
+Schließlich blätterte Svenja auf die letzte beschriebene Seite – dahinter lagen schon wieder die drei leeren Blätter.
 
 Auf dem ganzen Blatt standen nur wenige, zittrige Zeilen.
 
