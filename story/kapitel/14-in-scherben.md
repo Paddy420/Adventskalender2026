@@ -20,7 +20,7 @@ Frida nickte stumm und stützte sich an der Kante der Werkbank ab. „Hinten zum
 
 „Und was fehlt?“, hakte Svenja nach. „Hat er die Kasse ausgeräumt?“
 
-„Die Scheine sind fast alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen vor der Werkbank. „Das große Glas mit deinem fertigen Spezialbad hat er von der Werkbank gerissen. Bis auf den letzten Tropfen hinüber.“
+„Die Scheine sind alle weg, nur ein bisschen Kleingeld liegt noch drin“, sagte Frida und rieb sich erschöpft die Schläfen. „Aber der Rest...“ Ihr Blick sank wieder hinunter zu den Glassplittern und den durchtränkten Lappen vor der Werkbank. „Das große Glas mit deinem fertigen Spezialbad hat er von der Werkbank gerissen. Bis auf den letzten Tropfen hinüber.“
 
 Svenja starrte auf die Scherben, als hätte sie sich verhört. Ihre Finger schlossen sich in der Manteltasche so fest um die kleine Metalldose, dass der Rand schmerzhaft in ihre Handfläche schnitt.
 
@@ -32,7 +32,7 @@ Eine Woche. Svenja musste eine Hand gegen den Türrahmen pressen, damit ihr nich
 
 Frida ließ die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die Werkstatt – von der aufgebrochenen Kasse an der Werkbank vorbei hinüber zur unberührten Glasvitrine.
 
-„Glück im Unglück war wohl nur, dass dein Glas direkt auf dem Weg zur Vitrine stand“, murmelte sie leise und schüttelte den Kopf. „Im Dunkeln muss er dagegen gestoßen sein – und bei dem bestialischen Gestank ist er gerannt, bevor er überhaupt an die Ringe gekommen ist.“ Sie atmete schwer aus. „Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein. Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
+„Glück im Unglück war wohl nur, dass dein Glas direkt auf dem Weg zur Vitrine stand“, murmelte sie leise und schüttelte den Kopf. „Im Dunkeln muss er dagegen gestoßen sein – und bei dem Krach und dem bestialischen Gestank ist er gerannt, bevor er überhaupt an die Ringe gekommen ist.“ Sie atmete schwer aus. „Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein. Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich sofort, wenn die neue Lieferung durch ist.“
 
 Svenja brachte kein Wort mehr heraus. Sie nickte nur stumm, drehte sich um und stolperte hinaus auf das frostige Pflaster der Sackgasse.
 
