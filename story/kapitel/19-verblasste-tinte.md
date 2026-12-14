@@ -18,7 +18,7 @@ Als sie den Finger wieder an den Seitenrand legte, blieb sie an einer spröden K
 
 Vorsichtig zog sie es hervor und klappte es auf ihrem Knie auseinander. Das Papier war an den Knicken ganz weich und brüchig, die Schrift darauf deutlich älter als die frischen Einträge im Buch. Es sah aus wie eine alte Archiv-Abschrift – eine völlig andere Quelle als die Chronik, die Doktor Brenner ihr damals im Hinterzimmer gezeigt hatte.
 
-Oben standen ein paar knappe Zeilen aus einer uralten Warnung der Goldschmiedezunft über gesprungene Erinnerungssteine. Werde ein solcher Stein mit einem Riss versiegelt, verkehre sich seine Wirkung ins Gegenteil – und kein Werkzeug, kein Feuer und keine Gewalt könne ihn je wieder brechen. Überdauert hatte allein eine einzige, rätselhafte Zeile am Ende – und Doktor Brenner hatte sie mit seiner dunklen Tinte zweimal fest unterstrichen.
+Oben standen ein paar knappe Zeilen aus einer uralten Aufzeichnung über den gesprungenen Erinnerungsstein des Goldschmieds. Kein Werkzeug, kein Feuer und keine Gewalt könne die Kraft des Steins brechen oder seine geraubten Jahre zurückholen. Überdauert hatte allein eine einzige, rätselhafte Zeile am Ende – und Doktor Brenner hatte sie mit seiner dunklen Tinte zweimal fest unterstrichen.
 
 „Nur aus dem Nichts kann die alte Erinnerung entspringen.“
 
@@ -40,7 +40,7 @@ Hier beschrieb Doktor Brenner ein unscheinbares Stück aus einem alten Nachlass,
 
 Nur zwei Seiten weiter kippte die Stimmung völlig. Aus den ruhigen Notizen wurde ein echtes, immer verzweifelteres Tagebuch.
 
-„Sie wusste heute Abend nicht mehr, wo wir im vorletzten Sommer waren“, las Svenja. Seine Handschrift wurde hier enger und unruhiger. „Zuerst dachte ich, sie sei einfach übermüdet. Aber unsere Urlaubsfotos sind spurlos verschwunden – aus dem Fotoalbum genauso wie vom Rechner.“
+„Sie wusste heute Abend nicht mehr, dass wir vor zwei Jahren gemeinsam in der Toskana waren“, las Svenja. Seine Handschrift wurde hier enger und unruhiger. „Zuerst dachte ich, sie sei einfach übermüdet. Aber unsere Fotos von der Reise sind spurlos verschwunden – aus dem Album genauso wie vom Rechner.“
 
 Svenja blickte von der Seite auf, während es ihr langsam dämmerte. Seine Frau war vor zwölf Jahren gar nicht gestorben. Derselbe Fluch hatte sie ihm genommen.
 
