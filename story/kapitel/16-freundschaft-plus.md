@@ -72,7 +72,7 @@ Patrick stand im schlichten dunklen Pullover an der Spülmaschine und schob die 
 
 Die charmante Leichtigkeit von vorhin war wie verflogen.
 
-Seine Schultern wirkten plötzlich steif. Er trocknete sich die Hände an einem Küchentuch ab und wich ihrem Blick für den Bruchteil einer Sekunde aus – mit jener vorsichtigen, leicht verlegenen Höflichkeit eines Menschen, der etwas Unangenehmes aus der Welt schaffen will.
+Seine Schultern wirkten plötzlich angespannt. Er stützte die Hände an der Kante der Arbeitsplatte ab und sah sie mit einer ruhigen, vorsichtigen Höflichkeit an – wie jemand, der fair bleiben und früh genug klare Fronten schaffen will.
 
 May, die Svenja aus dem Flur hinterhergetrottet war, blieb mitten auf den Fliesen stehen. Die Hündin spürte die plötzliche Kälte zwischen ihnen sofort, setzte sich unruhig hin und begann, sich hinter dem Ohr zu kratzen.
 
