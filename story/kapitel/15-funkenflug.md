@@ -4,7 +4,7 @@ Einen Herzschlag lang starrte Svenja nur auf das dunkle Holz vor ihrer Nase. Dan
 
 „Doktor Brenner!“, rief sie, die Stimme rau vor Wut und Unglauben. „Machen Sie sofort auf!“
 
-Keine Antwort. Sie drückte den runden Klingelknopf tief hinein und ließ ihn nicht los. Irgendwo im dunklen Inneren des Fachwerkhauses schrillte der gedämpfte Ton immer weiter, bis sie den Finger schließlich wegzog.
+Keine Antwort. Sie drückte den runden Klingelknopf tief hinein und ließ ihn nicht los. Drinnen im dunklen Fachwerkhaus schrillte die Klingel endlos durch den Flur, bis sie den Finger schließlich wegzog.
 
 Stille. Kein Knarren einer Diele, kein Schritt, kein Laut.
 
@@ -16,7 +16,7 @@ Sie ließ die Hand sinken und trat langsam die zwei Steinstufen hinunter auf das
 
 Frida brauchte mindestens eine Woche für eine neue Mischung. Eine ganze Woche. Und in Svenjas rechter Manteltasche pochte die runde Metalldose so schwer und heiß gegen ihre Handfläche, als wollte das Ding darin gleich durch das Blech brechen.
 
-Die warme Stille im eigenen Flur traf Svenja fast genauso unvorbereitet wie die Kälte draußen. Sie zog die Metalldose aus der Tasche, behielt sie fest in der Faust und hängte den Mantel an den Haken.
+Die warme Stille im eigenen Flur traf Svenja fast genauso unvorbereitet wie die Kälte draußen. Sie hängte den Mantel an den Haken, zog die Dose aus der Tasche und umschloss sie fest mit der Faust.
 
 Aus dem Wohnzimmer kam kein freudiges Pfotengetrappel. May stand nur stumm im Türrahmen, beobachtete Svenjas geschlossene Faust mit wachsamen dunklen Augen und machte von selbst einen Schritt zur Seite, als Svenja an ihr vorbei wollte.
 
@@ -44,7 +44,7 @@ Wortlos ging sie voran, setzte sich vor dem niedrigen Wohnzimmertisch auf den Bo
 
 Svenjas Finger bebten leicht, als sie den Deckel aufdrehte. Sofort schlug ihr eine scharfe, brennende Hitze entgegen. Ohne zu zögern kippte sie den Stein offen auf die Tischplatte.
 
-Durch die dünnen Vorhänge fiel nur das fahle Licht des späten Vormittags ins Zimmer – und doch strahlte der Stein auf dem Holz wie eine kleine, eingefangene Glut. Von dem alten milchigen Grau war fast nichts mehr übrig, nur noch ein dünner Schleier am Rand. Dahinter war das Innere beinahe klar, und entlang des feinen Haarrisses pulsierten lebendige, bernsteinfarbene Lichtschlieren.
+Durch die dünnen Vorhänge fiel nur das trübe Morgenlicht ins Zimmer – und doch strahlte der Stein auf dem Holz wie eine kleine, eingefangene Glut. Von dem alten milchigen Grau war fast nichts mehr übrig, nur noch ein dünner Schleier am Rand. Dahinter war das Innere beinahe klar, und entlang des feinen Haarrisses pulsierten lebendige, bernsteinfarbene Lichtschlieren.
 
 Patrick beugte sich langsam vor und kniff die Augen zusammen. Ein kurzes, ungläubiges Lachen entwich ihm. „Was ist das denn? Irgendein altes Schmuckstück mit einer winzigen Lampe drin?“
 
@@ -52,11 +52,11 @@ Patrick beugte sich langsam vor und kniff die Augen zusammen. Ein kurzes, unglä
 
 Patrick zögerte einen Moment, dann streckte er die Hand aus und berührte den Rand der dunklen Messingfassung mit zwei Fingerspitzen. Sofort zuckte er zurück.
 
-„Verdammt, der ist ja glühend heiß“, murmelte er fassungslos und starrte auf den Stein. „Wie kann ein Stück Glas so warm sein?“
+„Verdammt, der ist ja glühend heiß“, murmelte er verblüfft und starrte auf den Stein. „Wie kann ein Stück Glas von selbst so heiß sein?“
 
 „Ich weiß, wie verrückt das klingt“, sagte Svenja rasch, während ihr die ersten Tränen in den Augen brannten. „Aber du musst mir glauben. Dieses Ding nimmt dir unsere ganzen Jahre weg. Wir haben uns nicht einfach nach langer Zeit wiedergetroffen, Paddy. Wir sind seit zehn Jahren zusammen. Wir sind verheiratet.“
 
-Patrick lachte nicht. Er schüttelte nicht den Kopf. Sein Blick hing wie gebannt an dem pulsierenden Gold im Inneren des Steins. Langsam, fast gegen seinen eigenen Willen, schlossen sich seine Finger noch einmal um die heiße Messingfassung.
+Patrick lachte nicht. Er schüttelte nicht den Kopf. Sein Blick hing wie gebannt an dem pulsierenden Gold im Inneren des Steins. Langsam, als spürte er die Hitze gar nicht mehr, schlossen sich seine Finger noch einmal um das dunkle Messing.
 
 Mit einem Mal veränderte sich etwas hinter seinen Augen. Seine Pupillen weiteten sich, sein Atem ging flach.
 
@@ -66,19 +66,19 @@ Svenja schnappte nach Luft und lehnte sich über den Tisch, die Hände zitternd 
 
 Patricks Brauen zogen sich angestrengt zusammen, sein Blick flackerte, als jagte er Bildern im Dunkeln hinterher. „Und dich“, flüsterte er, und für einen atemlosen Moment brach schieres Staunen durch seine Stimme. „Du trägst ein weißes Kleid. Du lachst und hältst meine Hand... und überall dröhnt lauter Techno...“
 
-Zwei Sekunden lang durchflutete eine so heftige Hoffnung Svenjas Brust, dass ihr fast schwindelig wurde. Es funktionierte. Die Mauer bekam Risse.
+Er hob den Kopf – und für einen einzigen Herzschlag war der Schleier fort, und er sah sie mit jener tiefen, vertrauten Wärme an, die zehn Jahre lang ihr Zuhause gewesen war. Eine so heftige Hoffnung durchflutete Svenjas Brust, dass ihr fast schwindelig wurde. Es funktionierte. Die Mauer bekam Risse.
 
 Dann schlug der Stein zurück.
 
-Mit einem plötzlichen, gierigen Aufbäumen flammte das bernsteinfarbene Licht im Haarriss grell und blendend auf – als hätte Patricks Widerstand es nicht geschwächt, sondern gefüttert. Eine stechende Hitze schlug über die Tischplatte herüber.
+Mit einem plötzlichen, gierigen Aufbäumen flammte das bernsteinfarbene Licht im Haarriss grell und blendend auf – als hätte Patricks Widerstand es nicht geschwächt, sondern gefüttert. Eine stechende Hitze brandete über die Tischplatte herüber.
 
-Patrick zuckte scharf zusammen und riss die Hand weg. Der Stein prallte von der Tischkante ab und rollte klackernd über das Laminat. Gleichzeitig krümmte Patrick sich auf der Couch zusammen, umklammerte mit beiden Händen seinen Kopf und stieß ein ersticktes Stöhnen aus.
+Patrick zuckte scharf zurück und riss die Hand weg. Der Stein prallte von der Tischkante ab und rollte klackernd über das Laminat. Gleichzeitig krümmte er sich auf der Couch zusammen, umklammerte mit beiden Händen seinen Kopf und stieß ein ersticktes Stöhnen aus.
 
 „Alter...“, keuchte er, während ihm sofort der Schweiß auf die Stirn trat. „Mein Kopf – es fühlt sich an, als platzt mir gleich der Schädel!“
 
 Dunkelrotes Blut schoss ihm aus beiden Nasenlöchern, viel stärker als damals in der Küche, und tropfte auf sein Kinn und den Kragen seines Pullovers.
 
-Im selben Augenblick schoss May aus dem Flur ins Zimmer. Sie bellte einmal scharf auf den glimmenden Stein auf dem Laminat, schob ihn mit einer raschen, angewiderten Pfotenbewegung weg von der Couch bis unter das Schränkchen und wandte sich sofort Patrick zu. Unruhig winselnd drückte sie ihre feuchte Nase gegen sein Bein.
+Im selben Augenblick stürmte May aus dem Flur ins Zimmer. Sie bellte einmal scharf auf den glimmenden Stein am Boden, stieß ihn mit einer blitzschnellen, angewiderten Pfotenbewegung bis unter das Schränkchen, schüttelte kurz die Pfote und wandte sich sofort Patrick zu. Unruhig winselnd drückte sie ihre feuchte Nase gegen sein Bein.
 
 Svenja sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und kniete im nächsten Moment neben Patrick vor der Couch.
 
@@ -86,14 +86,14 @@ Svenja sprang auf, riss am Küchentresen ein paar Blätter Küchenrolle ab und k
 
 Patrick blieb nach vorn gebeugt sitzen, die Schultern angespannt, die Augen fest zugekniffen. Nur sein schwerer Atem füllte das stille Zimmer. Svenja hielt das Papier an seine Nase, starrte hilflos auf die dunklen Flecken und traute sich kaum zu blinzeln. Unter dem Schränkchen war das grelle Glimmen inzwischen wieder zu einem matten Punkt zusammengesunken.
 
-Schließlich entspannten sich Patricks Schultern. Er ließ die Hände sinken, blinzelte gegen das Licht und nahm Svenja das blutbefleckte Tuch ab.
+Schließlich entspannten sich Patricks Schultern. Er ließ die Hände sinken, rieb sich kurz über die Schläfe und nahm Svenja das blutbefleckte Tuch ab.
 
 Leise atmete sie auf. Erleichtert legte sie ihre Hand auf seine. Patrick zog sie nicht weg – er drückte ihre Finger nur kurz, fast beiläufig, und ließ direkt wieder los. Mit einem schiefen Blick betrachtete er das rote Papier.
 
 „Also ich bin ja echt offen für Experimente im Schlafzimmer“, murmelte er mit einem lockeren, leicht verlegenen Grinsen. „Aber Schläge ins Gesicht gehören eigentlich nicht dazu.“
 
-Svenja blinzelte fassungslos. „Schatz, das ist nicht witzig“, brachte sie brüchig hervor. „Geht es dir wirklich wieder gut?“
+Svenja blinzelte ungläubig. „Schatz, das ist nicht witzig“, brachte sie brüchig hervor. „Geht es dir wirklich wieder gut?“
 
-Für einen winzigen Moment hob Patrick überrascht die Brauen. Dann lachte er leise, lehnte sich entspannt in die Polster zurück und zwinkerte ihr mit einem charmanten, völlig unverbindlichen Funkeln zu.
+Für einen winzigen Moment hob Patrick überrascht die Brauen. Dann lachte er leise, lehnte sich in die Polster zurück und zwinkerte ihr mit einem charmanten, völlig unverbindlichen Funkeln zu.
 
 „Schatz?“, wiederholte er amüsiert. „Also bei mir ist alles gut. Aber seit wann geben wir uns denn solche Kosenamen?“
