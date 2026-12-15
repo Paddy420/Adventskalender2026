@@ -11,7 +11,7 @@ Begriffe, die im Original-Manuskript (`story/kapitel/XX-*.md`) unverändert blei
 
 | Wort im Manuskript | Gewünschte Aussprache | Phonetische Alternative (`pronunciations`) | Status | Notiz |
 | --- | --- | --- | --- | --- |
-| `Lambsheim` | Deutsches kurzes „a“ (*Lamms-heim*, nicht engl. *Lamb*) | `"Lammsheim"` | `bestätigt` | Im 1. Stresstest englisch wie *Lamb*; mit `"Lammsheim"` sauber |
+| `Lambsheim` / `Lambsheimer` | Deutsches kurzes „a“ (*Lamms-heim*, nicht engl. *Lamb*) | `"Lammsheim"` / `"Lammsheimer"` | `bestätigt` | Im 1. Stresstest englisch wie *Lamb*; mit `"Lammsheim"` sauber (`Lambsheimer` analog ab k14 ergänzt) |
 | `Paddypups` | Deutsches „a“ (*Paddi*, nicht *Päddy*) + langes „u“ (*puhps*) | `"Paddipuhps"` | `bestätigt` | Im 1. Stresstest wie *Päddy* mit zu kurzem *u*; mit `"Paddipuhps"` sauber |
 | `Paddy` | Deutsches kurzes „a“ (*Paddi*, nicht engl. *Päddy*) | `"Paddi"` | `neu (k15)` | Analog zu `Paddypups` (`"Paddipuhps"`); verhindert englisches *Päddy* |
 | `Patrick` / `Patricks` | Deutsches kurzes „a“ (*Pa-trik*, nicht engl. *Pätrick*) | `"Patrik"` / `"Patriks"` | `neu (k02)` | In Kapitel 2 (`01b`) englisch als *Pätrick* gekippt; von Whitelist nach `pronunciations` verschoben |
@@ -52,6 +52,7 @@ Sobald Einträge in Abschnitt 1 bestätigt sind, hier als fertiger JSON-Block pf
 ```json
 "pronunciations": {
   "Lambsheim": "Lammsheim",
+  "Lambsheimer": "Lammsheimer",
   "Paddypups": "Paddipuhps",
   "Paddy": "Paddi",
   "Patrick": "Patrik",
