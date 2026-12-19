@@ -18,7 +18,7 @@ Auf den Fliesen neben Svenja hörte May endlich auf, sich hinter dem Ohr zu krat
 
 Svenja strich ihr mechanisch über den dunklen Kopf. Eben noch hatte er sie am Tresen angelächelt und Pizza bestellen wollen. Jetzt hatte es nicht einmal einen halben Abend gebraucht, um selbst diesen letzten Rest auszulöschen. Wenn der Stein in diesem Tempo weiterfraß, blieben ihr keine Tage mehr. Vielleicht nicht einmal mehr bis zum nächsten Morgen.
 
-Ihr Blick wanderte hinüber zur geschlossenen Küchenschublade, in der die runde Metalldose lag. Und dann weiter zu der dunklen Glastür, vor der die Nacht über dem Garten hing. Nur ein paar Straßen entfernt saß Doktor Brenner hinter zugezogenen Vorhängen und wartete einfach ab, bis nichts mehr von ihrem Leben übrig war.
+Ihr Blick wanderte hinüber zur geschlossenen Küchenschublade, in der die runde Metalldose lag. Und dann weiter zu der dunklen Glastür, vor der die Nacht über dem Garten hing. Nur ein paar Straßen entfernt saß Doktor Brenner hinter zugezogenen Vorhängen und wartete einfach ab, bis nichts mehr von ihrem Leben übrig war. Wenn es irgendeinen Hinweis gab, wie man den Stein noch aufhalten konnte – eine Seite, die er ihr verschwiegen hatte, eine Notiz in seinen Unterlagen –, dann lag er dort hinten im Antiquariat. Und freiwillig würde er ihr ganz sicher nicht mehr aufmachen.
 
 Der waghalsige Gedanke von vorhin fühlte sich plötzlich nicht mehr waghalsig an. Er wirkte wie die einzige Tür, die noch nicht zugeschlagen war.
 
@@ -60,7 +60,7 @@ Darunter lag tatsächlich der kleine, dunkel angelaufene Ersatzschlüssel.
 
 Sie fischte ihn vom feuchten Pflaster, richtete sich auf und schob ihn vorsichtig ins Schloss. Einen quälenden Augenblick lang klemmte die schwergängige Mechanik – dann gab sie mit einem leisen, öligen Klicken nach.
 
-Svenja zog den Schlüssel ab, ließ ihn in ihre Manteltasche gleiten und drückte die Tür gerade so weit nach innen, dass sie und May hindurchschlüpfen konnten, bevor sie sie lautlos hinter sich schloss. Sie ließ die Leine fallen, damit sie beide Hände frei hatte.
+Svenja drückte die Tür gerade so weit nach innen, dass sie und May hindurchschlüpfen konnten, und schloss sie lautlos hinter sich. Sie ließ die Leine fallen, damit sie beide Hände frei hatte.
 
 Sofort umfing sie dichte Schwärze. Der vertraute Geruch nach Staub, altem Papier und trockenem Leim schlug ihr entgegen. Sie schaltete die kleine Taschenlampe ein und legte drei Finger über das Glas, sodass nur ein schmaler, gedämpfter Lichtstreifen durch den Raum fiel.
 
@@ -68,7 +68,7 @@ Dicht an ihren Beinen schnüffelte May stumm über die Dielen, den Körper wachs
 
 Svenja ließ den dünnen Strahl langsam über die gestapelten Holzkisten und die vollgestopften Regale wandern. Für eine Sekunde streifte der Schein die verblichene Tapete an der Seitenwand – das dunklere Rechteck und den einzelnen, leicht verbogenen Nagel darüber. Ein unangenehmer Schauer lief ihr über die Arme, doch sie zwang sich weiter.
 
-In der Mitte des engen Zimmers stand der lange, zerkratzte Arbeitstisch. Svenja trat heran und ließ den schwachen Lichtkegel über die Stapel darauf wandern – alte Auktionskataloge, lose Rechnungen, ein Bleistift, ein leeres Wasserglas. Nichts, was nach einem Geheimnis aussah. Schon stieg Enttäuschung in ihr auf, da fiel der Schein unter die Tischplatte, auf eine breite Schublade mit einem kleinen, dunkel angelaufenen Metallgriff.
+In der Mitte des engen Zimmers stand der lange, zerkratzte Arbeitstisch. Svenja trat heran und fuhr mit dem schwachen Lichtkegel über das Durcheinander darauf – alte Auktionskataloge, lose Rechnungen, ein Bleistift, ein leeres Wasserglas. Nichts, was nach einem Geheimnis aussah. Schon stieg Enttäuschung in ihr auf, da fiel der Schein unter die Tischplatte, auf eine breite Schublade mit einem matten Metallgriff.
 
 Sie zog langsam daran. Das verzogene Holz klemmte. Als sie ein wenig fester ruckte, löste sich die Schublade plötzlich mit einem trockenen, viel zu lauten Knacken.
 
