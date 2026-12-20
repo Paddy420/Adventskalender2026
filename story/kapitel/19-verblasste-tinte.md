@@ -62,7 +62,7 @@ Svenja fuhr sich mit der freien Hand über den Mund. Die ausgeblichene Wand. Der
 
 Danach brachen die Sätze immer abrupter ab. Die Schrift kippte, wurde fahriger. „Heute Abend wieder ein Glas, nur damit die Stille im Haus aufhört“, stand schräg über eine halbe Seite gekritzelt. „Sie redet mit mir wie mit einem Bekannten aus der Nachbarschaft. Und der Stein wird jede Nacht heller.“ Jede Zeile fühlte sich an, als blickte Svenja direkt in ihre eigene Zukunft – nur zwölf Jahre zuvor.
 
-Draußen fuhr kein einziges Auto mehr. Mit kalten Fingern schlug sie die letzte beschriebene Seite vor den drei leeren Blättern auf.
+Mit kalten Fingern schlug sie die letzte beschriebene Seite vor den drei leeren Blättern auf.
 
 Auf dem ganzen Blatt standen nur wenige, zittrige Zeilen.
 
