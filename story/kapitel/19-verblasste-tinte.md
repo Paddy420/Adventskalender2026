@@ -42,7 +42,7 @@ Hier beschrieb Doktor Brenner ein unscheinbares Fundstück aus einem Nachlass. E
 
 Nur zwei Seiten weiter kippte die Stimmung völlig. Aus den ruhigen Notizen wurde ein echtes, immer verzweifelteres Tagebuch.
 
-„Sie wusste heute Abend nicht mehr, dass wir vor zwei Jahren gemeinsam in der Toskana waren“, las Svenja. Seine Handschrift wurde hier enger und unruhiger. „Zuerst dachte ich, sie sei einfach übermüdet. Aber unsere Fotos von der Reise sind spurlos verschwunden – aus dem Album genauso wie vom Rechner.“
+„Sie wusste heute Abend nicht mehr, dass wir vor zwei Jahren gemeinsam in der Toskana waren“, las Svenja. Seine Handschrift wurde hier enger und unruhiger. „Zuerst dachte ich, sie sei einfach übermüdet. Aber unsere Fotos von der Reise sind spurlos verschwunden – aus dem Album genauso wie vom PC.“
 
 Svenja hob den Kopf und lauschte kurz nach oben, wo Patrick im Schlafzimmer lag. Neben ihrem Bein seufzte May leise im Traum und drückte ihre warme Flanke fester gegen Svenjas Oberschenkel. Langsam dämmerte es ihr. Doktor Brenners Frau war vor zwölf Jahren gar nicht gestorben. Derselbe Fluch hatte sie ihm genommen.
 
@@ -50,7 +50,7 @@ Sie blätterte weiter, hinein in das unheimliche Spiegelbild ihrer eigenen letzt
 
 Dann stockte sie bei einer besonders krakeligen Zeile.
 
-„Ich habe versucht, sie mit alten Briefen zu zwingen“, hatte er geschrieben. „Sie hat sich die Schläfen gehalten, geschrien vor Schmerz – und mich angesehen wie einen Feind.“
+„Ich habe versucht, sie mit aller Gewalt zum Erinnern zu zwingen“, hatte er geschrieben. „Habe ihr alles aufgezählt – Namen, Orte, unsere ganzen Jahre. Sie hat sich die Schläfen gehalten, geschrien vor Schmerz – und mich angesehen wie einen Feind.“
 
 Ein scharfer Stich ging durch Svenjas Brust. Sofort sah sie wieder Patricks blasses Gesicht vor sich, das rote Taschentuch, die nackte Angst in seinen Augen.
 
