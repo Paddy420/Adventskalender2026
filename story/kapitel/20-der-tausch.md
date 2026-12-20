@@ -12,11 +12,11 @@ Frida war seine Frau.
 
 Zwanzig Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, lebte sie einfach weiter – ohne die leiseste Ahnung, wer er war.
 
-Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Hastig blätterte sie wieder zurück nach hinten – vorbei an den drei leeren Seiten, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den allerletzten beiden Blättern fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
+Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Rasch blätterte sie wieder nach hinten – vorbei an den drei leeren Seiten, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den letzten beiden beschriebenen Seiten fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
 
 Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner jeden Gedanken hastig festhalten müssen. Zeile für Zeile kreisten seine Notizen um jenen rätselhaften Satz aus der vergilbten Abschrift – das Nichts und die alte Erinnerung. Und am Ende stand eine einzige, grausame Schlussfolgerung.
 
-Einen Tausch.
+Ein Tausch.
 
 „Ein neuer Zyklus muss bis ganz an den Grund laufen“, las Svenja leise. „Eine echte, gewachsene Bindung als voller Gegenwert. Sobald der Stein den Nullpunkt erreicht und wieder erkaltet, treten die neuen Erinnerungen an die Stelle der alten Schichten – und geben frei, was vor zwölf Jahren eingeschlossen wurde. Ganz gleich, wo sie ist. Sie wird sich erinnern.“
 
@@ -24,9 +24,9 @@ Darunter standen nur noch zwei kurze Zeilen, so tief ins Papier gedrückt, dass 
 
 „Ich opfere ihre Ehe für meine. Aber ich habe keine andere Wahl.“
 
-Einen Moment lang war nur Mays ruhiges Atmen auf ihrer Decke zu hören.
+Einen Moment lang war nur Mays ruhiges Atmen auf dem Sofa zu hören.
 
-Svenja starrte auf die dunkle Tinte. Vor Tagen noch hatte sie in seinem Hinterzimmer gesessen und Mitleid mit diesem gebrochenen Mann gehabt. Dabei hatte er ihr ganzes Leben längst wie ein Einsatzstück auf den Tisch gelegt – wissend, was er tat, und bereit, es bis zum Ende durchzuziehen.
+Svenja starrte auf die dunkle Tinte. Vor Tagen noch hatte sie in seinem Hinterzimmer gesessen und Mitleid mit diesem gebrochenen Mann gehabt. Dabei hatte er genau gewusst, was er ihr antat – und war bereit, es bis zum Ende durchzuziehen.
 
 Langsam trat sie zurück ans Sofa, nahm die gefaltete Archiv-Abschrift auf und schob sie vorsichtig zwischen die Seiten. Als sie den weichen Ledereinband zuklappte, zitterten ihre Hände nicht mehr. Sie würde nicht hier sitzen und zusehen, wie er Patrick gegen seine eigene Vergangenheit eintauschte.
 
@@ -34,7 +34,7 @@ Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchen
 
 Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press. Als das Wasser kochte, goss er es auf und setzte den Deckel obenauf.
 
-Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt, und beobachtete jede seiner Bewegungen.
+Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt. Ihre Augen brannten von den langen, wachen Stunden auf dem Sofa, doch ihr Blick verfolgte jede seiner Bewegungen.
 
 Während der Kaffee zog, stand May neben ihr auf, trottete mit wedelnder Rute zu Patrick hinüber und drückte ihre dunkle Schulter vertraut gegen sein Bein. Patrick blickte hinunter, lächelte kurz und ein wenig überrascht und tätschelte ihr flüchtig den Kopf.
 
@@ -52,9 +52,9 @@ Patrick nickte, holte eine zweite Tasse aus dem Schrank, schenkte ihr ein und st
 
 „Dir auch“, sagte sie.
 
-Seine Schritte entfernten sich die Treppe hinauf. Oben knackte leise der Schreibtischstuhl. Die Tür zum Arbeitszimmer blieb wie immer offen, doch zwischen ihnen lag eine unüberwindbare Stille.
+Seine Schritte entfernten sich die Treppe hinauf. Oben knackte leise der Schreibtischstuhl. Die Tür zum Arbeitszimmer blieb wie immer offen – und fühlte sich trotzdem an, als hätte er sie hinter sich ins Schloss geworfen.
 
-Es blieben keine Tage mehr. Vielleicht nicht einmal mehr ein paar Stunden.
+Ihr lief nicht mehr bloß die Zeit davon. Es waren höchstens noch Stunden.
 
 Svenja trat an die Küchenschublade, zog sie auf und hob die kleine Metalldose heraus. Schon beim Aufdrehen des Deckels schlug ihr eine trockene, beißende Hitze entgegen.
 
@@ -66,7 +66,7 @@ Rasch drückte Svenja den Deckel wieder fest. Plötzlich schoss ihr der Nachmitt
 
 Nur der Kern selbst war unzerstörbar.
 
-Die Messingfassung dagegen war nichts weiter als vierhundert Jahre altes, störrisches Metall. Frida hatte sich damals bloß geweigert, ihren Diamantschleifer anzusetzen, weil sie fürchtete, die Vibration würde das gerissene Glas zertrümmern. Aber es konnte gar nicht zerspringen. Und wäre das Öffnen der Fassung wirklich nutzlos gewesen, hätte Doktor Brenner vorgestern Nacht nicht in blinder Panik das Spezialbad zerschlagen. Wenn Frida das Metall jetzt sofort aufschnitt, nahm sie den Druck vom Haarriss – und vielleicht, ganz vielleicht, stoppte das endlich das Vergessen.
+Die Messingfassung dagegen war nichts weiter als uraltes, störrisches Metall. Frida hatte sich damals bloß geweigert, ihren Diamantschleifer anzusetzen, weil sie fürchtete, die Vibration würde das gerissene Glas zertrümmern. Aber es konnte gar nicht zerspringen. Und wäre das Öffnen der Fassung wirklich nutzlos gewesen, hätte Doktor Brenner vorgestern Nacht nicht in blinder Panik das Spezialbad zerschlagen. Wenn Frida das Metall jetzt sofort aufschnitt, nahm sie den Druck vom Haarriss – und vielleicht, ganz vielleicht, stoppte das endlich das Vergessen.
 
 Und selbst wenn nicht, musste Svenja sie vor ihm warnen.
 
@@ -78,7 +78,7 @@ Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp.
 
 Für einen kurzen Augenblick hielt Svenja auf der Schwelle inne. Da war sie – warmherzig, mitten in ihrem eigenen Leben, zwölf Jahre nach allem, was in jener verblassten Tinte geschrieben stand. Kein Wort über früher, ermahnte Svenja sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
 
-Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Mensch, du siehst ja aus wie der Tod auf Latschen! Komm rein – und wen hast du denn da Süßes dabei?“
+Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Mensch, du siehst ja aus wie der Tod auf Latschen. Komm rein – und wen hast du denn da Süßes dabei?“
 
 May blieb dicht an Svenjas Knie stehen, die Ohren wachsam aufgestellt. Sie warf nur einen kurzen, misstrauischen Seitenblick auf Svenjas Manteltasche, bevor sie sich auf den kühlen Steinboden setzte.
 
@@ -94,7 +94,7 @@ Frida blinzelte verblüfft. „Der hagere Kerl, der einfach rausgerannt ist? Abe
 
 Ihr Blick wanderte an den Rand der Arbeitsplatte, wo das schwere Schleifgerät lag. „Ich brauche deinen Diamantschleifer, Frida. Jetzt sofort.“
 
-Sofort schüttelte Frida energisch den Kopf. „Svenja, das hatten wir doch schon! Ich säge dir kein vierhundert Jahre altes Stück einfach kaputt. Und bei diesem Haarriss fliegt dir der Stein bei der ersten Vibration in tausend Krümel!“
+Frida schüttelte energisch den Kopf. „Svenja, das hatten wir doch schon. Ich säge dir kein vierhundert Jahre altes Stück einfach kaputt. Und bei diesem Haarriss fliegt dir der Stein bei der ersten Vibration in tausend Krümel!“
 
 „Es ist mir egal!“, platzte es aus Svenja heraus. Sie trat einen Schritt vor und stützte beide Hände fest auf die Kante der Werkbank. „Wirklich, Frida. Ich übernehme die volle Verantwortung. Selbst wenn die Fassung komplett hinüber ist – selbst wenn der Stein springt. Er muss da sofort raus!“
 
