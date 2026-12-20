@@ -10,11 +10,11 @@ Frida Lindner hatte ihn nicht bloß an seine Frau erinnert.
 
 Frida war seine Frau.
 
-Zwanzig Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, lebte die Frau aus dem Notizbuch weiter – ohne die leiseste Ahnung, wer er war.
+Zwanzig Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, lebte sie einfach weiter – ohne die leiseste Ahnung, wer er war.
 
-Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Hastig blätterte sie wieder zurück nach hinten – vorbei an der breiten Kluft aus unbeschriebenem Papier, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den letzten beiden beschriebenen Blättern fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
+Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Hastig blätterte sie wieder zurück nach hinten – vorbei an den drei leeren Seiten, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den allerletzten beiden Blättern fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
 
-Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner gegen seine eigenen Zweifel angeschrieben. Er bezog sich auf jene eine Zeile aus der vergilbten Archiv-Abschrift – den rätselhaften Satz über das Nichts und die alte Erinnerung. Weil niemand mehr wusste, wie der gesprungene Stein vor Jahrhunderten einmal gebrochen worden war, hatte er sich in seiner Verzweiflung an eine einzige, grausame Erklärung geklammert.
+Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner gegen seine eigenen Zweifel angeschrieben. Zeile für Zeile kreisten seine Notizen um jenen rätselhaften Satz aus der vergilbten Abschrift – das Nichts und die alte Erinnerung. Aus lauter Verzweiflung hatte er sich in eine einzige, grausame Deutung verrannt.
 
 Einen Tausch.
 
@@ -26,9 +26,11 @@ Darunter standen nur noch zwei kurze Zeilen, so tief ins Papier gedrückt, dass 
 
 Einen Moment lang war nur Mays ruhiges Atmen auf ihrer Decke zu hören.
 
-Svenja schob die gefaltete Archiv-Abschrift vorsichtig zurück zwischen die Seiten und klappte den weichen Ledereinband zu. Ihre Finger schlossen sich fest um das Buch. Sie würde nicht hier sitzen und zusehen, wie er Patrick gegen seine eigene Vergangenheit eintauschte.
+Svenja starrte auf die dunkle Tinte. Vor Tagen noch hatte sie in seinem Hinterzimmer gesessen und Mitleid mit diesem gebrochenen Mann gehabt. Dabei hatte er ihr ganzes Leben längst wie ein Einsatzstück auf den Tisch gelegt – wissend, was er tat, und bereit, es bis zum Ende durchzuziehen.
 
-Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach sieben die Treppe herunterkam.
+Langsam trat sie zurück ans Sofa, nahm die gefaltete Archiv-Abschrift auf und schob sie vorsichtig zwischen die Seiten. Als sie den weichen Ledereinband zuklappte, zitterten ihre Hände nicht mehr. Sie würde nicht hier sitzen und zusehen, wie er Patrick gegen seine eigene Vergangenheit eintauschte.
+
+Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach acht die Treppe herunterkam.
 
 Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zum Küchentresen, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press.
 
@@ -38,7 +40,7 @@ Neben ihr stand May auf, trottete mit wedelnder Rute zu Patrick hinüber und dr�
 
 „Na, du“, sagte er freundlich. Kein Kosename. Kein tiefes Herunterbeugen.
 
-Als das Wasser aufgekocht war, goss er die Kanne auf, drückte den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
+Als das Wasser aufgekocht war, goss er das Kaffeepulver auf, drückte den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
 
 „Ach, sorry“, sagte er. „Willst du auch noch einen Kaffee? Äh... trinkst du ihn schwarz, oder mit Milch?“
 
@@ -62,21 +64,21 @@ Hinter ihr legte May sofort die Ohren an, wich zwei Schritte über die Fliesen z
 
 Rasch drückte Svenja den Deckel wieder fest. Plötzlich schoss ihr der Nachmittag im Keller durch den Kopf – der schwere Hammer, der mit einem scharfen Klirren vom Stein abgeprallt war, ohne auch nur den winzigsten Kratzer zu hinterlassen.
 
-Nur der Stein selbst war unzerstörbar.
+Nur der Kern selbst war unzerstörbar.
 
-Die Messingfassung dagegen war nichts weiter als vierhundert Jahre altes, störrisches Metall. Frida hatte sich damals bloß geweigert, ihren Diamantschleifer anzusetzen, weil sie fürchtete, die Vibration würde den gerissenen Stein zertrümmern. Aber der Stein konnte gar nicht zerspringen. Wenn Frida das Metall jetzt sofort aufschnitt, nahm sie den Druck vom Haarriss – und vielleicht, ganz vielleicht, brach das den Fluch.
+Die Messingfassung dagegen war nichts weiter als vierhundert Jahre altes, störrisches Metall. Frida hatte sich damals bloß geweigert, ihren Diamantschleifer anzusetzen, weil sie fürchtete, die Vibration würde das gerissene Glas zertrümmern. Aber es konnte gar nicht zerspringen. Und wäre das Öffnen der Fassung wirklich nutzlos gewesen, hätte Doktor Brenner vorgestern Nacht nicht in blinder Panik das Spezialbad zerschlagen. Wenn Frida das Metall jetzt sofort aufschnitt, nahm sie den Druck vom Haarriss – und vielleicht, ganz vielleicht, stoppte das endlich das Vergessen.
 
-Und selbst wenn nicht, musste Svenja Frida vor Doktor Brenner warnen.
+Und selbst wenn nicht, musste Svenja sie vor ihm warnen.
 
-Sie griff nach dem Leder-Notizbuch aus dem Wohnzimmer, steckte es in ihre Tasche, ließ die heiße Metalldose in die tiefe Manteltasche gleiten und nahm Mays Leine vom Haken. „Komm, Puppi“, sagte sie leise. „Wir fahren nach Frankenthal.“
+Sie holte das Leder-Notizbuch aus dem Wohnzimmer, steckte es in ihre Handtasche, ließ die heiße Metalldose tief in den Mantel gleiten und griff nach Mays Leine im Hunderegal an der Haustür. „Komm, Puppi“, sagte sie leise. „Wir fahren nach Frankenthal.“
 
 In der ruhigen Sackgasse von Frankenthal hing feiner Winterdunst über dem Pflaster.
 
-Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp. Die eisige Luft hatte den beißenden Geruch des zerschlagenen Spezialbads fast vertrieben, doch ein schwacher, säuerlicher Nachklang hing noch zwischen den Regalen – vermischt mit dem warmen Duft von frischem Tee. Neben einer Blechschale voller winziger Zahnräder stand Fridas Keramikbecher. Eine Zimtstange ragte schräg über den Rand.
+Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp. Die klare Winterluft hatte den beißenden Geruch des zerschlagenen Spezialbads fast vertrieben, doch ein schwacher, säuerlicher Nachklang hing noch zwischen den Regalen – vermischt mit dem warmen Duft von frischem Tee. Neben einer Blechschale voller winziger Zahnräder stand Fridas Keramikbecher. Eine Zimtstange ragte schräg über den Rand.
 
-Svenja schluckte hart und zwang sich, den Blick zu heben. Kein Wort über früher, ermahnte sie sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
+Für einen kurzen Augenblick blieb Svenja wie angewurzelt stehen. Da stand sie – warmherzig, mitten in ihrem eigenen Leben, zwölf Jahre nach allem, was in jener verblassten Tinte geschrieben stand. Kein Wort über früher, ermahnte Svenja sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
 
-Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Mensch, du siehst ja aus wie der Tod auf Latschen! Komm rein – und wen hast du da Süßes dabei?“
+Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Mensch, du siehst ja aus wie der Tod auf Latschen! Komm rein – und wen hast du denn da Süßes dabei?“
 
 May blieb dicht an Svenjas Knie stehen, die Ohren wachsam aufgestellt. Sie warf nur einen kurzen, misstrauischen Seitenblick auf Svenjas Manteltasche, bevor sie sich auf den kühlen Steinboden setzte.
 
@@ -86,7 +88,7 @@ Frida ließ den Lappen sinken, mit dem sie gerade die Arbeitsplatte abgewischt h
 
 „Doktor Brenner“, sagte Svenja hastig. „Der Mann, der letzte Woche mit mir hier war. Er hat dein Bad zerschlagen, damit du den Anhänger nicht öffnen kannst. Bitte, wenn er hier auftaucht, lass ihn nicht rein.“
 
-Frida blinzelte verblüfft. „Der hagere Kerl, der einfach rausgerannt ist? Aber Svenja, warum um Himmels willen sollte ein Antiquar mein Labor verwüsten?“
+Frida blinzelte verblüfft. „Der hagere Kerl, der einfach rausgerannt ist? Aber Svenja, warum um Himmels willen sollte ein Antiquar meine Werkstatt verwüsten?“
 
 „Das kann ich dir jetzt nicht erklären“, sagte Svenja, und ihre Stimme zitterte vor Dringlichkeit. „Ich verspreche dir, ich sage dir alles, sobald das vorbei ist. Aber mir läuft die Zeit davon.“
 
@@ -100,7 +102,7 @@ Einen langen Moment rührte Frida sich nicht. Sie musterte Svenjas fahles Gesich
 
 „Du meinst es wirklich bitterernst, oder?“, fragte sie leise. „Wenn das Ding zerspringt, bleibt nichts davon übrig.“
 
-Svenja schob die rechte Hand in ihre Manteltasche. Selbst durch das dünne Metall der Dose spürte sie die stechende Hitze des Steins, der darin inzwischen fast glasklar glühte.
+Svenja schob die rechte Hand in ihre Manteltasche. Selbst durch das dünne Metall der Dose spürte sie das brennende Pochen gegen ihre Fingerkuppen.
 
 „Glaub mir, Frida“, sagte sie fest und sah ihr gerade in die Augen. „Der Stein hält das aus –“
 
