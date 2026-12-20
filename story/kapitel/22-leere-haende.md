@@ -8,11 +8,11 @@ Hinter Svenja löste May sich aus ihrer geduckten Haltung. Sie schnaubte einmal 
 
 Fridas Finger umschlossen noch immer Svenjas linkes Handgelenk. Langsam lockerte sie ihren Griff und starrte hinab auf das stumpfe, matte Stück in Svenjas offener Hand. „Was... was war das gerade?“, fragte sie tonlos. „Svenja, dieses Ding hat geleuchtet. Ich bin doch nicht verrückt.“
 
-Svenja antwortete nicht. In ihrem Kopf war es auf einmal seltsam still. Kein Toben, keine Panik mehr – nur eine kalte, bodenlose Gewissheit, die sich wie schweres Wasser in ihrer Brust ausbreitete. Zehn Jahre. Der Tafelberg. Das weiße Kleid. Die Fahrt ins Saarland. Die erste gemeinsame Nacht. Alles ausgelöscht, als hätte es nie existiert.
+Svenja antwortete nicht. In ihrem Kopf war es auf einmal seltsam still. Kein Toben, keine Panik mehr – nur eine kalte, bodenlose Gewissheit, die sich wie schweres Wasser in ihrer Brust ausbreitete. Zehn Jahre. Südafrika. Ihre Hochzeit. Der Tag, an dem sie May geholt hatten. Das Fusion Festival, die erste gemeinsame Wohnung, ihr erster Kuss. Alles ausgelöscht, als hätte es nie existiert.
 
 Sie hob den Blick und sah hinüber zur Tür.
 
-Doktor Brenner lehnte noch immer mit dem Rücken gegen das Holz. Seine Augen waren weit aufgerissen und hingen an dem erkalteten Stein zwischen ihren Fingern. Und dann geschah etwas mit seinem Gesicht, das Svenja fast den Atem nahm. Über die tiefen Falten, über die aschfahle Erschöpfung der letzten Jahre legte sich ein zerbrechliches, beinahe kindliches Leuchten.
+Doktor Brenner lehnte noch immer mit dem Rücken gegen das Holz. Seine Augen waren weit aufgerissen und hingen an dem erkalteten Stein zwischen ihren Fingern. Und dann geschah etwas mit seinem Gesicht, das Svenja fast den Atem nahm. Über die tiefen Falten, über die ganze Erschöpfung der letzten Jahre legte sich ein zerbrechliches, beinahe kindliches Leuchten.
 
 Er glaubte es wirklich.
 
@@ -24,19 +24,17 @@ Dicht vor ihm blieb Svenja stehen. Sie griff nach seiner rechten Hand, die schla
 
 Doktor Brenner blickte hinab in seine Hand. Ein brüchiges, kaum hörbares Ausatmen löste sich aus seiner Kehle, als fiele eine Last von zwölf Jahren endlich von seinen Schultern. Mit einer behutsamen, fast feierlichen Bewegung wandte er sich von Svenja ab und drehte sich zu Frida um.
 
-Zwei unsichere Schritte trugen ihn in die Mitte der Werkstatt. Dort blieb er stehen. Er machte keine Anstalten, sie zu berühren. Er hielt den schweren Stein fest in seiner Faust und sah einfach nur in ihr Gesicht – mit einer so nackten, verzweifelten Hoffnung, dass selbst die Luft im Raum stillzustehen schien.
+Zwei unsichere Schritte trugen ihn in die Mitte der Werkstatt. Ein zitterndes Lächeln legte sich um seinen Mund, Tränen schossen ihm in die Augen, während er den schweren Stein fest in seiner Faust hielt.
 
-Nichts geschah.
+„Frida“, sagte er leise, die Stimme brüchig vor Erleichterung. „Es ist vorbei. Ich bin wieder da.“
 
-Draußen vor dem gekippten Fenster raschelte der Winterwind in den dürren Zweigen eines Strauchs. Zwischen den Regalen hing noch immer der leise Geruch von abgekühltem Tee und Metallspänen.
-
-Frida rührte sich nicht. Kein Erkennen flackerte in ihren Augen auf, kein plötzliches Stocken, keine Wärme. Nur blankes Unbehagen. Langsam wich sie einen Schritt hinter die Werkbank zurück und umklammerte mit beiden Händen die hölzerne Tischkante.
+Frida rührte sich nicht. Keine Erinnerung flackerte in ihren Augen auf, kein plötzliches Stocken, keine Wärme. Nur blankes Unbehagen. Draußen vor dem gekippten Fenster raschelte der Wind in den dürren Zweigen eines Strauchs. Langsam wich sie einen Schritt hinter die Werkbank zurück und umklammerte mit beiden Händen die hölzerne Tischkante.
 
 „Ich kenne Sie nicht“, sagte sie klar, doch ein feines Zittern lag unter ihren Worten. „Bitte gehen Sie jetzt. Sofort – sonst rufe ich die Polizei.“
 
-Doktor Brenner blinzelte. Einmal. Dann noch einmal, als habe er die Sprache nicht verstanden, in der sie sprach.
+Doktor Brenner blinzelte. Einmal. Dann noch einmal, als habe er die Sprache nicht verstanden, in der sie sprach. Das zitternde Lächeln gefror auf seinen Lippen.
 
-„Frida...“, flüsterte er. Kaum mehr als ein Hauch.
+„Frida...“, flüsterte er. Kaum mehr als ein Hauch. „Du... erinnerst dich nicht?“
 
 Frida schüttelte nur ungläubig den Kopf, die Finger weiß um die Tischkante geklammert. In ihrem Blick lag nicht die Spur eines Echos – sie sah ihn einfach nur an wie einen verstörten Fremden, der sich in ihren Laden verirrt hatte. „Raus hier“, wiederholte sie mit festerer Stimme. „Auf der Stelle.“
 
@@ -96,7 +94,7 @@ Das Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitt
 
 Svenja fuhr wie von selbst. Rechts aus dem Kreisel, am Ortsschild entlang, vorbei an der kleinen Bäckerei, deren warmes Schaufensterlicht bis auf die Straße schien.
 
-In ihrem leeren Kopf trieben absurde, kleine Alltagsgedanken vorbei. Dass im Flur oben noch die halb volle Wäschewanne stand. Dass sie morgen eigentlich dringend Waschmittel kaufen musste. Die ganze Welt drehte sich einfach weiter, ruhig und ordentlich, während ihre letzten zehn Jahre spurlos verstummt waren.
+In ihrem leeren Kopf trieben absurde, kleine Alltagsgedanken vorbei. Dass im Flur oben noch der halb volle Wäschekorb stand. Dass sie morgen eigentlich dringend Waschmittel kaufen musste. Die ganze Welt drehte sich einfach weiter, ruhig und ordentlich, während ihre letzten zehn Jahre spurlos verstummt waren.
 
 Sie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine verlegene Frage, ob sie ihren Kaffee schwarz oder mit Milch trinke. Selbst dieser letzte, dünne Faden war jetzt gerissen.
 
@@ -108,7 +106,7 @@ Svenja stieg aus, öffnete die hintere Tür für May und ging die wenigen Schrit
 
 Sie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf.
 
-Warme Luft schlug ihr entgegen, dazu der vertraute, schlichte Geruch von getoastetem Brot aus der Küche. May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
+Warme Luft schlug ihr entgegen, dazu der vertraute Geruch ihres Zuhauses. May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
 
 Aus Richtung der Küche näherten sich ruhige Schritte. Patrick trat in den Flur. Er trug noch den dunklen Pullover vom Morgen und hielt eine leere Tasse in der Hand.
 
