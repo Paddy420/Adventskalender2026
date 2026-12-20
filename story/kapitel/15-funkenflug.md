@@ -1,6 +1,6 @@
 Türchen fünfzehn. Funkenflug.
 
-Einen Herzschlag lang starrte Svenja nur auf das dunkle Holz vor ihrer Nase. Dann hob sie die Faust und hämmerte gegen die Ladentür.
+Starr vor Unglauben blickte Svenja auf das dunkle Holz vor ihrer Nase. Dann hob sie die Faust und hämmerte gegen die Ladentür.
 
 „Doktor Brenner!“, rief sie, die Stimme rau vor Wut und Unglauben. „Machen Sie sofort auf!“
 

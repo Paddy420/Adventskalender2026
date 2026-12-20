@@ -56,7 +56,7 @@ Langsam hob Doktor Brenner den Kopf. Tränen liefen über seine eingefallenen Wa
 
 „Es tut mir leid“, brachte er brüchig hervor. „Frau Noll... es tut mir so unendlich leid.“
 
-Mühsam stützte er sich am Regal ab und zog sich wieder auf die Beine. Den Stein am Boden würdigte er keines Blickes mehr. Mit steifen, tastenden Schritten wankte er zur Tür, griff nach der Klinke und drückte sie auf. Die kleine Glocke über dem Rahmen bimmelte hell und gleichgültig, als er hinaus in die beißende Kälte stolperte.
+Mühsam stützte er sich am Regal ab und zog sich wieder auf die Beine. Den Stein am Boden würdigte er keines Blickes mehr. Mit steifen, tastenden Schritten wankte er zur Tür, griff nach der Klinke und drückte sie auf. Über dem Rahmen schlug die kleine Messingglocke einmal hell an, als er hinaus in die beißende Kälte stolperte.
 
 Dann fiel die schwere Holztür hinter ihm ins Schloss.
 

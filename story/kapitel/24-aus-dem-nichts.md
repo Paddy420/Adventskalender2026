@@ -74,7 +74,7 @@ Erst jetzt, in der stillen Wärme seiner Arme, fiel ihr jener eine Satz aus dem 
 
 Nur aus dem Nichts kann die alte Erinnerung entspringen.
 
-Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte. Und deshalb war der Stein heute Abend selbst nach dem Erlöschen zu ihr zurückgekehrt – weil zwischen ihr und Patrick eben doch ein letzter, unzerstörbarer Funke geblieben war. Der Fluch hatte nur auf eine einzige Weise brechen können: indem zwei Menschen, denen alles genommen worden war, einander aus der vollkommenen Leere heraus noch einmal freiwillig wählten.
+Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte – und war damals vor Frida geflohen, noch bevor ein neuer Anfang möglich war. Deshalb war der Stein heute Abend selbst nach dem Erlöschen zu Svenja zurückgekehrt: weil sie nicht weggelaufen war, und weil ein Teil von Patrick sie auch ohne jede Erinnerung noch immer spürte. Der Fluch hatte nur auf eine einzige Weise brechen können: indem ein Mensch, dem alles genommen worden war, aus der vollkommenen Leere heraus noch einmal freiwillig liebte.
 
 Ende und Anfang im selben Atemzug.
 

@@ -20,7 +20,7 @@ Er zuckte zusammen. Seine ganze kultivierte Ruhe fiel von ihm ab. Sein Blick bli
 
 „Was ich kaputtmache?“, fuhr Svenja ihn an, und ihre Stimme überschlug sich fast. „Sie haben meine letzte Chance zerschlagen! Sie haben mich angelogen, mir ins Gesicht gesehen und mich einfach zuschauen lassen, wie ich Patrick Stück für Stück verliere!“
 
-Für einen Herzschlag schloss Doktor Brenner die Augen. Seine Schultern sackten kaum merklich ab, und ein tiefer, erschöpfter Schmerz legte sich über sein Gesicht. „Es tut mir leid“, flüsterte er brüchig. „Es tut mir unendlich leid – aber ich kann nicht anders.“
+Für einen Herzschlag schloss Doktor Brenner die Augen. Seine Schultern sackten kaum merklich ab, und ein tiefer, erschöpfter Schmerz legte sich über sein Gesicht. „Es tut mir leid“, flüsterte er brüchig. „Sie glauben gar nicht, wie leid – aber ich kann nicht anders.“
 
 Dann riss er die Augen wieder auf, und blinde Panik fegte jedes Zögern fort. „Geben Sie es her!“, rief er mit brechender Stimme.
 
@@ -82,7 +82,7 @@ Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – 
 
 „Svenja Noll. Der Zyklus läuft.“
 
-Es folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der Samstag in Frankenthal – und dahinter eine hastig gekritzelte Zeile: „Nach Flucht misstrauisch. Echte Legierungsdaten herausgegeben, um Vertrauen zu wahren.“ Direkt darunter hatte er ihre dankbare Nachricht vom Sonntagabend über den Termin am Dienstag notiert. Ganz unten auf der Seite stand der Eintrag von vorletzter Nacht.
+Es folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der Samstag in Frankenthal – und dahinter eine hastig gekritzelte Zeile: „Nach Flucht misstrauisch. Echte Legierungsdaten herausgegeben, um Vertrauen zu wahren – falsche Werte wären bei ihrer Metallprobe sofort aufgeflogen.“ Direkt darunter hatte er ihre dankbare Nachricht vom Sonntagabend über den Termin am Dienstag notiert. Ganz unten auf der Seite stand der Eintrag von vorletzter Nacht.
 
 „Werkstatt aufgebrochen. Spezialbad zerstört. Zyklus läuft geschätzt noch zwei Tage.“
 

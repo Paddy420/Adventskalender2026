@@ -2,7 +2,7 @@ Türchen sechzehn. Unverbindlich.
 
 Das kurze Summen des Fingersensors an der Haustür riss Svenja aus ihren Gedanken. Gleich darauf klickte das Schloss, und aus dem Flur drang ein Schwall eisiger Dezemberluft.
 
-Sie stand am Küchentresen, die Hände um eine lauwarme Teetasse gelegt. Draußen über den Gärten lag tiefe Dunkelheit. Der ganze Mittwoch war zäh und quälend still vergangen, seit sie gestern diesen furchtbaren Fehler begangen hatte. Die Küchenschublade neben ihrer Hüfte hatte sie heute kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
+Sie stand am Küchentresen, die Hände um eine lauwarme Teetasse gelegt. Draußen über den Gärten lag tiefe Dunkelheit. Der ganze Mittwoch war zäh und quälend still vergangen, seit sie gestern diesen furchtbaren Fehler begangen hatte. Zweimal war sie heute vergeblich am verschlossenen Antiquariat vorbeigelaufen, Doktor Brenners Handy blieb stumm, und die Küchenschublade neben ihrer Hüfte hatte sie kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
 
 Im Flur war sofort das eifrige Trappeln von Pfoten zu hören. May drängelte sich wie immer als Erste vor, die Rute in wilder Bewegung, und tänzelte begeistert um Patrick herum.
 
@@ -50,7 +50,7 @@ Svenja hob den Blick zum oberen Stockwerk, genau über dem Laden.
 
 Hinter den weißen Gardinen der Wohnung brannte ein warmes, ruhiges Licht.
 
-Svenjas Finger verkrampften sich in der Leine. Einen Augenblick später glitt eine dunkle Silhouette langsam an der beleuchteten Scheibe vorbei und verschwand wieder im Raum.
+Svenja zog unwillkürlich die Leine kürzer. Einen Augenblick später glitt eine dunkle Silhouette langsam an der beleuchteten Scheibe vorbei und verschwand wieder im Raum.
 
 Er war nicht geflohen. Er war nicht einmal verreist. Er saß einfach da oben im Warmen, ignorierte ihre Anrufe und wartete hinter verschlossenen Türen ab, während ihr ganzes Leben Stunde um Stunde zerfiel.
 
@@ -58,7 +58,7 @@ May merkte, dass Svenja nicht weiterging. Die Hündin drehte sich um, kam zurüc
 
 Svenjas Blick glitt von dem hellen Fenster hinunter zu dem schmalen, dunklen Durchgang neben dem Geschäft, der zum ummauerten Hof führte.
 
-Plötzlich war ein Bild von letzter Woche wieder gestochen klar vor ihren Augen. Der scharfe Windstoß im kleinen Hinterhof. Das harte Klacken der schweren Holztür, die hinter ihnen ins Schloss gefallen war. Und Doktor Brenner, wie er sich verlegen den Nacken rieb, sich neben dem Türrahmen bückte und den alten, gusseisernen Blumentopf zur Seite kippte. Darunter hatte ein kleiner, dunkel angelaufener Ersatzschlüssel gelegen.
+Plötzlich war ein Bild von letzter Woche wieder gestochen klar vor ihren Augen. Der scharfe Windstoß im kleinen Hinterhof. Das harte Klacken der schweren Holztür, die hinter ihnen ins Schloss gefallen war. Und Doktor Brenner, wie er verlegen lächelte, sich neben dem Türrahmen bückte und den alten, gusseisernen Blumentopf zur Seite kippte. Darunter hatte ein kleiner, dunkel angelaufener Ersatzschlüssel gelegen.
 
 Svenja schluckte. Sie war noch nie in ihrem Leben irgendwo eingebrochen. Sie entschuldigte sich normalerweise sogar, wenn jemand anderes sie im Supermarkt anrempelte.
 

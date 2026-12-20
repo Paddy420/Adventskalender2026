@@ -2,7 +2,7 @@ Türchen einundzwanzig. Ein letztes Leuchten.
 
 Einen langen, atemlosen Moment bewegte sich niemand in der Werkstatt.
 
-Durch die offene Tür strömte eisige Luft herein, ließ einen losen Zettel von der Werkbank flattern und trug das leise Brummen eines Lieferwagens aus der Nachbarstraße mit sich. Doktor Brenners Brust hob und senkte sich heftig. Sein Mantelkragen war auf einer Seite nach innen geklappt, als hätte er das Haus in blinder Eile verlassen. Doch er schien die Kälte gar nicht zu spüren. Er sah nur Frida an – mit einem so unverstellten, ungeschützten Schmerz, als blicke er in ein Wunder, das er nicht berühren durfte.
+Durch die offene Tür strömte eisige Luft herein, ließ einen losen Zettel von der Werkbank flattern und trug das leise Brummen eines Lieferwagens aus der Nachbarstraße mit sich. Doktor Brenners Brust hob und senkte sich heftig. Seine Hände waren rot vor Frost, das graue Haar zerzaust und der Schal hing ihm locker über der Schulter. Doch er schien die Kälte gar nicht zu spüren. Er sah nur Frida an – mit einem so unverstellten, ungeschützten Schmerz, als blicke er in ein Wunder, das er nicht berühren durfte.
 
 Dicht neben Svenja stand May auf. Sie hatte die letzte Nacht im Antiquariat nicht vergessen. Ihr Nackenhaar sträubte sich, und aus ihrer Kehle drang ein tiefes, warnendes Knurren.
 
@@ -18,7 +18,7 @@ Svenja zog langsam die kleine Metalldose aus ihrer Manteltasche. Selbst durch da
 
 „Sie haben nicht das geringste Recht, mich um irgendetwas zu bitten“, sagte sie. Ihre Stimme klang ruhiger, als sie sich anfühlte. „Ich habe Ihr Notizbuch gelesen, Doktor Brenner. Jede einzelne Seite. Sie haben mich wochenlang belogen – und Sie haben mir den Stein gezielt als Köder ausgelegt.“
 
-Einen Herzschlag lang schloss er die Augen. Jeder Versuch einer Ausrede starb ihm auf den Lippen.
+Stumm schloss er die Augen. Jeder Versuch einer Ausrede starb ihm auf den Lippen.
 
 Frida warf Svenja einen verwirrten Seitenblick zu. „Was für ein Stein? Svenja, redet ihr von deinem Erbstück? Und was hat dieser Mann damit zu tun?“
 
@@ -54,7 +54,7 @@ Kein Laut regte sich. Dann drehte Frida langsam den Kopf zu Doktor Brenner. Alle
 
 Sofort schrillten bei Svenja alle Alarmglocken. Sie sah, wie Fridas Blick flackerte, wie sich zwischen ihren Augenbrauen eine tiefe Falte eingrub und ihre linke Hand unbewusst zuckte, als wolle sie sich an die Schläfe fassen.
 
-Doktor Brenner sah es auch. Blankes Entsetzen trat in seine Augen. Er presste den Rücken gegen die Tür, die Finger verkrampft in den Stoff seines Mantels gekrallt. „Nein“, hauchte er tonlos. „Nein, bitte denk nicht darüber nach.“
+Doktor Brenner sah es auch. Blankes Entsetzen trat in seine Augen. Er presste den Rücken gegen das Holz, die Hände flach an die Tür gedrückt. „Nein“, hauchte er tonlos. „Nein, bitte denk nicht darüber nach.“
 
 „Hören Sie auf!“, schnitt Svenja ihm scharf das Wort ab und schob sich halb vor Frida. „Sagen Sie kein einziges Wort mehr! Sie wissen ganz genau, was passiert, wenn Sie weiterreden.“
 

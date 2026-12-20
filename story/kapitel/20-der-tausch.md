@@ -54,9 +54,11 @@ Patrick nickte, holte eine zweite Tasse aus dem Schrank, schenkte ihr ein und st
 
 Seine Schritte entfernten sich die Treppe hinauf. Oben knackte leise der Schreibtischstuhl. Die Tür zum Arbeitszimmer blieb wie immer offen – und fühlte sich trotzdem an, als hätte er sie hinter sich ins Schloss geworfen.
 
+Wie betäubt sank Svenja zurück aufs Sofa, die kalte Kaffeetasse unberührt vor sich. Die schlaflose Nacht holte sie mit voller Wucht ein. Stundenlang starrte sie ins Leere, döste zwischendurch erschöpft weg und schreckte jedes Mal mit klopfendem Herzen wieder auf. Als das fahle Licht hinter den dünnen Vorhängen bereits in den frühen Nachmittag kippte, fuhr sie endlich hoch.
+
 Ihr lief nicht mehr bloß die Zeit davon. Es waren höchstens noch Stunden.
 
-Svenja trat an die Küchenschublade, zog sie auf und hob die kleine Metalldose heraus. Schon beim Aufdrehen des Deckels schlug ihr eine trockene, beißende Hitze entgegen.
+Rasch trat Svenja an die Küchenschublade, zog sie auf und hob die kleine Metalldose heraus. Schon beim Aufdrehen des Deckels schlug ihr eine trockene, beißende Hitze entgegen.
 
 Der Stein darin hatte sein milchiges Grau beinahe vollständig verloren. Er glühte so hell und klar wie geschmolzenes Bernsteinglas – nur noch ein hauchdünner, trüber Schleier hing am äußersten Rand der Messingfassung.
 
@@ -74,7 +76,7 @@ Sie holte das Leder-Notizbuch aus dem Wohnzimmer, steckte es in ihre Handtasche,
 
 In der ruhigen Sackgasse von Frankenthal hing feiner Winterdunst über dem Pflaster.
 
-Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp. Die klare Morgenluft hatte den beißenden Geruch des zerschlagenen Spezialbads fast vertrieben, doch ein schwacher, säuerlicher Nachklang hing noch zwischen den Regalen – vermischt mit dem warmen Duft von frischem Tee. Neben einer Blechschale voller winziger Zahnräder stand Fridas Keramikbecher. Eine Zimtstange ragte schräg über den Rand.
+Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp. Die klare Winterluft hatte den beißenden Geruch des zerschlagenen Spezialbads fast vertrieben, doch ein schwacher, säuerlicher Nachklang hing noch zwischen den Regalen – vermischt mit dem warmen Duft von frischem Tee. Neben einer Blechschale voller winziger Zahnräder stand Fridas Keramikbecher. Eine Zimtstange ragte schräg über den Rand.
 
 Für einen kurzen Augenblick hielt Svenja auf der Schwelle inne. Da war sie – warmherzig, mitten in ihrem eigenen Leben, zwölf Jahre nach allem, was in jener verblassten Tinte geschrieben stand. Kein Wort über früher, ermahnte Svenja sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
 
@@ -110,4 +112,4 @@ In genau diesem Augenblick bimmelte die kleine Türglocke hell und scharf.
 
 Ein Schwall eisiger Luft fegte in die Werkstatt. Beide Frauen fuhren herum.
 
-Im offenen Türrahmen stand Doktor Arthur Brenner – blass, atemlos, den Mantel nur hastig übergeworfen. Und sein Blick ging nicht zu Svenja, sondern direkt in Fridas Gesicht.
+Im offenen Türrahmen stand Doktor Arthur Brenner – blass, durchgefroren und atemlos, den langen Mantel offen vom hastigen Lauf durch die Gasse. Und sein Blick ging nicht zu Svenja, sondern direkt in Fridas Gesicht.

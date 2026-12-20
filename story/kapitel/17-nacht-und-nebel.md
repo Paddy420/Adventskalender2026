@@ -1,6 +1,6 @@
 Türchen siebzehn. Nacht und Nebel.
 
-Einen endlosen Herzschlag lang stand Svenja einfach nur da, mitten im hellen Licht der Küche, und starrte ihn an. Ihr Hals fühlte sich an, als hätte jemand eine eiskalte Hand darum gelegt.
+Reglos stand Svenja mitten in der Küche und starrte ihn an. Ihr Hals fühlte sich an, als hätte jemand eine eiskalte Hand darum gelegt.
 
 Patrick wartete noch immer auf eine Antwort, das Gewicht leicht von einem Fuß auf den anderen verlagert, ein höfliches, vorsichtiges Lächeln auf den Lippen.
 
