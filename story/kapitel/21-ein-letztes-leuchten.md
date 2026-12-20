@@ -24,7 +24,7 @@ Frida warf Svenja einen verwirrten Seitenblick zu. „Was für ein Stein? Svenja
 
 „Er hat vorgestern Nacht dein Spezialbad zerschlagen“, erwiderte Svenja, ohne Doktor Brenner aus den Augen zu lassen. „Deswegen waren Gold und Silber noch da. Er wollte verhindern, dass du die Fassung öffnest.“
 
-Frida runzelte die Stirn, stellte sich schützend neben Svenja und musterte den hageren Mann an der Tür mit offenem Misstrauen. „Stimmt das? Sind Sie nachts in meine Werkstatt eingebrochen?“ Sie verengte die Augen, als ihr Blick erneut an seinem verstörten Gesicht hängen blieb. „Und warum schauen Sie mich die ganze Zeit so an? Wir kennen uns doch gar nicht!“
+Frida runzelte die Stirn, stellte sich schützend neben Svenja und musterte den hageren Mann an der Tür mit offenem Misstrauen. „Stimmt das? Sind Sie nachts in meine Werkstatt eingebrochen?“ Sie verengte die Augen, als ihr Blick erneut an seinem verstörten Gesicht hängen blieb. „Und warum schauen Sie mich die ganze Zeit so seltsam an? Wir kennen uns doch gar nicht!“
 
 Bei diesen letzten Worten ging ein kurzes Beben durch Doktor Brenners Schultern, als hätte sie ihn geschlagen.
 
