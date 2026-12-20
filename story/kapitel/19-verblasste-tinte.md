@@ -74,4 +74,4 @@ Sie beugte sich unwillkürlich ein Stück tiefer über die Seiten. Kein Laut dra
 
 Darunter folgte ein kleiner Abstand. Am unteren Rand der vergilbten Seite standen die letzten Zeilen vor zwölf Jahren Stille.
 
-„Alles war fort. Ihr Lachen für mich, mein Name auf ihren Lippen, all unsere gemeinsamen Jahre. Nur eine einzige Gewohnheit war ihr geblieben. Sie rührte ihren Tee noch immer mit einer Zimtstange um.“
+„Alles war fort. Ihr Lachen für mich, mein Name auf ihren Lippen, all unsere gemeinsamen Jahre. Nur die eine kleine Eigenart, auf die ich sie an unserem allerersten Abend angesprochen habe, war ihr geblieben. Sie rührt ihren Tee noch immer mit einer Zimtstange um.“
