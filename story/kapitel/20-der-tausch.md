@@ -32,15 +32,15 @@ Langsam trat sie zurück ans Sofa, nahm die gefaltete Archiv-Abschrift auf und s
 
 Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach acht die Treppe herunterkam.
 
-Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press.
+Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press. Als das Wasser kochte, goss er es auf und setzte den Deckel obenauf.
 
 Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt, und beobachtete jede seiner Bewegungen.
 
-Neben ihr stand May auf, trottete mit wedelnder Rute zu Patrick hinüber und drückte ihre dunkle Schulter vertraut gegen sein Bein. Patrick blickte hinunter, lächelte kurz und ein wenig überrascht und tätschelte ihr flüchtig den Kopf.
+Während der Kaffee zog, stand May neben ihr auf, trottete mit wedelnder Rute zu Patrick hinüber und drückte ihre dunkle Schulter vertraut gegen sein Bein. Patrick blickte hinunter, lächelte kurz und ein wenig überrascht und tätschelte ihr flüchtig den Kopf.
 
 „Na, du“, sagte er freundlich. Kein Kosename. Kein tiefes Herunterbeugen.
 
-Als das Wasser aufgekocht war, goss er das Kaffeepulver auf, drückte den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
+Danach lehnte er schweigend an der Arbeitsplatte und schaute kurz auf sein Handy, während zwischen ihnen die stillen Minuten verstrichen. Schließlich drückte er den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
 
 „Ach, sorry“, sagte er. „Willst du auch noch einen Kaffee? Äh... trinkst du ihn schwarz, oder mit Milch?“
 
