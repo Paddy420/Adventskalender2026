@@ -32,7 +32,7 @@ Langsam trat sie zurück ans Sofa, nahm die gefaltete Archiv-Abschrift auf und s
 
 Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach acht die Treppe herunterkam.
 
-Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press. Als das Wasser kochte, goss er es auf und setzte den Deckel obenauf.
+Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press. Als das Wasser kochte, goss er es auf und setzte den Deckel obenauf.
 
 Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt. Ihre Augen brannten von den langen, wachen Stunden auf dem Sofa, doch ihr Blick verfolgte jede seiner Bewegungen.
 
