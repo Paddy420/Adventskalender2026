@@ -14,7 +14,7 @@ Zwanzig Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, 
 
 Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Hastig blätterte sie wieder zurück nach hinten – vorbei an den drei leeren Seiten, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den allerletzten beiden Blättern fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
 
-Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner gegen seine eigenen Zweifel angeschrieben. Zeile für Zeile kreisten seine Notizen um jenen rätselhaften Satz aus der vergilbten Abschrift – das Nichts und die alte Erinnerung. Aus lauter Verzweiflung hatte er sich in eine einzige, grausame Deutung verrannt.
+Die Schrift hier war eng, steil und gehetzt, als hätte Doktor Brenner jeden Gedanken hastig festhalten müssen. Zeile für Zeile kreisten seine Notizen um jenen rätselhaften Satz aus der vergilbten Abschrift – das Nichts und die alte Erinnerung. Und am Ende stand eine einzige, grausame Schlussfolgerung.
 
 Einen Tausch.
 
@@ -22,7 +22,7 @@ Einen Tausch.
 
 Darunter standen nur noch zwei kurze Zeilen, so tief ins Papier gedrückt, dass die Feder beinahe die Seite angeritzt hatte.
 
-„Ich opfere ihre Ehe für meine. Und ich werde mir das niemals verzeihen.“
+„Ich opfere ihre Ehe für meine. Aber ich habe keine andere Wahl.“
 
 Einen Moment lang war nur Mays ruhiges Atmen auf ihrer Decke zu hören.
 
@@ -32,9 +32,9 @@ Langsam trat sie zurück ans Sofa, nahm die gefaltete Archiv-Abschrift auf und s
 
 Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach acht die Treppe herunterkam.
 
-Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zum Küchentresen, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press.
+Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die kühlen Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press.
 
-Svenja lehnte an der Kante der Arbeitsplatte, eine kalt gewordene Tasse Tee neben sich, und beobachtete jede seiner Bewegungen.
+Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt, und beobachtete jede seiner Bewegungen.
 
 Neben ihr stand May auf, trottete mit wedelnder Rute zu Patrick hinüber und drückte ihre dunkle Schulter vertraut gegen sein Bein. Patrick blickte hinunter, lächelte kurz und ein wenig überrascht und tätschelte ihr flüchtig den Kopf.
 
@@ -46,9 +46,9 @@ Als das Wasser aufgekocht war, goss er das Kaffeepulver auf, drückte den Stempe
 
 Für eine Sekunde fühlte sich die Küche doppelt so kalt an. Zehn Jahre lang hatte er ihr jeden einzelnen Morgen ohne nachzudenken schwarzen Kaffee gemacht.
 
-„Schwarz“, erwiderte Svenja ruhig, obwohl ihre Stimme kaum lauter war als ein Flüstern. „Aber danke, ich hab schon Tee.“
+„Schwarz“, erwiderte Svenja ruhig, obwohl ihre Stimme kaum lauter war als ein Flüstern. „Gern.“
 
-Patrick nickte erleichtert, wischte mit dem Daumen ein einzelnes Krümelchen Kaffeepulver vom Tresen und warf einen Blick auf die Uhr an seinem Handgelenk. „Alles klar. Ich muss dann auch direkt hoch an den Rechner, ich hab gleich meinen ersten Termin. Wenn irgendwas ist, sag Bescheid, ja? Schönen Tag dir, Svenja.“
+Patrick nickte, holte eine zweite Tasse aus dem Schrank, schenkte ihr ein und stellte sie auf den Tresen. Dann wischte er mit dem Daumen ein einzelnes Krümelchen Kaffeepulver von der Arbeitsplatte und warf einen Blick auf die Uhr an seinem Handgelenk. „Alles klar. Ich muss dann auch direkt hoch an den Rechner, ich hab gleich meinen ersten Termin. Wenn irgendwas ist, sag Bescheid, ja? Schönen Tag dir, Svenja.“
 
 „Dir auch“, sagte sie.
 
@@ -74,9 +74,9 @@ Sie holte das Leder-Notizbuch aus dem Wohnzimmer, steckte es in ihre Handtasche,
 
 In der ruhigen Sackgasse von Frankenthal hing feiner Winterdunst über dem Pflaster.
 
-Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp. Die klare Winterluft hatte den beißenden Geruch des zerschlagenen Spezialbads fast vertrieben, doch ein schwacher, säuerlicher Nachklang hing noch zwischen den Regalen – vermischt mit dem warmen Duft von frischem Tee. Neben einer Blechschale voller winziger Zahnräder stand Fridas Keramikbecher. Eine Zimtstange ragte schräg über den Rand.
+Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp. Die klare Morgenluft hatte den beißenden Geruch des zerschlagenen Spezialbads fast vertrieben, doch ein schwacher, säuerlicher Nachklang hing noch zwischen den Regalen – vermischt mit dem warmen Duft von frischem Tee. Neben einer Blechschale voller winziger Zahnräder stand Fridas Keramikbecher. Eine Zimtstange ragte schräg über den Rand.
 
-Für einen kurzen Augenblick blieb Svenja wie angewurzelt stehen. Da stand sie – warmherzig, mitten in ihrem eigenen Leben, zwölf Jahre nach allem, was in jener verblassten Tinte geschrieben stand. Kein Wort über früher, ermahnte Svenja sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
+Für einen kurzen Augenblick hielt Svenja auf der Schwelle inne. Da war sie – warmherzig, mitten in ihrem eigenen Leben, zwölf Jahre nach allem, was in jener verblassten Tinte geschrieben stand. Kein Wort über früher, ermahnte Svenja sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
 
 Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Mensch, du siehst ja aus wie der Tod auf Latschen! Komm rein – und wen hast du denn da Süßes dabei?“
 
