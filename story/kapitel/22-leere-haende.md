@@ -2,7 +2,7 @@ Türchen zweiundzwanzig. Leere Hände.
 
 Die Haut auf Svenjas Handfläche brannte noch von der eben erloschenen Glut, doch der Stein darauf fühlte sich an wie ein Stück Eis aus einer gefrorenen Pfütze.
 
-Kein bernsteinfarbener Schimmer spiegelte sich mehr in den kleinen Glasschalen auf der Werkbank. Das fremde, goldene Licht war verschwunden, als hätte jemand im Nebenraum einen Schalter umgelegt. Zurück blieb nur das fahle Grau eines frühen Dezembernachmittags, der draußen vor den hohen Fenstern langsam in die Dämmerung kippte.
+Kein bernsteinfarbener Schimmer spiegelte sich mehr in den kleinen Glasschalen auf der Werkbank. Das fremde, goldene Licht war verschwunden, als hätte jemand im Nebenraum einen Schalter umgelegt. Zurück blieb nur das fahle Grau eines späten Dezembernachmittags, der draußen vor den hohen Fenstern langsam in die Dämmerung kippte.
 
 Hinter Svenja löste May sich aus ihrer geduckten Haltung. Sie schnaubte einmal leise, hob den Kopf und trat vorsichtig einen Schritt näher an Svenjas Knie. Was immer sie eben noch zurückgetrieben hatte, war fort.
 
@@ -24,13 +24,13 @@ Dicht vor ihm blieb Svenja stehen. Sie griff nach seiner rechten Hand, die schla
 
 Doktor Brenner blickte hinab in seine Hand. Ein brüchiges, kaum hörbares Ausatmen löste sich aus seiner Kehle, als fiele eine Last von zwölf Jahren endlich von seinen Schultern. Mit einer behutsamen, fast feierlichen Bewegung wandte er sich von Svenja ab und drehte sich zu Frida um.
 
-Zwei unsichere Schritte trugen ihn in die Mitte der Werkstatt. Dort blieb er stehen. Er machte keine Anstalten, sie zu berühren. Er hielt den kalten Stein fest in seiner Faust und sah einfach nur in ihr Gesicht – mit einer so nackten, verzweifelten Hoffnung, dass selbst die Luft im Raum stillzustehen schien.
+Zwei unsichere Schritte trugen ihn in die Mitte der Werkstatt. Dort blieb er stehen. Er machte keine Anstalten, sie zu berühren. Er hielt den schweren Stein fest in seiner Faust und sah einfach nur in ihr Gesicht – mit einer so nackten, verzweifelten Hoffnung, dass selbst die Luft im Raum stillzustehen schien.
 
 Nichts geschah.
 
-Draußen vor dem gekippten Fenster raschelte der kalte Wind in den dürren Zweigen eines Strauchs. Zwischen den Regalen hing noch immer der leise Geruch von kaltem Tee und Metallspänen.
+Draußen vor dem gekippten Fenster raschelte der Winterwind in den dürren Zweigen eines Strauchs. Zwischen den Regalen hing noch immer der leise Geruch von abgekühltem Tee und Metallspänen.
 
-Frida rührte sich nicht. Kein Erkennen flackerte in ihren Augen auf, kein plötzliches Stocken, keine Wärme. Nur nacktes Unbehagen. Langsam wich sie einen Schritt hinter die Werkbank zurück und umklammerte mit beiden Händen die hölzerne Tischkante.
+Frida rührte sich nicht. Kein Erkennen flackerte in ihren Augen auf, kein plötzliches Stocken, keine Wärme. Nur blankes Unbehagen. Langsam wich sie einen Schritt hinter die Werkbank zurück und umklammerte mit beiden Händen die hölzerne Tischkante.
 
 „Ich kenne Sie nicht“, sagte sie klar, doch ein feines Zittern lag unter ihren Worten. „Bitte gehen Sie jetzt. Sofort – sonst rufe ich die Polizei.“
 
@@ -38,15 +38,15 @@ Doktor Brenner blinzelte. Einmal. Dann noch einmal, als habe er die Sprache nich
 
 „Frida...“, flüsterte er. Kaum mehr als ein Hauch.
 
-Frida blieb völlig reglos. Kein Zucken ging über ihr Gesicht, kein fernes Echo flackerte hinter ihren Augen auf. Sie sah ihn einfach nur an wie einen verstörten Fremden, der sich in ihren Laden verirrt hatte. „Raus hier“, wiederholte sie mit festerer Stimme. „Auf der Stelle.“
+Frida schüttelte nur ungläubig den Kopf, die Finger weiß um die Tischkante geklammert. In ihrem Blick lag nicht die Spur eines Echos – sie sah ihn einfach nur an wie einen verstörten Fremden, der sich in ihren Laden verirrt hatte. „Raus hier“, wiederholte sie mit festerer Stimme. „Auf der Stelle.“
 
 Ein langes, qualvolles Schweigen legte sich zwischen sie.
 
 Doktor Brenners Schultern sackten nach vorn. Sein Blick fiel zurück auf seine geschlossene Faust – auf das kalte, nutzlose Stück Metall darin. Ein heiserer Laut brach aus seiner Kehle, irgendwo zwischen Wut und einem erstickten Schluchzen.
 
-Er holte aus und schmetterte den Stein mit aller Kraft auf den harten Steinboden der Werkstatt.
+Er holte aus und schmetterte den Stein mit aller Kraft auf den harten Boden der Werkstatt.
 
-Ein scharfes, metallisches Knallen hallte von den Regalen wider. Der Stein sprang zweimal hart auf, schlitterte über den Boden und blieb am hölzernen Bein der Werkbank liegen – unversehrt, ohne einen einzigen neuen Kratzer, trüb und kalt wie zuvor.
+Ein scharfes, metallisches Knallen hallte von den Regalen wider. Der Stein sprang zweimal hart auf, schlitterte ein Stück weiter und blieb am hölzernen Bein der Werkbank liegen – unversehrt, ohne einen einzigen neuen Kratzer, trüb und kalt wie zuvor.
 
 Als hätte der Wurf ihm den letzten Halt geraubt, knickte Doktor Brenner ein. Seine Hand fand gerade noch die Kante eines niedrigen Regals, an dem er halb hinabglitt, bis er mit gebeugtem Rücken am Boden hockte. Die andere Hand presste er flach vor den Mund. Seine hageren Schultern bebten.
 
@@ -64,7 +64,7 @@ Dann fiel die schwere Holztür hinter ihm ins Schloss.
 
 Einen langen Augenblick sagte niemand ein Wort.
 
-Unten am Tischbein lag der Stein auf dem kalten Boden. Oben auf der Werkbank ruhte noch immer der kleine Deckel von Svenjas Metalldose neben dem Schleifgerät. Svenja sah hinab auf das verfluchte Ding und rührte keinen Finger. Sie würde es nicht mehr anfassen. Nie wieder.
+Unten am Tischbein lag der Stein still und grau. Oben auf der Werkbank ruhte noch immer der kleine Deckel von Svenjas Metalldose neben dem Schleifgerät. Svenja sah hinab auf das verfluchte Ding und rührte keinen Finger. Sie würde es nicht mehr anfassen. Nie wieder.
 
 Hinter der Werkbank stieß Frida einen zittrigen Atemzug aus. Mit einer schnellen Bewegung wandte sie sich um und griff nach dem schnurlosen Telefon, das neben einer Dose voller Feilen im Regal stand. Ihre Hand zitterte, als sie den Hörer aus der Schale hob.
 
@@ -78,15 +78,15 @@ Frida hielt inne und sah Svenja erschrocken an. „Aber Svenja, der Mann hat mei
 
 Svenja schluckte schwer und hielt ihrem Blick stand. „Er tut dir nichts mehr, das verspreche ich dir. Niemals wieder. Bitte vertrau mir dieses eine Mal noch.“ Ihre Stimme kippte leicht weg. „Ich erklär dir alles, sobald ich kann. Wirklich alles. Aber ich muss jetzt sofort nach Hause.“
 
-Einen langen Moment musterte Frida Svenjas tränenüberströmtes Gesicht. Das Misstrauen wich langsam aus ihren Augen und machte stiller Sorge Platz. Schließlich legte sie das Telefon zurück ins Regal und umschloss Svenjas eisige Hand mit ihren warmen, kräftigen Goldschmiedefingern.
+Schweigend musterte Frida Svenjas tränenüberströmtes Gesicht. Das Misstrauen wich langsam aus ihren Augen und machte stiller Sorge Platz. Schließlich legte sie das Telefon zurück ins Regal und umschloss Svenjas eisige Hand mit ihren warmen, kräftigen Goldschmiedefingern.
 
 „Kannst du überhaupt fahren, so wie du aussiehst?“, fragte sie leise.
 
 „Ich muss“, erwiderte Svenja.
 
-Frida nickte langsam. Ihr Blick glitt noch einmal hinab zu dem trüben Anhänger neben dem Tischbein. „Soll ich dir dein Erbstück nicht wenigstens in ein Tuch wickeln?“
+Frida nickte langsam. Ihr Blick glitt mit sichtbarem Unbehagen hinab zu dem trüben Anhänger neben dem Tischbein. „Und was... was machst du mit diesem Ding? Willst du es wirklich hier liegen lassen?“
 
-„Nein“, sagte Svenja sofort. „Lass es liegen. Feg es weg, wirf es in den Müll, ganz egal. Ich will es nie wieder sehen.“
+„Ja“, sagte Svenja sofort. „Lass es liegen. Feg es weg, wirf es in den Müll, ganz egal. Ich will es nie wieder sehen.“
 
 Ohne noch einmal zum Boden zu blicken, hakte sie die Leine an Mays Halsband fest, drückte kurz Fridas Arm und verließ die Werkstatt.
 
@@ -108,16 +108,16 @@ Svenja stieg aus, öffnete die hintere Tür für May und ging die wenigen Schrit
 
 Sie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf.
 
-Warme Luft schlug ihr entgegen, dazu der vertraute, schlichte Geruch von getoastetem Brot und frischem Tee aus der Küche. May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
+Warme Luft schlug ihr entgegen, dazu der vertraute, schlichte Geruch von getoastetem Brot aus der Küche. May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
 
-Aus Richtung der Küche näherten sich ruhige Schritte. Patrick trat in den Flur. Er trug noch den dunklen Pullover vom Morgen und trocknete mit einem Geschirrtuch eine große Tasse ab.
+Aus Richtung der Küche näherten sich ruhige Schritte. Patrick trat in den Flur. Er trug noch den dunklen Pullover vom Morgen und hielt eine leere Tasse in der Hand.
 
 Für einen grausamen, unbedachten Herzschlag wartete Svenjas ganzer Körper auf das vertraute Grinsen. Auf ein leises „Na, mein Engel“. Darauf, dass er wie immer alles stehen und liegen ließ, um zuerst May zu begrüßen.
 
-May trabte zielstrebig zu ihm hinüber und drückte ihre feuchte Nase begeistert gegen sein Schienbein. Patrick schaute hinunter, lächelte kurz und ein wenig überrascht und klopfte ihr sacht auf die Flanke.
+May trabte zielstrebig zu ihm hinüber und drückte ihre feuchte Nase begeistert gegen sein Schienbein. Patrick stutzte einen Moment, dann huschte ein verblüfftes, freundliches Lächeln über sein Gesicht, und er klopfte ihr behutsam auf die Flanke.
 
 Dann hob er den Blick zu Svenja.
 
-Zwei Schritte vor ihr blieb er stehen und ließ das Geschirrtuch sinken. Seine Augen waren offen, ruhig und aufmerksam – und vollkommen fremd. Keine Spur von zehn gemeinsamen Jahren. Nicht einmal der blasseste Schatten einer Erinnerung.
+Zwei Schritte vor ihr blieb er stehen. Seine Augen waren offen, ruhig und aufmerksam – und vollkommen fremd.
 
 „Guten Abend, Svenja“, sagte er freundlich. „Alles in Ordnung bei dir?“
