@@ -2,17 +2,17 @@ Türchen dreiundzwanzig. Zwei Fremde.
 
 Die Haustür klickte hinter Svenja leise ins Schloss.
 
-Zwei Schritte vor ihr stand ihr Ehemann im warmen Licht des Flurs, ein Geschirrtuch locker über der rechten Hand, und sah sie mit der offenen, freundlichen Besorgnis eines Menschen an, der ihr eigentlich kaum begegnet war.
+Zwei Schritte vor ihr stand ihr Ehemann im warmen Licht des Flurs, eine leere Tasse in der Hand, und sah sie mit der offenen, freundlichen Besorgnis eines Menschen an, der ihr eigentlich kaum begegnet war.
 
 „Hallo“, brachte Svenja schließlich heraus. Ihre eigene Stimme klang dünn, als hätte sie tagelang kein Wort gesprochen. „Ja... es geht schon. Es war nur ein verdammt langer Tag.“
 
 Patrick musterte sie einen Moment länger. Sein Blick glitt über ihre geröteten Augen, über die kalten, blassen Wangen und die verkrampften Finger, mit denen sie noch immer den Stoff ihres Mantels zusammenhielt. Keine Spur von Ungeduld lag in seinem Gesicht. Nur diese ruhige, unaufgeregte Aufmerksamkeit, die Svenja früher so oft den Boden unter den Füßen zurückgegeben hatte.
 
-„Du zitterst ja“, sagte er leise und warf das Geschirrtuch über seine Schulter. „Komm erst mal aus dem kalten Mantel raus. Ich hab gerade sowieso Wasser aufgesetzt – ich mach dir schnell einen heißen Tee, ja?“
+„Du zitterst ja“, sagte er leise. „Komm erst mal aus dem kalten Mantel raus. Ich hab gerade sowieso Wasser aufgesetzt – ich mach dir schnell einen heißen Tee, ja?“
 
 Noch bevor Svenja antworten konnte, drehte er sich um und ging zurück in die Küche. Kurz darauf summte der Wasserkocher leise an.
 
-Svenja blieb einen Augenblick allein im Flur stehen. Neben ihr saß May auf den hellen Fliesen, ein Ohr angelegt, das andere wachsam aufgestellt, und sah ihr mit dunklen Augen entgegen. Langsam bückte Svenja sich, hakte die Leine ab und legte sie auf das kleine Hunderegal neben der Tür.
+Svenja blieb einen Augenblick allein im Flur stehen. Neben ihr saß May auf den hellen Fliesen, ein Ohr angelegt, das andere wachsam aufgestellt, und sah ihr mit dunklen Augen entgegen. Kurz strich Svenja ihr gedankenverloren über den Kopf.
 
 Dann streifte sie den schweren Mantel von den Schultern und hob ihn an, um ihn an seinen Haken zu hängen.
 
