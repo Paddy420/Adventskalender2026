@@ -1,4 +1,4 @@
-Türchen einundzwanzig. Das letzte Licht.
+Türchen einundzwanzig. Ein letztes Leuchten.
 
 Einen langen, atemlosen Moment bewegte sich niemand in der Werkstatt.
 
