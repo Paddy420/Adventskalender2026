@@ -106,7 +106,7 @@ Svenja stieg aus, öffnete die hintere Tür für May und ging die wenigen Schrit
 
 Sie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf.
 
-Warme Luft schlug ihr entgegen, dazu der vertraute Geruch ihres Zuhauses. May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
+May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
 
 Aus Richtung der Küche näherten sich ruhige Schritte. Patrick trat in den Flur. Er trug noch den dunklen Pullover vom Morgen und hielt eine leere Tasse in der Hand.
 

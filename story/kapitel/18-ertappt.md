@@ -50,7 +50,7 @@ Svenja ging in die Hocke, schlang beide Arme um den dunklen Hundekörper und ver
 
 Der Fingersensor an der Haustür summte leise, und das Schloss klickte.
 
-Drinnen empfing sie wohlige Wärme und tiefe Stille. Von oben drang kein einziger Laut. Patrick schlief fest.
+Drinnen lag das Haus in tiefer Stille. Von oben drang kein einziger Laut. Patrick schlief fest.
 
 Im dunklen Flur hakte Svenja May von der Leine und bückte sich nach ihren Schnürstiefeln. Ihre Finger waren noch so klamm und zittrig, dass sie erst den falschen Knoten zuzog und beim Aufstehen beinahe über ihre eigenen abgestellten Schuhe stolperte. Mit einem tiefen Ausatmen fing sie sich an der Wand ab, hängte den Mantel an den Haken und tappte auf Socken hinüber ins Wohnzimmer.
 

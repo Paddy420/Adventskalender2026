@@ -110,6 +110,6 @@ Svenja schob die rechte Hand in ihre Manteltasche. Selbst durch das dünne Metal
 
 In genau diesem Augenblick bimmelte die kleine Türglocke hell und scharf.
 
-Ein Schwall eisiger Luft fegte in die Werkstatt. Beide Frauen fuhren herum.
+Die schwere Holztür flog bis zum Anschlag auf. Beide Frauen fuhren herum.
 
 Im offenen Türrahmen stand Doktor Arthur Brenner – blass, durchgefroren und atemlos, den langen Mantel offen vom hastigen Lauf durch die Gasse. Und sein Blick ging nicht zu Svenja, sondern direkt in Fridas Gesicht.

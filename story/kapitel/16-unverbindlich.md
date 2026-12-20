@@ -1,6 +1,6 @@
 Türchen sechzehn. Unverbindlich.
 
-Das kurze Summen des Fingersensors an der Haustür riss Svenja aus ihren Gedanken. Gleich darauf klickte das Schloss, und aus dem Flur drang ein Schwall eisiger Dezemberluft.
+Das kurze Summen des Fingersensors an der Haustür riss Svenja aus ihren Gedanken. Gleich darauf klickte das Schloss, und die Haustür schwang auf.
 
 Sie stand am Küchentresen, die Hände um eine lauwarme Teetasse gelegt. Draußen über den Gärten lag tiefe Dunkelheit. Der ganze Mittwoch war zäh und quälend still vergangen, seit sie gestern diesen furchtbaren Fehler begangen hatte. Zweimal war sie heute vergeblich am verschlossenen Antiquariat vorbeigelaufen, Doktor Brenners Handy blieb stumm, und die Küchenschublade neben ihrer Hüfte hatte sie kein einziges Mal geöffnet. Sie wusste auch so, was darin auf sie wartete.
 
