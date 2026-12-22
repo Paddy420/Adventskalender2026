@@ -62,7 +62,7 @@ Dann fiel die schwere Holztür hinter ihm ins Schloss.
 
 Einen langen Augenblick sagte niemand ein Wort.
 
-Unten am Tischbein lag der Stein still und grau. Oben auf der Werkbank ruhte noch immer der kleine Deckel von Svenjas Metalldose neben dem Schleifgerät. Svenja sah hinab auf das verfluchte Ding und rührte keinen Finger. Sie würde es nicht mehr anfassen. Nie wieder.
+Unten am Tischbein lag der Stein still und grau. Oben auf der Werkbank ruhte noch immer der kleine Deckel von Svenjas Metalldose neben dem Schleifgerät.
 
 Hinter der Werkbank stieß Frida einen scharfen Atemzug aus. Mit einer schnellen Bewegung wandte sie sich um und griff nach dem schnurlosen Telefon, das neben einer Dose voller Feilen im Regal stand. Ihre Hand zitterte, als sie den Hörer aus der Schale hob.
 
@@ -72,29 +72,29 @@ Svenja trat rasch an die Werkbank und legte ihre Hand sanft über Fridas Finger,
 
 „Bitte nicht“, flüsterte sie. „Frida, bitte ruf niemanden an.“
 
-Frida hielt inne und sah Svenja erschrocken an. „Aber Svenja, der Mann hat meine halbe Werkstatt verwüstet! Er kannte meinen Vornamen – und dieses Ding in deiner Hand hat geglüht wie flüssiges Gold! Wer um Himmels willen war das?“
+Frida hielt inne und sah Svenja erschrocken an. „Aber Svenja, der Mann ist nachts bei mir eingebrochen und hat meine halbe Werkstatt verwüstet! Und schau dich doch mal an – du bist ja völlig aufgelöst! Wer um Himmels willen war das?“
 
-Svenja schluckte schwer und hielt ihrem Blick stand. „Er tut dir nichts mehr, das verspreche ich dir. Niemals wieder. Bitte vertrau mir dieses eine Mal noch.“ Ihre Stimme kippte leicht weg. „Ich erklär dir alles, sobald ich kann. Wirklich alles. Aber ich muss jetzt sofort nach Hause.“
+Svenja schluckte schwer und hielt ihrem Blick stand. „Er ist kein gefährlicher Einbrecher, Frida. Er ist ein völlig verzweifelter Mensch, der alles verloren hat – genau wie ich gerade.“ Ihre Stimme kippte leicht weg. „Wenn du jetzt die Polizei holst, hilft das niemandem, und ich halte hier keine Minute länger aus. Bitte vertrau mir dieses eine Mal noch. Ich erklär dir alles, sobald ich kann. Aber ich muss jetzt sofort nach Hause.“
 
-Schweigend musterte Frida Svenjas tränenüberströmtes Gesicht. Das Misstrauen wich langsam aus ihren Augen und machte stiller Sorge Platz. Schließlich legte sie das Telefon zurück ins Regal und umschloss Svenjas eisige Hand mit ihren warmen, kräftigen Goldschmiedefingern.
+Einen Moment lang sah es aus, als wolle Frida trotzdem wählen. Ihre Kiefer mahlten, ihr Blick wanderte ungläubig zwischen Svenjas tränenüberströmtem Gesicht und der geschlossenen Werkstatttür hin und her. Schließlich stieß sie ein scharfes Seufzen aus, knallte den Hörer zurück in die Ladeschale und umschloss Svenjas eisige Hand mit ihren warmen, kräftigen Goldschmiedefingern.
 
-„Kannst du überhaupt fahren, so wie du aussiehst?“, fragte sie leise.
+„Na gut“, brummte sie widerwillig. „Aber nur, weil du aussiehst, als würdest du mir jeden Moment zusammenklappen. Morgen rufst du mich an und erklärst mir jedes einzelne Detail – verstanden? Und kannst du in dem Zustand überhaupt fahren?“
 
 „Ich muss“, erwiderte Svenja.
 
-Frida nickte langsam. Ihr Blick glitt mit sichtbarem Unbehagen hinab zu dem trüben Anhänger neben dem Tischbein. „Und was... was machst du mit diesem Ding? Willst du es wirklich hier liegen lassen?“
+Frida nickte langsam, noch immer sichtlich unruhig. Ihr Blick glitt hinab zu dem trüben Anhänger neben dem Tischbein. „Und was... was machst du mit diesem Ding? Willst du es wirklich hier liegen lassen?“
 
-„Ja“, sagte Svenja sofort. „Lass es liegen. Feg es weg, wirf es in den Müll, ganz egal. Ich will es nie wieder sehen.“
+„Ja“, sagte Svenja sofort. „Behalt es, schließ es irgendwo weg, wirf es in den Müll – ganz egal. Ich will es nie wieder sehen.“
 
 Ohne noch einmal zum Boden zu blicken, hakte sie die Leine an Mays Halsband fest, drückte kurz Fridas Arm und verließ die Werkstatt.
 
 Auf der Landstraße zwischen Frankenthal und Lambsheim hatte sich bereits die frühe Dunkelheit über die flachen Felder gelegt.
 
-Das Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitten zwei helle Kegel durch den trockenen Abend, vorbei an kahlen Bäumen und den weiten, gepflügten Äckern. Auf der Rückbank setzte May sich kurz auf, legte ihr Kinn auf die Kopfstütze neben Svenjas Schulter und stieß ein leises, ruhiges Seufzen aus.
+Das Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitten zwei helle Kegel durch den trockenen Abend, vorbei an kahlen Bäumen und den weiten, gepflügten Äckern. Hinten in ihrer Hundebox im Kofferraum drehte May sich einmal auf der Decke um und stieß ein leises, ruhiges Seufzen aus.
 
 Svenja fuhr wie von selbst. Rechts aus dem Kreisel, am Ortsschild entlang, vorbei an der kleinen Bäckerei, deren warmes Schaufensterlicht bis auf die Straße schien.
 
-In ihrem leeren Kopf trieben absurde, kleine Alltagsgedanken vorbei. Dass im Flur oben noch der halb volle Wäschekorb stand. Dass sie morgen eigentlich dringend Waschmittel kaufen musste. Die ganze Welt drehte sich einfach weiter, ruhig und ordentlich, während ihre letzten zehn Jahre spurlos verstummt waren.
+In ihrem leeren Kopf trieben absurde, kleine Alltagsgedanken vorbei. Dass sie sich für morgen eigentlich noch in der Schule melden musste. Dass sie seit heute Morgen keinen einzigen Bissen gegessen hatte und trotzdem keinen Hunger spürte. Die ganze Welt drehte sich einfach weiter, ruhig und ordentlich, während ihre letzten zehn Jahre spurlos verstummt waren.
 
 Sie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine verlegene Frage, ob sie ihren Kaffee schwarz oder mit Milch trinke. Selbst dieser letzte, dünne Faden war jetzt gerissen.
 
@@ -102,20 +102,20 @@ Vor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille 
 
 Hinter dem Wohnzimmerfenster schimmerte warmes Licht durch den hellen Stoff. Alles sah genau so aus wie an hundert anderen Winterabenden.
 
-Svenja stieg aus, öffnete die hintere Tür für May und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ihre Hände hingen leer an ihren Seiten.
+Svenja stieg aus, öffnete den Kofferraum und die Tür von Mays Hundebox und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ihre Hände hingen leer an ihren Seiten.
 
 Sie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf.
 
-May huschte sofort an Svenjas Beinen vorbei auf die hellen Fliesen des Flurs, die Rute fröhlich wedelnd.
+May huschte sofort an Svenjas Beinen vorbei über die dunklen Fliesen des Flurs Richtung Wohnzimmer, die Rute fröhlich wedelnd.
 
-Aus Richtung der Küche näherten sich ruhige Schritte. Patrick trat in den Flur. Er trug noch den dunklen Pullover vom Morgen und hielt eine leere Tasse in der Hand.
+Svenja trat über die Schwelle. Durch den offenen Durchgang sah sie Patrick im weichen Schein der kleinen Kugellampe auf der Couch hocken. Er trug noch den dunklen Pullover vom Morgen, hatte das Handy locker in der Hand und hob beim Geräusch der Tür den Kopf.
 
-Für einen grausamen, unbedachten Herzschlag wartete Svenjas ganzer Körper auf das vertraute Grinsen. Auf ein leises „Na, mein Engel“. Darauf, dass er wie immer alles stehen und liegen ließ, um zuerst May zu begrüßen.
+Für einen grausamen, unbedachten Herzschlag wartete Svenjas ganzer Körper auf das vertraute Grinsen. Auf ein leises „Na, mein Engel“. Darauf, dass er wie immer das Handy fallen ließ, um zuerst May zu begrüßen.
 
-May trabte zielstrebig zu ihm hinüber, wedelte mit dem ganzen Hinterteil und drängte ihre dunkle Schulter begeistert gegen sein Bein. Patrick stutzte einen Moment, dann huschte ein verblüfftes, freundliches Lächeln über sein Gesicht, und er klopfte ihr behutsam auf die Flanke.
+May trabte zielstrebig zur Couch hinüber, wedelte mit dem ganzen Hinterteil und drängte ihre Schulter begeistert gegen sein Bein. Patrick stutzte einen Moment, dann huschte ein verblüfftes, freundliches Lächeln über sein Gesicht. Er legte das Handy neben sich auf das Polster und klopfte ihr behutsam auf die Flanke.
 
-Dann hob er den Blick zu Svenja.
+Dann stand er auf und kam die paar Schritte herüber in den Flur.
 
 Zwei Schritte vor ihr blieb er stehen. Seine Augen waren offen, ruhig und aufmerksam – und vollkommen fremd.
 
-„Guten Abend, Svenja“, sagte er freundlich. „Alles in Ordnung bei dir?“
+„Hey, Svenja“, sagte er freundlich. „Alles in Ordnung bei dir?“
