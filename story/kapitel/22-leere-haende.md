@@ -74,7 +74,7 @@ Svenja trat rasch an die Werkbank und legte ihre Hand sanft über Fridas Finger,
 
 Frida hielt inne und sah Svenja erschrocken an. „Aber Svenja, der Mann ist nachts bei mir eingebrochen und hat meine halbe Werkstatt verwüstet! Und schau dich doch mal an – du bist ja völlig aufgelöst! Wer um Himmels willen war das?“
 
-Svenja schluckte schwer und hielt ihrem Blick stand. „Er ist kein gefährlicher Einbrecher, Frida. Er ist ein völlig verzweifelter Mensch, der alles verloren hat – genau wie ich gerade.“ Ihre Stimme kippte leicht weg. „Wenn du jetzt die Polizei holst, hilft das niemandem, und ich halte hier keine Minute länger aus. Bitte vertrau mir dieses eine Mal noch. Ich erklär dir alles, sobald ich kann. Aber ich muss jetzt sofort nach Hause.“
+Svenja schluckte schwer und hielt ihrem Blick stand. „Er ist kein gefährlicher Einbrecher, Frida. Er ist ein völlig verzweifelter Mensch, der alles verloren hat – genau wie ich gerade.“ Ihre Stimme kippte leicht weg. „Wenn du jetzt die Polizei holst, hilft das niemandem, und ich halte es hier keine Minute länger aus. Bitte vertrau mir einfach. Ich erklär dir alles, sobald ich kann. Aber ich muss jetzt sofort nach Hause.“
 
 Einen Moment lang sah es aus, als wolle Frida trotzdem wählen. Ihre Kiefer mahlten, ihr Blick wanderte ungläubig zwischen Svenjas tränenüberströmtem Gesicht und der geschlossenen Werkstatttür hin und her. Schließlich stieß sie ein scharfes Seufzen aus, knallte den Hörer zurück in die Ladeschale und umschloss Svenjas eisige Hand mit ihren warmen, kräftigen Goldschmiedefingern.
 
@@ -94,8 +94,6 @@ Das Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitt
 
 Svenja fuhr wie von selbst. Rechts aus dem Kreisel, am Ortsschild entlang, vorbei an der kleinen Bäckerei, deren warmes Schaufensterlicht bis auf die Straße schien.
 
-In ihrem leeren Kopf trieben absurde, kleine Alltagsgedanken vorbei. Dass sie sich für morgen eigentlich noch in der Schule melden musste. Dass sie seit heute Morgen keinen einzigen Bissen gegessen hatte und trotzdem keinen Hunger spürte. Die ganze Welt drehte sich einfach weiter, ruhig und ordentlich, während ihre letzten zehn Jahre spurlos verstummt waren.
-
 Sie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine verlegene Frage, ob sie ihren Kaffee schwarz oder mit Milch trinke. Selbst dieser letzte, dünne Faden war jetzt gerissen.
 
 Vor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille im Wagen schien auf ihren Schultern zu lasten.
@@ -110,9 +108,9 @@ May huschte sofort an Svenjas Beinen vorbei über die dunklen Fliesen des Flurs 
 
 Svenja trat über die Schwelle. Durch den offenen Durchgang sah sie Patrick im weichen Schein der kleinen Kugellampe auf der Couch hocken. Er trug noch den dunklen Pullover vom Morgen, hatte das Handy locker in der Hand und hob beim Geräusch der Tür den Kopf.
 
-Für einen grausamen, unbedachten Herzschlag wartete Svenjas ganzer Körper auf das vertraute Grinsen. Auf ein leises „Na, mein Engel“. Darauf, dass er wie immer das Handy fallen ließ, um zuerst May zu begrüßen.
+Einen grausamen, unbedachten Augenblick lang wartete Svenjas ganzer Körper auf das vertraute Grinsen. Auf ein leises „Na, mein Engel“.
 
-May trabte zielstrebig zur Couch hinüber, wedelte mit dem ganzen Hinterteil und drängte ihre Schulter begeistert gegen sein Bein. Patrick stutzte einen Moment, dann huschte ein verblüfftes, freundliches Lächeln über sein Gesicht. Er legte das Handy neben sich auf das Polster und klopfte ihr behutsam auf die Flanke.
+May trabte zielstrebig zur Couch hinüber, wedelte mit dem ganzen Hinterteil und drängte ihre Schulter begeistert gegen sein Bein. Patrick legte das Handy neben sich auf das Polster, grinste und kraulte ihr ausgiebig die Ohren und den Rücken. „Na, du“, murmelte er warm.
 
 Dann stand er auf und kam die paar Schritte herüber in den Flur.
 
