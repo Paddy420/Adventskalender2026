@@ -18,7 +18,7 @@ Auf den Fliesen neben Svenja hörte May endlich auf, sich hinter dem Ohr zu krat
 
 Svenja strich ihr mechanisch über den dunklen Kopf. Eben noch hatte er sie am Tresen angelächelt und Pizza bestellen wollen. Jetzt hatte es nicht einmal einen halben Abend gebraucht, um selbst diesen letzten Rest auszulöschen. Wenn der Stein in diesem Tempo weiterfraß, blieben ihr keine Tage mehr. Vielleicht nicht einmal mehr bis zum nächsten Morgen.
 
-Ihr Blick wanderte hinüber zur geschlossenen Küchenschublade, in der die runde Metalldose lag. Und dann weiter zu der dunklen Glastür, vor der die Nacht über dem Garten hing. Nur ein paar Straßen entfernt saß Doktor Brenner hinter zugezogenen Vorhängen und wartete einfach ab, bis nichts mehr von ihrem Leben übrig war. Wenn es irgendeinen Hinweis gab, wie man den Stein noch aufhalten konnte – eine Seite, die er ihr verschwiegen hatte, eine Notiz in seinen Unterlagen –, dann lag er dort hinten im Antiquariat. Und freiwillig würde er ihr ganz sicher nicht mehr aufmachen.
+Ihr Blick wanderte hinüber zur geschlossenen Küchenschublade, in der die runde Metalldose lag. Und dann weiter zu der dunklen Glastür, vor der die Nacht über dem Garten hing. Nur ein paar Straßen entfernt saß Doktor Brenner hinter zugezogenen Vorhängen und wartete einfach ab, bis nichts mehr von ihrem Leben übrig war. Wenn es irgendeinen Hinweis gab, wie man den Stein noch aufhalten konnte – eine Seite, die er ihr verschwiegen hatte, eine Notiz in seinen Unterlagen. All das lag dort hinten im Antiquariat. Und freiwillig würde er ihr ganz sicher nicht mehr aufmachen.
 
 Der waghalsige Gedanke von vorhin fühlte sich plötzlich nicht mehr waghalsig an. Er wirkte wie die einzige Tür, die noch nicht zugeschlagen war.
 
@@ -38,7 +38,7 @@ Behutsam drückte Svenja die Klinke der Haustür nach unten, schlüpfte mit May 
 
 Draußen hatte sich der dünne Dunst vom Abend zu einer schweren, feuchten Nebelwand zusammengezogen. Die Straßenlaternen von Lambsheim leuchteten nur noch wie trübe Flecken durch das kalte Grau, das Gärten und parkende Autos schon nach wenigen Schritten verschluckte. Die Luft roch nach nassem Stein und fernem Kaminrauch.
 
-Mit schnellen, leisen Schritten ging Svenja am Rand der leeren Straße entlang. Hinter den dunklen Fenstern schliefen die Menschen in ihren warmen Betten, während sie um halb zwei mit einer Taschenlampe durch den Nebel schlich. Als an einem Gartenzaun plötzlich ein Bewegungsmelder ansprang, zuckte sie zusammen und zog das Kinn tiefer in den Kragen – nur May trottete völlig unbeeindruckt weiter, die Nase dicht am frostigen Randstein.
+Mit schnellen, leisen Schritten ging Svenja am Rand der leeren Straße entlang. Hinter den dunklen Fenstern schliefen die Menschen in ihren warmen Betten, während sie mitten in der Nacht mit einer Taschenlampe durch den Nebel schlich. Als an einem Gartenzaun plötzlich ein Bewegungsmelder ansprang, zuckte sie zusammen und zog das Kinn tiefer in den Kragen – nur May trottete völlig unbeeindruckt weiter, die Nase dicht am frostigen Randstein.
 
 Ihre Finger schlossen sich fester um die Leine. Für Angst war kein Platz mehr.
 

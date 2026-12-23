@@ -26,7 +26,7 @@ May tippelte zwischen ihnen hindurch, ließ ihr abgekautes Stoffseil direkt auf 
 
 Für einen Augenblick stand er dicht bei ihr. Sie roch die klare Kälte in seinem Hemd und diesen ganz eigenen, vertrauten Geruch nach ihm. Unwillkürlich schoss ihr Montagabend oben im Flur durch den Kopf – seine warme Hand an ihrer Wange, das zarte Zögern vor dem langsamen Kuss auf ihre Stirn. Ohne es zu wollen, hob sie das Gesicht ein winziges Stück zu ihm.
 
-Patrick fing ihren Blick auf. In seinen Augen lag ein charmantes, amüsiertes Funkeln, aber kein Hauch jener stillen Zärtlichkeit. Kurz glitt sein Blick über ihre Lippen, dann drückte er ihr leicht den Oberarm, schenkte ihr ein flüchtiges Zwinkern und trat schon wieder einen Schritt zurück.
+Patrick fing ihren Blick auf. In seinen Augen lag ein lockeres, amüsiertes Funkeln, aber kein Hauch jener stillen Zärtlichkeit. Kurz glitt sein Blick über ihre Lippen, dann drückte er ihr leicht den Oberarm, schenkte ihr ein flüchtiges Zwinkern und trat schon wieder einen Schritt zurück.
 
 „Ich geh mal nach oben und zieh mir was Bequemeres an“, sagte er gut gelaunt, schon halb auf dem Weg zur Treppe. „Wenn du Bock hast, bestellen wir uns nachher eine Pizza und schauen irgendeine witzige Serie. Ganz entspannt. Heute mal ohne schwere Gespräche, abgemacht?“
 
@@ -68,9 +68,9 @@ Mit vor Kälte brennenden Wangen kam Svenja über eine Stunde später zurück in
 
 Sie trat durch die Tür.
 
-Patrick stand im schlichten dunklen Pullover an der Spülmaschine und schob die Klappe zu. Als er sich umdrehte und sie sah, ging eine kaum merkliche Veränderung durch seine Haltung.
+Patrick stand im schlichten dunklen Pullover an der Spülmaschine und schob die Klappe zu. Auf der Arbeitsplatte stand kein Pizzakarton. Als er sich umdrehte und sie sah, ging eine kaum merkliche Veränderung durch seine Haltung.
 
-Die charmante Leichtigkeit von vorhin war wie verflogen.
+Die unbeschwerte Leichtigkeit von vorhin war wie verflogen.
 
 Seine Schultern wirkten plötzlich angespannt. Er stützte die Hände an der Kante der Arbeitsplatte ab und sah sie mit einer ruhigen, vorsichtigen Höflichkeit an – wie jemand, der fair bleiben und früh genug klare Fronten schaffen wollte.
 
