@@ -20,7 +20,7 @@ Kurz darauf kam Patrick aus der Küche und stellte eine dampfende Tasse vor Sven
 
 „Danke“, flüsterte Svenja und setzte sich steif auf die vordere Kante. Sie legte beide Hände um die heiße Tasse, nur um die Kälte aus ihren Fingern zu vertreiben.
 
-May trottete ruhig hinüber zu Patrick, schob sich mit stiller Selbstverständlichkeit zwischen seine Beine und legte ihr Kinn auf sein Knie. Ohne groß nachzudenken hob er die freie Hand und kraulte sie hinter dem Ohr.
+May trottete ruhig hinüber zu Patrick, schob sich mit stiller Selbstverständlichkeit kurz zwischen seine Beine und ließ sich dann zufrieden dicht neben seinen Füßen nieder. Ohne groß nachzudenken beugte er sich etwas vor und kraulte sie hinter dem Ohr.
 
 „Die tut echt so, als würden wir uns seit Jahren kennen“, murmelte er mit einem kleinen, warmen Lächeln, während sein Blick kurz zu Svenja hinüberging.
 
@@ -60,7 +60,7 @@ Er brach mitten im Satz ab und rieb sich verlegen über den Nacken, als wisse er
 
 Eine drückende Stille legte sich zwischen sie.
 
-May hob den Kopf von Patricks Knie. Sie sah hinüber und stieß ein leises, unruhiges Fiepen aus, als spüre sie genau die Anspannung im Raum. Dann trat sie zwischen seinen Beinen hervor, lief die zwei Schritte zu Svenja und drückte die feuchte Nase sanft gegen ihren Handrücken.
+Neben Patricks Füßen hob May den Kopf. Sie sah hinüber und stieß ein leises, unruhiges Fiepen aus, als spüre sie genau die Anspannung im Raum. Dann stand sie auf, lief die zwei Schritte zu Svenja und drückte die feuchte Nase sanft gegen ihren Handrücken.
 
 „Ist schon gut, Puppi“, flüsterte Svenja heiser und strich über das weiche schwarze Fell.
 
@@ -72,11 +72,9 @@ May stieß noch einmal sanft gegen seinen Arm und ließ sich dann mit einem ents
 
 Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Sofort hob May zufrieden den Kopf und legte ihr Kinn quer über Svenjas Schuh – ganz nah bei beiden.
 
-Die Luft zwischen ihnen veränderte sich.
+Svenja spürte die ruhige Wärme seiner Schulter so nah an ihrer und diesen vertrauten, eigenen Geruch, den nur er hatte. Ihr Tee stand längst unberührt auf dem Tisch.
 
-Die höfliche Distanz von eben war fort. Svenja spürte die ruhige Wärme, die von seiner Schulter ausging, nahm den sauberen Duft seines Waschmittels wahr – und dieses leise, kaum greifbare Etwas, das einfach immer nach Patrick gerochen hatte. Ihr Tee stand längst unberührt auf dem Tisch.
-
-„Klingt wahrscheinlich total bescheuert“, sagte Patrick nach einer Weile sehr leise. Er sah nicht sie an, sondern hinab auf seine eigenen Hände. „Ich weiß ja selbst, wie kurz du erst hier bist. Ein paar Wochen. Und eigentlich sind wir uns vorher nie wirklich nahe gewesen.“
+„Klingt wahrscheinlich total bescheuert“, sagte Patrick nach einer Weile sehr leise. Er sah nicht sie an, sondern hinab auf seine eigenen Hände. „Ich weiß ja selbst, wie kurz du erst hier bist. Ein paar Wochen. Eigentlich kennen wir uns kaum.“
 
 Svenja hielt den Atem an. Sie sagte kein einziges Wort. Sie wagte kaum, sich zu rühren.
 
@@ -90,15 +88,11 @@ Kein Schmerz. Keine Angst mehr vor dem, was sie verloren hatte. Nur dieses still
 
 Sie wollte ihm nichts mehr beweisen. Sie wollte ihm keine Fotos zeigen, kein Tagebuch, keine Jahreszahlen. Sie wollte ihm einfach nur noch ein einziges Mal ehrlich begegnen – so wie ganz am Anfang.
 
-Durch ihre Tränen hindurch stahl sich ein kleines, weiches Lächeln auf ihre Lippen. Sie sah ihm tief in die Augen und flüsterte genau jenen Satz, mit dem vor fast elf Jahren alles begonnen hatte.
-
-„Hey... du bist der Paddy. Ich kenn dich doch.“
+Durch ihre Tränen hindurch stahl sich ein kleines, weiches Lächeln auf ihre Lippen. Sie sah ihm in die Augen und flüsterte: „Hey... du bist der Paddy. Ich kenn dich doch.“
 
 Einen stillen Moment lang rührte Patrick sich nicht.
 
-Kein Zucken fuhr über seine Stirn. Kein stechender Schmerz verzerrte sein Gesicht. Stattdessen wurden seine Augen langsam weich, als habe jemand in einem dunklen Zimmer ganz leise eine Tür aufgestoßen.
-
-„Paddy“, murmelte er kaum hörbar – und zum ersten Mal klang in seiner Stimme keine Frage mehr mit, sondern ein stilles, unbegreifliches Erkennen.
+Kein Zucken fuhr über seine Stirn. Kein stechender Schmerz verzerrte sein Gesicht – obwohl es genau der Satz war, mit dem vor fast elf Jahren alles begonnen hatte. Stattdessen wurden seine Augen langsam weich, als habe jemand in einem dunklen Zimmer ganz leise eine Tür aufgestoßen.
 
 Ganz behutsam streckte er den Arm aus und schloss seine warmen Finger um Svenjas kalte Hand. Sein Daumen strich sacht über ihre Knöchel, als wisse seine Haut längst, was sein Kopf vergessen hatte.
 
