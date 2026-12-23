@@ -122,15 +122,11 @@ Im bereiften Gras am Wegesrand glänzte etwas Silbernes. Eine zerknüllte Verpac
 
 Kurz zögerte sie – dann ließ sie Patricks Hand los, bückte sich entschlossen und steckte die Folie in ihre Manteltasche.
 
-Als sie sich wieder aufrichtete, grinste Patrick sie schief an, die Augen funkelnd vor Wärme und leisem Spott.
+Als sie sich wieder aufrichtete, war Patrick schon zwei Schritte weitergegangen. Er blickte über die Schulter zu ihr zurück und grinste sie schief an, die Augen funkelnd vor Wärme und leisem Spott.
 
-„Dass du sowas einfach nie liegen lassen kannst, mein Schatz“, sagte er trocken.
+„Dass du sowas einfach nie liegen lassen kannst“, sagte er trocken.
 
-Ein helles, befreites Lachen brach aus Svenja heraus. Sie griff wieder nach seiner Hand und drückte sie fest.
-
-Patrick blieb kurz stehen, zog sie an sich und drückte ihr einen langen, zärtlichen Kuss auf die Stirn. Sein Atem stieg als kleine weiße Wolke in die kalte Morgenluft auf.
-
-„Komm, mein Engel“, sagte er weich. „Lass uns weitergehen.“
+Ein helles, befreites Lachen brach aus Svenja heraus. Sie holte ihn ein, griff wieder nach seiner Hand und drückte sie fest.
 
 Vor ihnen drehte May sich um, legte den Kopf schief und bellte einmal ungeduldig, bevor sie wieder vorausflitzte.
 
