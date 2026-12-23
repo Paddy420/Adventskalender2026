@@ -8,7 +8,7 @@ Hinter Svenja löste May sich aus ihrer geduckten Haltung. Sie schnaubte einmal 
 
 Fridas Finger umschlossen noch immer Svenjas linkes Handgelenk. Langsam lockerte sie ihren Griff und starrte hinab auf das stumpfe, matte Stück in Svenjas offener Hand. „Was... was war das gerade?“, fragte sie tonlos. „Svenja, dieses Ding hat geleuchtet. Ich bin doch nicht verrückt.“
 
-Svenja antwortete nicht. In ihrem Kopf war es auf einmal seltsam still. Kein Toben, keine Panik mehr – nur eine kalte, bodenlose Gewissheit, die sich wie schweres Wasser in ihrer Brust ausbreitete. Zehn Jahre. Der Staub des Tafelbergs unter ihren Schuhen. Patricks zitternde Stimme beim Ehegelübde. Das kleine schwarze Fellknäuel auf der Rückfahrt aus dem Saarland, die erste gemeinsame Wohnung, die Magie ihrer allerersten Nacht. Alles ausgelöscht, als hätte es nie existiert.
+Svenja antwortete nicht. In ihrem Kopf war es auf einmal seltsam still. Kein Toben, keine Panik mehr – nur eine kalte, bodenlose Gewissheit, die sich wie schweres Wasser in ihrer Brust ausbreitete. Fast elf Jahre. Der Staub des Tafelbergs unter ihren Schuhen. Patricks zitternde Stimme beim Ehegelübde. Das kleine schwarze Fellknäuel auf der Rückfahrt aus dem Saarland, die erste gemeinsame Wohnung, die Magie ihrer allerersten Nacht. Alles ausgelöscht, als hätte es nie existiert.
 
 Sie hob den Blick und sah hinüber zur Tür.
 

@@ -64,13 +64,13 @@ Neben Patrick hob May den Kopf von seinem Oberschenkel. Sie sah hinüber und sti
 
 „Ist schon gut, Puppi“, flüsterte Svenja heiser und strich über das weiche schwarze Fell.
 
-May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Sie drängte sich an seine Außenseite und stupste ihn erst vorsichtig gegen den Oberschenkel, dann bestimmt und beharrlich gegen den Arm. Immer wieder sah sie dabei zu Svenja – als verstehe sie einfach nicht, warum diese beiden Menschen plötzlich am jeweils anderen Ende der Couch saßen.
+May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Sie lief einmal um ihn herum und stupste ihn erst vorsichtig gegen den Oberschenkel, dann beharrlich gegen den Arm. Immer wieder sah sie dabei zu Svenja – als verstehe sie einfach nicht, warum diese beiden Menschen plötzlich am jeweils anderen Ende der Couch saßen.
 
 „Was hast du denn?“, fragte Patrick leise, den Blick zwischen May und Svenja hin und her schickend. „Willst du, dass ich rüberkomme?“
 
-May stieß noch einmal sanft gegen seinen Arm und blieb abwartend neben ihm stehen.
+May stieß noch einmal sanft gegen seinen Arm und blieb abwartend mit bestimmtem Blick neben ihm stehen.
 
-Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Erst jetzt stieß May ein zufriedenes Seufzen aus, drehte sich einmal im Kreis und rollte sich ein Stück weiter am anderen Ende der Couch zusammen.
+Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Erst jetzt drehte May sich einmal im Kreis, rollte sich ein Stück weiter am anderen Ende der Couch zusammen und stieß ein zufriedenes Seufzen aus.
 
 Svenja spürte die ruhige Wärme seiner Schulter so nah an ihrer und diesen vertrauten, eigenen Geruch, den nur er hatte.
 

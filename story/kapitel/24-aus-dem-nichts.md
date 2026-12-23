@@ -18,7 +18,7 @@ Ganz langsam neigte Patrick den Kopf das letzte Stück zu ihr hinunter.
 
 Und dann küsste er sie.
 
-Behutsam zuerst, fast fragend, als taste er sich in ein fremdes Land vor – und schon im nächsten Atemzug tief und warm, ohne jede Angst. Es war kein Kuss aus zehn Jahren Gewohnheit. Es war ein Anfang, geboren aus dem Nichts, gegen alles, was sein Kopf ihm noch vor einer Minute erzählt hatte.
+Behutsam zuerst, fast fragend, als taste er sich in ein fremdes Land vor – und schon im nächsten Atemzug tief und warm, ohne jede Angst. Es war kein Kuss aus fast elf Jahren Gewohnheit. Es war ein Anfang, geboren aus dem Nichts, gegen alles, was sein Kopf ihm noch vor einer Minute erzählt hatte.
 
 Svenja schloss die Augen und erwiderte ihn mit allem, was in ihr war.
 
@@ -30,9 +30,9 @@ Dann folgte ein einziger, heller, kristalliner Knall.
 
 Erschrocken lösten sie sich voneinander und fuhren herum zum Tisch.
 
-Das goldene Licht war fort. Auf der dunklen Holzplatte neben den beiden Teetassen lag die uralte, dunkel angelaufene Messingfassung – aufgebogen und leer. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Kugellampe, nicht schärfer als feiner Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
+Das goldene Licht war fort. Auf der dunklen Holzplatte neben der Teetasse lag plötzlich die uralte, dunkel angelaufene Messingfassung – aufgebogen und leer. Der Stein war zurückgekehrt, ohne dass sie es gemerkt hatte. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Kugellampe, nicht schärfer als feiner Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
 
-Zu ihren Füßen hob May den Kopf von Svenjas Schuh. Beide Ohren stellten sich steil auf. Mit einem einzigen, federnden Satz sprang die Hündin hoch, wedelte so heftig mit der ganzen Hinterhand, dass sie fast ins Rutschen geriet, und stieß ein kurzes, fröhliches Bellen aus – als sei eine schwere Tür im Haus endlich wieder weit aufgesprungen.
+Am anderen Ende der Couch hob May den Kopf. Beide Ohren stellten sich steil auf. Mit einem einzigen, federnden Satz sprang die Hündin hoch, wedelte so heftig mit der ganzen Hinterhand, dass sie fast ins Rutschen geriet, und stieß ein kurzes, fröhliches Bellen aus – als sei eine schwere Tür im Haus endlich wieder weit aufgesprungen.
 
 Svenja wollte etwas sagen, doch der Atem stockte ihr in der Kehle.
 
@@ -66,7 +66,7 @@ Patrick zog sie so fest an sich, dass ihr fast die Luft wegblieb. Er vergrub sei
 
 Einen Augenblick später drückte sich May mit Nachdruck zwischen die beiden auf die Couch, schob ihren schwarzen Kopf unter Patricks Kinn und stieß ein langes, zufriedenes Brummen aus. Patrick lachte nass, kraulte ihr gedankenverloren das weiche Fell hinter dem Ohr und murmelte: „Na komm her, meine Prinzessin. Alles ist wieder gut.“
 
-Neben den Teetassen leuchtete kurz Svenjas Handy auf. Auf dem Sperrbildschirm erschienen Nachrichten aus der Hochzeitsgruppe und dem Familienchat – alte Bilder und Antworten, die noch vor einer Stunde nicht existiert hatten. Die ganze Welt hatte sich erinnert.
+Neben der Teetasse leuchtete kurz Svenjas Handy auf. Auf dem Sperrbildschirm erschienen Nachrichten aus der Hochzeitsgruppe und dem Familienchat – alte Bilder und Antworten, die noch vor einer Stunde nicht existiert hatten. Die ganze Welt hatte sich erinnert.
 
 Svenja griff nicht nach dem Telefon. Sie ließ es liegen, lehnte ihre Stirn gegen Patricks Schulter und ließ den Blick hinübergleiten zu der leeren Messingfassung und den winzigen Splittern auf dem Tisch.
 
@@ -74,7 +74,7 @@ Erst jetzt, in der stillen Wärme seiner Arme, fiel ihr jener eine Satz aus dem 
 
 Nur aus dem Nichts kann die alte Erinnerung entspringen.
 
-Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte – und war damals vor Frida geflohen, noch bevor ein neuer Anfang möglich war. Deshalb war der Stein heute Abend selbst nach dem Erlöschen zu Svenja zurückgekehrt: weil sie nicht weggelaufen war, und weil ein Teil von Patrick sie auch ohne jede Erinnerung noch immer spürte. Der Fluch hatte nur auf eine einzige Weise brechen können: indem ein Mensch, dem alles genommen worden war, aus der vollkommenen Leere heraus noch einmal freiwillig liebte.
+Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte – und war damals vor Frida geflohen, noch bevor ein neuer Anfang möglich war. Deshalb war der Stein heute Abend selbst nach dem Erlöschen lautlos zu Svenja zurückgekehrt: weil sie nicht weggelaufen war, und weil ein Teil von Patrick sie auch ohne jede Erinnerung noch immer spürte. Der Fluch hatte nur auf eine einzige Weise brechen können: indem ein Mensch, dem alles genommen worden war, aus der vollkommenen Leere heraus noch einmal freiwillig liebte.
 
 Ende und Anfang im selben Atemzug.
 
@@ -114,7 +114,7 @@ Patrick ging dicht neben Svenja, die dunkle Mütze über die Ohren gezogen, die 
 
 Ein paar Schritte vor ihnen trabte May vergnügt den Weg entlang. Ihr schwarzes Fell glänzte in der klaren Morgenluft. Ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als wittere sie hinter jedem gefrorenen Grasbüschel ein kleines Abenteuer.
 
-Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der Kanne aufgesetzt, schwarz und heiß, und Svenja hatte ihn aus ihrer Lieblingstasse getrunken, während May zufrieden zu ihren Füßen schnarchte.
+Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der Kanne aufgesetzt, schwarz und heiß, und Svenja hatte ihn dampfend aus ihrer Tasse getrunken, während May zufrieden zu ihren Füßen schnarchte.
 
 Plötzlich verlangsamte Svenja unwillkürlich den Schritt.
 
@@ -132,4 +132,4 @@ Patrick blieb kurz stehen, zog sie an sich und drückte ihr einen langen, zärtl
 
 Vor ihnen drehte May sich um, legte den Kopf schief und bellte einmal ungeduldig, bevor sie wieder vorausflitzte.
 
-Svenja lächelte, schmiegte ihre Schulter an Patricks Arm und ging neben ihm weiter hinaus auf den offenen Weg – Hand in Hand, mit zehn kostbaren Jahren hinter sich und all denen, die noch vor ihnen lagen.
+Svenja lächelte, schmiegte ihre Schulter an Patricks Arm und ging neben ihm weiter hinaus auf den offenen Weg – Hand in Hand, mit fast elf kostbaren Jahren hinter sich und all denen, die noch vor ihnen lagen.
