@@ -70,7 +70,7 @@ May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Sie lie
 
 May stieß noch einmal sanft gegen seinen Arm und blieb abwartend mit bestimmtem Blick neben ihm stehen.
 
-Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Erst jetzt drehte May sich einmal im Kreis, rollte sich ein Stück weiter am anderen Ende der Couch zusammen und stieß ein zufriedenes Seufzen aus.
+Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Erst jetzt drehte May sich einmal im Kreis, rollte sich ein Stück weiter am anderen Ende der Couch zusammen und seufzte zufrieden.
 
 Svenja spürte die ruhige Wärme seiner Schulter so nah an ihrer und diesen vertrauten, eigenen Geruch, den nur er hatte.
 
