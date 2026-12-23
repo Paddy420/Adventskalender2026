@@ -1,8 +1,8 @@
 Türchen dreiundzwanzig. Zwei Fremde.
 
-Die Haustür klickte hinter Svenja leise ins Schloss.
+Seine Frage hing einen Moment lang still in der warmen Luft des Flurs.
 
-Zwei Schritte vor ihr stand ihr Ehemann im warmen Licht des Flurs und sah sie mit der offenen, freundlichen Besorgnis eines Menschen an, der ihr eigentlich kaum begegnet war.
+Zwei Schritte vor ihr stand ihr Ehemann im weichen Licht und sah sie mit der offenen, freundlichen Besorgnis eines Menschen an, der sie eigentlich kaum kannte.
 
 „Hallo“, brachte Svenja schließlich heraus. Ihre eigene Stimme klang dünn, als hätte sie tagelang kein Wort gesprochen. „Ja... es geht schon. Es war nur ein verdammt langer Tag.“
 
@@ -12,7 +12,7 @@ Patrick musterte sie einen Moment länger. Sein Blick glitt über ihre gerötete
 
 Noch bevor Svenja antworten konnte, drehte er sich um und ging in die Küche. Kurz darauf summte der Wasserkocher leise an.
 
-Svenja blieb einen Augenblick allein im Flur stehen. Neben ihr saß May auf den dunklen Fliesen, ein Ohr angelegt, das andere wachsam aufgestellt, und sah ihr mit dunklen Augen entgegen. Kurz strich Svenja ihr gedankenverloren über den Kopf.
+Svenja blieb einen Moment allein im Flur stehen. Neben ihr saß May auf den dunklen Fliesen, ein Ohr angelegt, das andere wachsam aufgestellt, und blickte sie mit wachen Augen an. Kurz strich Svenja ihr gedankenverloren über den Kopf.
 
 Dann streifte sie den schweren Mantel von den Schultern und hob ihn an, um ihn an seinen Haken zu hängen.
 
@@ -22,23 +22,21 @@ Svenja hielt mitten in der Bewegung inne. Die Tasche zog den Stoff spürbar nach
 
 Ihre Finger stießen auf eiskaltes, hartes Metall.
 
-Der Atem blieb ihr in der Brust stecken. Sie zog die Hand wieder heraus und öffnete sie unter dem warmen Flurlicht. Auf ihrer Handfläche lag der Stein – milchig-trüb, stumpf und völlig reglos. Kein bernsteinfarbener Schimmer, keine Wärme, kein Pulsieren.
+Einen Herzschlag lang rührte sie sich nicht. Dann zog sie die Hand heraus und öffnete sie unter dem Flurlicht. Auf ihrer Handfläche lag der Stein – milchig-trüb, stumpf und völlig reglos. Kein bernsteinfarbener Schimmer, keine Wärme, kein Pulsieren.
 
-Sie hatte ihn auf dem kalten Steinboden von Fridas Werkstatt liegen lassen. Kilometerweit von hier. Und nach Doktor Brenners Notizen hätte jede Bindung in dem Augenblick erlöschen müssen, in dem der Stein erkaltete – genau wie vor zwölf Jahren bei ihm und Frida. Jahrelang war das Ding nichts weiter gewesen als ein totes Stück Metall in einer Schublade.
+Sie hatte ihn auf dem Boden von Fridas Werkstatt liegen lassen. Kilometerweit von hier. Er war kalt. Er hätte dort bleiben müssen – genau wie damals bei Doktor Brenner, als die Bindung erloschen war.
 
-Warum war es dann zurückgekommen?
+Warum war er dann zurückgekommen?
 
 Svenja schloss langsam die Finger um das eisige Gewicht. Sie hatte keine Antwort mehr. Und zum ersten Mal seit Wochen fehlte ihr selbst die Kraft, eine zu suchen. Stumm ließ sie den Stein in ihre rechte Hosentasche gleiten, hängte den Mantel an den Haken und ging ins Wohnzimmer hinüber.
 
 Vor den Fenstern lag längst die dunkle Dezembernacht. Nur die kleine Kugellampe auf dem Schränkchen neben der Couch warf ein weiches, warmes Licht über das Laminat. Alles stand an seinem gewohnten Platz. Die zusammengelegte Decke auf der Armlehne, die Fernbedienung auf dem Wohnzimmertisch, die leise tickende Uhr im Flur. Ein Zuhause, das ihr plötzlich nicht mehr gehörte.
 
-Aus der Küche kam das vertraute Klirren von Keramik. Einen Moment später trat Patrick mit zwei dampfenden Tassen ins Wohnzimmer. Ohne nachzudenken stellte er die große, dunkelgrüne Tasse vor Svenja auf den Wohnzimmertisch – genau die, aus der sie im Winter immer ihren Tee trank.
+Kurz darauf kam Patrick aus der Küche und stellte eine dampfende Tasse vor Svenja auf den Tisch. „Kräutertee“, sagte er und setzte sich mit seiner eigenen Tasse in sicherem Abstand ans andere Ende der Couch. „Zum Aufwärmen.“
 
-„Kräutertee“, sagte er und nahm selbst mit sicherem Abstand auf der anderen Seite der Couch Platz. „Ich hoffe, der ist okay. Zucker nimmst du nicht, oder?“
+„Danke“, flüsterte Svenja und setzte sich steif auf die vordere Kante.
 
-„Nein“, flüsterte Svenja und setzte sich steif auf die vordere Kante der Couch. „Pur ist genau richtig. Danke.“
-
-Sie legte beide Hände um das heiße Porzellan, nur um die Kälte aus ihren Fingern zu vertreiben. Der Stein lag noch immer in ihrer rechten Hosentasche, schwer und stumm.
+Sie legte beide Hände um die heiße Tasse, nur um die Kälte aus ihren Fingern zu vertreiben. Der Stein lag noch immer in ihrer rechten Hosentasche, schwer und stumm.
 
 Eine Weile sagte keiner von beiden etwas. Svenja sah zu, wie der Dampf über ihrer Tasse dünner wurde, während sich das Schweigen zwischen ihnen ausbreitete.
 
@@ -48,11 +46,11 @@ Patrick nahm einen vorsichtigen Schluck aus seiner Tasse und stellte sie dann vo
 
 Die schlichte, ehrliche Freundlichkeit in seiner Stimme tat mehr weh als jede Kälte der letzten Tage.
 
-Eine Übergangslösung. Über gemeinsame Freunde vor ein paar Wochen eingezogen, bis sie eine eigene Wohnung fand. So sauber, so vernünftig hatte sein Kopf zehn gemeinsame Jahre wegerklärt. Keine Lücke mehr, kein Stolpern, kein Zweifel.
+Eine Übergangslösung. Vor ein paar Wochen vorübergehend eingezogen, bis sie eine eigene Wohnung fand. So sauber, so vernünftig hatte sein Kopf zehn gemeinsame Jahre wegerklärt. Keine Lücke mehr, kein Stolpern, kein Zweifel.
 
 Einen bitteren Augenblick lang dachte Svenja an das abgegriffene Leder-Notizbuch, das noch immer in ihrer Tasche im Auto lag. An all die Namen, Daten und Erinnerungen, die sie ihm entgegenwerfen könnte.
 
-Und sofort sah sie wieder vor sich, wie er vorgestern genau hier auf dieser Couch zusammengeknickt war – blass vor Schmerz, mit Blut unter der Nase, während der Stein gierig in seinem Licht gebadet hatte.
+Und sofort sah sie wieder vor sich, wie er vorgestern genau hier auf dieser Couch zusammengeknickt war – blass vor Schmerz, mit Blut unter der Nase, während das bernsteinfarbene Licht gierig aufgeflammt war.
 
 Nein. Nie wieder. Sie würde ihm nicht noch einmal wehtun.
 
@@ -82,7 +80,7 @@ Sie hatte die ganze Zeit still dagesessen und das gedrückte Schweigen mit wache
 
 Patrick stieß ein kurzes, verblüfftes Lachen aus. „Na hallo... was wird das denn?“
 
-May legte ihr Kinn schwer auf sein Knie, seufzte tief und blickte aus großen, dunklen Augen zu ihm hinauf. Ganz automatisch hob Patrick die Hand und kraulte sie genau hinter dem angelegten Ohr – an exakt der Stelle, die sie am liebsten mochte. Mays Hinterbein zuckte kaum merklich vor Wohlbehagen.
+May legte ihr Kinn schwer auf sein Knie, seufzte tief und blickte aus großen, dunklen Augen zu ihm hinauf. Ganz automatisch hob Patrick die Hand und kraulte sie hinter dem Ohr. Mays Bein zuckte kaum merklich vor Wohlbehagen.
 
 „Dein Hund macht mich echt fertig“, murmelte Patrick und schüttelte leise den Kopf. Ein warmes, echtes Lächeln löste die Anspannung aus seinem Gesicht. „Jedes Mal, wenn sie das macht, hab ich das Gefühl, ich müsste ihr eigentlich sofort ein Leckerli geben. Die tut ja, als würden wir uns seit Jahren kennen.“
 
@@ -90,11 +88,11 @@ Keine Falte des Schmerzes. Kein Blinzeln, kein Zucken an der Schläfe. Nur ehrli
 
 Svenja schluckte. Die Tränen, die sie seit dem Flur zurückgehalten hatte, brannten plötzlich heiß hinter ihren Lidern. Nichts auf dieser Welt hatte Mays Gewissheit brechen können. Keine Magie, kein Vergessen, kein kalter Stein – für ihre kleine Hündin war er einfach noch immer derselbe Mensch.
 
-Doch May gab sich nicht mit dem Kraulen zufrieden. Nach ein paar Sekunden hob sie den Kopf von Patricks Knie, sah hinüber zu Svenja und stieß ein leises, unruhiges Fiepen aus. Dann trat sie aus Patricks Beinen heraus, lief die zwei Schritte zu Svenja hinüber und drückte ihre feuchte Nase sanft gegen Svenjas Handrücken.
+Doch May gab sich nicht mit dem Kraulen zufrieden. Nach ein paar Sekunden hob sie den Kopf von Patricks Knie, sah hinüber und stieß ein leises, unruhiges Fiepen aus. Dann trat sie zwischen seinen Beinen hervor, lief die zwei Schritte zu Svenja und drückte die feuchte Nase sanft gegen ihren Handrücken.
 
 „Ist schon gut, Puppi“, flüsterte Svenja heiser und strich über das weiche schwarze Fell.
 
-May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Mit der Nase stupste sie erst vorsichtig gegen sein Knie, dann gegen seinen Unterarm – bestimmt, beharrlich, immer wieder in Richtung Svenja blickend, als verstehe sie einfach nicht, warum diese beiden Menschen plötzlich am jeweils anderen Ende der Couch saßen.
+May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Mit der Nase stupste sie erst vorsichtig gegen sein Knie, dann bestimmt und beharrlich gegen seinen Unterarm. Immer wieder sah sie dabei zu Svenja – als verstehe sie einfach nicht, warum diese beiden Menschen plötzlich am jeweils anderen Ende der Couch saßen.
 
 „Was hast du denn?“, fragte Patrick leise, den Blick zwischen May und Svenja hin und her schickend. „Willst du, dass ich rüberkomme?“
 
@@ -104,7 +102,7 @@ Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsa
 
 Die Luft zwischen ihnen veränderte sich.
 
-Die höfliche Distanz von eben war fort. Svenja spürte die ruhige Wärme, die von seiner Schulter ausging, roch den vertrauten, sauberen Geruch seines Waschmittels und dieses leise, kaum greifbare Etwas, das einfach immer nach Patrick gerochen hatte. Ihr Tee stand längst unberührt auf dem Tisch. Daneben lag der kalte, graue Stein im schwachen Lampenlicht.
+Die höfliche Distanz von eben war fort. Svenja spürte die ruhige Wärme, die von seiner Schulter ausging, nahm den sauberen Duft seines Waschmittels wahr – und dieses leise, kaum greifbare Etwas, das einfach immer nach Patrick gerochen hatte. Ihr Tee stand längst unberührt auf dem Tisch. Daneben lag der kalte, graue Stein im schwachen Lampenlicht.
 
 „Klingt wahrscheinlich total bescheuert“, sagte Patrick nach einer Weile sehr leise. Er sah nicht sie an, sondern hinab auf seine eigenen Hände. „Ich weiß ja selbst, wie kurz du erst hier bist. Ein paar Wochen. Und eigentlich sind wir uns vorher nie wirklich nahe gewesen.“
 
@@ -112,9 +110,9 @@ Svenja hielt den Atem an. Sie sagte kein einziges Wort. Sie wagte kaum, sich zu 
 
 Patrick hob langsam den Kopf und sah ihr direkt in die Augen. In seinem Blick lag keine fremde Höflichkeit mehr, sondern eine offene, fast hilflose Ehrlichkeit.
 
-„Aber jedes Mal, wenn du abends durch die Tür kommst, oder wenn wir morgens in der Küche aneinander vorbeigehen... dann fühlt sich das nicht so an, als würde hier eine Mitbewohnerin wohnen. Es fühlt sich an, als wärst du schon immer da gewesen.“ Ein schiefes, verlegenes Lächeln zuckte um seinen Mund. „Ich hab die ganze Zeit das verrückte Gefühl, ich könnte mich einfach hier hinsetzen und die ganze Nacht mit dir reden – als würden wir uns schon ewig kennen.“
+„Aber jedes Mal, wenn du abends durch die Tür kommst, oder wenn wir morgens in der Küche aneinander vorbeigehen... dann fühlt sich das nicht nach einer Mitbewohnerin an. Es fühlt sich an, als wärst du schon immer da gewesen.“ Ein schiefes, verlegenes Lächeln zuckte um seinen Mund. „Ich hab ständig das verrückte Gefühl, ich könnte mich einfach hier hinsetzen und die ganze Nacht mit dir reden – als würden wir uns schon ewig kennen.“
 
-Die erste Träne löste sich aus Svenjas Augenwinkel und lief warm über ihre Wange.
+Ein leises, brüchiges Lachen löste sich aus Svenjas Kehle, und eine Träne lief ihr warm über die Wange. „Das Gefühl kenn ich“, flüsterte sie.
 
 Kein Schmerz. Keine Angst mehr vor dem, was sie verloren hatte. Nur dieses stille, überwältigende Staunen darüber, dass selbst ohne eine einzige Erinnerung noch immer genau derselbe Mensch neben ihr saß.
 
@@ -126,9 +124,9 @@ Durch ihre Tränen hindurch stahl sich ein kleines, weiches Lächeln auf ihre Li
 
 Einen stillen Moment lang rührte Patrick sich nicht.
 
-Kein Zucken fuhr über seine Stirn. Kein stechender Schmerz verzerrte sein Gesicht. Stattdessen schien der Satz mitten durch jede Mauer hindurch direkt in seine Brust zu treffen. Seine Augen wurden weich, beinahe atemlos, als habe jemand in einem dunklen Zimmer ganz leise eine Tür aufgestoßen.
+Kein Zucken fuhr über seine Stirn. Kein stechender Schmerz verzerrte sein Gesicht. Stattdessen wurden seine Augen langsam weich, als habe jemand in einem dunklen Zimmer ganz leise eine Tür aufgestoßen.
 
-„Paddy“, wiederholte er kaum hörbar – und zum ersten Mal klang in seiner Stimme keine Frage mehr mit, sondern ein stilles, unbegreifliches Wiedererkennen.
+„Paddy“, murmelte er kaum hörbar – und zum ersten Mal klang in seiner Stimme keine Frage mehr mit, sondern ein stilles, unbegreifliches Erkennen.
 
 Ganz behutsam streckte er den Arm aus und schloss seine warmen Finger um Svenjas kalte Hand. Sein Daumen strich sacht über ihre Knöchel, als wisse seine Haut längst, was sein Kopf vergessen hatte.
 
