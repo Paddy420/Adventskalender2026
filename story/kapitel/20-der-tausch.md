@@ -10,7 +10,7 @@ Frida Lindner hatte ihn nicht bloß an seine Frau erinnert.
 
 Frida war seine Frau.
 
-Zwanzig Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, lebte sie einfach weiter – ohne die leiseste Ahnung, wer er war.
+Fünfzehn Minuten entfernt, hinter ihren großen Sprossenfenstern in Frankenthal, lebte sie einfach weiter – ohne die leiseste Ahnung, wer er war.
 
 Svenja sprang vom Sofa auf, das Leder-Notizbuch fest an die Brust gepresst, und blieb mitten im Wohnzimmer stehen. Rasch blätterte sie wieder nach hinten – vorbei an den drei leeren Seiten, vorbei am dunklen Lesebändchen und dem kühlen Eintrag über den Einbruch. Erst auf den letzten beiden beschriebenen Seiten fand sie die Antwort auf die Frage, die ihr seit Stunden keine Ruhe ließ.
 
@@ -42,7 +42,7 @@ Dann ging er auf leisen Sohlen über die Fliesen zur Arbeitsplatte, schaltete de
 
 Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt. Ihre Augen brannten, doch ihr Blick verfolgte jede seiner Bewegungen.
 
-Während der Kaffee zog, lehnte Patrick schweigend an der Arbeitsplatte und schaute kurz auf sein Handy, während zwischen ihnen die stillen Minuten verstrichen. Schließlich drückte er den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
+Während der Kaffee zog, lehnte Patrick schweigend an der Arbeitsplatte und schaute kurz auf sein Handy. Die stillen Minuten zwischen ihnen dehnten sich endlos. Schließlich drückte er den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
 
 „Ach, sorry“, sagte er. „Willst du auch noch einen Kaffee? Äh... trinkst du ihn schwarz, oder mit Milch?“
 
@@ -116,7 +116,7 @@ Ihr Blick wanderte an den Rand der Arbeitsplatte, wo das schwere Schleifgerät l
 
 Frida schüttelte energisch den Kopf. „Svenja, das hatten wir doch schon. Ich säge dir kein vierhundert Jahre altes Stück einfach kaputt. Und bei diesem Haarriss fliegt dir der Stein bei der ersten Vibration in tausend Krümel!“
 
-„Es ist mir egal!“, platzte es aus Svenja heraus. Sie trat einen Schritt vor und stützte beide Hände fest auf die Kante der Werkbank. „Wirklich, Frida. Ich übernehme die volle Verantwortung. Selbst wenn die Fassung komplett hinüber ist – selbst wenn der Stein springt. Er muss da sofort raus!“
+„Es ist mir egal!“, platzte es aus Svenja heraus. Sie trat einen Schritt vor und stützte beide Hände fest auf die Kante der Werkbank. „Wirklich, Frida. Ich übernehme die volle Verantwortung. Selbst wenn die Fassung komplett hinüber ist – mir ist egal, was passiert. Er muss da sofort raus!“
 
 Einen langen Moment rührte Frida sich nicht. Sie musterte Svenjas fahles Gesicht, die dunklen Schatten unter ihren Augen, das verzweifelte Beben in ihren Schultern. Schließlich stieß sie ein schweres Seufzen aus und sah hinüber zum Schleifgerät.
 
@@ -124,7 +124,7 @@ Einen langen Moment rührte Frida sich nicht. Sie musterte Svenjas fahles Gesich
 
 Svenja schob die rechte Hand in ihre Manteltasche. Selbst durch das dünne Metall der Dose spürte sie das brennende Pochen gegen ihre Fingerkuppen.
 
-„Glaub mir, Frida“, sagte sie fest und sah ihr gerade in die Augen. „Der Stein hält das aus –“
+„Glaub mir, Frida“, sagte sie fest und sah ihr gerade in die Augen. „Er wird nicht springen. Der Stein hält das aus –“
 
 In genau diesem Augenblick bimmelte die kleine Türglocke hell und scharf.
 
