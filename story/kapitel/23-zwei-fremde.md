@@ -16,11 +16,11 @@ Svenja blieb einen Moment allein im Flur stehen. Neben ihr saß May auf den dunk
 
 Vor den Fenstern lag längst die dunkle Dezembernacht. Nur die kleine Kugellampe auf dem Schränkchen neben der Couch warf ein weiches, warmes Licht über das Laminat. Alles stand an seinem gewohnten Platz. Die zusammengelegte Decke auf der Armlehne, die Fernbedienung auf dem Wohnzimmertisch. Ein Zuhause, das ihr plötzlich nicht mehr gehörte.
 
-Kurz darauf kam Patrick aus der Küche und stellte eine dampfende Tasse vor Svenja auf den Tisch. „Früchtetee“, sagte er und setzte sich mit seiner eigenen Tasse in sicherem Abstand ans andere Ende der Couch. „Zum Aufwärmen.“
+Kurz darauf kam Patrick aus der Küche und stellte eine dampfende Tasse vor Svenja auf den Tisch. „Früchtetee“, sagte er und setzte sich in sicherem Abstand ans andere Ende der Couch. „Zum Aufwärmen.“
 
 „Danke“, flüsterte Svenja und setzte sich steif auf die vordere Kante. Sie legte beide Hände um die heiße Tasse, nur um die Kälte aus ihren Fingern zu vertreiben.
 
-May trottete ruhig hinüber zu Patrick, schob sich mit stiller Selbstverständlichkeit kurz zwischen seine Beine und ließ sich dann zufrieden dicht neben seinen Füßen nieder. Ohne groß nachzudenken beugte er sich etwas vor und kraulte sie hinter dem Ohr.
+May sprang mit stiller Selbstverständlichkeit neben Patrick auf die Couch, rollte sich dicht an seinem Oberschenkel zusammen und legte ihr Kinn auf sein Knie. Ohne groß nachzudenken hob er die Hand und kraulte sie hinter dem Ohr.
 
 „Die tut echt so, als würden wir uns seit Jahren kennen“, murmelte er mit einem kleinen, warmen Lächeln, während sein Blick kurz zu Svenja hinüberging.
 
@@ -28,7 +28,7 @@ Keine Falte des Schmerzes. Kein Zucken an der Schläfe. Nichts auf dieser Welt h
 
 Eine Weile sagte keiner von beiden etwas. Svenja sah zu, wie der Dampf über ihrer Tasse dünner wurde, während sich das Schweigen zwischen ihnen ausbreitete.
 
-Schließlich stellte Patrick seine Tasse vor sich ab und drehte sich halb zu ihr.
+Schließlich drehte Patrick sich halb zu ihr.
 
 „Hör mal, Svenja“, begann er ruhig und vorsichtig. „Ich will mich echt nicht aufdrängen. Ich weiß ja, dass das hier für dich eigentlich nur eine Übergangslösung ist, bis du was Eigenes gefunden hast – wir kennen uns schließlich kaum. Aber du siehst echt ziemlich mitgenommen aus. Wenn irgendwas passiert ist, kannst du es mir ruhig sagen.“
 
@@ -60,19 +60,19 @@ Er brach mitten im Satz ab und rieb sich verlegen über den Nacken, als wisse er
 
 Eine drückende Stille legte sich zwischen sie.
 
-Neben Patricks Füßen hob May den Kopf. Sie sah hinüber und stieß ein leises, unruhiges Fiepen aus, als spüre sie genau die Anspannung im Raum. Dann stand sie auf, lief die zwei Schritte zu Svenja und drückte die feuchte Nase sanft gegen ihren Handrücken.
+Neben Patrick hob May den Kopf von seinem Knie. Sie sah hinüber und stieß ein leises, unruhiges Fiepen aus, als spüre sie genau die Anspannung im Raum. Dann tapste sie über die Couchpolster zu Svenja und drückte die feuchte Nase sanft gegen ihren Handrücken.
 
 „Ist schon gut, Puppi“, flüsterte Svenja heiser und strich über das weiche schwarze Fell.
 
-May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Mit der Nase stupste sie erst vorsichtig gegen sein Knie, dann bestimmt und beharrlich gegen seinen Unterarm. Immer wieder sah sie dabei zu Svenja – als verstehe sie einfach nicht, warum diese beiden Menschen plötzlich am jeweils anderen Ende der Couch saßen.
+May wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Mit der Nase stupste sie erst vorsichtig gegen seinen Arm, dann bestimmt und beharrlich gegen seine Schulter. Immer wieder sah sie dabei zu Svenja – als verstehe sie einfach nicht, warum diese beiden Menschen plötzlich am jeweils anderen Ende der Couch saßen.
 
 „Was hast du denn?“, fragte Patrick leise, den Blick zwischen May und Svenja hin und her schickend. „Willst du, dass ich rüberkomme?“
 
-May stieß noch einmal sanft gegen seinen Arm und ließ sich dann mit einem entschlossenen Seufzen direkt vor Svenjas Füßen auf dem Laminat nieder.
+May stieß noch einmal sanft gegen seinen Arm und ließ sich dann mit einem entschlossenen Seufzen dicht neben Svenja auf dem Polster nieder.
 
-Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Sofort hob May zufrieden den Kopf und legte ihr Kinn quer über Svenjas Schuh – ganz nah bei beiden.
+Einen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Sofort hob May zufrieden den Kopf und legte ihr Kinn quer über Svenjas Oberschenkel – ganz nah bei beiden.
 
-Svenja spürte die ruhige Wärme seiner Schulter so nah an ihrer und diesen vertrauten, eigenen Geruch, den nur er hatte. Ihr Tee stand längst unberührt auf dem Tisch.
+Svenja spürte die ruhige Wärme seiner Schulter so nah an ihrer und diesen vertrauten, eigenen Geruch, den nur er hatte.
 
 „Klingt wahrscheinlich total bescheuert“, sagte Patrick nach einer Weile sehr leise. Er sah nicht sie an, sondern hinab auf seine eigenen Hände. „Ich weiß ja selbst, wie kurz du erst hier bist. Ein paar Wochen. Eigentlich kennen wir uns kaum.“
 
