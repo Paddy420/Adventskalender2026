@@ -1,0 +1,65 @@
+{
+  "day": 18,
+  "slug": "18-ertappt",
+  "sourceFile": "story/kapitel/18-ertappt.md",
+  "outputFile": "content/audio/18.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Patrick": "Patrik"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening",
+      "pauseAfterMs": 1600,
+      "text": "Türchen achtzehn. Ertappt."
+    },
+    {
+      "id": "01a-konfrontation-im-licht",
+      "label": "Ertappt im grellen Licht",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "Das grelle Licht aus dem Laden fiel wie ein Keil in das enge Hinterzimmer und zerschnitt die Dunkelheit.\n\nDoktor Brenner hatte hastig eine dunkle Strickjacke über sein geknittertes Hemd geworfen, das graue Haar stand zerzaust zu den Seiten ab, und an den Füßen trug er flache Hauspantoffeln. Ohne Brille blinzelte er einen kurzen Moment lang angestrengt in den Schatten – dann weiteten sich seine Augen.\n\nSein Blick fiel auf Svenja. Und sofort danach auf das schwere, abgegriffene Leder-Notizbuch, das sie fest an ihre Brust presste.\n\n„Frau Noll...“, stieß er heiser hervor.\n\nIn seiner Stimme lag kein Zorn. Nur nackte, blasse Panik. Mit einem schnellen Schritt trat er in den Raum, die Hände halb erhoben.\n\nSvenja wich zurück, bis die Kante des langen Arbeitstisches gegen ihren Rücken drückte. Hastig ließ sie die ausgeschaltete Taschenlampe in die Manteltasche gleiten und krallte beide Hände fester um das Notizbuch.\n\n„Bleiben Sie stehen“, sagte sie. Ihre Stimme zitterte, doch sie hob das Kinn. „Ich hab es gerochen, Doktor Brenner. Vor Ihrer Tür. Fridas Spezialbad.“\n\nEr zuckte zusammen. Seine ganze kultivierte Ruhe fiel von ihm ab. Sein Blick blieb fiebrig an dem abgegriffenen Leder in ihren Händen hängen, und er kam unsicher, drängend noch ein Stück näher.\n\n„Bitte, Frau Noll“, sagte er gepresst. „Legen Sie das Buch weg. Sie verstehen nicht, was Sie da kaputtmachen.“"
+    },
+    {
+      "id": "01b-angriff-und-may",
+      "label": "Brenners Griff & Mays Verteidigung",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 200,
+      "text": "„Was ich kaputtmache?“, fuhr Svenja ihn an, und ihre Stimme überschlug sich fast. „Sie haben meine letzte Chance zerschlagen! Sie haben mich angelogen, mir ins Gesicht gesehen und mich einfach zuschauen lassen, wie ich Patrick Stück für Stück verliere!“\n\nFür einen Herzschlag schloss Doktor Brenner die Augen. Seine Schultern sackten kaum merklich ab, und ein tiefer, erschöpfter Schmerz legte sich über sein Gesicht. „Es tut mir leid“, flüsterte er brüchig. „Sie glauben gar nicht, wie leid – aber ich kann nicht anders.“\n\nDann riss er die Augen wieder auf, und blinde Panik fegte jedes Zögern fort. „Geben Sie es her!“, rief er mit brechender Stimme.\n\nOhne jede Beherrschung machte er einen raschen Satz nach vorn und griff mit beiden Händen nach dem Buch. Als Svenja sich wegdrehte, packten seine Finger grob ihren Unterarm.\n\nIm selben Sekundenbruchteil explodierte neben Svenjas Bein die Stille.\n\nMay schoss zwischen sie. Ein tiefes, scharfes Knurren brach aus der Hündin hervor, so fremd und bedrohlich, dass Svenja selbst kurz die Luft anhielt. Mays Nackenfell sträubte sich, die Lippen zogen sich über den hellen Zähnen zurück. Mit der ganzen Kraft ihres Körpers warf sie sich nach vorn und stieß gegen Doktor Brenners Beine."
+    },
+    {
+      "id": "01c-flucht-durch-nebel",
+      "label": "Flucht durch die Nebelnacht",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2400,
+      "text": "„Zurück!“, keuchte Doktor Brenner erschrocken und riss die Hände von Svenjas Arm.\n\nIn seinen glatten Pantoffeln rutschte er auf den Dielen aus, taumelte einen Schritt rückwärts und prallte mit der Schulter hart gegen das überladene Regal. Ein Stapel vergilbter Aktenmappen kam ins Wanken und klatschte dumpf auf den Boden.\n\nSvenja überlegte keine Sekunde länger. Sie klemmte das Notizbuch unter den Arm, riss die schwere Tür zum Hof auf und stürzte hinaus in die eisige Nachtluft. Ohne dass sie noch nach der Leine greifen musste, rannte May sofort dicht neben ihr über die Schwelle, und Svenja drückte die Tür hinter sich zu.\n\n„Frau Noll!“, drang Doktor Brenners verzweifelter Ruf gedämpft durch das alte Holz. „Bitte...“\n\nSie blieb nicht stehen. Sie rannte durch den finsteren, schmalen Durchgang neben dem Haus, hinaus auf die verlassene Straße und direkt hinein in die weiße Nebelwand. Ihre Stiefel hämmerten über das gefrorene Pflaster, die kalte Luft brannte eisig in ihren Lungen. Neben ihr hielt May mühelos Schritt, den Körper tief und wachsam gespannt.\n\nErst zwei Straßen weiter, im fahlen Licht einer Laterne an der Ecke, wagte Svenja das Tempo zu drosseln. Schwer atmend drehte sie sich um.\n\nHinter ihr schluckte der Nebel alles. Keine Schritte. Kein Schatten. Nur die feuchte, lautlose Winternacht von Lambsheim.\n\nIhre Knie gaben fast nach. Sie stützte eine Hand auf den Oberschenkel und schnappte nach Luft, während weiße Atemwolken vor ihrem Gesicht in die Kälte stiegen. Neben ihr hielt May an, sah kurz zurück in das Grau und drückte dann ihre warme Flanke fest gegen Svenjas Bein.\n\nSvenja ging in die Hocke, schlang beide Arme um den dunklen Hundekörper und vergrub für einen Moment das Gesicht in dem weichen Fell. „Danke, Puppi“, flüsterte sie heiser. „Mein tapferes Mädchen.“ Beim Aufstehen griff sie nach dem Ende der schleifenden Leine und machte sich rasch auf den Heimweg."
+    },
+    {
+      "id": "02a-heimkehr-notizbuch",
+      "label": "Wieder zu Hause: Das Buch auf dem Schoß",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 900,
+      "text": "Der Fingersensor an der Haustür summte leise, und das Schloss klickte.\n\nDrinnen lag das Haus in tiefer Stille. Von oben drang kein einziger Laut. Patrick schlief fest.\n\nIm dunklen Flur hakte Svenja May von der Leine und bückte sich nach ihren Schnürstiefeln. Ihre Finger waren noch so klamm und zittrig, dass sie erst den falschen Knoten zuzog und beim Aufstehen beinahe über ihre eigenen abgestellten Schuhe stolperte. Mit einem tiefen Ausatmen fing sie sich an der Wand ab, hängte den Mantel an den Haken und tappte auf Socken hinüber ins Wohnzimmer.\n\nSvenja schaltete das Wohnzimmerlicht an. Ein warmer, nicht zu heller Schein fiel über den Tisch und das Sofa. Sie setzte sich auf das Polster, zog die Füße unter sich und legte das Leder-Notizbuch auf ihren Schoß.\n\nNeben ihrem Hundebett schlapperte May lautstark aus ihrem Wassernapf, schüttelte sich so kräftig, dass ihre Ohren klatschten, und trottete herüber. Mit einem leichten Satz sprang sie aufs Sofa und drehte sich zweimal neben Svenja im Kreis. Mit einem langen, zufriedenen Schnaufen ließ sie sich nieder – als hätte sie mitten in der Nacht bloß eine freche Katze aus dem Garten verjagt.\n\nDer abgegriffene Einband roch nach altem Papier, trockenem Leim und demselben geölten Holz wie das Antiquariat. Für einen Augenblick ruhten ihre Handflächen einfach nur still auf dem weichen Leder. Dann griff sie nach dem dunklen Lesebändchen, das seitlich aus den Blättern hing, und schlug das Buch genau an dieser Stelle auf.\n\nVor ihr lagen zwei eng beschriebene Seiten in Doktor Brenners schmaler, gestochen sauberer Handschrift. Die Tinte war tiefschwarz und wirkte frisch."
+    },
+    {
+      "id": "02b-eintraege-oktober-november",
+      "label": "Die kalten Notizen aus dem Oktober",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 900,
+      "text": "Svenja senkte den Blick auf die linke Seite. Ganz oben stand ein Datum von Ende Oktober. Darunter kein Name – nur knappe, kühle Zeilen, ordentlich untereinander gesetzt wie die Notizen eines gewissenhaften Gutachters.\n\n„Geeignetes Paar im Ort ausgemacht. Lange, gewachsene Bindung, mindestens acht bis zehn Jahre, stabiler Alltag. Der notwendige Gegenwert dürfte vorhanden sein.“\n\nSvenjas Atem wurde flach. Ihr Blick sprang zur nächsten Zeile.\n\n„Frau geht fast jeden Morgen, manchmal auch mittags, dieselbe Runde hinaus an den Feldern. Hebt verlässlich Müll vom Wegesrand auf.“\n\nEin eiskaltes Ziehen kroch ihr den Nacken hinauf. Langsam, fast gegen ihren eigenen Willen, wanderte ihr Blick ein paar Zeilen tiefer, zu einem Datum von Anfang November.\n\n„Stein heute am Feldweg ausgelegt, mit auffälliger Folie. Suchaufruf mit Zeichen online. Sie wird nach der Prägung suchen – und zu mir kommen.“\n\nDie Buchstaben verschwammen für eine Sekunde vor ihren Augen.\n\nDie silberne Folie im Matsch. Ihr eigener kleiner Reflex, keinen Müll auf den Wegen liegen zu lassen. Der einzige Treffer bei ihrer Suche im Internet. Jedes einzelne Stück ihres Weges war ausgelegt gewesen wie eine Spur aus Brotkrumen."
+    },
+    {
+      "id": "03-cliffhanger",
+      "label": "Cliffhanger: Von Anfang an ausgewählt",
+      "style": "slightly slower, rising suspense",
+      "pauseAfterMs": 0,
+      "text": "Mit steifen Fingern fuhr sie hinüber auf die rechte Seite. Ein neues Datum – genau der Tag ihres ersten Besuchs im Antiquariat. Und dort, zum allerersten Mal, stand ein Name in der dunklen Tinte.\n\n„Svenja Noll. Der Zyklus läuft.“\n\nEs folgten kurze, präzise Einträge. Der Nachmittag im Hinterzimmer. Der Samstag in Frankenthal – und dahinter eine hastig gekritzelte Zeile: „Nach Flucht misstrauisch. Echte Legierungsdaten herausgegeben, um Vertrauen zu wahren – falsche Werte wären bei ihrer Metallprobe sofort aufgeflogen.“ Direkt darunter hatte er ihre dankbare Nachricht vom Sonntagabend über den Termin am Dienstag notiert. Ganz unten auf der Seite stand der Eintrag von vorletzter Nacht.\n\n„Werkstatt aufgebrochen. Spezialbad zerstört. Zyklus läuft geschätzt noch zwei Tage.“\n\nSvenja starrte auf ihren eigenen Namen auf dem blassen Papier, bis ihre Finger auf dem Leder zu zittern begannen.\n\nKein unglücklicher Zufall. Keine schicksalhafte Begegnung. Doktor Brenner hatte sie nicht erst am Ende verraten – er hatte sie von der allerersten Sekunde an ausgewählt."
+    }
+  ]
+}
