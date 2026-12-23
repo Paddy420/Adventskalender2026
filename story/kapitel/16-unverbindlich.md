@@ -68,7 +68,7 @@ Mit vor Kälte brennenden Wangen kam Svenja über eine Stunde später zurück in
 
 Sie trat durch die Tür.
 
-Patrick stand im schlichten dunklen Pullover an der Spülmaschine und schob die Klappe zu. Auf der Arbeitsplatte stand kein Pizzakarton. Als er sich umdrehte und sie sah, ging eine kaum merkliche Veränderung durch seine Haltung.
+Patrick stand im schlichten dunklen Pullover an der Spülmaschine und schob die Klappe zu. Als er sich umdrehte und sie sah, ging eine kaum merkliche Veränderung durch seine Haltung.
 
 Die unbeschwerte Leichtigkeit von vorhin war wie verflogen.
 
