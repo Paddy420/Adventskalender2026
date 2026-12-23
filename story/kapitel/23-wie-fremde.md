@@ -1,4 +1,4 @@
-Türchen dreiundzwanzig. Zwei Fremde.
+Türchen dreiundzwanzig. Wie Fremde.
 
 Seine Frage hing einen Moment lang still in der warmen Luft des Flurs.
 
