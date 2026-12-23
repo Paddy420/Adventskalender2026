@@ -20,7 +20,7 @@ Svenja schmunzelte, und selbst in der klaren Frostluft stieg ihr eine angenehme 
 
 „Ist notiert“, murmelte Patrick, und sein Lächeln wurde breiter. „Keine Pilze. Niemals.“
 
-Kurz vor den ersten Häusern von Lambsheim wurde er langsamer. Er blieb am Rand des Feldwegs stehen und musterte ihre gerötete Nasenspitze einen Herzschlag länger als nötig. In seinen Augen lag dieser warme, fast schüchterne Glanz, den Svenja so lange nicht mehr gesehen hatte.
+Kurz vor den ersten Häusern von Lambsheim wurde er langsamer. Er blieb am Rand des Feldwegs stehen und musterte ihre gerötete Nasenspitze einen Moment länger als nötig. In seinen Augen lag dieser warme, fast schüchterne Glanz, den Svenja so lange nicht mehr gesehen hatte.
 
 „Schon verrückt, dass wir uns nach all den Jahren wieder über den Weg gelaufen sind“, sagte er leise. „Und jetzt steh ich montags um acht im Schnee und hab überhaupt keine Lust auf meinen Schreibtisch.“
 

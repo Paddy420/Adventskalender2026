@@ -2,7 +2,7 @@ Türchen fünfzehn. Funkenflug.
 
 Starr vor Unglauben blickte Svenja auf das dunkle Holz vor ihrer Nase. Dann hob sie die Faust und hämmerte gegen die Ladentür.
 
-„Doktor Brenner!“, rief sie, die Stimme rau vor Wut und Unglauben. „Machen Sie sofort auf!“
+„Doktor Brenner!“, rief sie, die Stimme rau vor Zorn. „Machen Sie sofort auf!“
 
 Keine Antwort. Sie drückte den runden Klingelknopf tief hinein und ließ ihn nicht los. Drinnen im dunklen Fachwerkhaus schrillte die Klingel endlos durch den Flur, bis sie den Finger schließlich wegzog.
 
@@ -66,7 +66,7 @@ Svenja schnappte nach Luft und lehnte sich über den Tisch, die Hände zitternd 
 
 Patricks Brauen zogen sich angestrengt zusammen, sein Blick flackerte, als jagte er Bildern im Dunkeln hinterher. „Und dich“, flüsterte er, und für einen atemlosen Moment brach schieres Staunen durch seine Stimme. „Du trägst ein weißes Kleid. Du lachst und hältst meine Hand... und überall dröhnt lauter Techno...“
 
-Er hob den Kopf – und für einen einzigen Herzschlag war der Schleier fort, und er sah sie mit jener tiefen, vertrauten Wärme an, die zehn Jahre lang ihr Zuhause gewesen war. Eine so heftige Hoffnung durchflutete Svenjas Brust, dass ihr fast schwindelig wurde. Es funktionierte. Die Mauer bekam Risse.
+Er hob den Kopf – und für einen einzigen Augenblick war der Schleier fort, und er sah sie mit jener tiefen, vertrauten Wärme an, die zehn Jahre lang ihr Zuhause gewesen war. Eine so heftige Hoffnung durchflutete Svenjas Brust, dass ihr fast schwindelig wurde. Es funktionierte. Die Mauer bekam Risse.
 
 Dann schlug der Stein zurück.
 

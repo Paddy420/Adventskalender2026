@@ -32,7 +32,7 @@ Eine Woche. Svenja musste eine Hand gegen den Türrahmen pressen, damit ihr nich
 
 Frida ließ die Arme sinken und runzelte tief die Stirn. Noch einmal glitt ihr Blick über die Werkstatt – von der aufgebrochenen Kasse an der Werkbank vorbei hinüber zur unberührten Glasvitrine.
 
-„Glück im Unglück war wohl nur, dass dein Glas direkt auf dem Weg zur Vitrine stand“, murmelte sie und schüttelte den Kopf. „Im Dunkeln muss er dagegen gestoßen sein – und bei dem Krach und dem bestialischen Gestank ist er gerannt, bevor er überhaupt an die Ringe gekommen ist.“ Sie atmete schwer aus. „Ich hab vorhin schon die Polizei gerufen, die müssten gleich da sein. Nur die Lache musste ich einfach sofort aufwischen, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich, sobald die neue Lieferung da ist.“
+„Glück im Unglück war wohl nur, dass dein Glas direkt auf dem Weg zur Vitrine stand“, murmelte sie und schüttelte den Kopf. „Im Dunkeln muss er dagegen gestoßen sein – und bei dem Krach und dem bestialischen Gestank ist er gerannt, bevor er überhaupt an die Ringe gekommen ist.“ Sie atmete schwer aus. „Die Polizei müsste gleich da sein, ich hab denen schon Fotos gemacht, bevor ich was angerührt hab. Aber die Lache musste einfach sofort weg, sonst wär ich hier drin erstickt. Tut mir so leid, Svenja – ich meld mich, sobald die neue Lieferung da ist.“
 
 Svenjas Blick glitt noch einmal zu der aufgebrochenen Kasse, dann zu Fridas erschöpftem Gesicht. „Es tut mir so leid wegen deinem Laden, Frida“, brachte sie gepresst hervor und drückte kurz ihren Unterarm. Mehr bekam sie nicht heraus. Sie drehte sich um und stolperte hinaus auf das frostige Pflaster der Sackgasse.
 

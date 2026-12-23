@@ -54,7 +54,7 @@ Hinter den beiden großen Sprossenfenstern brannte warmes Licht gegen den Nebel.
 
 Doktor Brenner blieb zwei Schritte vor dem Eingang stehen, warf einen kurzen Blick auf die verblassten Buchstaben ohne jeden Namen und nahm seine Ledertasche fester in die Hand.
 
-„Lassen Sie sich nicht täuschen“, sagte Svenja schmunzelnd und stieß die Tür auf. Über ihnen bimmelte hell die kleine Messingglocke.
+„Lassen Sie sich nicht täuschen“, sagte Svenja schmunzelnd und stieß die Tür auf. Über ihnen bimmelte hell die kleine Türglocke.
 
 Hinter dem Tresen stand Frida in ihrer bunten Strickjacke. Mit einer langen Zimtstange rührte sie gedankenverloren in ihrem Keramikbecher – ein leises, gemütliches Klirren, begleitet von warmem Teeduft –, bevor sie aufblickte und lächelnd zum Eingang sah.
 
@@ -76,4 +76,4 @@ Doktor Brenner gab keinen Laut von sich.
 
 Kein Wort. Keine Erklärung.
 
-Mit einer ruckartigen Bewegung fuhr er herum und riss die Tür wieder auf. Die Messingglocke schlug schrill und scheppernd an. Im nächsten Moment stürmte er mitsamt seiner Tasche hinaus in die neblige Gasse.
+Mit einer ruckartigen Bewegung fuhr er herum und riss die Tür wieder auf. Die Glocke über der Tür schlug schrill und scheppernd an. Im nächsten Moment stürmte er mitsamt seiner Tasche hinaus in die neblige Gasse.

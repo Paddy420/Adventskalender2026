@@ -16,7 +16,7 @@ Svenja schluckte trocken. Mittwoch oder Donnerstag – bis dahin war von ihnen v
 
 „Ohne die alten Werte leider kaum“, sagte Frida bedauernd und klopfte auf die Werkbank. „Aber lass mir das gute Stück einfach übers Wochenende da, dann lege ich nachher gleich los.“
 
-Svenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die bauchige Metalldose. Wenn sie den Stein hier ließ, lag er heute Abend ohnehin wieder auf ihrem Küchentresen.
+Svenjas Finger schlossen sich in ihrer Manteltasche instinktiv um die runde Metalldose. Wenn sie den Stein hier ließ, lag er heute Abend ohnehin wieder auf ihrem Küchentresen.
 
 „Das geht nicht“, rutschte es ihr zu schnell heraus. Als Frida stutzte, zwang Svenja sich zu einem schiefen Lächeln. „Klingt bestimmt völlig albern, aber der Stein ist seit Jahren so was wie mein Glücksbringer – ohne den bei mir werde ich ganz nervös. Reicht dir nicht eine kleine Probe?“
 
