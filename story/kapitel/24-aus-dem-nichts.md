@@ -26,7 +26,7 @@ Da drang ein leises Vibrieren vom Wohnzimmertisch herüber, und ein schwacher Sc
 
 Verwundert lösten sie sich voneinander und blickten hinüber.
 
-Direkt neben der Teetasse lag der kleine Stein in seiner dunkel angelaufenen Messingfassung. Er leuchtete hell aus seinem Inneren heraus und zitterte unruhig über das Holz.
+Direkt neben der Teetasse, wo eben noch nur leeres Holz gewesen war, lag plötzlich der kleine Stein in seiner dunkel angelaufenen Messingfassung. Er leuchtete hell aus seinem Inneren heraus und zitterte unruhig über die Platte.
 
 Patrick runzelte irritiert die Stirn und öffnete den Mund – doch er kam nicht einmal mehr zu einer Frage.
 
@@ -56,9 +56,9 @@ Er blinzelte einmal. Dann noch einmal. Seine Augen wanderten von Svenjas Gesicht
 
 Ihr ganzer Körper wurde weich. Neue Tränen schossen ihr in die Augen, heiß und unaufhaltsam. „Patrick...“
 
-Sein Blick flog durch das Wohnzimmer, als erkenne er sein eigenes Zuhause erst jetzt wieder. Neben dem Fernsehschrank stand wieder der große schwarze Holzelefant, und oben auf dem Regal schimmerte die winzige bunte Figur aus Dosenblech für Jan. Patrick schüttelte ungläubig den Kopf, die Stimme plötzlich rau und atemlos, und griff mit beiden Händen nach Svenjas Gesicht. Seine Finger zitterten.
+Sein Blick flog durch das Wohnzimmer, als erkenne er sein eigenes Zuhause erst jetzt wieder. Neben dem Fernsehschrank stand wieder der große schwarze Holzelefant, und oben auf dem Regal schimmerte die winzige bunte Figur aus Dosenblech für Jan. Patrick schüttelte den Kopf, die Stimme plötzlich rau und atemlos, und griff mit beiden Händen nach Svenjas Gesicht. Seine Finger zitterten.
 
-„Es ist alles wieder da“, stieß er hervor, während May sich längst aufgeregt zwischen ihre Knie drängelte. „Der Tafelberg... unsere Hochzeit... die ganze Zeit mit dir – alles auf einmal, als wär ich aus einem Traum aufgewacht!“ Fassungslos schüttelte er den Kopf. „Alter... ich dachte vor fünf Minuten noch, du wohnst hier nur vorübergehend und ziehst morgen aus! Was ist hier passiert?“
+„Es ist alles wieder da“, stieß er hervor. „Der Tafelberg... unsere Hochzeit... die ganze Zeit mit dir – alles auf einmal, als wär ich aus einem Traum aufgewacht!“ Ein ungläubiges Lachen brach aus ihm heraus. „Alter... ich dachte vor fünf Minuten noch, du wohnst hier nur vorübergehend und ziehst morgen aus! Was ist hier passiert?“
 
 „Du bist wieder da“, schluchzte Svenja und warf ihm die Arme um den Hals. „Du bist wirklich wieder da.“
 
@@ -86,7 +86,7 @@ Müde streckte er die Hand nach seiner Brille auf dem kleinen Nachttisch aus –
 
 Direkt neben dem Gestell lag ein schmaler, leicht abgetragener Ehering aus Gold. Gestern Abend hatte dort nichts gelegen.
 
-Mit klopfendem Herzen stand Arthur auf, warf sich im Gehen den Morgenmantel über und stieg die knarrenden Holzstufen hinunter ins dunkle Hinterzimmer. Schon von der Türschwelle aus sah er es. An jenem einzelnen, leicht verbogenen Nagel über dem dunkleren Rechteck an der ausgeblichenen Wand hing wieder ein schlichter Holzrahmen – und darin das Foto einer Frau mit wachen Augen, einem bunten Wollschal und einem Lachen, das den ganzen Raum wärmte.
+Arthur setzte hastig die Brille auf, warf sich im Gehen den Morgenmantel über und stieg die knarrenden Holzstufen hinunter ins dunkle Hinterzimmer. Schon von der Türschwelle aus sah er es. An jenem einzelnen, leicht verbogenen Nagel an der ausgeblichenen Wand – dort, wo zwölf Jahre lang nur das dunklere Rechteck gewesen war – hing wieder ein schlichter Holzrahmen, und darin das Foto einer Frau mit wachen Augen, einem bunten Wollschal und einem Lachen, das den ganzen Raum wärmte.
 
 Arthur blieb wie angewurzelt stehen. Langsam hob er die Hand, als wage er nicht, den Rahmen zu berühren, und ließ die Schultern sinken, während ihm ein langes, zitterndes Ausatmen entwich.
 
@@ -114,7 +114,7 @@ Der Schotter knirschte leise unter ihren Stiefeln.
 
 Patrick ging dicht neben Svenja, die dunkle Mütze über die Ohren gezogen, und hielt ihre Hand fest umschlossen. Sie spürte den kühlen, vertrauten Ring an seinem Finger – genauso wie ihren eigenen, der wieder genau an seinem Platz saß.
 
-Ein paar Schritte vor ihnen trabte May vergnügt den Weg entlang. Ihr schwarzes Fell glänzte in der klaren Morgenluft. Ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als wittere sie hinter jedem Grasbüschel ein kleines Abenteuer.
+Ein paar Schritte vor ihnen trabte May vergnügt den Weg entlang. Ihr schwarzes Fell glänzte im frühen Licht. Ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als wittere sie hinter jeder Wegbiegung ein kleines Abenteuer.
 
 Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der French Press gemacht, schwarz und heiß, und Svenja hatte ihn dampfend aus ihrer Tasse getrunken, während May zusammengerollt neben ihnen auf der Couch leise schnarchte.
 
