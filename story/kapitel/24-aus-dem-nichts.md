@@ -2,7 +2,7 @@ Türchen vierundzwanzig. Aus dem Nichts.
 
 Seine Worte hingen noch warm in der Luft, so leise und nah, dass Svenja seinen Atem auf ihrer Wange spürte.
 
-Langsam öffnete sie die Augen. Patrick war keinen Handbreit von ihr entfernt. Im weichen Schein der Kugellampe sah sie jede kleine Linie um seine Augen, das ruhige, ernste Flackern darin – und die Entschlossenheit, die ihn still hielt. Seine Finger umschlossen noch immer ihre Hand.
+Langsam öffnete sie die Lider. Patrick war keine Handbreit von ihr entfernt. Im weichen Schein der Kugellampe sah sie jede kleine Linie um seine Augen, das ruhige, ernste Flackern darin – und die Entschlossenheit, die ihn still hielt. Seine Finger umschlossen noch immer ihre Hand.
 
 Doch für einen einzigen, atemlosen Moment schoss ihr die Angst von vorgestern wieder in die Glieder. Das plötzliche Stöhnen. Seine Hände an den Schläfen. Die Gewissheit, ihm noch einmal wehzutun.
 
@@ -12,7 +12,7 @@ Patrick spürte ihr Zögern sofort. Er ließ ihre Hand nicht los, sondern strich
 
 „Mir geht es gut, Svenja“, sagte er sanft. „Keine Kopfschmerzen. Gar nichts.“
 
-Kein Nebel lag in seinem Blick. Kein Zögern, kein innerer Widerstand. Nur ein Mann, der nicht wusste, warum er gerade genau das tat – und dem es in diesem Augenblick völlig egal war.
+Kein Nebel lag in seinem Blick. Kein Zweifel, kein innerer Widerstand. Nur ein Mann, der nicht wusste, warum er gerade genau das tat – und dem es in diesem Augenblick völlig egal war.
 
 Ganz langsam neigte Patrick den Kopf das letzte Stück zu ihr hinunter.
 
@@ -22,15 +22,15 @@ Behutsam zuerst, fast fragend, als taste er sich in ein fremdes Land vor – und
 
 Svenja schloss die Augen und erwiderte ihn mit allem, was in ihr war.
 
-In genau diesem Augenblick zerriss ein blendender, bernsteingoldener Lichtbogen die Stille auf dem Wohnzimmertisch.
+In genau diesem Augenblick zerriss ein blendender, bernsteingoldener Lichtbogen das Halbdunkel auf dem Wohnzimmertisch.
 
-Svenja spürte das grelle Aufleuchten selbst durch ihre geschlossenen Lider. Kein flüchtiger, warmer Impuls wie damals im Flur, sondern eine Welle aus reiner, sonnenwarmer Kraft, die lautlos durch den ganzen Raum fegte. Die dünnen Vorhänge vor dem Fenster bauschten sich leicht auf, als streife sie ein sommerlicher Windstoß.
+Svenja spürte das grelle Aufleuchten selbst durch ihre geschlossenen Lider. Kein flüchtiger Impuls wie damals im Flur, sondern eine Welle aus reiner, sonnenwarmer Kraft, die lautlos durch den ganzen Raum fegte. Die dünnen Vorhänge vor dem Fenster bauschten sich leicht auf, als streife sie ein sommerlicher Windstoß.
 
 Dann folgte ein einziger, heller, kristalliner Knall.
 
 Erschrocken lösten sie sich voneinander und fuhren herum zum Tisch.
 
-Das goldene Licht war fort. Auf der dunklen Holzplatte neben der Teetasse lag plötzlich die uralte, dunkel angelaufene Messingfassung – aufgebogen und leer. Der Stein war zurückgekehrt, ohne dass sie es gemerkt hatte. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Kugellampe, nicht schärfer als feiner Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
+Das goldene Licht war fort. Auf der Holzplatte neben der Teetasse lag plötzlich die uralte, dunkel angelaufene Messingfassung – aufgebogen und leer. Der Stein war zurückgekehrt, ohne dass sie es gemerkt hatte. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Kugellampe, fein wie grauer Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
 
 Am anderen Ende der Couch hob May den Kopf. Beide Ohren stellten sich steil auf. Mit einem einzigen, federnden Satz sprang die Hündin hoch, wedelte so heftig mit der ganzen Hinterhand, dass sie fast ins Rutschen geriet, und stieß ein kurzes, fröhliches Bellen aus – als sei eine schwere Tür im Haus endlich wieder weit aufgesprungen.
 
@@ -42,19 +42,17 @@ Und neben ihr zog Patrick scharf die Luft ein.
 
 Svenja warf den Kopf herum, bereit, ihn aufzufangen, doch er griff sich nicht an die Schläfen. Stattdessen legte er die flache Hand auf seine Brust. Sein Gesicht war nicht verzerrt vor Schmerz – es war offen, weit und vollkommen ungläubig.
 
-Es traf ihn nicht wie ein Schlag. Es traf ihn wie ein Damm, der nach langer Trockenheit bricht und warmes Wasser über verdurstetes Land flutet.
+Es war kein Schlag. Es war wie ein Damm, der nach langer Trockenheit bricht und warmes Wasser über verdurstetes Land flutet.
 
 Er blinzelte einmal. Dann noch einmal. Seine Augen wanderten von Svenjas Gesicht hinab zu ihren Händen – und zu dem schmalen goldenen Reif, der plötzlich wieder an seinem eigenen rechten Ringfinger glänzte.
 
-„Was...“, flüsterte er. Ein brüchiges, fassungsloses Lachen löste sich aus seiner Kehle. „Svenja... der Tafelberg.“
+„Was...“, flüsterte er. Ein brüchiges, fassungsloses Lachen löste sich aus seiner Kehle. „Svenja... wir sind verheiratet.“
 
 Ihr ganzer Körper wurde weich. Neue Tränen schossen ihr in die Augen, heiß und unaufhaltsam. „Patrick...“
 
-„Du hast einen Elefanten umarmt“, sagte er, die Stimme plötzlich rau und atemlos, während sein Blick wild durch das Wohnzimmer flog. Neben dem Fernsehschrank stand wieder der große schwarze Holzelefant. Oben auf dem Regal, zwischen zwei Taschenbüchern, leuchtete der winzige bunte Elefant aus Dosenblech für Jan. „Und unsere Hochzeit... wir sind verheiratet! Ich hab fast geheult bei meinem Gelübde, und danach haben wir bis fünf Uhr morgens getanzt!“
+Sein Blick flog durch das Wohnzimmer, als erkenne er sein eigenes Zuhause erst jetzt wieder. Neben dem Fernsehschrank stand wieder der große schwarze Holzelefant, und oben auf dem Regal schimmerte die winzige bunte Figur aus Dosenblech für Jan. Patrick schüttelte ungläubig den Kopf, die Stimme plötzlich rau und atemlos, und griff mit beiden Händen nach Svenjas Gesicht. Seine Finger zitterten.
 
-Er lachte, schüttelte den Kopf, als könnte er die Fülle in seinem eigenen Kopf kaum fassen, und griff mit beiden Händen nach Svenjas Gesicht. Seine Finger zitterten.
-
-„Und May“, stieß er hervor, während die Hündin sich längst aufgeregt zwischen ihre Knie drängelte. „Wir haben sie zusammen im Saarland geholt – du warst die ganze Fahrt über total cool, und ich bin auf dem Fahrersitz fast durchgedreht! Mein Gott, Svenja... was ist hier passiert?!“
+„Es ist alles wieder da“, stieß er hervor, während May sich längst aufgeregt zwischen ihre Knie drängelte. „Fast elf Jahre – auf einmal, als wär ich aus einem Traum aufgewacht! Mein Gott... was ist hier passiert?“
 
 „Du bist wieder da“, schluchzte Svenja und warf ihm die Arme um den Hals. „Du bist wirklich wieder da.“
 
@@ -64,17 +62,17 @@ Patrick zog sie so fest an sich, dass ihr fast die Luft wegblieb. Er vergrub sei
 
 „Viel zu lang“, flüsterte Svenja unter Tränen und lachte zugleich. „Viel zu lang, Paddypups.“
 
-Einen Augenblick später drückte sich May mit Nachdruck zwischen die beiden auf die Couch, schob ihren schwarzen Kopf unter Patricks Kinn und stieß ein langes, zufriedenes Brummen aus. Patrick lachte nass, kraulte ihr gedankenverloren das weiche Fell hinter dem Ohr und murmelte: „Na komm her, meine Prinzessin. Alles ist wieder gut.“
+Einen Augenblick später drückte sich May mit Nachdruck zwischen die beiden auf die Couch, schob ihren schwarzen Kopf unter Patricks Kinn und stieß ein langes, zufriedenes Brummen aus. Patrick lachte leise mit feuchten Augen, kraulte ihr gedankenverloren das weiche Fell hinter dem Ohr und murmelte: „Na komm her, meine Prinzessin. Alles ist wieder gut.“
 
 Neben der Teetasse leuchtete kurz Svenjas Handy auf. Auf dem Sperrbildschirm erschienen Nachrichten aus der Hochzeitsgruppe und dem Familienchat – alte Bilder und Antworten, die noch vor einer Stunde nicht existiert hatten. Die ganze Welt hatte sich erinnert.
 
-Svenja griff nicht nach dem Telefon. Sie ließ es liegen, lehnte ihre Stirn gegen Patricks Schulter und ließ den Blick hinübergleiten zu der leeren Messingfassung und den winzigen Splittern auf dem Tisch.
+Svenja griff nicht nach dem Telefon. Sie ließ es liegen, lehnte ihre Stirn gegen Patricks Schulter und sah hinüber zu der leeren Messingfassung und den winzigen Splittern auf dem Tisch.
 
 Erst jetzt, in der stillen Wärme seiner Arme, fiel ihr jener eine Satz aus dem vergilbten Blatt wieder ein.
 
 Nur aus dem Nichts kann die alte Erinnerung entspringen.
 
-Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte – und war damals vor Frida geflohen, noch bevor ein neuer Anfang möglich war. Deshalb war der Stein heute Abend selbst nach dem Erlöschen lautlos zu Svenja zurückgekehrt: weil sie nicht weggelaufen war, und weil ein Teil von Patrick sie auch ohne jede Erinnerung noch immer spürte. Der Fluch hatte nur auf eine einzige Weise brechen können: indem ein Mensch, dem alles genommen worden war, aus der vollkommenen Leere heraus noch einmal freiwillig liebte.
+Kein Tausch. Kein Opfer. Doktor Brenner hatte zwölf Jahre lang nach einem Preis gesucht, den niemand zahlen konnte. Der Stein hatte ihnen alles genommen, Jahr um Jahr, bis nur noch Leere übrig war. Doch genau aus diesem Nichts heraus hatten sie einander noch einmal gewählt – und dieser neue Anfang hatte den Zauber überladen, bis der Stein zersprang und alles wieder freigab, was er je verschluckt hatte.
 
 Ende und Anfang im selben Atemzug.
 
@@ -84,11 +82,11 @@ Müde streckte er die Hand nach seiner Brille auf dem kleinen Nachttisch aus –
 
 Direkt neben dem Gestell lag ein schmaler, leicht abgetragener Ehering aus Gold. Gestern Abend hatte dort nichts gelegen.
 
-Mit klopfendem Herzen stand Arthur auf, warf sich im Gehen den Morgenmantel über und stieg die knarrenden Holzstufen hinunter ins dunkle Hinterzimmer. Schon von der Türschwelle aus sah er es. An jenem einzelnen, kahlen Nagel in dem dunkleren Rechteck an der ausgeblichenen Wand hing wieder ein schmaler Holzrahmen – und darin das Foto einer Frau mit wachen Augen, einem bunten Wollschal und einem Lachen, das den ganzen Raum wärmte.
+Mit klopfendem Herzen stand Arthur auf, warf sich im Gehen den Morgenmantel über und stieg die knarrenden Holzstufen hinunter ins dunkle Hinterzimmer. Schon von der Türschwelle aus sah er es. An jenem einzelnen, leicht verbogenen Nagel über dem dunkleren Rechteck an der ausgeblichenen Wand hing wieder ein schmaler Holzrahmen – und darin das Foto einer Frau mit wachen Augen, einem bunten Wollschal und einem Lachen, das den ganzen Raum wärmte.
 
-Arthur brauchte kein einziges Wort. Er wusste sofort, dass das Wunder geschehen war.
+Arthur blieb wie angewurzelt stehen. Langsam hob er die Hand, als wage er nicht, den Rahmen zu berühren, und ließ die Schultern sinken, während ihm ein langes, zitterndes Ausatmen entwich.
 
-Zur selben Stunde, ein paar Kilometer entfernt in einer ruhigen Sackgasse in Frankenthal, stand Frida Lindner an ihrer Werkbank. Ihre Augen waren gerötet von einer langen, schlaflosen Nacht, in der eine vergessene Welt Schicht um Schicht in ihr Gedächtnis zurückgekehrt war. Der frühe Morgen schien kühl durch die hohen Fenster auf die Metallspäne. Vor ihr dampfte eine große Keramiktasse, in der eine Zimtstange leise an den Rand klirrte.
+Eine knappe Stunde später, in einer ruhigen Sackgasse in Frankenthal, stand Frida Lindner an ihrer Werkbank. Ihre Augen waren gerötet von einer langen, schlaflosen Nacht, in der eine vergessene Welt Schicht um Schicht in ihr Gedächtnis zurückgekehrt war. Der frühe Morgen schien kühl durch die hohen Fenster auf die Metallspäne. Gedankenverloren rührte sie mit einer Zimtstange in ihrer dampfenden Keramiktasse, und das vertraute, leise Klirren hallte durch die stille Werkstatt.
 
 Da bimmelte die kleine Glocke über der Werkstatttür.
 
@@ -104,17 +102,17 @@ Fridas Finger schlossen sich fester um die warme Tasse. Über ihr müdes Gesicht
 
 „Arthur...“, sagte sie leise.
 
-Jeder, der verloren hatte, hatte seinen Weg zurückgefunden.
+Alle, die einander verloren hatten, fanden ihren Weg zurück.
 
 Draußen über den weiten Feldern hinter den Bahngleisen hing ein klarer, frostiger Dezembermorgen. Über Nacht hatte der Wind die grauen Wolken fortgeschoben, und nun lag dünner, weißer Reif wie Puderzucker auf dem trockenen Gras am Rand des Schotterwegs. Über dem Horizont zog ein heller, goldener Streifen auf, und die kalte Luft roch frisch nach gefrorener Erde und Winter.
 
 Der Schotter knirschte leise unter ihren Stiefeln.
 
-Patrick ging dicht neben Svenja, die dunkle Mütze über die Ohren gezogen, die freie Hand in der Jackentasche vergraben. Seine andere Hand hielt ihre fest umschlossen. Durch die Wärme seiner Finger spürte Svenja den schmalen, vertrauten Reif an seiner Hand – genauso wie ihren eigenen, der wieder fest an seiner Stelle saß.
+Patrick ging dicht neben Svenja, die dunkle Mütze über die Ohren gezogen, die freie Hand in der Jackentasche vergraben. Seine andere Hand hielt ihre fest umschlossen. Zwischen ihren Fingern spürte Svenja den schmalen, vertrauten Reif an seiner Hand – genauso wie ihren eigenen, der wieder fest an seinem Platz saß.
 
 Ein paar Schritte vor ihnen trabte May vergnügt den Weg entlang. Ihr schwarzes Fell glänzte in der klaren Morgenluft. Ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als wittere sie hinter jedem gefrorenen Grasbüschel ein kleines Abenteuer.
 
-Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der Kanne aufgesetzt, schwarz und heiß, und Svenja hatte ihn dampfend aus ihrer Tasse getrunken, während May zufrieden zu ihren Füßen schnarchte.
+Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der French Press gemacht, schwarz und heiß, und Svenja hatte ihn dampfend aus ihrer Tasse getrunken, während May zufrieden zu ihren Füßen schnarchte.
 
 Plötzlich verlangsamte Svenja unwillkürlich den Schritt.
 
