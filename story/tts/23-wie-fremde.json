@@ -1,0 +1,65 @@
+{
+  "day": 23,
+  "slug": "23-wie-fremde",
+  "sourceFile": "story/kapitel/23-wie-fremde.md",
+  "outputFile": "content/audio/23.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Paddy": "Paddi",
+    "Patrick": "Patrik"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening",
+      "pauseAfterMs": 1600,
+      "text": "Türchen dreiundzwanzig. Wie Fremde."
+    },
+    {
+      "id": "01a-flur-und-tee",
+      "label": "Wie Fremde im eigenen Flur",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 900,
+      "text": "Svenja öffnete den Mund, doch ihre Stimme versagte.\n\nIhr Ehemann stand vor ihr im weichen Licht und sah sie mit der freundlichen Besorgnis eines Menschen an, der sie erst seit ein paar Wochen kannte.\n\n„Hallo“, brachte Svenja schließlich heraus. Ihre eigene Stimme klang dünn, als hätte sie tagelang kein Wort gesprochen. „Ja... es geht schon. Es war nur ein verdammt langer Tag.“\n\nPatrick musterte sie noch einen Augenblick. Sein Blick glitt über ihre geröteten Augen, die blassen Wangen und die verkrampften Finger, mit denen sie noch immer den Stoff ihres Mantels zusammenhielt. Keine Spur von Ungeduld lag in seinem Gesicht. Nur diese ruhige, unaufgeregte Aufmerksamkeit, die Svenja früher so oft Halt gegeben hatte.\n\n„Du zitterst ja“, sagte er leise. „Komm erst mal aus dem kalten Mantel raus. Ich mach dir schnell einen heißen Tee, ja?“\n\nNoch bevor Svenja antworten konnte, drehte er sich um und ging in die Küche. Kurz darauf summte der Wasserkocher leise an.\n\nSvenja blieb im Flur zurück. Aus dem Wohnzimmer trottete May zu ihr herüber, setzte sich auf die dunklen Fliesen und sah zu ihr auf. Kurz strich Svenja ihr gedankenverloren über den Kopf, streifte dann den schweren Mantel von den Schultern, hängte ihn an den Haken und ging ins Wohnzimmer hinüber.\n\nVor den Fenstern lag der dunkle Dezemberabend. Nur die kleine Kugellampe auf dem Schränkchen neben der Couch warf ein weiches, warmes Licht über das Laminat. Alles stand an seinem gewohnten Platz. Die zusammengelegte Decke auf der Armlehne, die Fernbedienung auf dem Wohnzimmertisch. Ein Zuhause, das ihr plötzlich nicht mehr gehörte. Steif setzte Svenja sich auf die vordere Kante der Couch."
+    },
+    {
+      "id": "01b-wohnzimmer-may",
+      "label": "Früchtetee & Mays Gewissheit",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "Aus der Küche kam Patrick zurück und stellte eine dampfende Tasse vor ihr auf den Tisch. „Früchtetee“, sagte er und ließ sich in sicherem Abstand am anderen Ende der Couch nieder. „Zum Aufwärmen.“\n\n„Danke“, flüsterte Svenja. Sie legte beide Hände um die heiße Tasse, nur um die Kälte aus ihren Fingern zu vertreiben.\n\nMay sprang mit stiller Selbstverständlichkeit auf die Couch, rollte sich dicht neben Patrick zusammen und legte ihr Kinn auf seinen Oberschenkel. Ohne groß nachzudenken hob er die Hand und kraulte sie hinter dem Ohr.\n\n„Die tut echt so, als würden wir uns seit Jahren kennen“, murmelte er mit einem kleinen, warmen Lächeln, während sein Blick kurz zu Svenja hinüberging.\n\nKeine Falte des Schmerzes. Kein Zucken an der Schläfe. Nichts auf dieser Welt hatte Mays Gewissheit brechen können – für ihre kleine Hündin war er einfach noch immer derselbe Mensch.\n\nEine Weile sagte keiner von beiden etwas. Svenja sah zu, wie der Dampf über ihrer Tasse dünner wurde, während sich das Schweigen zwischen ihnen ausbreitete.\n\nSchließlich drehte Patrick sich halb zu ihr."
+    },
+    {
+      "id": "01c-uebergangsloesung",
+      "label": "Übergangslösung & Svenjas Abschiedsentschluss",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "„Hör mal, Svenja“, begann er vorsichtig. „Ich will mich nicht aufdrängen. Ich weiß ja, dass das hier für dich eigentlich nur eine Übergangslösung ist, bis du was Eigenes gefunden hast. Aber du siehst echt ziemlich mitgenommen aus. Wenn irgendwas passiert ist, kannst du es mir ruhig sagen.“\n\nDie schlichte, ehrliche Freundlichkeit in seiner Stimme tat mehr weh als jede höfliche Distanz der letzten Tage.\n\nEine Übergangslösung. Vor ein paar Wochen vorübergehend eingezogen, bis sie eine eigene Wohnung fand. So sauber, so vernünftig hatte sein Kopf fast elf gemeinsame Jahre wegerklärt. Keine Lücke mehr, kein Stolpern, kein Zweifel.\n\nEinen bitteren Augenblick lang dachte Svenja an das abgegriffene Leder-Notizbuch, das noch immer in ihrer Tasche im Auto lag. An all die Namen, Daten und Erinnerungen, die sie ihm entgegenwerfen könnte.\n\nUnd sofort sah sie wieder vor sich, wie er vorgestern genau hier auf dieser Couch zusammengeknickt war – blass vor Schmerz, mit Blut unter der Nase, während das bernsteinfarbene Licht gierig aufgeflammt war.\n\nNein. Nie wieder. Sie würde ihm nicht noch einmal wehtun.\n\nSvenja atmete tief durch und sah ihm in die Augen.\n\n„Es ist wirklich nichts, worum du dir Sorgen machen musst“, sagte sie leise. „Aber du hast recht. Es war eine ziemlich verrückte Zeit in den letzten Wochen, und ich hab deine Gastfreundschaft schon viel zu lange ausgereizt. Ich pack morgen meine Sachen zusammen und schau, dass ich erst mal bei einer Freundin unterkomme.“\n\nEs fühlte sich an, als schnitte sie sich selbst den letzten Faden durch. Doch die Worte kamen ruhig und klar über ihre Lippen. Kein Kampf mehr. Kein Festhalten.\n\nPatrick blinzelte und sah sie kurz schweigend an.\n\n„Morgen schon?“, fragte er überrascht.\n\n„Ja“, erwiderte Svenja mit einem schwachen Lächeln, das ihre Augen nicht erreichte. „Das ist besser so. Für uns beide.“"
+    },
+    {
+      "id": "01d-may-rueckt-sie-zusammen",
+      "label": "May rückt die beiden zusammen",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "„Hey, Moment mal – ich hab das gerade nicht gesagt, weil ich dich hier raushaben will“, schob Patrick rasch hinterher. Eine kleine Falte erschien zwischen seinen Brauen. „Ehrlich nicht. Du störst mich doch überhaupt nicht. Ganz im Gegenteil, irgendwie...“\n\nEr brach mitten im Satz ab und rieb sich verlegen über den Nacken, als wisse er selbst nicht genau, was er da gerade sagen wollte.\n\nEine drückende Stille legte sich zwischen sie.\n\nNeben Patrick hob May den Kopf von seinem Oberschenkel. Sie sah hinüber und stieß ein leises, unruhiges Fiepen aus, als spüre sie genau die Anspannung im Raum. Dann tapste sie über die Couchpolster zu Svenja und drückte die feuchte Nase sanft gegen ihren Handrücken.\n\n„Ist schon gut, Puppi“, flüsterte Svenja heiser und strich über das weiche schwarze Fell.\n\nMay wedelte nur kurz, drehte sich wieder um und ging zurück zu Patrick. Kurzerhand kletterte sie über seinen Schoß auf seine andere Seite und stupste ihn erst vorsichtig gegen das Knie, dann beharrlich gegen den Arm. Immer wieder sah sie dabei zu Svenja hinüber – warum saßen diese beiden Menschen plötzlich am jeweils anderen Ende der Couch?\n\n„Was hast du denn?“, fragte Patrick leise und schaute zwischen May und Svenja hin und her. „Willst du, dass ich rüberkomme?“\n\nMay stieß noch einmal sanft gegen seinen Arm und blieb abwartend mit bestimmtem Blick neben ihm stehen.\n\nEinen Moment lang zögerte Patrick. Dann gab er sich einen Ruck, rutschte langsam näher an Svenja heran und blieb schließlich nur noch eine Handbreit neben ihr sitzen. Erst jetzt drehte May sich einmal im Kreis, rollte sich ein Stück weiter am anderen Ende der Couch zusammen und seufzte zufrieden.\n\nSvenja spürte die ruhige Wärme seiner Schulter so nah an ihrer und diesen vertrauten, eigenen Geruch, den nur er hatte."
+    },
+    {
+      "id": "01e-ich-kenn-dich-doch",
+      "label": "Ich kenn dich doch",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 1100,
+      "text": "„Klingt wahrscheinlich total bescheuert“, sagte Patrick nach einer Weile sehr leise. Er sah nicht sie an, sondern hinab auf seine eigenen Hände. „Ich weiß ja selbst, wie kurz du erst hier bist. Ein paar Wochen. Eigentlich kennen wir uns kaum.“\n\nSvenja hielt den Atem an. Sie sagte kein einziges Wort. Sie wagte kaum, sich zu rühren.\n\nPatrick hob langsam den Kopf und sah ihr direkt in die Augen. In seinem Blick lag keine fremde Höflichkeit mehr, sondern eine offene, fast hilflose Ehrlichkeit.\n\n„Aber jedes Mal, wenn du abends durch die Tür kommst, oder wenn wir morgens in der Küche aneinander vorbeigehen... dann fühlt sich das nicht nach einer Mitbewohnerin an. Es fühlt sich an, als wärst du schon immer da gewesen.“ Ein schiefes, verlegenes Lächeln zuckte um seinen Mund. „Ich hab ständig das verrückte Gefühl, ich könnte mich einfach hier hinsetzen und die ganze Nacht mit dir reden – als würden wir uns schon ewig kennen.“\n\nEin leises, brüchiges Lachen löste sich aus Svenjas Kehle, und eine Träne lief ihr warm über die Wange. „Das Gefühl kenn ich“, flüsterte sie.\n\nKein Schmerz. Keine Angst mehr vor dem, was sie verloren hatte. Nur dieses stille, überwältigende Staunen darüber, dass selbst ohne eine einzige Erinnerung noch immer genau derselbe Mensch neben ihr saß.\n\nSie wollte ihm nichts mehr beweisen. Sie wollte ihm keine Fotos zeigen, kein Notizbuch, keine Jahreszahlen. Sie wollte ihm einfach nur noch ein einziges Mal ehrlich begegnen – so wie ganz am Anfang.\n\nDurch ihre Tränen hindurch stahl sich ein kleines, weiches Lächeln in ihr Gesicht. Sie sah ihn einfach nur an und flüsterte: „Hey... du bist der Paddy. Ich kenn dich doch.“"
+    },
+    {
+      "id": "02-ende-stirnkuss",
+      "label": "Stirnkuss & ein neuer Anfang",
+      "style": "slightly slower, rising suspense",
+      "pauseAfterMs": 0,
+      "text": "Einen stillen Moment lang rührte Patrick sich nicht.\n\nKein Zucken fuhr über seine Stirn. Kein stechender Schmerz verzerrte sein Gesicht – obwohl es genau der Satz war, mit dem vor fast elf Jahren alles begonnen hatte. Stattdessen wurden seine Augen langsam weich, als habe jemand in einem dunklen Zimmer ganz leise eine Tür aufgestoßen.\n\nGanz behutsam streckte er den Arm aus und schloss seine warmen Finger um ihre Hand. Sein Daumen strich sacht über ihre Knöchel. Seine Haut wusste längst, was sein Kopf vergessen hatte.\n\nDann beugte er sich langsam zu ihr vor.\n\nSvenja schloss die Augen, als seine Lippen sanft und warm ihre Stirn berührten. Ein zarter, langer Kuss – so vertraut, dass ihr für einen Augenblick die Luft wegblieb.\n\nEr zog sich nicht zurück. Sein Gesicht blieb nah an ihrem, sein Atem warm auf ihrer Haut, seine Finger fest um ihre geschlossen.\n\n„Ich weiß, wir kennen uns eigentlich kaum...“, flüsterte er rau. „Aber alles in mir sträubt sich dagegen, dich einfach gehen zu lassen.“"
+    }
+  ]
+}

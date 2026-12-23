@@ -1,0 +1,80 @@
+{
+  "day": 22,
+  "slug": "22-leere-haende",
+  "sourceFile": "story/kapitel/22-leere-haende.md",
+  "outputFile": "content/audio/22.mp3",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "languageCode": "de-DE",
+  "baseStyle": "warm, calm audiobook narration, natural unhurried pace, intimate and understated",
+  "pronunciations": {
+    "Lambsheim": "Lammsheim",
+    "Patrick": "Patrik",
+    "Patricks": "Patriks"
+  },
+  "scenes": [
+    {
+      "id": "00-ansage",
+      "label": "Kapitel-Ansage",
+      "style": "warm, inviting chapter opening",
+      "pauseAfterMs": 1600,
+      "text": "Türchen zweiundzwanzig. Leere Hände."
+    },
+    {
+      "id": "01a-der-erkaltete-stein",
+      "label": "Der Stein ist tot und kalt",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 800,
+      "text": "Die Haut auf Svenjas Handfläche brannte noch von der eben erloschenen Glut, doch der Stein darauf fühlte sich an wie ein Stück Eis aus einer gefrorenen Pfütze.\n\nKein bernsteinfarbener Schimmer spiegelte sich mehr in den kleinen Glasschalen auf der Werkbank. Das fremde, goldene Licht war verschwunden, als hätte jemand im Nebenraum einen Schalter umgelegt. Zurück blieb nur das fahle Grau eines späten Dezembernachmittags, der draußen vor den hohen Fenstern langsam in die Dämmerung kippte.\n\nHinter Svenja löste May sich aus ihrer geduckten Haltung. Sie schnaubte einmal leise, hob den Kopf und trat vorsichtig einen Schritt näher an Svenjas Knie. Was immer sie eben noch zurückgetrieben hatte, war fort.\n\nFridas Finger umschlossen noch immer Svenjas linkes Handgelenk. Langsam lockerte sie ihren Griff und starrte hinab auf das stumpfe, matte Stück in Svenjas offener Hand. „Was... was war das gerade?“, fragte sie mit brüchiger Stimme. „Svenja, dieses Ding hat geleuchtet. Ich bin doch nicht verrückt.“\n\nSvenja antwortete nicht. In ihrem Kopf war es auf einmal seltsam still. Kein Toben, keine Panik mehr – nur eine kalte, bodenlose Gewissheit, die sich wie schweres Wasser in ihrer Brust ausbreitete. Fast elf Jahre. Der Staub des Tafelbergs unter ihren Schuhen. Patricks zitternde Stimme beim Ehegelübde. Das kleine schwarze Fellknäuel auf der Rückfahrt aus dem Saarland, die erste gemeinsame Wohnung, die Magie ihrer allerersten Nacht. Alles ausgelöscht, als hätte es nie existiert.\n\nSie hob den Blick und sah hinüber zur Tür.\n\nDoktor Brenner lehnte noch immer mit dem Rücken gegen das Holz. Seine Augen waren weit aufgerissen und hingen an dem erkalteten Stein zwischen ihren Fingern. Und dann geschah etwas mit seinem Gesicht, das Svenja fast den Atem nahm. Über die tiefen Falten, über die ganze Erschöpfung der letzten Jahre legte sich ein zerbrechliches, beinahe kindliches Leuchten.\n\nEr glaubte es wirklich."
+    },
+    {
+      "id": "01b-uebergabe-und-scheitern",
+      "label": "Brenner glaubt an sein Wunder – und scheitert",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 600,
+      "text": "Svenja schloss die Hand um das kalte Messing und ging langsam auf ihn zu. May blieb dicht an ihrer Seite, die Schultern angespannt, den Blick wachsam auf den Mann an der Tür gerichtet. Doch Doktor Brenner schien den Hund gar nicht mehr wahrzunehmen.\n\nDicht vor ihm blieb Svenja stehen. Sie griff nach seiner rechten Hand, die schlaff an seiner Seite hing, und drückte ihm den schweren, toten Stein hinein. Seine zitternden Finger schlossen sich reflexartig um die Fassung.\n\n„Hier“, sagte sie leise, ohne jede Schärfe, ohne Zorn. „Er ist kalt. Wo ist Ihr Wunder?“\n\nDoktor Brenner blickte hinab in seine Hand. Ein stockendes, kaum hörbares Ausatmen löste sich aus seiner Kehle, als fiele eine Last von zwölf Jahren endlich von seinen Schultern. Mit einer behutsamen, fast feierlichen Bewegung wandte er sich von Svenja ab und drehte sich zu Frida um.\n\nZwei unsichere Schritte trugen ihn in die Mitte der Werkstatt. Ein vorsichtiges Lächeln legte sich um seinen Mund, Tränen schossen ihm in die Augen, während er den schweren Stein fest in seiner Faust hielt.\n\n„Frida“, flüsterte er, die Stimme brüchig vor Erleichterung. „Es ist vorbei. Ich bin wieder da.“\n\nFrida rührte sich nicht. Keine Erinnerung flackerte in ihren Augen auf, kein plötzliches Stocken, keine Wärme. Nur blankes Unbehagen. Draußen vor dem gekippten Fenster raschelte der Wind in den dürren Zweigen eines Strauchs. Langsam wich sie einen Schritt hinter die Werkbank zurück und umklammerte mit beiden Händen die hölzerne Tischkante.\n\n„Ich kenne Sie nicht“, sagte sie klar, doch ein feines Zittern lag unter ihren Worten. „Bitte gehen Sie jetzt. Sofort – sonst rufe ich die Polizei.“\n\nDoktor Brenner blinzelte. Einmal. Dann noch einmal, als habe er die Sprache nicht verstanden, in der sie sprach. Das Lächeln gefror auf seinen Lippen.\n\n„Frida...“, flüsterte er. Kaum mehr als ein Hauch. „Du... erinnerst dich nicht?“"
+    },
+    {
+      "id": "01c-brenner-wirft-den-stein",
+      "label": "Brenner schmettert den Stein zu Boden",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "Frida schüttelte nur ungläubig den Kopf, die Finger weiß um die Tischkante geklammert. In ihrem Blick lag nicht die Spur eines Echos – sie sah ihn einfach nur an wie einen verstörten Fremden, der sich in ihren Laden verirrt hatte. „Raus hier“, wiederholte sie mit festerer Stimme. „Auf der Stelle.“\n\nEin langes, qualvolles Schweigen legte sich zwischen sie.\n\nDoktor Brenners Schultern sackten nach vorn. Sein Blick fiel zurück auf seine geschlossene Faust – auf das kalte, nutzlose Stück Metall darin. Ein heiserer Laut brach aus seiner Kehle, irgendwo zwischen Wut und einem erstickten Schluchzen.\n\nEr holte aus und schmetterte den Stein mit aller Kraft auf den harten Boden der Werkstatt.\n\nEin scharfes, metallisches Knallen hallte von den Regalen wider. Der Stein sprang zweimal hart auf, schlitterte ein Stück weiter und blieb am hölzernen Bein der Werkbank liegen – unversehrt, ohne einen einzigen neuen Kratzer, trüb und kalt wie zuvor.\n\nAls hätte der Wurf ihm den letzten Halt geraubt, knickte Doktor Brenner ein. Seine Hand fand gerade noch die Kante eines niedrigen Regals, an dem er halb hinabglitt, bis er mit gebeugtem Rücken am Boden hockte. Die andere Hand presste er flach vor den Mund. Seine hageren Schultern bebten."
+    },
+    {
+      "id": "01d-zusammenbruch-brenner",
+      "label": "Zusammenbruch & Abschied aus der Werkstatt",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2000,
+      "text": "„Zwölf Jahre“, sagte er kaum hörbar in den stillen Raum hinein. „Alles umsonst.“\n\nSvenja stand dicht vor ihm, die Arme schwer an den Seiten. Vor wenigen Minuten hatte sie diesen Mann gehasst – mit jeder Faser ihres Körpers. Jetzt blickte sie auf die zusammengesunkene Gestalt zwischen den staubigen Regalen und spürte nicht einmal mehr Zorn. Nur eine große, schmerzende Leere.\n\nLangsam hob Doktor Brenner den Kopf. Tränen liefen über seine eingefallenen Wangen und versickerten in seinem grauen Bart. Er sah nicht mehr zu Frida hinüber. Sein Blick suchte Svenja – ohne Ausrede, ohne Verteidigung, nur mit einer Schuld, die größer war als dieser ganze Raum.\n\n„Es tut mir leid“, brachte er heiser hervor. „Frau Noll... es tut mir so unendlich leid.“\n\nMühsam stützte er sich am Regal ab und zog sich wieder auf die Beine. Den Stein am Boden würdigte er keines Blickes mehr. Mit steifen, tastenden Schritten wankte er zur Tür, griff nach der Klinke und drückte sie auf. Über dem Rahmen schlug die kleine Glocke einmal hell an, als er hinaus in die beißende Kälte stolperte.\n\nDann fiel die schwere Holztür hinter ihm ins Schloss."
+    },
+    {
+      "id": "02a-frida-und-telefon",
+      "label": "Frida will die Polizei rufen",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 250,
+      "text": "Einen langen Augenblick sagte niemand ein Wort.\n\nUnten am Tischbein lag der Stein still und grau. Oben auf der Werkbank ruhte noch immer der kleine Deckel von Svenjas Metalldose neben dem Schleifgerät.\n\nHinter der Werkbank stieß Frida einen scharfen Atemzug aus. Mit einer schnellen Bewegung wandte sie sich um und griff nach dem schnurlosen Telefon, das neben einer Dose voller Feilen im Regal stand. Ihre Hand zitterte, als sie den Hörer aus der Schale hob.\n\n„Der Kerl ist ja völlig durchgedreht“, sagte sie mit rauer Stimme. „Erst bricht er hier ein, und jetzt das. Ich ruf die Polizei, Svenja, so geht das nicht weiter.“\n\nSvenja trat rasch an die Werkbank und legte ihre Hand sanft über Fridas Finger, bis der Hörer wieder nach unten sank. Erst jetzt lösten sich die Tränen aus ihren Augen und liefen heiß über ihre kalten Wangen.\n\n„Bitte nicht“, flüsterte sie. „Frida, bitte ruf niemanden an.“\n\nFrida hielt inne und sah Svenja erschrocken an. „Aber Svenja, der Mann ist nachts bei mir eingebrochen und hat meine halbe Werkstatt verwüstet! Und schau dich doch mal an – du bist ja völlig aufgelöst! Wer um Himmels willen war das?“\n\nSvenja schluckte schwer und hielt ihrem Blick stand. „Er ist kein gefährlicher Einbrecher, Frida. Er ist ein völlig verzweifelter Mensch, der alles verloren hat – genau wie ich gerade.“ Ihre Stimme kippte leicht weg. „Wenn du jetzt die Polizei holst, hilft das niemandem, und ich halte es hier keine Minute länger aus. Bitte vertrau mir einfach. Ich erklär dir alles, sobald ich kann. Aber ich muss jetzt sofort nach Hause.“\n\nEinen Moment lang sah es aus, als wolle Frida trotzdem wählen. Ihre Kiefer mahlten, ihr Blick wanderte ungläubig zwischen Svenjas tränenüberströmtem Gesicht und der geschlossenen Werkstatttür hin und her. Schließlich stieß sie ein scharfes Seufzen aus, knallte den Hörer zurück in die Ladeschale und umschloss Svenjas eisige Hand mit ihren warmen, kräftigen Goldschmiedefingern."
+    },
+    {
+      "id": "02b-abschied-werkstatt",
+      "label": "Abschied aus der Werkstatt",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 2400,
+      "text": "„Na gut“, brummte sie widerwillig. „Aber nur, weil du aussiehst, als würdest du mir jeden Moment zusammenklappen. Morgen rufst du mich an und erklärst mir jedes einzelne Detail – verstanden? Und kannst du in dem Zustand überhaupt fahren?“\n\n„Ich muss“, erwiderte Svenja.\n\nFrida nickte langsam, noch immer sichtlich unruhig. Ihr Blick glitt hinab zu dem trüben Anhänger neben dem Tischbein. „Und was... was machst du mit diesem Ding? Willst du es wirklich hier liegen lassen?“\n\n„Ja“, sagte Svenja sofort. „Behalt es, schließ es irgendwo weg, wirf es in den Müll – ganz egal. Ich will es nie wieder sehen.“\n\nOhne noch einmal zum Boden zu blicken, hakte sie die Leine an Mays Halsband fest, drückte kurz Fridas Arm und verließ die Werkstatt."
+    },
+    {
+      "id": "03a-heimfahrt-lambsheim",
+      "label": "Heimfahrt durch die Dunkelheit",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 1200,
+      "text": "Auf der Landstraße zwischen Frankenthal und Lambsheim hatte sich bereits die frühe Dunkelheit über die flachen Felder gelegt.\n\nDas Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitten zwei helle Kegel durch den trockenen Abend, vorbei an kahlen Bäumen und den weiten, gepflügten Äckern. Hinten in ihrer Hundebox im Kofferraum drehte May sich einmal auf der Decke um und stieß ein leises, ruhiges Seufzen aus.\n\nSvenja fuhr wie von selbst. Rechts aus dem Kreisel, am Ortsschild entlang, vorbei an der kleinen Bäckerei, deren warmes Schaufensterlicht bis auf die Straße schien.\n\nSie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine verlegene Frage, ob sie ihren Kaffee schwarz oder mit Milch trinke. Selbst dieser letzte, dünne Faden war jetzt gerissen.\n\nVor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille im Wagen schien auf ihren Schultern zu lasten.\n\nHinter dem Wohnzimmerfenster schimmerte warmes Licht durch den hellen Stoff. Alles sah genau so aus wie an hundert anderen Winterabenden.\n\nSvenja stieg aus, öffnete den Kofferraum und die Tür von Mays Hundebox und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ohne die Dose, ohne den Stein, ohne irgendetwas in den Taschen.\n\nSie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf."
+    },
+    {
+      "id": "03b-cliffhanger",
+      "label": "Cliffhanger: Rückkehr zu einem Fremden",
+      "style": "slightly slower, rising suspense",
+      "pauseAfterMs": 0,
+      "text": "May huschte sofort an Svenjas Beinen vorbei über die dunklen Fliesen des Flurs Richtung Wohnzimmer, die Rute fröhlich wedelnd.\n\nSvenja trat über die Schwelle. Durch den offenen Durchgang sah sie Patrick im weichen Schein der kleinen Kugellampe auf der Couch hocken. Er trug noch den dunklen Pullover vom Morgen, hatte das Handy locker in der Hand und hob beim Geräusch der Tür den Kopf.\n\nEinen grausamen, unbedachten Augenblick lang wartete Svenjas ganzer Körper auf das vertraute Grinsen. Auf ein leises „Na, mein Engel“.\n\nMay trabte zielstrebig zur Couch hinüber, wedelte mit dem ganzen Hinterteil und drängte ihre Schulter begeistert gegen sein Bein. Patrick legte das Handy neben sich auf das Polster, grinste und kraulte ihr ausgiebig die Ohren und den Rücken. „Na, du“, murmelte er warm.\n\nDann stand er auf und kam die paar Schritte herüber in den Flur.\n\nZwei Schritte vor ihr blieb er stehen. Seine Augen waren offen, ruhig und aufmerksam – und vollkommen fremd.\n\n„Hey, Svenja“, sagte er freundlich. „Alles in Ordnung bei dir?“"
+    }
+  ]
+}
