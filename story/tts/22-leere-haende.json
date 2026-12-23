@@ -45,7 +45,7 @@
       "id": "01d-zusammenbruch-brenner",
       "label": "Zusammenbruch & Abschied aus der Werkstatt",
       "style": "steady, natural storytelling",
-      "pauseAfterMs": 2000,
+      "pauseAfterMs": 2200,
       "text": "„Zwölf Jahre“, sagte er kaum hörbar in den stillen Raum hinein. „Alles umsonst.“\n\nSvenja stand dicht vor ihm, die Arme schwer an den Seiten. Vor wenigen Minuten hatte sie diesen Mann gehasst – mit jeder Faser ihres Körpers. Jetzt blickte sie auf die zusammengesunkene Gestalt zwischen den staubigen Regalen und spürte nicht einmal mehr Zorn. Nur eine große, schmerzende Leere.\n\nLangsam hob Doktor Brenner den Kopf. Tränen liefen über seine eingefallenen Wangen und versickerten in seinem grauen Bart. Er sah nicht mehr zu Frida hinüber. Sein Blick suchte Svenja – ohne Ausrede, ohne Verteidigung, nur mit einer Schuld, die größer war als dieser ganze Raum.\n\n„Es tut mir leid“, brachte er heiser hervor. „Frau Noll... es tut mir so unendlich leid.“\n\nMühsam stützte er sich am Regal ab und zog sich wieder auf die Beine. Den Stein am Boden würdigte er keines Blickes mehr. Mit steifen, tastenden Schritten wankte er zur Tür, griff nach der Klinke und drückte sie auf. Über dem Rahmen schlug die kleine Glocke einmal hell an, als er hinaus in die beißende Kälte stolperte.\n\nDann fiel die schwere Holztür hinter ihm ins Schloss."
     },
     {
@@ -63,14 +63,21 @@
       "text": "„Na gut“, brummte sie widerwillig. „Aber nur, weil du aussiehst, als würdest du mir jeden Moment zusammenklappen. Morgen rufst du mich an und erklärst mir jedes einzelne Detail – verstanden? Und kannst du in dem Zustand überhaupt fahren?“\n\n„Ich muss“, erwiderte Svenja.\n\nFrida nickte langsam, noch immer sichtlich unruhig. Ihr Blick glitt hinab zu dem trüben Anhänger neben dem Tischbein. „Und was... was machst du mit diesem Ding? Willst du es wirklich hier liegen lassen?“\n\n„Ja“, sagte Svenja sofort. „Behalt es, schließ es irgendwo weg, wirf es in den Müll – ganz egal. Ich will es nie wieder sehen.“\n\nOhne noch einmal zum Boden zu blicken, hakte sie die Leine an Mays Halsband fest, drückte kurz Fridas Arm und verließ die Werkstatt."
     },
     {
-      "id": "03a-heimfahrt-lambsheim",
-      "label": "Heimfahrt durch die Dunkelheit",
+      "id": "03a-heimfahrt-landstrasse",
+      "label": "Heimfahrt über die dunkle Landstraße",
       "style": "steady, natural storytelling",
-      "pauseAfterMs": 1200,
-      "text": "Auf der Landstraße zwischen Frankenthal und Lambsheim hatte sich bereits die frühe Dunkelheit über die flachen Felder gelegt.\n\nDas Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitten zwei helle Kegel durch den trockenen Abend, vorbei an kahlen Bäumen und den weiten, gepflügten Äckern. Hinten in ihrer Hundebox im Kofferraum drehte May sich einmal auf der Decke um und stieß ein leises, ruhiges Seufzen aus.\n\nSvenja fuhr wie von selbst. Rechts aus dem Kreisel, am Ortsschild entlang, vorbei an der kleinen Bäckerei, deren warmes Schaufensterlicht bis auf die Straße schien.\n\nSie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine verlegene Frage, ob sie ihren Kaffee schwarz oder mit Milch trinke. Selbst dieser letzte, dünne Faden war jetzt gerissen.\n\nVor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille im Wagen schien auf ihren Schultern zu lasten.\n\nHinter dem Wohnzimmerfenster schimmerte warmes Licht durch den hellen Stoff. Alles sah genau so aus wie an hundert anderen Winterabenden.\n\nSvenja stieg aus, öffnete den Kofferraum und die Tür von Mays Hundebox und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ohne die Dose, ohne den Stein, ohne irgendetwas in den Taschen.\n\nSie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf."
+      "pauseAfterMs": 1800,
+      "text": "Auf der Landstraße zwischen Frankenthal und Lambsheim hatte sich bereits die frühe Dunkelheit über die flachen Felder gelegt.\n\nDas Lenkrad fühlte sich unter Svenjas Fingern kalt an. Die Scheinwerfer schnitten zwei helle Kegel durch den trockenen Abend, vorbei an kahlen Bäumen und den weiten, gepflügten Äckern. Hinten in ihrer Hundebox im Kofferraum drehte May sich einmal auf der Decke um und stieß ein leises, ruhiges Seufzen aus.\n\nSvenja fuhr wie von selbst. Rechts aus dem Kreisel, am Ortsschild entlang, vorbei an der kleinen Bäckerei, deren warmes Schaufensterlicht bis auf die Straße schien.\n\nSie dachte an Patricks höfliches Lächeln heute Morgen in der Küche. An seine verlegene Frage, ob sie ihren Kaffee schwarz oder mit Milch trinke. Selbst dieser letzte, dünne Faden war jetzt gerissen."
     },
     {
-      "id": "03b-cliffhanger",
+      "id": "03b-ankunft-zuhause",
+      "label": "Ankunft vor dem Haus in Lambsheim",
+      "style": "steady, natural storytelling",
+      "pauseAfterMs": 1200,
+      "text": "Vor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille im Wagen schien auf ihren Schultern zu lasten.\n\nHinter dem Wohnzimmerfenster schimmerte warmes Licht durch den hellen Stoff. Alles sah genau so aus wie an hundert anderen Winterabenden.\n\nSvenja stieg aus, öffnete den Kofferraum und die Tür von Mays Hundebox und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ohne die Dose, ohne den Stein, ohne irgendetwas in den Taschen.\n\nSie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf."
+    },
+    {
+      "id": "03c-cliffhanger",
       "label": "Cliffhanger: Rückkehr zu einem Fremden",
       "style": "slightly slower, rising suspense",
       "pauseAfterMs": 0,
