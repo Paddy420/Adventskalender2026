@@ -6,7 +6,7 @@ Kein bernsteinfarbener Schimmer spiegelte sich mehr in den kleinen Glasschalen a
 
 Hinter Svenja löste May sich aus ihrer geduckten Haltung. Sie schnaubte einmal leise, hob den Kopf und trat vorsichtig einen Schritt näher an Svenjas Knie. Was immer sie eben noch zurückgetrieben hatte, war fort.
 
-Fridas Finger umschlossen noch immer Svenjas linkes Handgelenk. Langsam lockerte sie ihren Griff und starrte hinab auf das stumpfe, matte Stück in Svenjas offener Hand. „Was... was war das gerade?“, fragte sie tonlos. „Svenja, dieses Ding hat geleuchtet. Ich bin doch nicht verrückt.“
+Fridas Finger umschlossen noch immer Svenjas linkes Handgelenk. Langsam lockerte sie ihren Griff und starrte hinab auf das stumpfe, matte Stück in Svenjas offener Hand. „Was... was war das gerade?“, fragte sie mit brüchiger Stimme. „Svenja, dieses Ding hat geleuchtet. Ich bin doch nicht verrückt.“
 
 Svenja antwortete nicht. In ihrem Kopf war es auf einmal seltsam still. Kein Toben, keine Panik mehr – nur eine kalte, bodenlose Gewissheit, die sich wie schweres Wasser in ihrer Brust ausbreitete. Fast elf Jahre. Der Staub des Tafelbergs unter ihren Schuhen. Patricks zitternde Stimme beim Ehegelübde. Das kleine schwarze Fellknäuel auf der Rückfahrt aus dem Saarland, die erste gemeinsame Wohnung, die Magie ihrer allerersten Nacht. Alles ausgelöscht, als hätte es nie existiert.
 
@@ -48,9 +48,9 @@ Ein scharfes, metallisches Knallen hallte von den Regalen wider. Der Stein spran
 
 Als hätte der Wurf ihm den letzten Halt geraubt, knickte Doktor Brenner ein. Seine Hand fand gerade noch die Kante eines niedrigen Regals, an dem er halb hinabglitt, bis er mit gebeugtem Rücken am Boden hockte. Die andere Hand presste er flach vor den Mund. Seine hageren Schultern bebten.
 
-„Zwölf Jahre“, flüsterte er tonlos in den stillen Raum hinein. „Alles umsonst.“
+„Zwölf Jahre“, sagte er kaum hörbar in den stillen Raum hinein. „Alles umsonst.“
 
-Svenja stand zwei Schritte entfernt, die Arme schwer an den Seiten. Vor wenigen Minuten hatte sie diesen Mann gehasst – mit jeder Faser ihres Körpers. Jetzt blickte sie auf die zusammengesunkene Gestalt zwischen den staubigen Regalen und spürte nicht einmal mehr Zorn. Nur eine große, schmerzende Leere.
+Svenja stand dicht vor ihm, die Arme schwer an den Seiten. Vor wenigen Minuten hatte sie diesen Mann gehasst – mit jeder Faser ihres Körpers. Jetzt blickte sie auf die zusammengesunkene Gestalt zwischen den staubigen Regalen und spürte nicht einmal mehr Zorn. Nur eine große, schmerzende Leere.
 
 Langsam hob Doktor Brenner den Kopf. Tränen liefen über seine eingefallenen Wangen und versickerten in seinem grauen Bart. Er sah nicht mehr zu Frida hinüber. Sein Blick suchte Svenja – ohne Ausrede, ohne Verteidigung, nur mit einer Schuld, die größer war als dieser ganze Raum.
 
@@ -100,7 +100,7 @@ Vor ihrem Haus in Lambsheim stellte Svenja den Motor ab. Die plötzliche Stille 
 
 Hinter dem Wohnzimmerfenster schimmerte warmes Licht durch den hellen Stoff. Alles sah genau so aus wie an hundert anderen Winterabenden.
 
-Svenja stieg aus, öffnete den Kofferraum und die Tür von Mays Hundebox und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ihre Hände hingen leer an ihren Seiten.
+Svenja stieg aus, öffnete den Kofferraum und die Tür von Mays Hundebox und ging die wenigen Schritte zur Haustür hinüber. Ihren Mantel hielt sie noch immer fest um sich geschlagen. Ohne die Dose, ohne den Stein, ohne irgendetwas in den Taschen.
 
 Sie legte den Finger auf den Sensor neben dem Türrahmen. Ein kurzes, leises Summen, dann klickte das Schloss. Sie drückte die Tür auf.
 

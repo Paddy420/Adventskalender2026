@@ -1,6 +1,6 @@
 Türchen vierundzwanzig. Aus dem Nichts.
 
-Seine Worte hingen noch warm in der Luft, so leise und nah, dass Svenja seinen Atem auf ihrer Wange spürte.
+So leise und nah hatte er gesprochen, dass Svenja seinen Atem auf ihrer Wange spürte.
 
 Langsam öffnete sie die Lider. Patrick war keine Handbreit von ihr entfernt. Im weichen Schein der Kugellampe sah sie jede kleine Linie um seine Augen, den tiefen, ernsten Blick darin – und eine ruhige Entschlossenheit. Seine Finger umschlossen noch immer ihre Hand.
 
@@ -10,7 +10,7 @@ Ein feines Zittern lief durch Svenjas Schultern. Unwillkürlich spannte sie sich
 
 Patrick spürte ihr Zögern sofort. Er ließ ihre Hand nicht los, sondern strich mit dem Daumen ruhig über ihren Handrücken. Ein leises, vollkommen klares Lächeln breitete sich in seinem Gesicht aus.
 
-„Mir geht es gut, Svenja“, sagte er sanft. „Keine Kopfschmerzen. Gar nichts.“
+„Mir geht's gut, Svenja“, sagte er sanft. „Keine Kopfschmerzen. Gar nichts.“
 
 Kein Nebel lag in seinem Blick. Kein Zweifel, kein innerer Widerstand. Nur ein Mann, der nicht wusste, warum er gerade genau das tat – und dem es in diesem Augenblick völlig egal war.
 
@@ -36,7 +36,7 @@ Dann zerriss ein einziger, heller, kristalliner Knall die Luft.
 
 Im selben Augenblick schoss ein goldener Lichtbogen durch den Raum. Eine leichte, sonnenwarme Druckwelle fegte über sie hinweg, und die dünnen Vorhänge vor dem Fenster wehten auf, als streife sie ein sommerlicher Windstoß.
 
-Dann wurde es still. Auf der Holzplatte blieb nur noch die aufgebogene, leere Messingfassung zurück. Rundherum glitzerten hundert winzige, matte Splitter im Schein der Kugellampe, fein wie grauer Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
+Dann wurde es still. Auf der Holzplatte blieb nur noch die aufgebogene, leere Messingfassung zurück. Rundherum lagen hundert winzige Splitter im Schein der Kugellampe, fein wie grauer Sand. Kein Glühen mehr. Keine Wärme. Nur zerbrochenes Glas und altes Metall.
 
 Am anderen Ende der Couch hob May den Kopf. Beide Ohren stellten sich steil auf. Mit einem einzigen, federnden Satz sprang die Hündin hoch, wedelte so heftig mit der ganzen Hinterhand, dass sie fast ins Rutschen geriet, und stieß ein kurzes, fröhliches Bellen aus – als sei eine schwere Tür im Haus endlich wieder weit aufgesprungen.
 
@@ -84,13 +84,13 @@ Ein paar Straßen weiter, im grauen Licht des nächsten Morgens, erwachte Doktor
 
 Müde streckte er die Hand nach seiner Brille auf dem kleinen Nachttisch aus – und hielt mitten in der Bewegung inne.
 
-Direkt neben dem Gestell lag ein schmaler, leicht abgetragener Ehering aus Gold. Gestern Abend hatte dort nichts gelegen.
+Direkt neben dem Gestell lag ein schmaler, leicht abgetragener Ehering aus Gold. Gestern Abend hatte dort nichts gelegen. Nur die dunkle Flasche, die er nach seinem Heimweg gekauft und doch nicht geöffnet hatte, stand unangetastet daneben.
 
 Arthur setzte hastig die Brille auf, warf sich im Gehen den Morgenmantel über und stieg die knarrenden Holzstufen hinunter ins dunkle Hinterzimmer. Schon von der Türschwelle aus sah er es. An jenem einzelnen, leicht verbogenen Nagel an der ausgeblichenen Wand – dort, wo zwölf Jahre lang nur das dunklere Rechteck gewesen war – hing wieder ein schlichter Holzrahmen, und darin das Foto einer Frau mit wachen Augen, einem bunten Wollschal und einem Lachen, das den ganzen Raum wärmte.
 
 Arthur blieb wie angewurzelt stehen. Langsam hob er die Hand, als wage er nicht, den Rahmen zu berühren, und ließ die Schultern sinken, während ihm ein langes, zitterndes Ausatmen entwich.
 
-Eine knappe Stunde später, in einer ruhigen Sackgasse in Frankenthal, stand Frida Lindner an ihrer Werkbank. Ihre Augen waren gerötet von einer langen, schlaflosen Nacht, in der eine vergessene Welt Schicht um Schicht in ihr Gedächtnis zurückgekehrt war. Der frühe Morgen schien kühl durch die hohen Fenster auf die Metallspäne. Gedankenverloren rührte sie mit einer Zimtstange in ihrer dampfenden Keramiktasse, und das vertraute, leise Klirren hallte durch die stille Werkstatt.
+In einer ruhigen Sackgasse in Frankenthal stand Frida Lindner an ihrer Werkbank. Ihre Augen waren gerötet von einer langen, schlaflosen Nacht, in der eine vergessene Welt Schicht um Schicht in ihr Gedächtnis zurückgekehrt war. Der frühe Morgen schien kühl durch die hohen Fenster auf die Metallspäne. Gedankenverloren rührte sie mit einer Zimtstange in ihrer dampfenden Keramiktasse, und das vertraute, leise Klirren hallte durch die stille Werkstatt.
 
 Da bimmelte die kleine Glocke über der Werkstatttür.
 
@@ -116,7 +116,7 @@ Patrick ging dicht neben Svenja, die dunkle Mütze über die Ohren gezogen, und 
 
 Ein paar Schritte vor ihnen trabte May vergnügt den Weg entlang. Ihr schwarzes Fell glänzte im frühen Licht. Ein Ohr lag lässig nach hinten, das andere stand wachsam aufgestellt – als wittere sie hinter jeder Wegbiegung ein kleines Abenteuer.
 
-Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der French Press gemacht, schwarz und heiß, und Svenja hatte ihn dampfend aus ihrer Tasse getrunken, während May zusammengerollt neben ihnen auf der Couch leise schnarchte.
+Sie hatten die halbe Nacht wach gelegen, geredet, gelacht und noch immer kaum fassen können, was geschehen war. Am Morgen hatte Patrick ihr trotzdem wie immer frischen Kaffee in der French Press gemacht, schwarz und heiß, ohne eine einzige Frage, und Svenja hatte ihn dampfend aus ihrer Tasse getrunken, während May zusammengerollt neben ihnen auf der Couch leise schnarchte.
 
 Plötzlich verlangsamte Svenja unwillkürlich den Schritt.
 

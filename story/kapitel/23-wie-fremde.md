@@ -1,6 +1,6 @@
 Türchen dreiundzwanzig. Wie Fremde.
 
-Seine Frage hing einen Moment lang still in der warmen Luft des Flurs.
+Svenja öffnete den Mund, doch ihre Stimme versagte.
 
 Ihr Ehemann stand vor ihr im weichen Licht und sah sie mit der freundlichen Besorgnis eines Menschen an, der sie erst seit ein paar Wochen kannte.
 
@@ -90,7 +90,7 @@ Sie wollte ihm nichts mehr beweisen. Sie wollte ihm keine Fotos zeigen, kein Not
 
 Durch ihre Tränen hindurch stahl sich ein kleines, weiches Lächeln in ihr Gesicht. Sie sah ihn einfach nur an und flüsterte: „Hey... du bist der Paddy. Ich kenn dich doch.“
 
-Einen stillen Atemzug lang rührte Patrick sich nicht.
+Einen stillen Moment lang rührte Patrick sich nicht.
 
 Kein Zucken fuhr über seine Stirn. Kein stechender Schmerz verzerrte sein Gesicht – obwohl es genau der Satz war, mit dem vor fast elf Jahren alles begonnen hatte. Stattdessen wurden seine Augen langsam weich, als habe jemand in einem dunklen Zimmer ganz leise eine Tür aufgestoßen.
 

@@ -1,6 +1,6 @@
 Türchen einundzwanzig. Ein letztes Leuchten.
 
-Einen langen, atemlosen Moment bewegte sich niemand in der Werkstatt.
+Die kleine Türglocke hallte noch leise nach, dann wurde es vollkommen still in der Werkstatt.
 
 Durch die offene Tür strömte die beißende Kälte von draußen herein, ließ einen losen Zettel von der Werkbank flattern und trug das leise Brummen eines Lieferwagens aus der Nachbarstraße mit sich. Doktor Brenners Brust hob und senkte sich heftig. Seine Hände waren rot vor Frost, das graue Haar zerzaust und der Schal hing ihm locker über der Schulter. Doch er schien die Kälte gar nicht zu spüren. Er sah nur Frida an – mit einem so unverstellten, ungeschützten Schmerz, als blicke er in ein Wunder, das er nicht berühren durfte.
 
@@ -34,7 +34,7 @@ Auch Doktor Brenner wagte es nicht, Frida anzusehen. Er hielt Abstand zu May, di
 
 Mit einer entschlossenen Bewegung drehte sie den Deckel der Metalldose auf, ließ ihn auf die Werkbank fallen und kippte den Stein in ihre offene Handfläche, damit Frida es endlich mit eigenen Augen sah.
 
-Sofort brannte sich eine stechende Hitze in ihre Haut. Sie biss die Zähne zusammen und ließ nicht los. Das Ding war glühend heiß, fast unerträglich – und es leuchtete so hell und klar bernsteinfarben, dass der milchige Schleier am Rand kaum noch zu erkennen war. Mit jedem Pulsschlag gegen ihre Finger schien ein weiteres Stück ihrer zehn Jahre wegzubrennen, bis von Patrick nicht einmal mehr das höfliche Lächeln von heute Morgen übrig wäre. Ein goldenes, fremdes Licht spiegelte sich in den kleinen Glasschalen auf dem Tisch.
+Sofort brannte sich eine stechende Hitze in ihre Haut. Sie biss die Zähne zusammen und ließ nicht los. Das Ding war glühend heiß, fast unerträglich – und es leuchtete so hell und klar bernsteinfarben, dass der milchige Schleier am Rand kaum noch zu erkennen war. Mit jedem Pulsschlag gegen ihre Finger schien ein weiteres Stück ihrer gemeinsamen Jahre wegzubrennen, bis von Patrick nicht einmal mehr das höfliche Lächeln von heute Morgen übrig wäre. Ein goldenes, fremdes Licht spiegelte sich in den kleinen Glasschalen auf dem Tisch.
 
 May duckte sich vor dem gleißenden Licht und trat unruhig einen halben Schritt hinter Svenja, die Ohren flach angelegt. Ein tiefes, angespanntes Brummen vibrierte in ihrer Brust – doch sie blieb stehen, den Blick unverwandt und wachsam auf Doktor Brenner gerichtet.
 
@@ -48,7 +48,7 @@ Die Worte schlugen in die enge Werkstatt wie ein kalter Windstoß.
 
 Kein Laut regte sich. Dann drehte Frida langsam den Kopf zu Doktor Brenner. Alle Farbe wich aus ihrem Gesicht.
 
-„Moment mal“, sagte sie leise. „Woher kennen Sie meinen Vornamen? Und was um Himmels willen meinen Sie mit zurückgeben?“
+„Moment mal“, sagte sie leise. „Warum reden Sie so, als würden wir uns kennen? Und was um Himmels willen meinen Sie mit zurückgeben?“
 
 Sofort schrillten bei Svenja alle Alarmglocken. Sie sah, wie Fridas Blick flackerte, wie sich zwischen ihren Augenbrauen eine tiefe Falte eingrub und ihre linke Hand unbewusst zuckte, als wolle sie sich an die Schläfe fassen.
 

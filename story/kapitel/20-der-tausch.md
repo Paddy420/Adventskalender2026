@@ -4,7 +4,7 @@ Zimtstange.
 
 Das Wort hallte durch das stille Wohnzimmer, als hätte jemand es laut ausgesprochen.
 
-Für einen Atemzug bewegte Svenja sich nicht. Vor ihrem inneren Auge fügten sich die Bruchstücke mit einer Wucht zusammen, die ihr die Luft aus den Lungen drückte. Der bauchige Keramikbecher auf der Werkbank. Das leise Klirren von trockenem Holz an Porzellan. Das warme, offene Lachen – und Doktor Brenners kreidebleiches Gesicht im Türrahmen von Fridas Werkstatt, bevor er sich wortlos umgedreht hatte und davongerannt war.
+Einen Moment lang bewegte Svenja sich nicht. Vor ihrem inneren Auge fügten sich die Bruchstücke mit einer Wucht zusammen, die ihr die Luft aus den Lungen drückte. Der bauchige Keramikbecher auf der Werkbank. Das leise Klirren von trockenem Holz an Porzellan. Das warme, offene Lachen – und Doktor Brenners kreidebleiches Gesicht im Türrahmen von Fridas Werkstatt, bevor er sich wortlos umgedreht hatte und davongerannt war.
 
 Frida Lindner hatte ihn nicht bloß an seine Frau erinnert.
 
@@ -30,21 +30,23 @@ Svenja starrte auf die dunkle Tinte. Vor Tagen noch hatte sie in seinem Hinterzi
 
 Langsam trat sie zurück ans Sofa, nahm die gefaltete Archiv-Abschrift auf und schob sie vorsichtig zwischen die Seiten. Als sie den weichen Ledereinband zuklappte, zitterten ihre Hände nicht mehr. Sie würde nicht hier sitzen und zusehen, wie er Patrick gegen seine eigene Vergangenheit eintauschte.
 
-Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach acht die Treppe herunterkam.
+Sie hatte die ganze Nacht kein Auge zugetan. Immer wieder hatte sie die Zeilen in Gedanken durchgespielt, während das dunkle Fenster neben dem Sofa langsam grau wurde – bis sie selbst erschrak, als sie begriff, dass der nächste Tag schon angebrochen war.
 
-Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Auf leisen Sohlen ging er über die Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press. Als das Wasser kochte, goss er es auf und setzte den Deckel obenauf.
+Trockener Frost zeichnete feine, silberne Ränder an das untere Glas der Küchentür, als Patrick kurz nach halb sieben die Treppe herunterkam.
 
-Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt. Ihre Augen brannten von den langen, wachen Stunden auf dem Sofa, doch ihr Blick verfolgte jede seiner Bewegungen.
-
-Während der Kaffee zog, stand May neben ihr auf, trottete mit wedelnder Rute zu Patrick hinüber und drückte ihre dunkle Schulter vertraut gegen sein Bein. Patrick blickte hinunter, lächelte kurz und ein wenig überrascht und tätschelte ihr flüchtig den Kopf.
+Er trug einen dunklen Pullover, wirkte ausgeschlafen und nickte Svenja im Vorbeigehen höflich zu. Kaum hatte er die Küche betreten, stand May neben Svenja auf, trottete mit wedelnder Rute zu ihm hinüber und drückte ihre dunkle Schulter vertraut gegen sein Bein. Patrick blickte hinunter, lächelte kurz und ein wenig überrascht und tätschelte ihr flüchtig den Kopf.
 
 „Na, du“, sagte er freundlich. Kein Kosename. Kein tiefes Herunterbeugen.
 
-Danach lehnte er schweigend an der Arbeitsplatte und schaute kurz auf sein Handy, während zwischen ihnen die stillen Minuten verstrichen. Schließlich drückte er den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
+Dann ging er auf leisen Sohlen über die Fliesen zur Arbeitsplatte, schaltete den Wasserkocher an und schöpfte Kaffeepulver in die French Press. Als das Wasser kochte, goss er es auf und setzte den Deckel obenauf.
+
+Svenja lehnte an der Kante des Küchentresens, die Arme eng vor der Brust verschränkt. Ihre Augen brannten, doch ihr Blick verfolgte jede seiner Bewegungen.
+
+Während der Kaffee zog, lehnte Patrick schweigend an der Arbeitsplatte und schaute kurz auf sein Handy, während zwischen ihnen die stillen Minuten verstrichen. Schließlich drückte er den Stempel langsam hinunter und schenkte sich eine große Tasse ein. Erst als er die Kanne wieder absetzen wollte, hielt er inne und sah zu Svenja hinüber. Ein leicht verlegenes Lächeln huschte über sein Gesicht.
 
 „Ach, sorry“, sagte er. „Willst du auch noch einen Kaffee? Äh... trinkst du ihn schwarz, oder mit Milch?“
 
-Für eine Sekunde fühlte sich die Küche doppelt so kalt an. Zehn Jahre lang hatte er ihr jeden einzelnen Morgen ohne nachzudenken schwarzen Kaffee gemacht.
+Für eine Sekunde fühlte sich die Küche doppelt so kalt an. Seit Jahren hatte er ihr jeden einzelnen Morgen ohne nachzudenken schwarzen Kaffee gemacht.
 
 „Schwarz“, erwiderte Svenja ruhig, obwohl ihre Stimme kaum lauter war als ein Flüstern. „Gern.“
 
@@ -54,25 +56,41 @@ Patrick nickte, holte eine zweite Tasse aus dem Schrank, schenkte ihr ein und st
 
 Seine Schritte entfernten sich die Treppe hinauf. Oben knackte leise der Schreibtischstuhl. Die Tür zum Arbeitszimmer blieb wie immer offen – und fühlte sich trotzdem an, als hätte er sie hinter sich ins Schloss geworfen.
 
-Wie betäubt sank Svenja zurück aufs Sofa, die kalte Kaffeetasse unberührt vor sich. Die schlaflose Nacht holte sie mit voller Wucht ein. Stundenlang starrte sie ins Leere, döste zwischendurch erschöpft weg und schreckte jedes Mal mit klopfendem Herzen wieder auf. Als das fahle Licht hinter den dünnen Vorhängen bereits in den frühen Nachmittag kippte, fuhr sie endlich hoch.
+Svenja wartete, bis oben seine gedämpfte Stimme im ersten Termin verschwand. Dann zog sie ihr Handy aus der Hosentasche und wählte Fridas Nummer.
 
-Ihr lief nicht mehr bloß die Zeit davon. Es waren höchstens noch Stunden.
+Es klingelte viermal. Dann sprang die Mailbox an, und Fridas fröhliche, leicht blecherne Stimme füllte die stille Küche. „Hallo, hier ist die Feinschmiede! Ich bin heute Vormittag bei einer Haushaltsauflösung – ab vierzehn Uhr ist die Werkstatt wieder offen. Sprecht mir einfach was drauf!“
 
-Rasch trat Svenja an die Küchenschublade, zog sie auf und hob die kleine Metalldose heraus. Schon beim Aufdrehen des Deckels schlug ihr eine trockene, beißende Hitze entgegen.
+Svenja legte auf, ohne ein Wort zu sagen. Vierzehn Uhr. Über sieben Stunden, in denen der Stein weiterfraß – und sie sollte hier sitzen und warten?
 
-Der Stein darin hatte sein milchiges Grau beinahe vollständig verloren. Er glühte so hell und klar wie geschmolzenes Bernsteinglas – nur noch ein hauchdünner, trüber Schleier hing am äußersten Rand der Messingfassung.
-
-Hinter ihr legte May sofort die Ohren an, wich zwei Schritte über die Fliesen zurück und ließ ein leises, unruhiges Fiepen hören.
-
-Rasch drückte Svenja den Deckel wieder fest. Plötzlich schoss ihr der Nachmittag im Keller durch den Kopf – der schwere Hammer, der mit einem scharfen Klirren vom Stein abgeprallt war, ohne auch nur den winzigsten Kratzer zu hinterlassen.
+Plötzlich schoss ihr der Nachmittag im Keller durch den Kopf – der schwere Hammer, der mit einem scharfen Klirren vom Stein abgeprallt war, ohne auch nur den winzigsten Kratzer zu hinterlassen.
 
 Nur der Kern selbst war unzerstörbar.
 
-Die Messingfassung dagegen war nichts weiter als uraltes, störrisches Metall. Frida hatte sich damals bloß geweigert, ihren Diamantschleifer anzusetzen, weil sie fürchtete, die Vibration würde das gerissene Glas zertrümmern. Aber es konnte gar nicht zerspringen. Und wäre das Öffnen der Fassung wirklich nutzlos gewesen, hätte Doktor Brenner vorgestern Nacht nicht in blinder Panik das Spezialbad zerschlagen. Wenn Frida das Metall jetzt sofort aufschnitt, nahm sie den Druck vom Haarriss – und vielleicht, ganz vielleicht, stoppte das endlich das Vergessen.
+Die Messingfassung dagegen war nichts weiter als uraltes, störrisches Metall. Und wäre das Öffnen der Fassung wirklich nutzlos gewesen, hätte Doktor Brenner vorgestern Nacht nicht in blinder Panik das Spezialbad zerschlagen. Wenn sie das Metall aufbekam, nahm sie den Druck vom Haarriss – und vielleicht, ganz vielleicht, stoppte das endlich das Vergessen.
 
-Und selbst wenn nicht, musste Svenja sie vor ihm warnen.
+Sie zog die Küchenschublade auf und griff nach der kleinen Metalldose.
 
-Sie holte das Leder-Notizbuch aus dem Wohnzimmer, steckte es in ihre Handtasche, ließ die heiße Metalldose tief in den Mantel gleiten und griff nach Mays Leine im Hunderegal an der Haustür. „Komm, Puppi“, sagte sie leise. „Wir fahren nach Frankenthal.“
+Mit einem hellen Knacken sprang das dritte Sägeblatt entzwei.
+
+Svenja zuckte zurück. Die abgebrochene Hälfte schlitterte über den kalten Vinylboden im Keller und blieb neben den beiden anderen liegen. Ihre Fingerkuppen waren rot und wund, an der Daumenwurzel brannte eine frische Blase.
+
+Vor ihr auf dem alten Flammkuchenbrettchen klemmte der Anhänger im Maul einer Rohrzange. Den ganzen Vormittag hatte sie gesägt, gefeilt und gehebelt. Auf dem dunklen Messing schimmerte am Ende nur ein einziger, haarfeiner heller Kratzer – kaum tiefer als die alten Kerben, die Doktor Brenner vor zwölf Jahren hinterlassen hatte.
+
+Und der Stein darin glühte.
+
+Er hatte sein milchiges Grau beinahe vollständig verloren und leuchtete so hell und klar wie geschmolzenes Bernsteinglas – nur noch ein hauchdünner, trüber Schleier hing am äußersten Rand der Fassung. Eine trockene, beißende Hitze stieg von ihm auf.
+
+Oben an der Kellertreppe fiepte May leise und unruhig. Seit Svenja die Dose geöffnet hatte, war sie keine einzige Stufe heruntergekommen.
+
+Svenja wischte sich mit dem Handrücken über die Stirn und tastete nach ihrem Handy auf dem Boden. Zehn nach zwei.
+
+Ihr lief nicht mehr bloß die Zeit davon. Es waren höchstens noch Stunden.
+
+Mit tauben Fingern löste sie die Zange, ließ den heißen Anhänger zurück in die Dose fallen und drehte den Deckel fest zu. Frida hatte sich damals bloß geweigert, ihren Diamantschleifer anzusetzen, weil sie fürchtete, die Vibration würde das gerissene Glas zertrümmern. Aber es konnte gar nicht zerspringen. Frida musste es tun. Heute noch.
+
+Und selbst wenn es nichts nützte, musste Svenja sie vor ihm warnen.
+
+Oben holte sie das Leder-Notizbuch aus dem Wohnzimmer, steckte es in ihre Handtasche, ließ die heiße Metalldose tief in den Mantel gleiten und griff nach Mays Leine im Hunderegal an der Haustür. „Komm, Puppi“, sagte sie leise. „Wir fahren nach Frankenthal.“
 
 In der ruhigen Sackgasse von Frankenthal hing feiner Winterdunst über dem Pflaster.
 
@@ -80,7 +98,7 @@ Als Svenja mit May die Werkstatt betrat, stand eines der hohen Fenster auf Kipp.
 
 Für einen kurzen Augenblick hielt Svenja auf der Schwelle inne. Da war sie – warmherzig, mitten in ihrem eigenen Leben, zwölf Jahre nach allem, was in jener verblassten Tinte geschrieben stand. Kein Wort über früher, ermahnte Svenja sich stumm. Kein einziges Wort, das Frida Kopfschmerzen machen könnte.
 
-Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Mensch, du siehst ja aus wie der Tod auf Latschen. Komm rein – und wen hast du denn da Süßes dabei?“
+Frida drehte sich von ihrem Arbeitstisch um und schob ihre Brille mit einem schnellen Griff hinauf auf die Stirn. „Svenja? Ich hab grad gesehen, dass du angerufen hast. Mensch, du siehst ja aus wie der Tod auf Latschen. Komm rein – und wen hast du denn da Süßes dabei?“
 
 May blieb dicht an Svenjas Knie stehen, die Ohren wachsam aufgestellt. Sie warf nur einen kurzen, misstrauischen Seitenblick auf Svenjas Manteltasche, bevor sie sich auf den kühlen Steinboden setzte.
 
