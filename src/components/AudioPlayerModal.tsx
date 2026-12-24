@@ -31,7 +31,7 @@ interface AudioPlayerModalProps {
 }
 
 const SPEED_OPTIONS = [0.75, 1, 1.25, 1.5];
-const AUTOPLAY_NEXT_DELAY_MS = 5000;
+const AUTOPLAY_NEXT_DELAY_MS = 3500;
 
 function formatTime(sec: number): string {
   if (!Number.isFinite(sec) || sec < 0) return '0:00';
