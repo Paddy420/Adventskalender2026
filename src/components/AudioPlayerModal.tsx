@@ -31,6 +31,7 @@ interface AudioPlayerModalProps {
 }
 
 const SPEED_OPTIONS = [0.75, 1, 1.25, 1.5];
+const AUTOPLAY_NEXT_DELAY_MS = 5000;
 
 function formatTime(sec: number): string {
   if (!Number.isFinite(sec) || sec < 0) return '0:00';
@@ -63,6 +64,13 @@ export function AudioPlayerModal({
   const [audioError, setAudioError] = useState<string | null>(null);
   const [currentTime, setCurrentTime] = useState(initialPosition);
   const [duration, setDuration] = useState(0);
+  const [autoPlayTargetAt, setAutoPlayTargetAt] = useState<number | null>(null);
+  const [autoPlayCountdown, setAutoPlayCountdown] = useState<number | null>(null);
+
+  const cancelAutoPlayCountdown = () => {
+    setAutoPlayTargetAt(null);
+    setAutoPlayCountdown(null);
+  };
 
   const audioSrc = door.hasAudio ? getAudioStreamUrl(door.day) : '';
 
@@ -87,8 +95,40 @@ export function AudioPlayerModal({
     setIsLoading(door.hasAudio);
     setCurrentTime(initialPosition);
     setDuration(0);
+    setAutoPlayTargetAt(null);
+    setAutoPlayCountdown(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [door.day, door.hasAudio]);
+
+  // Delay auto-advancing to the next chapter so endings have room to breathe
+  useEffect(() => {
+    if (autoPlayTargetAt === null) return;
+    if (!autoPlayNext || !hasNextUnlocked) {
+      setAutoPlayTargetAt(null);
+      setAutoPlayCountdown(null);
+      return;
+    }
+
+    const updateRemaining = () => {
+      const remainingMs = autoPlayTargetAt - Date.now();
+      setAutoPlayCountdown(Math.max(1, Math.ceil(remainingMs / 1000)));
+    };
+
+    updateRemaining();
+    const remainingMs = Math.max(0, autoPlayTargetAt - Date.now());
+    const intervalId = window.setInterval(updateRemaining, 250);
+    const timeoutId = window.setTimeout(() => {
+      setAutoPlayTargetAt(null);
+      setAutoPlayCountdown(null);
+      shouldAutoPlayRef.current = true;
+      onPlayNext();
+    }, remainingMs);
+
+    return () => {
+      window.clearInterval(intervalId);
+      window.clearTimeout(timeoutId);
+    };
+  }, [autoPlayTargetAt, autoPlayNext, hasNextUnlocked, onPlayNext]);
 
   // Keep playbackRate synced
   useEffect(() => {
@@ -172,6 +212,7 @@ export function AudioPlayerModal({
   const togglePlay = async () => {
     const audio = audioRef.current;
     if (!audio || !door.hasAudio) return;
+    cancelAutoPlayCountdown();
     if (audio.paused) {
       try {
         await audio.play();
@@ -186,6 +227,7 @@ export function AudioPlayerModal({
   const skipBy = (delta: number) => {
     const audio = audioRef.current;
     if (!audio) return;
+    cancelAutoPlayCountdown();
     const max = Number.isFinite(audio.duration) ? audio.duration : 0;
     const next = Math.min(max || Infinity, Math.max(0, audio.currentTime + delta));
     audio.currentTime = next;
@@ -196,6 +238,7 @@ export function AudioPlayerModal({
   const handleSeek = (val: number) => {
     const audio = audioRef.current;
     if (!audio) return;
+    cancelAutoPlayCountdown();
     audio.currentTime = val;
     setCurrentTime(val);
   };
@@ -307,6 +350,7 @@ export function AudioPlayerModal({
                 onCanPlay={() => setIsLoading(false)}
                 onWaiting={() => setIsLoading(true)}
                 onPlaying={() => {
+                  cancelAutoPlayCountdown();
                   setIsLoading(false);
                   setIsPlaying(true);
                   setAudioError(null);
@@ -345,8 +389,8 @@ export function AudioPlayerModal({
                   onMarkCompleted(door.day);
                   onSavePosition(door.day, 0);
                   if (autoPlayNext && hasNextUnlocked) {
-                    shouldAutoPlayRef.current = true;
-                    onPlayNext();
+                    setAutoPlayTargetAt(Date.now() + AUTOPLAY_NEXT_DELAY_MS);
+                    setAutoPlayCountdown(Math.ceil(AUTOPLAY_NEXT_DELAY_MS / 1000));
                   }
                 }}
                 onError={() => {
@@ -461,17 +505,37 @@ export function AudioPlayerModal({
 
           {/* Next Unlocked Chapter Button */}
           {hasNextUnlocked && (
-            <button
-              type="button"
-              onClick={() => {
-                shouldAutoPlayRef.current = true;
-                onPlayNext();
-              }}
-              className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-2xl border border-amber-300/20 bg-amber-300/8 px-4 py-2.5 text-sm font-medium text-amber-100 transition hover:border-amber-300/40 hover:bg-amber-300/15"
-            >
-              <span>Weiter zu Türchen {door.day + 1}</span>
-              <SkipForward className="h-4 w-4 text-amber-300" />
-            </button>
+            <div className="mt-3.5 flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  cancelAutoPlayCountdown();
+                  shouldAutoPlayRef.current = true;
+                  onPlayNext();
+                }}
+                className={`flex flex-1 items-center justify-center gap-2 rounded-2xl border px-4 py-2.5 text-sm font-medium text-amber-100 transition ${
+                  autoPlayCountdown !== null
+                    ? 'border-amber-300/45 bg-amber-300/15 hover:bg-amber-300/20'
+                    : 'border-amber-300/20 bg-amber-300/8 hover:border-amber-300/40 hover:bg-amber-300/15'
+                }`}
+              >
+                <span>
+                  {autoPlayCountdown !== null
+                    ? `Türchen ${door.day + 1} startet in ${autoPlayCountdown} s …`
+                    : `Weiter zu Türchen ${door.day + 1}`}
+                </span>
+                <SkipForward className="h-4 w-4 shrink-0 text-amber-300" />
+              </button>
+              {autoPlayCountdown !== null && (
+                <button
+                  type="button"
+                  onClick={cancelAutoPlayCountdown}
+                  className="shrink-0 rounded-2xl border border-amber-200/20 bg-[#081224]/80 px-3.5 py-2.5 text-sm font-medium text-amber-100/80 transition hover:border-amber-300/40 hover:text-amber-100"
+                >
+                  Abbrechen
+                </button>
+              )}
+            </div>
           )}
         </div>
       </div>
